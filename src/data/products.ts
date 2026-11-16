@@ -37,6 +37,61 @@ export const STORE_INFO = {
 };
 
 export const PRODUCTS: Product[] = [
+  // --- BỘ CHĂN HÈ THU LỤA TENCEL GẤM JACQUARD 5 MÓN CHẦN BÔNG ĐÍNH NÚT (22 MÀU MỚI) ---
+  {
+    id: 'bo-chan-he-thu-lua-tencel-gam-jacquard-5-mon-22-mau-2026',
+    name: 'Bộ Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món Dệt Hoa Nổi & Kỷ Hà Châu Âu (Đủ 22 Màu Hoàng Gia)',
+    category: 'chan-ga-goi',
+    subCategory: 'Chăn ga gối Lụa Tencel Gấm Jacquard 5 món',
+    brand: 'Tuyến Hoa Decor',
+    rating: 5.0,
+    reviewsCount: 186,
+    summary: 'Tuyệt phẩm Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món chần bông tơ kháng khuẩn đính nút tròn bọc lụa thủ công (Mã CGL-JC-01 & CGL-JC-02). Đầy đủ 22 phối màu Hoàng Gia: Hồng Phấn Champagne, Ghi Bạc Ánh Kim, Vàng Đồng Kỷ Hà, Tím Lavender, Xanh Băng Ngọc Bích, Kem Sữa Ngọc Trai...',
+    description: [
+      'Bộ Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món được dệt từ sợi tơ sinh học Tencel Modal 60s mật độ cao, kết hợp công nghệ dệt nổi Gấm Jacquard 3D tạo hiệu ứng hoa văn Hoa Mẫu Đơn, Vân Lá Lông Vũ, Khung Triện Kỷ Hà và Hoa Hồng Pháp sang trọng.',
+      'Chăn hè thu rộng 2,0m × 2,3m được chần lớp bông tơ siêu nhẹ kháng khuẩn và định vị bằng hệ thống nút tròn bọc lụa đồng màu thủ công, giúp mặt chăn luôn bồng bềnh êm ái và không bao giờ xô lệch bông khi giặt máy.',
+      'Hỗ trợ may bo chun miễn phí theo mọi kích thước và độ dày đệm (1m6×2m, 1m8×2m, 2m0×2m2). Liên hệ Hotline/Zalo 0344.727.528 để chọn màu trong bảng 22 màu thực tế.'
+    ],
+    features: [
+      'Trọn bộ 5 món đồng bộ: 01 Chăn hè thu chần đính nút (2m×2m3) + 01 Ga lụa Tencel + 02 Vỏ gối nằm (48×74cm) + 01 Vỏ gối tựa/ôm',
+      'Chất liệu Lụa Tencel Modal 60s dệt hoa nổi Jacquard 3D mát lạnh tự nhiên, mềm mướt và không tích điện',
+      'Đủ 22 gam màu Hoàng Gia & Pastel dễ phối nội thất phòng ngủ hiện đại, phòng cưới và biệt thự',
+      'Tặng túi xách quà biếu cao cấp & Miễn phí giao hàng tận giường khu vực Ứng Hòa – Hà Nội'
+    ],
+    specs: {
+      material: '100% Lụa Tencel Modal 60s dệt nổi Gấm Jacquard + Bông tơ Microfiber kháng khuẩn đính nút bọc lụa',
+      warranty: 'Bảo hành đường may, khóa kéo & cam kết không xù lông, không phai màu',
+      origin: 'Nhập khẩu chính ngạch – Phân phối tại Tổng Kho Ngọc Tuyến – Tuyến Hoa',
+      thicknessOrSize: 'Đủ cỡ đệm 1,6m × 2,0m | 1,8m × 2,0m | 2,0m × 2,2m (Chăn hè 2,0m × 2,3m)',
+      suitableFor: 'Phòng ngủ Master, phòng cưới tân hôn, quà biếu tân gia & sử dụng 4 mùa (đặc biệt mát mẻ mùa hè thu)',
+    },
+    variants: [
+      { id: 'cgl-jc-16x20', name: 'Trọn Bộ 5 Món Cỡ Giường 1,6m × 2,0m (Chọn trong 22 màu)', size: '1,6m × 2,0m', price: 1250000, originalPrice: 1950000 },
+      { id: 'cgl-jc-18x20', name: 'Trọn Bộ 5 Món Cỡ Giường 1,8m × 2,0m (Chọn trong 22 màu)', size: '1,8m × 2,0m', price: 1250000, originalPrice: 2150000 },
+      { id: 'cgl-jc-20x22', name: 'Trọn Bộ 5 Món Cỡ Giường Đại 2,0m × 2,2m (Chọn trong 22 màu)', size: '2,0m × 2,2m', price: 1450000, originalPrice: 2450000 },
+      { id: 'cgl-jc-combo2', name: 'Combo 02 Bộ 5 Món (1m6 hoặc 1m8 – Tiết kiệm 150.000đ)', size: 'Combo 02 Bộ', price: 2350000, originalPrice: 3900000 },
+    ],
+    defaultVariantIndex: 1,
+    badge: 'Mới Lên Kệ · Đủ 22 Màu Gấm Jacquard',
+    image: '/assets/aistudio/IMG_9507_1503f7a8.JPG',
+    secondaryImage: '/assets/aistudio/IMG_9519_10ba7414.JPG',
+    galleryImages: [
+      '/assets/aistudio/IMG_9507_1503f7a8.JPG',
+      '/assets/aistudio/IMG_9506_e047955f.JPG',
+      '/assets/aistudio/IMG_9519_10ba7414.JPG',
+      '/assets/aistudio/IMG_9518_82ee7004.JPG',
+      '/assets/aistudio/IMG_9512_e9aaf158.JPG',
+      '/assets/aistudio/IMG_9513_81d823f1.JPG',
+      '/assets/aistudio/IMG_9514_955b81f9.JPG',
+      '/assets/aistudio/IMG_9516_fd63a5b2.JPG',
+      '/assets/aistudio/IMG_9508_5be2bb56.JPG',
+      '/assets/aistudio/IMG_9510_240e560a.JPG',
+      '/assets/aistudio/IMG_9523_0b91cbf2.JPG',
+      '/assets/aistudio/IMG_9527_2e29d7ac.JPG',
+    ],
+    iconType: 'bedding',
+    accentColor: '#9A681C',
+  },
   // --- MÀN KHUNG CAO CẤP 1.000.000Đ / BỘ (RỘNG 1,8M × DÀI 2,0M) ---
   {
     id: 'man-khung-cao-cap-tuyen-hoa-1tr-18x20',

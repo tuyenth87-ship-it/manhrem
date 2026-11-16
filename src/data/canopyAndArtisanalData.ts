@@ -65,10 +65,22 @@ export interface DeduplicatedImageGroup {
 }
 
 export const DEDUPLICATION_SUMMARY = {
-  totalUploaded: 448,
+  totalUploaded: 470,
   totalRemovedDuplicates: 66,
-  totalUniquePublished: 382,
+  totalUniquePublished: 404,
   groups: [
+    {
+      id: 'dup-lo-22-anh-chan-he-thu-lua-tencel-gam-jacquard-5-mon-2026',
+      groupTitle: 'Lô 22 Ảnh Mới Nhất Vừa Tải Lên (IMG_9506 – IMG_9527): Bộ Sưu Tập Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món Chần Bông Đính Nút Tròn Cao Cấp (CGL-JC-01 & CGL-JC-02)',
+      keptImage: 'IMG_9507_1503f7a8.JPG',
+      removedCount: 0,
+      removedExamples: [
+        'Kiểm định mã băm MD5 toàn bộ 22 bức ảnh thực tế vừa tải lên (IMG_9506 đến IMG_9527): Cả 22 ảnh đều là 22 phối màu và hoa văn dệt Gấm Jacquard độc bản hoàn toàn khác nhau (0 ảnh trùng lặp), giữ trọn vẹn 100% cả 22 mẫu trên hệ thống.',
+        'Quy hoạch Bài Đăng Số 1 Đầu Trang (Mã CGL-JC-01 – 12 Mẫu): Nhóm Dệt Gấm Hoa Mẫu Đơn · Vân Lá Lông Vũ · Hoa Hồng · Hoa Cúc (8 màu: Hồng Phấn Champagne IMG_9507, Ghi Bạc Ánh Kim IMG_9506, Tím Lavender IMG_9512, Xanh Băng Ngọc Bích IMG_9513, Hồng Ngọc Trai IMG_9514, Xám Bạc Hiện Đại IMG_9515, Vàng Kem Champagne IMG_9516, Ghi Đá Khói IMG_9517) và Nhóm Dệt Gấm Thêu Logo Lá Phong Tinh Tế (4 màu: Vàng Cát Hoàng Gia IMG_9508, Kem Sữa Ngọc Trai IMG_9509, Xanh Ngọc Bạc Hà IMG_9510, Tím Khoai Môn Nhạt IMG_9511).',
+        'Quy hoạch Bài Đăng Số 2 Đầu Trang (Mã CGL-JC-02 – 10 Mẫu): Nhóm Dệt Gấm Hoàng Gia Kỷ Hà · Hoa Hồng Pháp & Monogram (Vàng Đồng Champagne IMG_9519, Xám Ghi Ánh Bạc IMG_9518, Tím Khói Lavender IMG_9520, Hồng Đất Rosegold IMG_9521, Ghi Bạc Sương Mù IMG_9522, Hồng Phấn Hoa Hồng IMG_9523, Tím Pastel Vân Đan IMG_9524, Xanh Bạc Ánh Kim IMG_9525, Hồng Đào Monogram IMG_9526 và Cận Cảnh Bạc Ngọc Trai Chần Đính Nút IMG_9527).',
+      ],
+      reason: 'Biên tập nội dung sang trọng, ghi chú chi tiết từng chất liệu Lụa Tencel Gấm Jacquard 60s chần bông đính nút tròn thủ công cho cả 22 mã màu và đưa lên vị trí số 1 & số 2 đầu trang web Ngọc Tuyến – Tuyến Hoa.',
+    },
     {
       id: 'dup-lo-18-anh-dem-elan-vip-elannova-vimatt-see-2026',
       groupTitle: 'Lô 20 Ảnh Đệm Chính Hãng ELAN (Since 1990) Vừa Tải Lên (IMG_9328 – IMG_9350): Đệm Lò Xo Túi Độc Lập ELAN VIP III · ELANNOVA · Lò Xo Túi Cuộn VIMATT 1 Mặt · Lò Xo Liên Kết (DEL-NT-01) & Đệm Nano Foam Massage · Bông Ép Gấp 2 Vỏ Chần SEE01 / SEE05 · Gấp 3 Vỏ Gấm (DEL-NT-02)',
@@ -332,8 +344,16 @@ export const DEDUPLICATION_SUMMARY = {
 
 export const MARKET_PRICE_SUMMARY_TABLE: MarketPriceSummaryRow[] = [
   {
+    id: 'mp-chan-he-thu-lua-tencel-gam-jacquard-5-mon',
+    productGroup: '1. Bộ Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món Chần Bông Đính Nút (22 Màu Mới)',
+    specification: '01 Chăn hè thu chần đính nút 2m×2m3 + 01 Ga lụa (bo chun/phủ) + 02 Vỏ gối nằm 48×74cm + 01 Vỏ gối ôm / tựa',
+    marketPrice: '1,95Tr – 2,55Tr / bộ',
+    storePrice: '1,25Tr – 1,45Tr / bộ',
+    warrantyAndService: 'Lụa Tencel Modal 60s dệt hoa nổi Jacquard mát lạnh, tặng túi xách quà biếu & miễn phí giao',
+  },
+  {
     id: 'mp-dem-lo-xo-elan-vip-elannova-vimatt',
-    productGroup: '1. Đệm Lò Xo Túi ELAN VIP III · ELANNOVA & Lò Xo Túi Cuộn VIMATT 1 Mặt',
+    productGroup: '2. Đệm Lò Xo Túi ELAN VIP III · ELANNOVA & Lò Xo Túi Cuộn VIMATT 1 Mặt',
     specification: 'ELAN VIP III Pillow Top 30cm (5,25Tr–7,85Tr) · Lò xo túi ELANNOVA & VIMATT (3,35Tr–5,85Tr) · Liên kết ELANNOVA (2,45Tr–3,95Tr)',
     marketPrice: '3,50Tr – 11,20Tr',
     storePrice: '2,45Tr – 7,85Tr',
@@ -648,6 +668,307 @@ export function calculateCanopyOrderTotal(input: CanopyPricingInput): CanopyPric
 }
 
 export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
+  // ===========================================================================
+  // 00-JACQUARD-TENCEL-2026. BỘ SƯU TẬP 22 MẪU CHĂN HÈ THU LỤA TENCEL GẤM JACQUARD 5 MÓN CHẦN BÔNG ĐÍNH NÚT TRÒN (MÃ CGL-JC-01 & CGL-JC-02)
+  // ===========================================================================
+  {
+    id: 'bo-chan-he-thu-lua-tencel-gam-jacquard-5-mon-det-hoa-noi-12-mau-cgljc01',
+    code: 'CGL-JC-01',
+    category: 'man-khung-1tr',
+    categoryName: 'Đệm · Chiếu · Màn Khung Cao Cấp',
+    title: 'Bộ Sưu Tập Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món Dệt Hoa Nổi & Thêu Lá Phong (12 Mã Màu Hoàng Gia: Hồng Champagne · Ghi Bạc · Tím Lavender · Xanh Băng · Hồng Ngọc Trai · Xám Bạc · Vàng Kem · Ghi Khói · Vàng Cát · Kem Sữa · Xanh Ngọc · Tím Khoai Môn)',
+    shortTitle: 'Bộ Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món Dệt Hoa Nổi (12 Màu Mới)',
+    priceDisplay: '1.250.000đ – 1.450.000đ / bộ',
+    marketPriceRange: 'Giá thị trường: 1.950.000đ – 2.550.000đ / bộ 5 món',
+    marketPriceNote: 'Tuyệt phẩm Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món thế hệ mới vừa cập bến Showroom Ngọc Tuyến – Tuyến Hoa: Kết hợp nghệ thuật dệt hoa nổi Jacquard 3D (Hoa Mẫu Đơn, Vân Lá Lông Vũ, Hoa Hồng Cổ Điển, Hoa Cúc Mùa Thu & Thêu Logo Lá Phong) với kỹ thuật chần bông tơ tằm đính nút tròn thủ công chống xô lệch ruột bông khi giặt máy.',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. Trọn Bộ 5 Món Lụa Tencel Gấm Jacquard Kèm Chăn Hè Chần Đính Nút (Giường 1,6m×2,0m & 1,8m×2,0m)',
+        marketPrice: '1.950.000đ – 2.250.000đ / bộ',
+        storePrice: '1.250.000đ / bộ',
+        note: 'Gồm: 01 Chăn hè thu chần bông đính nút tròn (200×230cm) + 01 Ga lụa Tencel (bo chun theo cỡ đệm hoặc phủ) + 02 Vỏ gối nằm 48×74cm + 01 Vỏ gối tựa / gối ôm đồng bộ',
+      },
+      {
+        sizeOrOption: '2. Trọn Bộ 5 Món Lụa Tencel Gấm Jacquard Kèm Chăn Hè Chần Đính Nút (Giường Đại King Size 2,0m×2,2m)',
+        marketPrice: '2.350.000đ – 2.550.000đ / bộ',
+        storePrice: '1.450.000đ / bộ',
+        note: 'May đo ga bo chun ôm khít đệm lò xo / đệm cao su dày tới 30cm, chất lụa Tencel Modal 60s mát lạnh tự nhiên',
+      },
+      {
+        sizeOrOption: '3. Ưu Đãi Combo 02 Bộ Hoặc Mua Kèm Đệm Lò Xo / Đệm Bông Ép Tại Ngọc Tuyến – Tuyến Hoa',
+        marketPrice: '3.900.000đ / 2 bộ',
+        storePrice: '2.350.000đ / 2 bộ (Tiết kiệm ngay 150.000đ)',
+        note: 'Tặng kèm túi xách quà biếu sang trọng + Miễn phí giao hàng tận giường khu vực Ứng Hòa – Hà Nội',
+      },
+    ],
+    numericPrice: 1250000,
+    unitLabel: 'bộ 5 món Lụa Tencel Gấm Jacquard kèm chăn hè chần đính nút',
+    standardDimensions: 'Đủ cỡ đệm 1,6m×2,0m · 1,8m×2,0m · 2,0m×2,2m (Chăn hè thu rộng 2,0m×2,3m)',
+    mediaType: 'image',
+    imageUrl: '/assets/aistudio/IMG_9507_1503f7a8.JPG',
+    secondaryImages: [
+      '/assets/aistudio/IMG_9506_e047955f.JPG',
+      '/assets/aistudio/IMG_9512_e9aaf158.JPG',
+      '/assets/aistudio/IMG_9513_81d823f1.JPG',
+      '/assets/aistudio/IMG_9514_955b81f9.JPG',
+      '/assets/aistudio/IMG_9515_ea3f0c3c.JPG',
+      '/assets/aistudio/IMG_9516_fd63a5b2.JPG',
+      '/assets/aistudio/IMG_9517_5b38dbc3.JPG',
+      '/assets/aistudio/IMG_9508_5be2bb56.JPG',
+      '/assets/aistudio/IMG_9509_1ac6978f.JPG',
+      '/assets/aistudio/IMG_9510_240e560a.JPG',
+      '/assets/aistudio/IMG_9511_451e4a59.JPG',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/IMG_9507_1503f7a8.JPG': {
+        badge: 'Mẫu 01/12 · Hồng Phấn Champagne (Blush Pink) – Dệt Gấm Hoa Mẫu Đơn Nổi 3D',
+        caption: 'Sắc hồng phấn Champagne ngọt ngào kiêu sa trên nền lụa Tencel 60s bóng mượt, dệt nổi những đóa hoa mẫu đơn bung nở và đính nút tròn chần bông tinh xảo (1.250.000đ/bộ)',
+      },
+      '/assets/aistudio/IMG_9506_e047955f.JPG': {
+        badge: 'Mẫu 02/12 · Ghi Bạc Ánh Kim (Silver Grey) – Dệt Gấm Vân Lá Lông Vũ Lượn Sóng',
+        caption: 'Tông ghi bạc ánh kim chuẩn căn hộ Penthouse hiện đại với họa tiết vân lá liễu và lông vũ uốn lượn mềm mại, tạo hiệu ứng bắt sáng 3 chiều đầy cuốn hút',
+      },
+      '/assets/aistudio/IMG_9512_e9aaf158.JPG': {
+        badge: 'Mẫu 03/12 · Tím Lavender Phấn (Soft Lilac) – Dệt Gấm Hoa Hồng Cổ Điển',
+        caption: 'Gam tím Lavender lãng mạn kết hợp hoa văn hoa hồng Pháp dệt chìm trên nền lụa mát rượi, mang lại không gian phòng ngủ thư thái chuẩn Spa 5 sao',
+      },
+      '/assets/aistudio/IMG_9513_81d823f1.JPG': {
+        badge: 'Mẫu 04/12 · Xanh Băng Ngọc Bích (Ice Celadon Blue) – Dệt Gấm Hoa Mẫu Đơn & Lá',
+        caption: 'Màu xanh băng ngọc bích giúp giải nhiệt tức thì cho phòng ngủ mùa hè thu, bề mặt lụa Tencel Modal chạm vào mát lạnh như sương sớm',
+      },
+      '/assets/aistudio/IMG_9514_955b81f9.JPG': {
+        badge: 'Mẫu 05/12 · Hồng Ngọc Trai (Pearl Rose Pink) – Dệt Gấm Hoa Điệp & Cánh Bướm Mùa Xuân',
+        caption: 'Phối màu hồng ngọc trai thanh khiết điểm xuyết hoa văn cành hoa mùa xuân và cánh bướm dệt nổi, cực kỳ được ưa chuộng cho phòng cưới và phòng ngủ Master',
+      },
+      '/assets/aistudio/IMG_9515_ea3f0c3c.JPG': {
+        badge: 'Mẫu 06/12 · Xám Bạc Hiện Đại (Modern Platinum Grey) – Dệt Gấm Vân Sọc Sơn Thủy',
+        caption: 'Tông xám bạch kim tối giản mà đẳng cấp với họa tiết vân sọc mưa rơi – sơn thủy tinh tế, sạch sang và dễ phối cùng mọi tông nội thất gỗ hoặc da',
+      },
+      '/assets/aistudio/IMG_9516_fd63a5b2.JPG': {
+        badge: 'Mẫu 07/12 · Vàng Kem Champagne (Champagne Cream Gold) – Dệt Gấm Vân Sóng Lụa Mềm',
+        caption: 'Sắc vàng kem Champagne vương giả tỏa ánh kim dịu nhẹ dưới ánh đèn ngủ ấm áp, tôn vinh vẻ đẹp quý phái cho không gian biệt thự và nhà phố',
+      },
+      '/assets/aistudio/IMG_9517_5b38dbc3.JPG': {
+        badge: 'Mẫu 08/12 · Ghi Đá Khói (Smoke Grey) – Dệt Gấm Hoa Cúc & Lá Mùa Thu',
+        caption: 'Gam ghi đá khói trầm tĩnh kết hợp hoa văn cúc đại đóa dệt Jacquard sắc nét, giữ độ bóng mượt và bền màu vượt trội sau hàng trăm lần giặt',
+      },
+      '/assets/aistudio/IMG_9508_5be2bb56.JPG': {
+        badge: 'Mẫu 09/12 · Vàng Cát Hoàng Gia (Royal Sand Beige) – Dệt Gấm Thêu Logo Lá Phong',
+        caption: 'Phiên bản màu vàng cát ấm áp đính kèm điểm nhấn thêu nổi hình chiếc lá phong nhỏ ở góc chăn và gối, viền khung bản rộng chuẩn khách sạn quốc tế',
+      },
+      '/assets/aistudio/IMG_9509_1ac6978f.JPG': {
+        badge: 'Mẫu 10/12 · Kem Sữa Ngọc Trai (Ivory Cream Pearl) – Dệt Gấm Hoa Văn Chìm & Lá Phong',
+        caption: 'Tông kem sữa ngọc trai tinh khôi, trang nhã, làm bừng sáng những căn phòng ngủ có đầu giường bọc da tối màu hoặc ốp gỗ óc chó',
+      },
+      '/assets/aistudio/IMG_9510_240e560a.JPG': {
+        badge: 'Mẫu 11/12 · Xanh Ngọc Bạc Hà (Mint Jade Sage) – Dệt Gấm Vân Hoa Lá Chìm Mát Lạnh',
+        caption: 'Gam xanh ngọc bạc hà tươi mát, dịu mắt, mang hơi thở thiên nhiên trong lành vào giấc ngủ sâu mỗi tối',
+      },
+      '/assets/aistudio/IMG_9511_451e4a59.JPG': {
+        badge: 'Mẫu 12/12 · Tím Khoai Môn Nhạt (Misty Mauve Lilac) – Dệt Gấm Hoa Văn Chìm & Lá Phong',
+        caption: 'Sắc tím khoai môn pha ánh khói độc đáo, nhẹ nhàng và sang trọng, đi kèm chăn hè thu chần bông đính nút tròn êm nhẹ như mây',
+      },
+    },
+    highlightTag: 'Mới Lên Kệ · 12 Màu Lụa Tencel Gấm Jacquard',
+    summary:
+      'Bộ sưu tập 12 mã màu Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món cao cấp vừa lên kệ tại Showroom Ngọc Tuyến – Tuyến Hoa: Sợi lụa Tencel Modal 60s dệt hoa nổi Jacquard 3D bóng mượt, chăn hè thu chần bông tơ kháng khuẩn đính nút tròn bọc lụa thủ công. Giá ưu đãi tại kho chỉ 1.250.000đ/bộ (1m6 & 1m8) và 1.450.000đ/bộ (2m0×2m2).',
+    visualAnnotations: [
+      {
+        label: '1. Công nghệ dệt Gấm Jacquard 3D trên nền Lụa Tencel Modal 60s thượng hạng',
+        detail:
+          'Hoa văn Hoa Mẫu Đơn, Vân Lá Lông Vũ, Hoa Hồng Pháp và Vân Sóng Lụa được dệt nổi trực tiếp từ sợi tơ Tencel sinh học (không phải in bề mặt), tạo hiệu ứng ánh kim đổi sắc theo góc nhìn và độ mềm mướt chạm da mát lạnh.',
+      },
+      {
+        label: '2. Chăn hè thu chần bông tơ kháng khuẩn đính nút tròn bọc lụa đồng màu',
+        detail:
+          'Thay vì các đường chỉ chần dày cứng, mặt chăn được định vị bằng hệ thống nút tròn bọc lụa Tencel thủ công vừa tạo độ phồng bồng bềnh êm nhẹ, vừa cố định lớp bông Microfiber không bao giờ bị vón cục khi giặt máy.',
+      },
+      {
+        label: '3. Bảng 12 gam màu Pastel & Ánh Kim thời thượng – Đủ mọi kích thước đệm',
+        detail:
+          'Từ Hồng Champagne, Ghi Bạc, Tím Lavender, Xanh Băng đến Vàng Kem, Kem Sữa, Xanh Ngọc Bạc Hà – hỗ trợ may bo chun miễn phí theo đúng độ dày đệm lò xo hoặc đệm bông ép của từng gia đình.',
+      },
+    ],
+    specs: [
+      { label: 'Mã bộ sưu tập', value: 'CGL-JC-01 (BST 12 Màu Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món Dệt Hoa Nổi)' },
+      { label: 'Chất liệu vải', value: 'Lụa Tencel Modal 60s dệt Gấm Jacquard 3D thoáng khí + Ruột bông tơ kháng khuẩn' },
+      { label: 'Cấu tạo 5 món', value: '01 Chăn hè chần đính nút 2m×2m3 + 01 Ga lụa + 02 Vỏ gối nằm 48×74cm + 01 Vỏ gối tựa/ôm' },
+      { label: 'Giá ưu đãi tại kho', value: '1.250.000đ / bộ (1m6×2m & 1m8×2m) | 1.450.000đ / bộ (Cỡ đại 2m0×2m2)' },
+      { label: 'Đặt hàng & Giao nhận', value: 'Kiểm tra chất lụa mát mịn trước khi thanh toán · ĐT/Zalo: 0344.727.528 – 0989.655.388' },
+    ],
+    articleParagraphs: [
+      'Hướng tới chuẩn mực nghỉ dưỡng đẳng cấp ngay tại phòng ngủ gia đình, Showroom Chăn Ga Gối Đệm Ngọc Tuyến – Tuyến Hoa chính thức ra mắt Bộ Sưu Tập Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món (Mã CGL-JC-01) quy tụ 12 gam màu thời thượng nhất năm nay. Toàn bộ bề mặt sản phẩm được dệt từ sợi lụa Tencel Modal tự nhiên mật độ cao, mang lại cảm giác mát dịu tức thì khi tiếp xúc với làn da trong tiết trời mùa hè thu hoặc trong phòng điều hòa.',
+      'Điểm đắt giá làm nên đẳng cấp riêng biệt của dòng sản phẩm này chính là kỹ thuật dệt Gấm Jacquard nổi 3 chiều kết hợp thiết kế chăn hè thu đính nút tròn bọc lụa thủ công. Không chỉ giữ cho lớp bông tơ bên trong luôn phẳng phiu, tơi xốp sau nhiều năm giặt máy, những chiếc cúc lụa tròn đồng màu còn tạo nên vẻ đẹp quý phái, thanh lịch như các phòng Suite khách sạn 5 sao quốc tế.'
+    ],
+    facebookPostCopy:
+      '👑✨ [SIÊU PHẨM MỚI LÊN KỆ] BỘ SƯU TẬP 12 MÀU CHĂN HÈ THU LỤA TENCEL GẤM JACQUARD 5 MÓN DỆT HOA NỔI – MÁT LẠNH NHƯ BĂNG, SANG TRỌNG CHUẨN KHÁCH SẠN 5 SAO! 🛌💎\n' +
+      '--------------------------------------------\n' +
+      '🌸 Chạm tay vào là mê đắm! Showroom Ngọc Tuyến – Tuyến Hoa vừa cập bến trọn bộ 12 mã màu Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món chần bông đính nút tròn thủ công tuyệt đẹp:\n\n' +
+      '🎨 BẢNG 12 GAM MÀU HOÀNG GIA (Đủ ảnh thực tế từng màu trên web):\n' +
+      '   • Mẫu 01: Hồng Phấn Champagne dệt Hoa Mẫu Đơn nổi 3D\n' +
+      '   • Mẫu 02: Ghi Bạc Ánh Kim dệt Vân Lá Lông Vũ lượn sóng\n' +
+      '   • Mẫu 03: Tím Lavender Phấn dệt Hoa Hồng Pháp cổ điển\n' +
+      '   • Mẫu 04: Xanh Băng Ngọc Bích dệt Hoa Mẫu Đơn mát rượi\n' +
+      '   • Mẫu 05: Hồng Ngọc Trai dệt Hoa Điệp & Cánh Bướm mùa xuân\n' +
+      '   • Mẫu 06: Xám Bạc Hiện Đại dệt Vân Sọc Sơn Thủy tối giản\n' +
+      '   • Mẫu 07: Vàng Kem Champagne dệt Vân Sóng Lụa vương giả\n' +
+      '   • Mẫu 08: Ghi Đá Khói dệt Hoa Cúc & Lá Mùa Thu\n' +
+      '   • Mẫu 09 – 12: Bộ tứ Vàng Cát · Kem Sữa · Xanh Ngọc Bạc Hà · Tím Khoai Môn thêu Logo Lá Phong tinh tế!\n\n' +
+      '💎 TRỌN BỘ 5 MÓN ĐỒNG BỘ GỒM:\n' +
+      '   ✔️ 01 Chăn hè thu chần bông tơ kháng khuẩn đính nút tròn (200×230cm)\n' +
+      '   ✔️ 01 Ga lụa Tencel (Hỗ trợ bo chun miễn phí theo mọi độ dày đệm)\n' +
+      '   ✔️ 02 Vỏ gối nằm viền khung bản rộng (48×74cm)\n' +
+      '   ✔️ 01 Vỏ gối tựa / gối ôm đồng màu sang trọng\n\n' +
+      '💰 BẢNG GIÁ ƯU ĐÃI TẬN GỐC TẠI KHO NGỌC TUYẾN – TUYẾN HOA:\n' +
+      '   👉 Cỡ giường 1m6×2m & 1m8×2m: Chỉ 1.250.000đ / bộ (Giá thị trường: 1.950.000đ)\n' +
+      '   👉 Cỡ giường đại 2m0×2m2: Chỉ 1.450.000đ / bộ (Giá thị trường: 2.350.000đ)\n' +
+      '   🎁 Mua Combo 02 bộ chỉ còn 2.350.000đ + Miễn phí giao hàng tận nơi!\n' +
+      '--------------------------------------------\n' +
+      '🌐 Xem trọn bộ 22 màu trên web: https://tuyenhoa-weld.vercel.app\n' +
+      '📞 Gọi/Zalo chốt mã màu ngay: 0344.727.528 – 0989.655.388 (Showroom Ngọc Tuyến – Tuyến Hoa, Chợ Cháy, Ứng Hòa, Hà Nội)',
+  },
+  {
+    id: 'bo-chan-he-thu-lua-tencel-gam-jacquard-5-mon-ky-ha-hoa-hong-phap-10-mau-cgljc02',
+    code: 'CGL-JC-02',
+    category: 'man-khung-1tr',
+    categoryName: 'Đệm · Chiếu · Màn Khung Cao Cấp',
+    title: 'Bộ Sưu Tập Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món Hoàng Gia Kỷ Hà · Hoa Hồng Pháp & Monogram (10 Mã Màu: Vàng Đồng Champagne · Xám Ghi Ánh Bạc · Tím Khói · Hồng Đất · Ghi Sương Mù · Hồng Phấn · Tím Pastel · Xanh Bạc · Hồng Đào · Bạc Ngọc Trai)',
+    shortTitle: 'Bộ Chăn Hè Thu Lụa Tencel Gấm Jacquard Kỷ Hà & Hoa Hồng Pháp (10 Màu Mới)',
+    priceDisplay: '1.250.000đ – 1.450.000đ / bộ',
+    marketPriceRange: 'Giá thị trường: 1.950.000đ – 2.550.000đ / bộ 5 món',
+    marketPriceNote: 'Tiếp nối bộ sưu tập Lụa Tencel Gấm Jacquard cao cấp, 10 mẫu thiết kế mang phong cách Châu Âu Tân Cổ Điển & Kỷ Hà Đương Đại (Mã CGL-JC-02) gây ấn tượng mạnh với họa tiết Khung Triện Kỷ Hà, Cửa Sổ Triện Hoa Bốn Cánh, Hoa Hồng Pháp Leo, Vân Kẻ Đan Chéo Tweed và Cận Cảnh Đường Chần Đính Nút Tròn Thủ Công.',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. Trọn Bộ 5 Món Lụa Tencel Gấm Jacquard Kỷ Hà & Hoa Hồng Pháp (Giường 1,6m×2,0m & 1,8m×2,0m)',
+        marketPrice: '1.950.000đ – 2.250.000đ / bộ',
+        storePrice: '1.250.000đ / bộ',
+        note: 'Đủ 10 phối màu Châu Âu: Vàng Đồng, Xám Ghi Bạc, Tím Khói, Hồng Đất, Ghi Sương Mù, Hồng Phấn, Tím Vân Đan, Xanh Bạc, Hồng Đào & Bạc Ngọc Trai',
+      },
+      {
+        sizeOrOption: '2. Trọn Bộ 5 Món Lụa Tencel Gấm Jacquard Kỷ Hà & Hoa Hồng Pháp (Giường Đại 2,0m×2,2m)',
+        marketPrice: '2.350.000đ – 2.550.000đ / bộ',
+        storePrice: '1.450.000đ / bộ',
+        note: 'Trọn bộ 5 món gồm chăn hè thu chần bông đính nút tròn 2m×2m3, ga lụa Tencel, 2 vỏ gối nằm 48×74cm & 1 vỏ gối tựa/ôm',
+      },
+      {
+        sizeOrOption: '3. Combo Quà Tặng Tân Gia / Phòng Cưới (Mua 02 Bộ Hoặc Mua Kèm Đệm Tại Tuyến Hoa)',
+        marketPrice: '3.900.000đ / 2 bộ',
+        storePrice: '2.350.000đ / 2 bộ (Giảm trực tiếp 150.000đ)',
+        note: 'Đóng túi quà biếu lịch sự, hỗ trợ bo chun theo kích thước đệm riêng và giao hàng tận nơi miễn phí',
+      },
+    ],
+    numericPrice: 1250000,
+    unitLabel: 'bộ 5 món Lụa Tencel Gấm Jacquard Kỷ Hà & Hoa Hồng Pháp',
+    standardDimensions: 'Đủ cỡ giường 1,6m×2,0m · 1,8m×2,0m · 2,0m×2,2m (Chăn hè chần bông 2,0m×2,3m)',
+    mediaType: 'image',
+    imageUrl: '/assets/aistudio/IMG_9519_10ba7414.JPG',
+    secondaryImages: [
+      '/assets/aistudio/IMG_9518_82ee7004.JPG',
+      '/assets/aistudio/IMG_9520_488e4b4f.JPG',
+      '/assets/aistudio/IMG_9521_f115ec3c.JPG',
+      '/assets/aistudio/IMG_9522_555ae32e.JPG',
+      '/assets/aistudio/IMG_9523_0b91cbf2.JPG',
+      '/assets/aistudio/IMG_9524_c2fbf7fd.JPG',
+      '/assets/aistudio/IMG_9525_f9557694.JPG',
+      '/assets/aistudio/IMG_9526_e4f36670.JPG',
+      '/assets/aistudio/IMG_9527_2e29d7ac.JPG',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/IMG_9519_10ba7414.JPG': {
+        badge: 'Mẫu 01/10 · Vàng Đồng Champagne (Champagne Gold) – Dệt Gấm Khung Triện Kỷ Hà',
+        caption: 'Họa tiết khung triện kỷ hà (Geometric Fretwork) dệt nổi trên nền lụa Tencel màu vàng đồng Champagne quyền quý, tôn lên vẻ đẹp vương giả cho phòng ngủ Master (1.250.000đ/bộ)',
+      },
+      '/assets/aistudio/IMG_9518_82ee7004.JPG': {
+        badge: 'Mẫu 02/10 · Xám Ghi Ánh Bạc (Silver Slate) – Dệt Gấm Cửa Sổ Triện & Hoa Bốn Cánh',
+        caption: 'Sự giao thoa hoàn hảo giữa sắc xám ghi ánh bạc lịch lãm và hoa văn cửa sổ triện lồng hoa bốn cánh Monogram tinh xảo',
+      },
+      '/assets/aistudio/IMG_9520_488e4b4f.JPG': {
+        badge: 'Mẫu 03/10 · Tím Khói Lavender (Lavender Mist) – Dệt Gấm Hoa Hồng Pháp Leo',
+        caption: 'Những nhành hoa hồng Pháp leo mềm mại được dệt nổi óng ả trên nền lụa tím khói trầm ấm, dịu nhẹ với mắt nhìn',
+      },
+      '/assets/aistudio/IMG_9521_f115ec3c.JPG': {
+        badge: 'Mẫu 04/10 · Hồng Đất Rosegold (Dusty Rose Gold) – Dệt Gấm Hoa Lá Cổ Điển Châu Âu',
+        caption: 'Gam hồng đất pha ánh vàng hồng (Rosegold) thời thượng, vừa ấm áp cho mùa thu đông vừa mát lịm lưng trong những ngày hè oi ả',
+      },
+      '/assets/aistudio/IMG_9522_555ae32e.JPG': {
+        badge: 'Mẫu 05/10 · Ghi Bạc Sương Mù (Misty Silver) – Dệt Gấm Hoa Mẫu Đơn & Lá Mềm',
+        caption: 'Sắc ghi bạc sương mù thanh khiết giúp không gian phòng ngủ rộng thoáng hơn, bề mặt lụa kháng khuẩn và chống bám bụi vượt trội',
+      },
+      '/assets/aistudio/IMG_9523_0b91cbf2.JPG': {
+        badge: 'Mẫu 06/10 · Hồng Phấn Hoa Hồng (Rose Blossom Pink) – Dệt Gấm Hoa Hồng Xoáy Nổi',
+        caption: 'Thiết kế dệt nổi những đóa hoa hồng xoáy cánh lớn đầy nghệ thuật trên nền hồng phấn dịu dàng, lựa chọn số 1 cho phòng tân hôn và quà tặng kỷ niệm',
+      },
+      '/assets/aistudio/IMG_9524_c2fbf7fd.JPG': {
+        badge: 'Mẫu 07/10 · Tím Pastel Vân Đan (Lilac Tweed Grid) – Dệt Gấm Vân Kẻ Đan Chéo',
+        caption: 'Họa tiết vân kẻ đan chéo lấy cảm hứng từ vải Tweed cao cấp của Pháp trên nền lụa Tencel tím Pastel độc bản, trẻ trung và hiện đại',
+      },
+      '/assets/aistudio/IMG_9525_f9557694.JPG': {
+        badge: 'Mẫu 08/10 · Xanh Bạc Ánh Kim (Ice Silver Blue) – Dệt Gấm Kỷ Hà Mắt Xích Hiện Đại',
+        caption: 'Phối màu xanh bạc ánh kim mát lạnh kết hợp hoa văn kỷ hà mắt xích lập thể, cực kỳ hợp với nội thất hiện đại và gia chủ yêu sự tối giản sang trọng',
+      },
+      '/assets/aistudio/IMG_9526_e4f36670.JPG': {
+        badge: 'Mẫu 09/10 · Hồng Đào Ánh Đồng (Peach Rose Gold) – Dệt Gấm Hoa Bốn Cánh Monogram',
+        caption: 'Gam hồng đào ánh đồng rạng rỡ điểm xuyết họa tiết hoa bốn cánh Monogram kiểu Pháp, mang lại sinh khí ấm áp và tài lộc cho phòng ngủ',
+      },
+      '/assets/aistudio/IMG_9527_2e29d7ac.JPG': {
+        badge: 'Mẫu 10/10 · Cận Cảnh Bạc Ngọc Trai (Pearl Silver Close-up) – Đường Chần & Nút Bọc Lụa',
+        caption: 'Góc chụp cận cảnh độ rủ mềm như dòng nước của Lụa Tencel Gấm Jacquard màu bạc ngọc trai cùng đường viền chăn bản rộng và nút tròn bọc lụa đính thủ công chắc chắn',
+      },
+    },
+    highlightTag: 'Mới Lên Kệ · 10 Màu Gấm Jacquard Kỷ Hà & Hoa Hồng Pháp',
+    summary:
+      'Trọn bộ 10 mã màu Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món phong cách Kỷ Hà Đương Đại, Monogram Hoa Bốn Cánh & Hoa Hồng Pháp (Mã CGL-JC-02): Chất lụa Tencel Modal 60s mát lạnh, độ bóng sang trọng cùng chăn hè thu chần bông đính nút tròn thủ công. Giá ưu đãi tại Tổng Kho Ngọc Tuyến – Tuyến Hoa chỉ 1.250.000đ/bộ (1m6 & 1m8) và 1.450.000đ/bộ (2m0×2m2).',
+    visualAnnotations: [
+      {
+        label: '1. Họa tiết Kỷ Hà Fretwork, Hoa Bốn Cánh Monogram & Hoa Hồng Pháp tinh xảo',
+        detail:
+          'Được thiết kế theo xu hướng nội thất Luxury Châu Âu với các đường nét kỷ hà cân đối, vân đan chéo Tweed và hoa hồng Pháp dệt nổi có chiều sâu, nâng tầm thẩm mỹ cho mọi chiếc giường bọc da hay giường gỗ tự nhiên.',
+      },
+      {
+        label: '2. Cận cảnh chất lụa rủ mềm, thoáng khí & Đường may viền bản rộng kèm cúc bọc lụa',
+        detail:
+          'Ảnh chụp cận cảnh (IMG_9527) cho thấy rõ kết cấu sợi lụa Tencel mịn màng không một gợn chỉ thừa, xung quanh mép chăn được may khung viền bản rộng kết hợp các nút tròn bọc lụa giữ phom chăn luôn phẳng đẹp.',
+      },
+      {
+        label: '3. Giá gốc trực tiếp tại Tổng Kho Ngọc Tuyến – Tuyến Hoa (Tiết kiệm tới 40%)',
+        detail:
+          'So với mức giá 1.950.000đ – 2.550.000đ tại các trung tâm thương mại, quý khách mua trực tiếp tại Showroom Ngọc Tuyến – Tuyến Hoa chỉ với 1.250.000đ/bộ (cỡ 1m6/1m8) và 1.450.000đ/bộ (cỡ 2m2).',
+      },
+    ],
+    specs: [
+      { label: 'Mã bộ sưu tập', value: 'CGL-JC-02 (BST 10 Màu Lụa Tencel Gấm Jacquard Kỷ Hà & Hoa Hồng Pháp)' },
+      { label: 'Chất liệu & Độ bền', value: '100% Lụa Tencel Modal dệt Gấm Jacquard · Không xù lông, không phai màu, giặt máy êm ái' },
+      { label: 'Quy cách bộ 5 món', value: '01 Chăn hè chần đính nút 2m×2m3 + 01 Ga lụa + 02 Vỏ gối nằm 48×74cm + 01 Vỏ gối tựa/ôm' },
+      { label: 'Đơn giá niêm yết', value: '1.250.000đ / bộ (1m6×2m & 1m8×2m) | 1.450.000đ / bộ (Cỡ đại 2m0×2m2)' },
+      { label: 'Tư vấn & Giao hàng', value: 'Giao hàng toàn quốc · Miễn phí ship Ứng Hòa – Hà Nội (Zalo: 0344.727.528)' },
+    ],
+    articleParagraphs: [
+      'Dành riêng cho những gia chủ yêu thích vẻ đẹp sang trọng mang hơi thở kiến trúc Pháp và Châu Âu đương đại, Bộ Sưu Tập Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món (Mã CGL-JC-02) mang đến 10 phiên bản họa tiết độc đáo: từ Khung Triện Kỷ Hà Vàng Đồng Champagne, Cửa Sổ Triện Xám Ghi Ánh Bạc, Hoa Bốn Cánh Monogram Hồng Đào cho đến Vân Kẻ Tweed Tím Pastel và Hoa Hồng Pháp Leo.',
+      'Mỗi bộ sản phẩm đều được hoàn thiện tỉ mỉ với chăn hè thu chần bông tơ siêu nhẹ đính nút tròn bọc lụa thủ công, đôi vỏ gối nằm viền khung bản rộng êm ái và ga trải giường Tencel mát lịm lưng. Sản phẩm hiện có sẵn đầy đủ các kích thước 1m6×2m, 1m8×2m và 2m0×2m2 tại Showroom Ngọc Tuyến – Tuyến Hoa với mức giá ưu đãi tận gốc.'
+    ],
+    facebookPostCopy:
+      '⚜️✨ [BST HOÀNG GIA CHÂU ÂU] 10 MẪU CHĂN HÈ THU LỤA TENCEL GẤM JACQUARD 5 MÓN HỌA TIẾT KỶ HÀ · MONOGRAM & HOA HỒNG PHÁP! 🛌👑\n' +
+      '--------------------------------------------\n' +
+      '💎 Đẳng cấp từ chất liệu đến từng đường kim mũi chỉ! Tiếp nối cơn sốt Lụa Tencel Gấm Jacquard, Showroom Ngọc Tuyến – Tuyến Hoa lên sóng trọn bộ 10 mã màu Kỷ Hà & Hoa Hồng Pháp sang trọng bậc nhất:\n\n' +
+      '🌟 ĐIỂM DANH 10 PHỐI MÀU ĐẲNG CẤP (Mã CGL-JC-02):\n' +
+      '   1️⃣ Vàng Đồng Champagne – Dệt Gấm Khung Triện Kỷ Hà vương giả\n' +
+      '   2️⃣ Xám Ghi Ánh Bạc – Dệt Gấm Cửa Sổ Triện & Hoa Bốn Cánh\n' +
+      '   3️⃣ Tím Khói Lavender – Dệt Gấm Hoa Hồng Pháp Leo lãng mạn\n' +
+      '   4️⃣ Hồng Đất Rosegold – Dệt Gấm Hoa Lá Cổ Điển Châu Âu\n' +
+      '   5️⃣ Ghi Bạc Sương Mù – Dệt Gấm Hoa Mẫu Đơn thanh lịch\n' +
+      '   6️⃣ Hồng Phấn Hoa Hồng – Dệt Gấm Hoa Hồng Xoáy Nổi ngọt ngào\n' +
+      '   7️⃣ Tím Pastel Vân Đan – Dệt Gấm Vân Kẻ Tweed thời thượng\n' +
+      '   8️⃣ Xanh Bạc Ánh Kim – Dệt Gấm Kỷ Hà Mắt Xích hiện đại\n' +
+      '   9️⃣ Hồng Đào Ánh Đồng – Dệt Gấm Hoa Bốn Cánh Monogram\n' +
+      '   🔟 Bạc Ngọc Trai (Cận cảnh đường chần khung viền & nút tròn bọc lụa thủ công)\n\n' +
+      '💰 GIÁ ƯU ĐÃI TẠI TỔNG KHO NGỌC TUYẾN – TUYẾN HOA:\n' +
+      '   👉 Cỡ 1m6×2m & 1m8×2m: Chỉ 1.250.000đ / bộ 5 món (Giá TT: 1.950.000đ)\n' +
+      '   👉 Cỡ đại 2m0×2m2: Chỉ 1.450.000đ / bộ 5 món (Giá TT: 2.350.000đ)\n' +
+      '   🎁 Mua 02 bộ chỉ còn 2.350.000đ – Tặng túi quà biếu & Miễn phí giao tận giường!\n' +
+      '--------------------------------------------\n' +
+      '🌐 Ngắm trọn bộ ảnh sắc nét tại: https://tuyenhoa-weld.vercel.app\n' +
+      '📞 Gọi/Zalo đặt hàng: 0344.727.528 – 0989.655.388 (Showroom Ngọc Tuyến – Tuyến Hoa, Chợ Cháy, Ứng Hòa, Hà Nội)',
+  },
   // ===========================================================================
   // 00-ELAN-MATTRESS-COLLECTION-2026. BỘ SƯU TẬP 19 ẢNH ĐỆM CHÍNH HÃNG ELAN (SINCE 1990) VỪA TẢI LÊN (MÃ DEL-NT-01 & DEL-NT-02)
   // ===========================================================================
@@ -2165,32 +2486,10 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     standardDimensions: 'Đủ cỡ đệm 1,6m × 2,0m | 1,8m × 2,0m | 2,0m × 2,2m (Chun bo cao cấp ôm đệm dày tới 25cm)',
     mediaType: 'image',
     imageUrl: '/assets/aistudio/CGL_EU_01_tencel_eu_eumd_bang_gia_hd.jpg',
-    secondaryImages: [
-      '/assets/aistudio/1792915211011_4373635352308930219_4373635352308930219_d1e3997b7240d7fb7f5069950733f5cc_99031ef0.jpg',
-      '/assets/aistudio/1792915211346_4373635352308930219_4373635352308930219_35c17f5e89823d1d8ffeae5e4f272b12_233b5411.jpg',
-      '/assets/aistudio/1792915211397_4373635352308930219_4373635352308930219_b2fed4ab02f536dcc537698d21f4e6af_fde3fc32.jpg',
-      '/assets/aistudio/1792915211242_4373635352308930219_4373635352308930219_cdbc2ca46348ef830d619821cacb6431_2cabba17.jpg',
-    ],
     imageCaptions: {
       '/assets/aistudio/CGL_EU_01_tencel_eu_eumd_bang_gia_hd.jpg': {
-        badge: 'Ảnh 1/5 · Bảng Giá Điền Sẵn: Set Ga Gối Tencel EU (390k), Tổ Ong (550k) & Đũi Xước (950k)',
+        badge: 'Bảng Giá Điền Sẵn: Set Ga Gối Tencel EU (390k), Tổ Ong (550k) & Đũi Xước (950k)',
         caption: 'Tổng hợp 3 phân khúc ga gối Tencel EU bán chạy nhất kèm đơn giá rõ ràng cho cỡ 1m6/1m8 và cỡ đại 2m2.',
-      },
-      '/assets/aistudio/1792915211011_4373635352308930219_4373635352308930219_d1e3997b7240d7fb7f5069950733f5cc_99031ef0.jpg': {
-        badge: 'Ảnh 2/5 · Tông Xanh Dương Mát Lạnh (EUMD05 / EUMD10 – Giá 390.000đ/set)',
-        caption: 'Chất lụa Tencel EU mềm mát như nước, bo chun chắc chắn ôm khít thành đệm không bị bung góc.',
-      },
-      '/assets/aistudio/1792915211346_4373635352308930219_4373635352308930219_35c17f5e89823d1d8ffeae5e4f272b12_233b5411.jpg': {
-        badge: 'Ảnh 3/5 · Tông Xanh Da Trời Băng (EUMD18 / Tổ Ong – Giá 390k – 550k/set)',
-        caption: 'Màu xanh băng dịu mắt giúp hạ nhiệt phòng ngủ mùa hè, giặt máy nhanh khô và không xù lông.',
-      },
-      '/assets/aistudio/1792915211397_4373635352308930219_4373635352308930219_b2fed4ab02f536dcc537698d21f4e6af_fde3fc32.jpg': {
-        badge: 'Ảnh 4/5 · Tông Xám Ghi Hiện Đại (EUMD09 / Bộ Đũi Xước 5 Món – Giá 390k – 950k)',
-        caption: 'Gam xám ghi sạch sang phù hợp mọi gia đình có trẻ nhỏ, có cả bản ga gối lẻ và bộ 5 món kèm chăn hè.',
-      },
-      '/assets/aistudio/1792915211242_4373635352308930219_4373635352308930219_cdbc2ca46348ef830d619821cacb6431_2cabba17.jpg': {
-        badge: 'Ảnh 5/5 · Tông Trắng Kem Khách Sạn 5 Sao (EUMD06 / EUMD11)',
-        caption: 'Đóng trong túi khóa kéo nhựa trong TENCEL EU chính hãng, thích hợp mua thay đổi hàng tuần hoặc làm quà tặng.',
       },
     },
     highlightTag: 'Bảng Giá Điền Sẵn · Tencel EU 390k – 950k',

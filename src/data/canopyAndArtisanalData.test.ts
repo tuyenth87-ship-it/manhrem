@@ -42,11 +42,11 @@ test('Multi-set Màn khung order applies 50,000 VND/set discount and calculates 
   assert.equal(comboOrder.finalTotal, 3650000);
 });
 
-test('Deduplication removes all duplicate primary and secondary images across all 74 annotated posts', () => {
+test('Deduplication removes all duplicate primary and secondary images across all 76 annotated posts', () => {
   const dedupedPosts = getDeduplicatedProductPosts();
-  assert.equal(dedupedPosts.length, 74);
-  assert.equal(ANNOTATED_PRODUCT_POSTS.length, 74);
-  assert.equal(MARKET_PRICE_SUMMARY_TABLE.length, 31);
+  assert.equal(dedupedPosts.length, 76);
+  assert.equal(ANNOTATED_PRODUCT_POSTS.length, 76);
+  assert.equal(MARKET_PRICE_SUMMARY_TABLE.length, 32);
 
   // Verify no two posts share the exact same primary imageUrl
   const primaryImages = dedupedPosts.map((p) => p.imageUrl);
@@ -82,15 +82,30 @@ test('Deduplication removes all duplicate primary and secondary images across al
   }
 
   // Verify deduplication summary accounting
-  assert.equal(DEDUPLICATION_SUMMARY.totalUploaded, 448);
+  assert.equal(DEDUPLICATION_SUMMARY.totalUploaded, 470);
   assert.equal(DEDUPLICATION_SUMMARY.totalRemovedDuplicates, 66);
-  assert.equal(DEDUPLICATION_SUMMARY.totalUniquePublished, 382);
-  assert.equal(DEDUPLICATION_SUMMARY.groups.length, 22);
+  assert.equal(DEDUPLICATION_SUMMARY.totalUniquePublished, 404);
+  assert.equal(DEDUPLICATION_SUMMARY.groups.length, 23);
 });
 
 test('All annotated products have market price tiers, visual annotations, specs, and clear Facebook post copy', () => {
   const canopyAndBeddingItems = filterAnnotatedProducts('man-khung-1tr');
-  assert.equal(canopyAndBeddingItems.length, 38);
+  assert.equal(canopyAndBeddingItems.length, 40);
+
+  // Verify the 2 newest Luxury Jacquard Tencel 5-Piece Quilted Bedding Set posts (CGL-JC-01 & CGL-JC-02) covering all 22 uploaded images
+  const cglJc01 = getCanopyProductById('CGL-JC-01');
+  assert.ok(cglJc01);
+  assert.equal(cglJc01?.numericPrice, 1250000);
+  assert.equal(cglJc01?.imageUrl, '/assets/aistudio/IMG_9507_1503f7a8.JPG');
+  assert.equal(cglJc01?.secondaryImages?.length, 11);
+  assert.equal(Object.keys(cglJc01?.imageCaptions || {}).length, 12);
+
+  const cglJc02 = getCanopyProductById('CGL-JC-02');
+  assert.ok(cglJc02);
+  assert.equal(cglJc02?.numericPrice, 1250000);
+  assert.equal(cglJc02?.imageUrl, '/assets/aistudio/IMG_9519_10ba7414.JPG');
+  assert.equal(cglJc02?.secondaryImages?.length, 9);
+  assert.equal(Object.keys(cglJc02?.imageCaptions || {}).length, 10);
 
   // Verify the 2 ELAN Mattress posts (DEL-NT-01 & DEL-NT-02) and Wallpaper & 3D Silk Mural post (GDT-NT-01)
   const delNt01 = getCanopyProductById('DEL-NT-01');
@@ -309,10 +324,12 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.equal(videoVongXep?.mediaType, 'video');
   assert.equal(videoVongXep?.numericPrice, 550000);
 
-  // Verify the newly added ELAN Mattress posts + Wallpaper + bamboo blind posts are at the very top
+  // Verify the newly added Jacquard Tencel posts + ELAN Mattress posts + Wallpaper + bamboo blind posts are at the very top
   assert.deepEqual(
-    ANNOTATED_PRODUCT_POSTS.slice(0, 11).map((p) => p.code),
+    ANNOTATED_PRODUCT_POSTS.slice(0, 13).map((p) => p.code),
     [
+      'CGL-JC-01',
+      'CGL-JC-02',
       'DEL-NT-01',
       'DEL-NT-02',
       'GDT-NT-01',
@@ -344,14 +361,14 @@ test('All annotated products have market price tiers, visual annotations, specs,
   const demVicuna = getCanopyProductById('DVC-TH-01');
   assert.ok(demVicuna);
   assert.equal(demVicuna?.numericPrice, 2150000);
-  assert.equal(demVicuna?.secondaryImages?.length, 2);
-  assert.equal(Object.keys(demVicuna?.imageCaptions || {}).length, 3);
+  assert.equal(demVicuna?.secondaryImages?.length, 3);
+  assert.equal(Object.keys(demVicuna?.imageCaptions || {}).length, 4);
 
   const demCaro = getCanopyProductById('DCR-TH-01');
   assert.ok(demCaro);
   assert.equal(demCaro?.numericPrice, 1750000);
-  assert.equal(demCaro?.secondaryImages?.length, 1);
-  assert.equal(Object.keys(demCaro?.imageCaptions || {}).length, 2);
+  assert.equal(demCaro?.secondaryImages?.length, 2);
+  assert.equal(Object.keys(demCaro?.imageCaptions || {}).length, 3);
 
   const demGamDo = getCanopyProductById('DGD-TH-01');
   assert.ok(demGamDo);
