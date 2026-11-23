@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { STORE_INFO } from '../data/products';
-import { ArrowRight, ChevronLeft, ChevronRight, MapPin, PhoneCall, ShieldCheck } from 'lucide-react';
+import { ArrowRight, ChevronLeft, ChevronRight, PhoneCall } from 'lucide-react';
 
 interface HeroProps {
   onExploreProducts: () => void;
@@ -13,76 +13,79 @@ interface HeroProps {
 
 const HERO_GALLERY_SLIDES = [
   {
+    id: 'chan-he-thu-lua-tencel-gam-jacquard-22-mau-2026',
+    tabTarget: 'catalog',
+    image: '/assets/aistudio/IMG_9507_1503f7a8.JPG',
+    kicker: 'Bộ Sưu Tập Hè Thu 2026 · 22 Sắc Màu Độc Bản',
+    title: 'Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món Chần Bông Đính Nút Thủ Công',
+    caption: 'Lụa Tencel 60S dệt hoa nổi 3D · Đính nút tròn bọc lụa thủ công · Trọn bộ 5 món chuẩn khách sạn 5 sao.',
+    priceHighlight: '1,25Tr–1,45Tr',
+  },
+  {
     id: 'dem-lo-xo-elan-vip-iii-elannova-vimatt-hd',
     tabTarget: 'catalog',
     image: '/assets/aistudio/DEL_NT_01_dem_lo_xo_elan_vip_elannova_vimatt_hd.jpg',
-    badge: '2.450.000đ – 7.850.000đ · Đệm Lò Xo ELAN Chính Hãng (Since 1990)',
+    kicker: 'Đệm Lò Xo ELAN Chính Hãng (Since 1990) · Bảo Hành 10 Năm',
     title: 'Đệm Lò Xo Túi ELAN VIP III · ELANNOVA & Lò Xo Túi Cuộn VIMATT 1 Mặt',
-    caption: 'ELAN VIP III Pillow Top 30cm · Lò Xo Túi ELANNOVA · VIMATT 1 Mặt · Lò Xo Liên Kết BH 7–10 Năm.',
+    caption: 'ELAN VIP III Pillow Top 30cm · Lò Xo Túi Độc Lập ELANNOVA · Lò Xo Liên Kết chịu lực cao.',
     priceHighlight: '2,45Tr–7,85Tr',
   },
   {
     id: 'dem-nano-foam-massage-bong-ep-see-elan-hd',
     tabTarget: 'catalog',
     image: '/assets/aistudio/DEL_NT_02_dem_nano_foam_bong_ep_see_elan_hd.jpg',
-    badge: '1.450.000đ – 3.950.000đ · Nano Foam Massage & Bông Ép Vỏ Chần SEE',
-    title: 'Đệm Nano Foam Massage & Đệm Bông Ép Gấp 2 Vỏ Chần SEE01 · SEE05 – ELAN',
-    caption: 'Lõi Foam núm massage cột sống · Bông ép gấp 2 vỏ chần SEE01/SEE05 · Gấp 3 vỏ gấm ELAN.',
+    kicker: 'Đệm Nano Foam Massage & Bông Ép Vỏ Chần SEE – ELAN',
+    title: 'Đệm Nano Foam Massage Cột Sống & Bông Ép Gấp 2 Vỏ Chần SEE01 · SEE05',
+    caption: 'Lõi Foam núm massage nâng đỡ đa điểm · Bông ép gấp 2 vỏ chần SEE01/SEE05 · Gấp 3 vỏ gấm.',
     priceHighlight: '1,45Tr–3,95Tr',
   },
   {
     id: 'giay-dan-tuong-ngoc-tuyen-bang-gia-hd',
     tabTarget: 'catalog',
     image: '/assets/aistudio/GDT_NT_01_giay_dan_tuong_ngoc_tuyen_bang_gia_hd.jpg',
-    badge: '65.000đ – 95.000đ/m² (Cả Dán) · Giấy Dán Tường & Tranh Lụa 3D Ngọc Tuyến',
-    title: 'Tổng Kho Giấy Dán Tường Hàn Quốc · Tranh Lụa 3D & Cót Tre Đan Ngọc Tuyến',
-    caption: 'Cuộn Hàn Quốc 16,5m² (850k–1.250k cả dán) · Tranh lụa 3D nguyên khổ · Giấy phòng thờ Hoa Sen.',
+    kicker: 'Tổng Kho Giấy Dán Tường & Tranh Lụa 3D Ngọc Tuyến',
+    title: 'Giấy Dán Tường Hàn Quốc · Tranh Lụa 3D Nguyên Khổ & Cót Tre Đan',
+    caption: 'Cuộn Hàn Quốc 16,5m² (850k–1.250k hoàn thiện cả dán) · Tranh lụa 3D · Giấy phòng thờ Hoa Sen.',
     priceHighlight: '65k–95k/m²',
-  },
-  {
-    id: 'manh-tam-tre-tam-lien-khung-trien-long-chim-hd',
-    tabTarget: 'catalog',
-    image: '/assets/aistudio/MT_TC_05_tam_lien_khung_trien_long_chim_hd.jpg',
-    badge: '300.000đ – 340.000đ/m² · Bộ 3 Bức Tam Liên Khung Triện & Cửa Sổ Bát Giác',
-    title: 'Bộ Sưu Tập Mành Tăm Tre Bộ 3 Bức Tam Liên Khung Triện & Lồng Chim',
-    caption: 'Chim Xanh Hoa Đào · Thanh Tùng Nghênh Khách · Chim Trĩ Ngọc Lan · Cửa Sổ Bát Giác Lồng Chim.',
-    priceHighlight: '300k–340k',
   },
   {
     id: 'cong-trinh-nha-tho-tu-duong-ngoc-tuyen-hd',
     tabTarget: 'catalog',
     image: '/assets/aistudio/MT_NT_01_cong_trinh_nha_tho_tu_duong_ngoc_tuyen_hd.jpg',
-    badge: '240.000đ – 650.000đ/m² · Chế Tác Thủ Công Cột Trúc Già',
-    title: 'Vách Bình Phong Trúc Chữ Thọ & Mành Trúc Từ Đường 3 Gian · Biệt Thự',
-    caption: 'Bộ 3 bức Tùng – Đầm Sen Chữ Phúc (福) – Trúc · Vách Chữ Thọ Đình Chùa · Biệt Thự Ven Hồ.',
-    priceHighlight: 'Từ 240k/m²',
+    kicker: 'Nghệ Thuật Trúc Thủ Công · Từ Đường & Biệt Thự',
+    title: 'Vách Bình Phong Trúc Chữ Thọ & Mành Tăm Tre Tam Liên Khung Triện',
+    caption: 'Chế tác thủ công từ trúc già xử lý chống mối mọt · Bộ 3 bức Tùng – Cúc – Trúc – Mai & Đầm Sen.',
+    priceHighlight: '240k–650k/m²',
   },
 ];
 
-
 const QUICK_PRICE_LEDGER = [
   {
-    label: 'Đệm Lò Xo ELAN (Since 1990)',
-    price: '2,45Tr – 7,85Tr',
-    sub: 'ELAN VIP III · ELANNOVA · VIMATT',
+    index: '01',
+    label: 'Chăn Lụa Tencel Gấm Jacquard',
+    price: '1.250.000đ – 1.450.000đ',
+    sub: 'Trọn bộ 5 món · 22 màu mới 2026',
     tab: 'catalog',
   },
   {
-    label: 'Nano Foam & Bông Ép SEE – ELAN',
-    price: '1,45Tr – 3,95Tr',
-    sub: 'Nano Foam Massage · Gấp 2 SEE01/05',
+    index: '02',
+    label: 'Đệm Lò Xo & Nano Foam ELAN',
+    price: '1.450.000đ – 7.850.000đ',
+    sub: 'ELAN VIP III · ELANNOVA · SEE01/05',
     tab: 'catalog',
   },
   {
-    label: 'Giấy Dán Tường Ngọc Tuyến',
-    price: '65k – 95k / m²',
-    sub: 'Hàn Quốc · Tranh Lụa 3D · Cót Tre',
+    index: '03',
+    label: 'Giấy Dán Tường & Tranh Lụa 3D',
+    price: '65.000đ – 95.000đ / m²',
+    sub: 'Thi công trọn gói cả keo & công dán',
     tab: 'catalog',
   },
   {
+    index: '04',
     label: 'Mành Tăm Tre & Vách Chữ Thọ',
-    price: '240k – 650k / m²',
-    sub: 'Tam Liên Khung Triện · Từ Đường',
+    price: '240.000đ – 650.000đ / m²',
+    sub: 'Tam Liên Khung Triện · Từ Đường 3 Gian',
     tab: 'catalog',
   },
 ];
@@ -96,7 +99,7 @@ export const Hero: React.FC<HeroProps> = ({
   useEffect(() => {
     const timer = setInterval(() => {
       setActiveSlideIndex((prev) => (prev + 1) % HERO_GALLERY_SLIDES.length);
-    }, 5500);
+    }, 5800);
     return () => clearInterval(timer);
   }, []);
 
@@ -113,171 +116,172 @@ export const Hero: React.FC<HeroProps> = ({
   };
 
   return (
-    <section className="border-b border-[#E5DEC9] bg-gradient-to-b from-[#FFFFFF] via-[#FCFBF8] to-[#F6F1E7] overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-11 lg:py-13">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-11 items-center">
-          {/* Left Column: Refined Brand Intro & Architectural Price Ledger (7 cols) */}
+    <section className="border-b border-[#E8E0D2] bg-gradient-to-b from-[#FFFFFF] via-[#FAF8F5] to-[#F4EFE6] overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-14 space-y-8 lg:space-y-10">
+        {/* Top 2-Column Split with items-stretch */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+          {/* Left Column: Editorial Brand Statement & Primary CTA (6 cols) */}
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-7 space-y-5"
+            transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
+            className="lg:col-span-6 flex flex-col justify-between space-y-6 py-1"
           >
-            <div className="inline-flex items-center gap-2 text-[#8A6421] text-xs sm:text-sm font-medium tracking-wider uppercase bg-[#FAF6EE] px-3.5 py-1.5 rounded-full border border-[#E5DEC9]">
-              <MapPin className="w-3.5 h-3.5 text-[#8A6421] shrink-0" />
-              <span>Showroom Chính Hãng · Chợ Cháy, Ứng Hòa, Hà Nội</span>
-            </div>
+            <div className="space-y-4">
+              {/* Unboxed Editorial Kicker */}
+              <div className="flex items-center gap-3 text-xs font-medium tracking-[0.16em] uppercase text-[#8C6224]">
+                <span className="w-8 h-[1px] bg-[#9A7232] shrink-0" aria-hidden="true" />
+                <span>Showroom Chính Hãng · Chợ Cháy, Ứng Hòa, Hà Nội</span>
+              </div>
 
-            <div className="space-y-2.5">
-              <h1 className="text-2xl sm:text-3xl lg:text-[40px] font-display font-semibold text-[#1C1917] leading-[1.22] tracking-tight">
-                Chăn Ga Gối Đệm &amp; Mành Rèm{' '}
-                <span className="text-[#8A6421]">Tuyến Hoa</span>
+              <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-display font-semibold text-[#181615] leading-[1.18] tracking-tight">
+                Không Gian Chăn Ga Lụa, Đệm Cao Cấp &amp; Mành Rèm{' '}
+                <span className="font-editorial italic font-semibold text-[#8C6224]">
+                  Ngọc Tuyến – Tuyến Hoa
+                </span>
               </h1>
 
-              <p className="text-sm sm:text-base lg:text-[17px] text-stone-600 font-normal leading-relaxed max-w-xl">
-                Không gian nội thất phòng ngủ &amp; giải pháp mành rèm chính hãng · Miễn phí mang mẫu, khảo sát và lắp đặt tận nhà.
+              <p className="text-sm sm:text-base lg:text-[16.5px] text-stone-600 font-normal leading-relaxed max-w-xl">
+                Tuyển chọn các bộ sưu tập Chăn Hè Thu Lụa Tencel Gấm Jacquard đính nút thủ công, Đệm lò xo túi độc lập ELAN – Vikosan, Giấy dán tường Hàn Quốc và Mành trúc nghệ thuật. Miễn phí mang mẫu, đo đạc và lắp đặt tận nơi.
               </p>
             </div>
 
-            {/* Clean, Architectural 2x2 Price Ledger Cards */}
-            <div className="grid grid-cols-2 gap-3 sm:gap-3.5">
-              {QUICK_PRICE_LEDGER.map((item, idx) => (
-                <motion.button
-                  key={item.label}
-                  type="button"
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.4, delay: 0.06 + idx * 0.05, ease: [0.16, 1, 0.3, 1] }}
-                  whileHover={{ y: -2 }}
-                  onClick={() => onSelectMainTab && onSelectMainTab(item.tab)}
-                  className="p-3.5 sm:p-4 text-left bg-white hover:bg-[#FAF7F2] rounded-2xl border border-[#E5DEC9] hover:border-[#C5A872] shadow-2xs transition-all cursor-pointer flex flex-col justify-between gap-1 group"
-                >
-                  <span className="text-xs font-medium text-[#8A6421] tracking-wide">
-                    {item.label}
-                  </span>
-                  <div className="text-base sm:text-xl font-mono font-semibold text-[#1C1917] tabular-nums">
-                    {item.price}
-                  </div>
-                  <div className="text-xs font-normal text-stone-500">
-                    {item.sub}
-                  </div>
-                </motion.button>
-              ))}
+            {/* Editorial Highlights Strip */}
+            <div className="grid grid-cols-3 gap-4 py-4 border-y border-[#E8E0D2] text-left">
+              <div>
+                <div className="text-lg sm:text-xl font-mono font-semibold text-[#181615] tabular-nums">
+                  76+
+                </div>
+                <div className="text-xs text-stone-500 mt-0.5">
+                  Bộ sưu tập chính hãng
+                </div>
+              </div>
+              <div className="border-l border-[#E8E0D2] pl-4">
+                <div className="text-lg sm:text-xl font-mono font-semibold text-[#181615] tabular-nums">
+                  404
+                </div>
+                <div className="text-xs text-stone-500 mt-0.5">
+                  Mẫu ảnh &amp; công trình thực tế
+                </div>
+              </div>
+              <div className="border-l border-[#E8E0D2] pl-4">
+                <div className="text-lg sm:text-xl font-mono font-semibold text-[#8C6224] tabular-nums">
+                  10 Năm
+                </div>
+                <div className="text-xs text-stone-500 mt-0.5">
+                  Bảo hành đệm &amp; phụ kiện
+                </div>
+              </div>
             </div>
 
-            {/* Quiet-Luxury Obsidian & Alabaster CTA Row */}
-            <div className="flex flex-wrap items-center gap-3 pt-1">
-              <motion.button
+            {/* Primary & Secondary Actions */}
+            <div className="flex flex-wrap items-center gap-3.5 pt-1">
+              <button
                 type="button"
-                whileHover={{ scale: 1.01 }}
-                whileTap={{ scale: 0.99 }}
                 onClick={onExploreProducts}
-                className="min-h-[46px] px-6 py-3 btn-luxury-primary rounded-xl text-sm sm:text-base font-medium transition-all flex items-center gap-2 shadow-2xs cursor-pointer"
+                className="min-h-[46px] px-6 py-3 btn-luxury-primary rounded-xl text-sm sm:text-base font-medium flex items-center gap-2.5 cursor-pointer"
               >
                 <span>Khám Phá Bộ Sưu Tập</span>
-                <ArrowRight className="w-4 h-4 text-[#E5C98B]" />
-              </motion.button>
+                <ArrowRight className="w-4 h-4 text-[#DFC082]" />
+              </button>
 
-              <motion.a
+              <a
                 href={`tel:${STORE_INFO.hotline}`}
-                whileHover={{ scale: 1.01 }}
-                whileTap={{ scale: 0.99 }}
-                className="min-h-[46px] px-5 py-3 bg-white hover:bg-[#FAF7F2] text-[#1C1917] border border-[#D8CEBC] rounded-xl text-sm sm:text-base font-medium transition-all flex items-center gap-2 shadow-2xs"
+                className="min-h-[46px] px-5 py-3 bg-white hover:bg-[#FAF6EE] text-[#181615] border border-[#D8CBB5] rounded-xl text-sm sm:text-base font-medium transition-colors flex items-center gap-2 shadow-2xs"
               >
-                <PhoneCall className="w-4 h-4 text-[#8A6421]" />
-                <span className="font-mono">{STORE_INFO.hotlineDisplay}</span>
-              </motion.a>
+                <PhoneCall className="w-4 h-4 text-[#8C6224]" />
+                <span className="font-mono tabular-nums">{STORE_INFO.hotlineDisplay}</span>
+              </a>
             </div>
           </motion.div>
 
-          {/* Right Column: Seamless Crossfade Gallery Card (5 cols) */}
+          {/* Right Column: Seamless Gallery Showcase (6 cols) */}
           <motion.div
-            initial={{ opacity: 0, x: 16 }}
+            initial={{ opacity: 0, x: 14 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1], delay: 0.06 }}
-            className="lg:col-span-5"
+            transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1], delay: 0.05 }}
+            className="lg:col-span-6 flex flex-col"
           >
-            <div className="bg-white rounded-2xl border border-[#E5DEC9] p-3.5 shadow-[0_12px_32px_-16px_rgba(28,25,23,0.08)] space-y-3">
+            <div className="bg-white rounded-2xl border border-[#E8E0D2] p-3.5 sm:p-4 shadow-[0_16px_40px_-18px_rgba(24,22,21,0.08)] flex-1 flex flex-col justify-between space-y-3">
               <div
                 onClick={() => onSelectMainTab && onSelectMainTab(currentSlide.tabTarget)}
-                className="rounded-xl overflow-hidden border border-[#EAE2D3] bg-[#FAF7F2] cursor-pointer group"
+                className="rounded-xl overflow-hidden border border-[#EDE5D8] bg-[#FAF8F5] cursor-pointer group flex-1 flex flex-col"
               >
-                {/* Image Viewport with Seamless Crossfade */}
-                <div className="relative h-56 sm:h-64 overflow-hidden bg-[#F5EFE4]">
+                {/* Image Viewport */}
+                <div className="relative flex-1 min-h-[250px] sm:min-h-[290px] overflow-hidden bg-[#F4EFE6]">
                   <AnimatePresence initial={false}>
                     <motion.img
                       key={currentSlide.id}
                       src={currentSlide.image}
                       alt={currentSlide.title}
-                      initial={{ opacity: 0, scale: 1.03 }}
+                      referrerPolicy="no-referrer"
+                      initial={{ opacity: 0, scale: 1.02 }}
                       animate={{ opacity: 1, scale: 1 }}
-                      exit={{ opacity: 0, scale: 0.99 }}
-                      transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+                      exit={{ opacity: 0 }}
+                      transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                       className="absolute inset-0 w-full h-full object-cover"
                     />
                   </AnimatePresence>
 
-                  {/* Frosted Price/Brand Badge */}
-                  <AnimatePresence mode="wait">
-                    <motion.div
-                      key={`badge-${currentSlide.id}`}
-                      initial={{ opacity: 0, y: -6 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: -4 }}
-                      transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-                      className="absolute top-3 left-3 bg-white/95 backdrop-blur-md text-[#1C1917] border border-[#D8CEBC] text-xs font-medium px-3 py-1 rounded-lg flex items-center gap-1.5 shadow-2xs z-10"
-                    >
-                      <ShieldCheck className="w-3.5 h-3.5 text-[#8A6421] shrink-0" />
-                      <span>{currentSlide.badge}</span>
-                    </motion.div>
-                  </AnimatePresence>
+                  {/* Subtle Scrim & Controls */}
+                  <div className="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-black/35 to-transparent pointer-events-none" />
 
-                  {/* Prev / Next Scene Navigation Controls */}
-                  <div className="absolute top-3 right-3 flex items-center gap-1.5 z-10">
-                    <button
-                      type="button"
-                      aria-label="Ảnh trước"
-                      onClick={handlePrevSlide}
-                      className="w-8 h-8 rounded-lg bg-white/95 hover:bg-[#FAF6EE] text-[#1C1917] border border-[#D8CEBC] flex items-center justify-center transition-colors cursor-pointer shadow-2xs"
-                    >
-                      <ChevronLeft className="w-4 h-4" />
-                    </button>
-                    <button
-                      type="button"
-                      aria-label="Ảnh tiếp theo"
-                      onClick={handleNextSlide}
-                      className="w-8 h-8 rounded-lg bg-white/95 hover:bg-[#FAF6EE] text-[#1C1917] border border-[#D8CEBC] flex items-center justify-center transition-colors cursor-pointer shadow-2xs"
-                    >
-                      <ChevronRight className="w-4 h-4" />
-                    </button>
+                  <div className="absolute top-3 left-3.5 right-3.5 flex items-center justify-between gap-2 z-10">
+                    <span className="text-xs font-medium text-white drop-shadow-xs truncate">
+                      {currentSlide.kicker}
+                    </span>
+
+                    <div className="flex items-center gap-1.5 shrink-0">
+                      <button
+                        type="button"
+                        aria-label="Ảnh trước"
+                        onClick={handlePrevSlide}
+                        className="w-8 h-8 rounded-lg bg-white/95 hover:bg-white text-[#181615] border border-[#D8CBB5] flex items-center justify-center transition-colors cursor-pointer shadow-2xs"
+                      >
+                        <ChevronLeft className="w-4 h-4" />
+                      </button>
+                      <button
+                        type="button"
+                        aria-label="Ảnh tiếp theo"
+                        onClick={handleNextSlide}
+                        className="w-8 h-8 rounded-lg bg-white/95 hover:bg-white text-[#181615] border border-[#D8CBB5] flex items-center justify-center transition-colors cursor-pointer shadow-2xs"
+                      >
+                        <ChevronRight className="w-4 h-4" />
+                      </button>
+                    </div>
                   </div>
 
-                  {/* Subtle Gold Scene Progress Bar */}
+                  {/* Subtle Gold Scene Progress Line */}
                   <motion.div
                     key={`progress-${activeSlideIndex}`}
                     initial={{ scaleX: 0 }}
                     animate={{ scaleX: 1 }}
-                    transition={{ duration: 5.5, ease: 'linear' }}
-                    className="absolute bottom-0 left-0 right-0 h-1 bg-[#B38B45] origin-left z-10"
+                    transition={{ duration: 5.8, ease: 'linear' }}
+                    className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#B59254] origin-left z-10"
                   />
                 </div>
 
-                {/* Concise, Airy Caption Box Below Photo */}
+                {/* Caption Box Below Photo */}
                 <AnimatePresence mode="wait">
                   <motion.div
                     key={`caption-${currentSlide.id}`}
-                    initial={{ opacity: 0, y: 4 }}
+                    initial={{ opacity: 0, y: 3 }}
                     animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -4 }}
-                    transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-                    className="p-3.5 bg-[#FCFBF8] border-t border-[#EAE2D3] space-y-0.5"
+                    exit={{ opacity: 0, y: -3 }}
+                    transition={{ duration: 0.2 }}
+                    className="p-3.5 sm:px-4 bg-[#FAF8F5] border-t border-[#EDE5D8] flex items-center justify-between gap-4"
                   >
-                    <h3 className="text-sm sm:text-base font-semibold font-display text-[#1C1917] leading-snug truncate">
-                      {currentSlide.title}
-                    </h3>
-                    <p className="text-xs sm:text-[13px] text-stone-600 font-normal leading-relaxed truncate">
-                      {currentSlide.caption}
-                    </p>
+                    <div className="min-w-0">
+                      <h2 className="text-sm sm:text-base font-semibold font-display text-[#181615] leading-snug truncate">
+                        {currentSlide.title}
+                      </h2>
+                      <p className="text-xs text-stone-500 font-normal truncate mt-0.5">
+                        {currentSlide.caption}
+                      </p>
+                    </div>
+                    <span className="text-sm sm:text-base font-mono font-semibold text-[#8C6224] tabular-nums shrink-0">
+                      {currentSlide.priceHighlight}
+                    </span>
                   </motion.div>
                 </AnimatePresence>
               </div>
@@ -291,19 +295,20 @@ export const Hero: React.FC<HeroProps> = ({
                       key={slide.id}
                       type="button"
                       onClick={() => setActiveSlideIndex(idx)}
-                      className={`relative h-14 sm:h-15 rounded-lg overflow-hidden border transition-all cursor-pointer ${
+                      className={`relative h-14 rounded-lg overflow-hidden border transition-all cursor-pointer ${
                         isCurrent
-                          ? 'border-[#1C1917] ring-1 ring-[#1C1917]/20 opacity-100'
-                          : 'border-[#E5DEC9] opacity-70 hover:opacity-100'
+                          ? 'border-[#181615] ring-1 ring-[#181615]/20 opacity-100'
+                          : 'border-[#E5DEC9] opacity-65 hover:opacity-100'
                       }`}
                     >
                       <img
                         src={slide.image}
                         alt={slide.title}
+                        referrerPolicy="no-referrer"
                         className="absolute inset-0 w-full h-full object-cover"
                       />
                       <div className="absolute inset-x-0 bottom-0 bg-white/92 border-t border-[#EAE2D3] py-0.5 text-center">
-                        <span className="text-[10px] font-semibold text-[#1C1917] font-mono">
+                        <span className="text-[10px] font-semibold text-[#181615] font-mono tabular-nums">
                           {slide.priceHighlight}
                         </span>
                       </div>
@@ -313,6 +318,31 @@ export const Hero: React.FC<HeroProps> = ({
               </div>
             </div>
           </motion.div>
+        </div>
+
+        {/* Full-Width 4-Column Architectural Price Ledger Below Split Hero */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4 pt-2">
+          {QUICK_PRICE_LEDGER.map((item) => (
+            <button
+              key={item.label}
+              type="button"
+              onClick={() => onSelectMainTab && onSelectMainTab(item.tab)}
+              className="luxury-card p-4 sm:p-5 text-left bg-white hover:bg-[#FCF9F4] flex flex-col justify-between gap-2 cursor-pointer group"
+            >
+              <div className="flex items-center justify-between text-xs text-stone-400 font-mono">
+                <span className="text-[#8C6224] font-medium font-sans tracking-wide">
+                  {item.label}
+                </span>
+                <span>{item.index}</span>
+              </div>
+              <div className="text-base sm:text-lg font-mono font-semibold text-[#181615] tabular-nums group-hover:text-[#8C6224] transition-colors">
+                {item.price}
+              </div>
+              <div className="text-xs text-stone-500">
+                {item.sub}
+              </div>
+            </button>
+          ))}
         </div>
       </div>
     </section>

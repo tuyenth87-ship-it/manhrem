@@ -1,6 +1,5 @@
 import React from 'react';
-import { ShoppingBag, PhoneCall, Menu } from 'lucide-react';
-import { STORE_INFO } from '../data/products';
+import { ShoppingBag, Menu } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 
 interface NavbarProps {
@@ -27,15 +26,15 @@ export const Navbar: React.FC<NavbarProps> = ({
   activeCategory,
 }) => {
   return (
-    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-xl border-b border-[#EAE3D5] shadow-[0_4px_24px_-12px_rgba(28,25,23,0.05)] transition-colors">
+    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-xl border-b border-[#E8E0D2] shadow-[0_4px_24px_-14px_rgba(24,22,21,0.06)] transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between gap-4 h-16 sm:h-20">
+        <div className="flex items-center justify-between gap-8 h-16 sm:h-20">
           {/* Mobile Left: Hamburger Menu Button & Mobile Brand Logo */}
           <div className="flex items-center gap-2.5 md:hidden min-w-0">
             <button
               type="button"
               onClick={onOpenMobileMenu}
-              className="min-w-[40px] min-h-[40px] -ml-1 flex items-center justify-center rounded-xl text-[#1C1917] bg-[#FAF8F5] border border-[#E6DEC8] hover:bg-[#F3EDE2] transition-all shrink-0 cursor-pointer"
+              className="min-w-[40px] min-h-[40px] -ml-1 flex items-center justify-center rounded-xl text-[#181615] bg-[#FAF8F5] border border-[#E5DEC9] hover:bg-[#F3EDE2] transition-colors shrink-0 cursor-pointer"
               aria-label="Mở menu danh mục"
             >
               <Menu className="w-5 h-5" />
@@ -47,90 +46,82 @@ export const Navbar: React.FC<NavbarProps> = ({
               className="hover:opacity-90 transition-opacity text-left cursor-pointer shrink-0"
               title="Bấm để xem logo thương hiệu Tuyến Hoa"
             >
-              <BrandLogo variant="nav-mobile" />
+              <BrandLogo variant="nav-mobile" showSubtitle={false} />
             </button>
           </div>
 
-          {/* Desktop Zone 1: Brand Logo */}
+          {/* Desktop Zone 1: Clean Brand Lockup */}
           <button
             type="button"
             onClick={onOpenLogoModal ? onOpenLogoModal : undefined}
-            className="hidden md:inline-block shrink-0 hover:opacity-95 transition-opacity text-left cursor-pointer"
-            title="Bấm để xem & tải logo thương hiệu Tuyến Hoa"
+            className="hidden md:inline-block shrink-0 hover:opacity-90 transition-opacity text-left cursor-pointer whitespace-nowrap"
+            title="Bấm để xem & tải logo thương hiệu Ngọc Tuyến – Tuyến Hoa"
           >
-            <BrandLogo variant="nav" />
+            <BrandLogo variant="nav" showSubtitle={false} />
           </button>
 
-          {/* Desktop Zone 2: Refined Architectural Navigation Links */}
-          <nav className="hidden md:flex items-center gap-6 lg:gap-7 text-sm font-medium text-stone-600 tracking-wide">
+          {/* Desktop Zone 2: 5 Concise Single-Line Architectural Navigation Links */}
+          <nav
+            aria-label="Danh mục chính"
+            className="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-stone-600"
+          >
             <button
               type="button"
               onClick={() => onSelectCategory('all')}
               className={`py-2 transition-colors whitespace-nowrap shrink-0 cursor-pointer border-b-2 ${
                 activeCategory === 'all'
-                  ? 'text-[#1C1917] font-semibold border-[#B5945B]'
-                  : 'border-transparent hover:text-[#1C1917] hover:border-[#DCD2C0]'
+                  ? 'text-[#181615] font-semibold border-[#9A7232]'
+                  : 'border-transparent hover:text-[#181615] hover:border-[#D8CBB5]'
               }`}
             >
-              Bộ Sưu Tập Chính
+              Bộ Sưu Tập
             </button>
             {onSelectTab && (
               <>
                 <button
                   type="button"
                   onClick={() => onSelectTab('man-khung-1tr')}
-                  className="py-2 text-stone-600 hover:text-[#1C1917] border-b-2 border-transparent hover:border-[#DCD2C0] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                  className="py-2 text-stone-600 hover:text-[#181615] border-b-2 border-transparent hover:border-[#D8CBB5] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                 >
-                  Đệm · Chiếu Mây · Màn Khung
+                  Chăn Lụa · Đệm
                 </button>
                 <button
                   type="button"
                   onClick={() => onSelectTab('fabric-600k')}
-                  className="py-2 text-stone-600 hover:text-[#1C1917] border-b-2 border-transparent hover:border-[#DCD2C0] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                  className="py-2 text-stone-600 hover:text-[#181615] border-b-2 border-transparent hover:border-[#D8CBB5] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                 >
-                  Rèm Vải 600k/m
+                  Rèm Cửa
                 </button>
                 <button
                   type="button"
-                  onClick={() => onSelectTab('awning-350k')}
-                  className="py-2 text-stone-600 hover:text-[#1C1917] border-b-2 border-transparent hover:border-[#DCD2C0] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                  onClick={() => onSelectTab('bamboo-artworks')}
+                  className="py-2 text-stone-600 hover:text-[#181615] border-b-2 border-transparent hover:border-[#D8CBB5] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                 >
-                  Bạt Xếp 350k/m²
+                  Mành Trúc
                 </button>
                 <button
                   type="button"
                   onClick={() => onSelectTab('real-projects')}
-                  className="hidden xl:inline-block py-2 text-stone-600 hover:text-[#1C1917] border-b-2 border-transparent hover:border-[#DCD2C0] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                  className="hidden lg:inline-block py-2 text-stone-600 hover:text-[#181615] border-b-2 border-transparent hover:border-[#D8CBB5] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                 >
-                  Công Trình Thực Tế
+                  Công Trình
                 </button>
               </>
             )}
           </nav>
 
-          {/* Zone 3: Refined Champagne & Obsidian Actions */}
-          <div className="flex items-center gap-2.5 shrink-0">
-            <a
-              href={`tel:${STORE_INFO.hotline}`}
-              className="inline-flex items-center justify-center min-h-[40px] px-3.5 py-2 rounded-xl border border-[#E4DAC7] bg-[#FAF8F5] hover:bg-[#F3ECE0] text-[#1C1917] text-sm font-semibold whitespace-nowrap shrink-0 transition-all"
-              title="Gọi Hotline Tuyến Hoa 0344.727.528"
-            >
-              <PhoneCall className="w-3.5 h-3.5 text-[#8C6224] shrink-0" />
-              <span className="hidden sm:inline ml-2 font-mono tabular-nums tracking-tight">
-                {STORE_INFO.hotlineDisplay}
-              </span>
-            </a>
-
+          {/* Zone 3: Single Primary Action */}
+          <div className="flex items-center shrink-0">
             <button
               type="button"
               onClick={onOpenCart}
-              className="btn-luxury-primary relative flex items-center justify-center gap-2 min-h-[40px] px-4 py-2 text-sm font-medium rounded-xl active:scale-95 whitespace-nowrap shrink-0 cursor-pointer"
+              className="btn-luxury-primary relative flex items-center justify-center gap-2 min-h-[42px] px-4 sm:px-5 py-2 text-xs sm:text-sm font-medium rounded-xl active:scale-98 whitespace-nowrap shrink-0 cursor-pointer"
               aria-label="Xem giỏ hàng"
             >
-              <ShoppingBag className="w-3.5 h-3.5 text-[#D8B779]" />
-              <span className="hidden sm:inline">Giỏ Hàng</span>
+              <ShoppingBag className="w-4 h-4 text-[#DFC082]" />
+              <span>Giỏ Hàng</span>
               {cartCount > 0 && (
-                <span className="min-w-5 h-5 px-1.5 rounded-full bg-[#B5945B] text-white text-xs font-semibold font-mono flex items-center justify-center">
+                <span className="min-w-5 h-5 px-1.5 rounded-full bg-[#9A7232] text-white text-xs font-semibold font-mono tabular-nums flex items-center justify-center">
                   {cartCount}
                 </span>
               )}

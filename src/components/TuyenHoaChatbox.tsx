@@ -66,7 +66,6 @@ export const TuyenHoaChatbox: React.FC<TuyenHoaChatboxProps> = ({
   ]);
   const [inputText, setInputText] = useState('');
   const [isTyping, setIsTyping] = useState(false);
-  const [hasUnread, setHasUnread] = useState(true);
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -76,7 +75,6 @@ export const TuyenHoaChatbox: React.FC<TuyenHoaChatboxProps> = ({
 
   useEffect(() => {
     if (isOpen) {
-      setHasUnread(false);
       setTimeout(scrollToBottom, 100);
       inputRef.current?.focus();
     }
@@ -231,27 +229,17 @@ export const TuyenHoaChatbox: React.FC<TuyenHoaChatboxProps> = ({
       {/* Floating Trigger Button (Desktop only: on mobile, users access Chat via bottom bar and top announcement) */}
       {!isOpen && (
         <aside aria-label="Nút mở khung chat tư vấn Tuyến Hoa" className="hidden md:block">
-          <motion.button
-            initial={{ scale: 0.9, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            whileHover={{ scale: 1.03 }}
-            whileTap={{ scale: 0.97 }}
+          <button
             onClick={onOpen}
             type="button"
-            className="fixed bottom-5 right-5 z-40 bg-gradient-to-r from-[#F4E3C1] to-[#EBD19E] text-[#1C1917] px-4 py-2.5 rounded-full shadow-lg border-2 border-[#C59B4D] flex items-center gap-2 hover:from-[#EDD8AE] hover:to-[#E2C285] transition-all cursor-pointer"
+            className="btn-luxury-primary fixed bottom-5 right-5 z-40 px-4 py-2.5 rounded-xl flex items-center gap-2 cursor-pointer"
             title="Chat tư vấn cùng Tuyến Hoa"
           >
-            <div className="relative">
-              <Bot className="w-4 h-4 text-[#7A4E0E]" />
-              {hasUnread && (
-                <span className="absolute -top-1 -right-1 w-2 h-2 bg-emerald-500 rounded-full animate-ping" />
-              )}
-            </div>
-            <span className="text-xs sm:text-sm font-extrabold flex items-center gap-1.5 text-[#1C1917]">
-              Tư Vấn 24/7
-              <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse" />
+            <MessageCircle className="w-4 h-4 text-[#DFC082]" />
+            <span className="text-xs sm:text-sm font-medium text-[#FAF8F5]">
+              Tư Vấn Trực Tuyến
             </span>
-          </motion.button>
+          </button>
         </aside>
       )}
 
@@ -275,33 +263,30 @@ export const TuyenHoaChatbox: React.FC<TuyenHoaChatboxProps> = ({
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 40, scale: 0.96 }}
               transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-              className="relative w-full sm:max-w-md h-[90vh] sm:h-[620px] bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border-2 border-[#D4B06A] flex flex-col overflow-hidden pointer-events-auto"
+              className="relative w-full sm:max-w-md h-[90vh] sm:h-[620px] bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-[#D8CBB5] flex flex-col overflow-hidden pointer-events-auto"
             >
               {/* Header */}
-              <div className="bg-gradient-to-r from-[#FAF2E1] via-[#FDFBF7] to-[#F3E1BE] text-[#1C1917] p-3.5 sm:p-4 flex items-center justify-between shrink-0 border-b border-[#E2D4B8]">
+              <div className="bg-[#FAF8F5] text-[#181615] p-3.5 sm:p-4 flex items-center justify-between shrink-0 border-b border-[#E8E0D2]">
                 <div className="flex items-center gap-3">
                   <div className="relative">
-                    <div className="w-10 h-10 rounded-full bg-white border-2 border-[#C59B4D] overflow-hidden shrink-0">
+                    <div className="w-10 h-10 rounded-full bg-white border border-[#C59B4D] overflow-hidden shrink-0">
                       <img
                         src="/assets/aistudio/1792658171183_1293093313519991016_1293093313519991016_10108ab564c8fb6ade925f6a8e609889_1971346a.jpg"
                         alt="Anh Tuyến tư vấn trực tiếp"
+                        referrerPolicy="no-referrer"
                         className="w-full h-full object-cover object-[50%_25%]"
                       />
                     </div>
-                    <span className="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-emerald-500 border-2 border-stone-900" />
                   </div>
                   <div>
                     <div className="flex items-center gap-1.5">
-                      <h3 className="text-sm font-bold tracking-tight text-white font-display">
+                      <h3 className="text-sm font-semibold tracking-tight text-[#181615] font-display">
                         Anh Tuyến · Tư Vấn Trực Tiếp
                       </h3>
-                      <span className="text-[9px] bg-amber-500/30 text-amber-300 px-1.5 py-0.2 rounded font-semibold">
-                        Chợ Cháy
-                      </span>
                     </div>
-                    <p className="text-[11px] text-stone-300 flex items-center gap-1">
-                      <MapPin className="w-2.5 h-2.5 text-amber-400" />
-                      Ứng Hòa, Hà Nội · Hotline: {STORE_INFO.hotlineDisplay}
+                    <p className="text-[11px] text-stone-600 flex items-center gap-1">
+                      <MapPin className="w-2.5 h-2.5 text-[#8C6224]" />
+                      Chợ Cháy, Ứng Hòa · {STORE_INFO.hotlineDisplay}
                     </p>
                   </div>
                 </div>
@@ -309,15 +294,15 @@ export const TuyenHoaChatbox: React.FC<TuyenHoaChatboxProps> = ({
                 <div className="flex items-center gap-1">
                   <a
                     href={`tel:${STORE_INFO.hotline}`}
-                    className="p-2 rounded-full text-stone-300 hover:text-white hover:bg-white/10 transition-colors"
+                    className="p-2 rounded-xl text-[#181615] hover:bg-[#F2ECE1] transition-colors"
                     title="Gọi ngay 0344727528"
                   >
-                    <PhoneCall className="w-4 h-4 text-emerald-400" />
+                    <PhoneCall className="w-4 h-4 text-[#8C6224]" />
                   </a>
                   <button
                     type="button"
                     onClick={onClose}
-                    className="p-2 rounded-full text-stone-300 hover:text-white hover:bg-white/10 transition-colors"
+                    className="p-2 rounded-xl text-stone-600 hover:text-[#181615] hover:bg-[#F2ECE1] transition-colors"
                     aria-label="Đóng khung chat"
                   >
                     <X className="w-5 h-5" />

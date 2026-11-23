@@ -289,22 +289,22 @@ export default function App() {
         </AnimatePresence>
 
         {/* Refined Warm Alabaster Announcement Bar */}
-        <div className="bg-[#F6F2EA] text-[#1C1917] text-xs py-2 px-4 border-b border-[#E5DEC9]">
+        <div className="bg-[#F5F1E8] text-[#181615] text-xs py-2 px-4 border-b border-[#E5DEC9]">
           <div className="max-w-7xl mx-auto flex items-center justify-between">
             <div className="flex items-center gap-2 truncate">
-              <span className="text-[#8A6421] font-semibold tracking-wider uppercase shrink-0">
+              <span className="text-[#8C6224] font-semibold tracking-wider uppercase shrink-0">
                 Ngọc Tuyến – Tuyến Hoa:
               </span>
-              <span className="text-stone-700 font-medium truncate">
-                Mành Trúc Từ Đường &amp; Vách Chữ Thọ 240k–650k/m² · Đệm Lò Xo Vikosan 3,48Tr · Lụa Tencel 390k–2,15Tr · Màn Khung 1Tr/bộ
+              <span className="text-stone-600 font-normal truncate">
+                Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món 1,25Tr–1,45Tr (22 Màu) · Đệm Lò Xo ELAN 2,45Tr–7,85Tr · Giấy Dán Tường 65k–95k/m²
               </span>
             </div>
             <div className="flex items-center gap-4 shrink-0 pl-2">
               <a
                 href={`tel:${STORE_INFO.hotline}`}
-                className="hidden sm:flex items-center gap-1.5 text-[#1C1917] hover:text-[#8A6421] font-semibold font-mono tabular-nums transition-colors text-xs"
+                className="hidden sm:flex items-center gap-1.5 text-[#181615] hover:text-[#8C6224] font-semibold font-mono tabular-nums transition-colors text-xs"
               >
-                <PhoneCall className="w-3.5 h-3.5 text-[#8A6421]" />
+                <PhoneCall className="w-3.5 h-3.5 text-[#8C6224]" />
                 <span>{STORE_INFO.hotlineDisplay}</span>
               </a>
             </div>
@@ -444,21 +444,19 @@ export default function App() {
                               setActiveCategory(cat.id);
                               setSelectedBrand('all');
                             }}
-                            className={`px-3.5 py-2 text-xs sm:text-sm font-medium rounded-xl transition-all whitespace-nowrap shrink-0 flex items-center gap-2 min-h-[38px] cursor-pointer ${
+                            className={`px-3.5 py-2 text-xs sm:text-sm font-medium rounded-xl transition-colors whitespace-nowrap shrink-0 flex items-center gap-1.5 min-h-[38px] cursor-pointer ${
                               activeCategory === cat.id
-                                ? 'bg-[#1C1917] text-white border border-[#1C1917] shadow-2xs'
-                                : 'bg-[#FAF7F2] text-stone-700 border border-[#E5DEC9] hover:text-[#1C1917] hover:bg-[#F3ECE0]'
+                                ? 'bg-[#181615] text-white border border-[#181615] shadow-2xs'
+                                : 'bg-[#FAF8F5] text-stone-600 border border-[#E5DEC9] hover:text-[#181615] hover:bg-[#F3ECE0]'
                             }`}
                           >
                             <span>{cat.label}</span>
                             <span
-                              className={`text-[11px] px-1.5 py-0.5 rounded-full font-mono font-semibold ${
-                                activeCategory === cat.id
-                                  ? 'bg-[#8A6421] text-white'
-                                  : 'bg-[#EAE3D5] text-stone-700'
+                              className={`text-xs font-mono tabular-nums ${
+                                activeCategory === cat.id ? 'text-[#DFC082]' : 'text-stone-400'
                               }`}
                             >
-                              {cat.count}
+                              ({cat.count})
                             </span>
                           </button>
                         ))}

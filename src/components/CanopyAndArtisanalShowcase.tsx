@@ -654,12 +654,12 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                         0344.727.528
                       </span>
                     </div>
-                    <div className="absolute bottom-0 inset-x-0 bg-white/95 border-t-2 border-[#C69C4E] p-3.5 text-[#1C1917]">
-                      <div className="border-l-4 border-[#9A681C] pl-2.5">
-                        <div className="text-sm sm:text-base font-extrabold text-[#1C1917] leading-snug">
+                    <div className="absolute bottom-0 inset-x-0 bg-white/95 border-t border-[#C69C4E] p-3.5 text-[#181615]">
+                      <div className="space-y-0.5">
+                        <div className="text-sm sm:text-base font-semibold text-[#181615] leading-snug">
                           {customProductLine}
                         </div>
-                        <div className="text-xs sm:text-sm font-bold text-[#8A5A14] mt-0.5">
+                        <div className="text-xs sm:text-sm font-medium text-[#8C6224]">
                           {customPriceBadge}
                         </div>
                       </div>
@@ -688,11 +688,11 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                   <div className="font-bold text-[#1C1917] text-sm sm:text-base leading-snug line-clamp-1">
                     {row.productGroup.replace(/^\d+\.\s*/, '')}
                   </div>
-                  <div className="flex items-baseline justify-between gap-2 pt-1">
-                    <span className="text-sm sm:text-base font-mono font-extrabold text-[#7A4E0E] tabular-nums">
+                  <div className="flex items-baseline justify-between gap-2 pt-1 whitespace-nowrap">
+                    <span className="text-xs sm:text-sm font-mono font-semibold text-[#181615] tabular-nums">
                       {row.storePrice}
                     </span>
-                    <span className="text-xs text-stone-400 line-through font-mono tabular-nums">
+                    <span className="text-[11px] text-stone-400 line-through font-mono tabular-nums">
                       {row.marketPrice}
                     </span>
                   </div>
@@ -801,7 +801,6 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
       >
         <AnimatePresence mode="popLayout">
           {filteredPosts.map((post, index) => {
-            const isBakedBrandImage = BAKED_BRAND_CODES.has(post.code);
             const allCardImages = [post.imageUrl, ...(post.secondaryImages || [])];
             const currentCardImg = cardPreviewImages[post.id] || post.imageUrl;
             return (
@@ -851,27 +850,10 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                       </AnimatePresence>
                     )}
 
-                    {/* Minimal Top-Left Code Tag */}
-                    {!isBakedBrandImage && post.mediaType === 'image' && (
-                      <div className="absolute top-3 left-3 bg-white/95 backdrop-blur-md border border-[#E2D5BE] px-2.5 py-0.5 rounded-lg pointer-events-none shadow-2xs z-10">
-                        <span className="text-[11px] font-semibold text-[#1C1917] tracking-wider uppercase">
-                          {post.code}
-                        </span>
-                      </div>
-                    )}
-
                     {post.mediaType === 'video' && (
                       <div className="absolute top-3 right-3 pointer-events-none z-10">
-                        <span className="px-2.5 py-0.5 rounded-lg bg-white/95 text-[#1C1917] border border-[#E2D5BE] text-[11px] font-semibold shadow-2xs">
+                        <span className="px-2.5 py-0.5 rounded-md bg-black/70 text-white text-[11px] font-medium tracking-wider">
                           VIDEO
-                        </span>
-                      </div>
-                    )}
-
-                    {post.secondaryImages && post.secondaryImages.length > 0 && (
-                      <div className="absolute top-3 right-3 pointer-events-none z-10">
-                        <span className="px-2.5 py-0.5 rounded-lg bg-white/95 text-[#8C6224] border border-[#E2D5BE] text-[11px] font-semibold shadow-2xs">
-                          {allCardImages.length} mẫu
                         </span>
                       </div>
                     )}
@@ -879,7 +861,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
 
                   {/* Interactive Thumbnail Swatch Bar */}
                   {allCardImages.length > 1 && (
-                    <div className="px-4 sm:px-5 pt-3 flex items-center gap-2 overflow-x-auto no-scrollbar">
+                    <div className="px-4 sm:px-5 pt-3.5 flex items-center gap-2 overflow-x-auto no-scrollbar">
                       <span className="text-[11px] font-medium text-stone-500 uppercase tracking-wider shrink-0">
                         Mẫu ({allCardImages.length}):
                       </span>
@@ -895,9 +877,9 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                                 [post.id]: imgUrl,
                               }))
                             }
-                            className={`relative w-11 h-9 rounded-lg overflow-hidden border transition-all duration-300 shrink-0 cursor-pointer ${
+                            className={`relative w-11 h-9 rounded-lg overflow-hidden border transition-all duration-200 shrink-0 cursor-pointer ${
                               isSelected
-                                ? 'border-[#8C6224] ring-2 ring-[#C5A059]/30 scale-105'
+                                ? 'border-[#181615] ring-2 ring-[#9A7232]/35 scale-105 opacity-100'
                                 : 'border-[#E5DEC9] opacity-70 hover:opacity-100'
                             }`}
                             title={
@@ -907,6 +889,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                             <img
                               src={imgUrl}
                               alt={`${post.code} - mẫu ${idx + 1}`}
+                              referrerPolicy="no-referrer"
                               className="w-full h-full object-cover"
                             />
                           </button>
@@ -923,13 +906,12 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                         initial={{ opacity: 0, y: 3 }}
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: -3 }}
-                        transition={{ duration: 0.24, ease: [0.16, 1, 0.3, 1] }}
+                        transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
                         data-testid={`image-caption-box-${post.code}`}
-                        className="mx-4 sm:mx-5 mt-2.5 px-3 py-2 rounded-xl bg-[#FCF9F4] border border-[#EAE0CE] space-y-0.5"
+                        className="mx-4 sm:mx-5 mt-3 px-3.5 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EAE2D3] space-y-0.5"
                       >
-                        <div className="text-xs font-semibold text-[#734F1A] flex items-center gap-1.5 truncate">
-                          <Sparkles className="w-3 h-3 shrink-0 text-[#8C6224]" />
-                          <span className="truncate">{post.imageCaptions[currentCardImg].badge}</span>
+                        <div className="text-xs font-semibold text-[#181615] truncate">
+                          {post.imageCaptions[currentCardImg].badge}
                         </div>
                         <p className="text-[11px] sm:text-xs text-stone-600 font-normal leading-relaxed line-clamp-1">
                           {post.imageCaptions[currentCardImg].caption}
@@ -938,18 +920,22 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                     </AnimatePresence>
                   )}
 
-                  {/* Tailored, Scannable Card Body */}
-                  <div className="p-4 sm:p-5 space-y-3">
+                  {/* Tailored, Scannable Card Body with Clean Unboxed Metadata */}
+                  <div className="p-4 sm:p-5 space-y-3.5">
                     <div>
-                      <div className="text-[11px] uppercase tracking-[0.06em] font-semibold text-[#8C6224] truncate">
-                        {post.code} · {post.highlightTag}
+                      <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-[0.06em] font-medium text-[#8C6224] truncate">
+                        <span>{post.code}</span>
+                        <span aria-hidden="true">·</span>
+                        <span>{allCardImages.length} mẫu</span>
+                        <span aria-hidden="true">·</span>
+                        <span className="text-stone-500 truncate">{post.highlightTag}</span>
                       </div>
                       <h3
                         onClick={() => {
                           setActiveArticleModal(post);
                           setActiveGalleryImg(currentCardImg);
                         }}
-                        className={`font-display font-semibold text-[#1C1917] leading-snug mt-1 line-clamp-2 cursor-pointer hover:text-[#8C6224] transition-colors ${cardTitleClass}`}
+                        className={`font-display font-semibold text-[#181615] leading-snug mt-1 line-clamp-2 cursor-pointer hover:text-[#8C6224] transition-colors ${cardTitleClass}`}
                       >
                         {post.shortTitle}
                       </h3>

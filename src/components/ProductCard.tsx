@@ -52,20 +52,13 @@ export const ProductCard: React.FC<ProductCardProps> = ({
       className="luxury-card group cursor-pointer bg-white flex flex-col justify-between overflow-hidden active:scale-[0.995]"
     >
       {/* Photo Frame */}
-      <div className="luxury-sheen-hover relative overflow-hidden bg-[#F7F4ED] border-b border-[#EFE9DC]">
+      <div className="luxury-sheen-hover relative overflow-hidden bg-[#F6F3EC] border-b border-[#EFE9DC]">
         <ProductIllustration
           product={product}
           size="md"
           showSecondary={isHovered && !!product.secondaryImage}
-          className="h-52 sm:h-60"
+          className="h-56 sm:h-64"
         />
-
-        {/* Frosted Badge on Top Left */}
-        {product.badge && (
-          <div className="absolute top-3 left-3 bg-white/95 backdrop-blur-md text-[#1C1917] border border-[#E2D5BE] text-[11px] font-semibold tracking-wide px-2.5 py-1 rounded-lg shadow-2xs">
-            <span>{product.badge}</span>
-          </div>
-        )}
 
         {/* Quick View Eye Button on Hover */}
         <div className="absolute top-3 right-3 hidden sm:block opacity-0 group-hover:opacity-100 transition-opacity duration-200">
@@ -75,7 +68,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
               e.stopPropagation();
               onOpenDetails(product);
             }}
-            className="w-8 h-8 rounded-full bg-white/95 backdrop-blur-xs text-[#1C1917] hover:bg-[#FAF5EB] border border-[#DFD2BA] shadow-xs flex items-center justify-center transition-all"
+            className="w-8 h-8 rounded-full bg-white/95 backdrop-blur-xs text-[#181615] hover:bg-[#FAF5EB] border border-[#DFD2BA] shadow-xs flex items-center justify-center transition-all"
             title="Xem chi tiết"
           >
             <Eye className="w-3.5 h-3.5" />
@@ -83,22 +76,30 @@ export const ProductCard: React.FC<ProductCardProps> = ({
         </div>
       </div>
 
-      {/* Tailored Card Body */}
-      <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-3">
+      {/* Tailored Card Body with Clean Unboxed Metadata */}
+      <div className="p-5 flex-1 flex flex-col justify-between space-y-3.5">
         <div>
-          <div className="flex items-center justify-between text-xs text-stone-500">
-            <span className="uppercase tracking-[0.08em] font-semibold text-[#8C6224] truncate max-w-[160px]">
-              {product.brand}
-            </span>
+          <div className="flex items-center justify-between gap-2 text-xs text-stone-500">
+            <div className="flex items-center gap-1.5 min-w-0 truncate">
+              <span className="uppercase tracking-[0.08em] font-medium text-[#8C6224] truncate">
+                {product.brand}
+              </span>
+              {product.badge && (
+                <>
+                  <span aria-hidden="true">·</span>
+                  <span className="text-stone-500 truncate">{product.badge}</span>
+                </>
+              )}
+            </div>
             <span className="flex items-center gap-1 text-[#8C6224] shrink-0">
               <Star className="w-3.5 h-3.5 fill-[#C5A059] text-[#C5A059]" />
-              <span className="font-mono font-semibold text-[#1C1917] text-xs">
+              <span className="font-mono font-semibold text-[#181615] tabular-nums text-xs">
                 {product.rating}
               </span>
             </span>
           </div>
 
-          <h3 className="text-[15px] sm:text-base font-semibold text-[#1C1917] mt-1.5 line-clamp-2 leading-snug group-hover:text-[#8C6224] transition-colors font-display">
+          <h3 className="text-base font-semibold text-[#181615] mt-1.5 line-clamp-2 leading-snug group-hover:text-[#8C6224] transition-colors font-display">
             {product.name}
           </h3>
         </div>
@@ -109,7 +110,8 @@ export const ProductCard: React.FC<ProductCardProps> = ({
             <select
               value={selectedVariantIndex}
               onChange={(e) => setSelectedVariantIndex(Number(e.target.value))}
-              className="w-full text-xs bg-[#FAF8F5] hover:bg-[#F4EFE6] border border-[#E5DEC9] rounded-xl px-3 py-2 text-[#1C1917] font-medium focus:outline-hidden focus:border-[#B5945B] transition-colors cursor-pointer truncate"
+              aria-label={`Chọn kích thước cho ${product.name}`}
+              className="w-full text-xs bg-[#FAF8F5] hover:bg-[#F4EFE6] border border-[#E5DEC9] rounded-xl px-3 py-2 text-[#181615] font-medium focus:outline-hidden focus:border-[#9A7232] transition-colors cursor-pointer truncate"
             >
               {product.variants.map((v, i) => (
                 <option key={v.id} value={i}>
@@ -121,9 +123,9 @@ export const ProductCard: React.FC<ProductCardProps> = ({
         )}
 
         {/* Price & Action Buttons */}
-        <div className="pt-3 border-t border-[#F2ECE1] flex flex-col gap-2.5">
-          <div className="flex items-baseline justify-between gap-2 bg-[#FCF9F4] px-3.5 py-2 rounded-xl border border-[#EDE3D2]">
-            <div className="text-base sm:text-lg font-semibold text-[#734F1A] font-mono tabular-nums leading-none">
+        <div className="pt-3 border-t border-[#F0EAE0] flex flex-col gap-3">
+          <div className="flex items-baseline justify-between gap-2">
+            <div className="text-lg font-semibold text-[#181615] font-mono tabular-nums leading-none">
               {activeVariant.price.toLocaleString('vi-VN')}{' '}
               <span className="text-xs font-sans font-medium text-[#8C6224]">đ</span>
             </div>
@@ -138,10 +140,10 @@ export const ProductCard: React.FC<ProductCardProps> = ({
             <button
               type="button"
               onClick={handleAddToCart}
-              className={`min-h-[40px] w-10 rounded-xl border text-xs font-medium transition-all flex items-center justify-center shrink-0 cursor-pointer ${
+              className={`min-h-[40px] w-10 rounded-xl border text-xs font-medium transition-colors flex items-center justify-center shrink-0 cursor-pointer ${
                 isAdded
                   ? 'bg-emerald-700 border-emerald-700 text-white'
-                  : 'bg-[#FAF8F5] border-[#E4DAC7] hover:border-[#B5945B] text-[#1C1917] hover:bg-[#F3EDE2]'
+                  : 'bg-[#FAF8F5] border-[#E4DAC7] hover:border-[#9A7232] text-[#181615] hover:bg-[#F3EDE2]'
               }`}
               title="Thêm vào giỏ hàng"
             >
