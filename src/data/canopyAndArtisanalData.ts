@@ -65,10 +65,22 @@ export interface DeduplicatedImageGroup {
 }
 
 export const DEDUPLICATION_SUMMARY = {
-  totalUploaded: 470,
+  totalUploaded: 474,
   totalRemovedDuplicates: 66,
-  totalUniquePublished: 404,
+  totalUniquePublished: 408,
   groups: [
+    {
+      id: 'dup-lo-4-anh-sanh-cuoi-showroom-3-tang-ngoc-tuyen-2026',
+      groupTitle: 'Lô 04 Ảnh Mới Nhất Vừa Tải Lên: Phông Rèm Sảnh Tiệc Cưới Hoàng Gia "Lễ Thành Hôn Ngọc Tuyến ❤ Lê Hoa" (SK-NT-01) & Tổ Hợp Showroom Flagship 3 Tầng Lô Góc 2 Mặt Tiền Kèm Sa Bàn Kiến Trúc 3D Ngọc Tuyến – Tuyến Hoa (SR-NT-03)',
+      keptImage: 'S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.png',
+      removedCount: 0,
+      removedExamples: [
+        'Kiểm định mã băm MD5 toàn bộ 04 bức ảnh mới vừa tải lên: Cả 04 ảnh đều là 04 thiết kế độc bản hoàn toàn khác nhau (0 ảnh trùng lặp), giữ trọn vẹn 100% cả 04 ảnh trên hệ thống.',
+        'Quy hoạch Bài Đăng Số 1 Đầu Trang (Mã SK-NT-01 – 01 Ảnh): Thiết Kế & Thi Công Phông Rèm Sảnh Tiệc Cưới – Khánh Tiết Hồng Phấn Vàng Hoàng Gia "Lễ Thành Hôn Ngọc Tuyến ❤ Lê Hoa – Trăm Năm Hạnh Phúc" & Combo Phòng Cưới Tân Hôn.',
+        'Quy hoạch Bài Đăng Số 2 Đầu Trang (Mã SR-NT-03 – 03 Ảnh): Tổ Hợp Showroom Flagship 3 Tầng Lô Góc 2 Mặt Tiền "Chăn Ga Gối Đệm – Phông Rèm Ngọc Tuyến – Tuyến Hoa" (Phối cảnh Kính Panorama Hoàng Hôn Chợ Cháy Ứng Hòa, Phối cảnh Kiến Trúc Mặt Dựng Lam Gỗ & Vách Mây Đan Nghệ Thuật, và Sa Bàn Mô Hình Kiến Trúc 3D Thu Nhỏ).',
+      ],
+      reason: 'Viết chú thích kiến trúc – sự kiện chi tiết, lập bảng giá niêm yết trọn gói và đăng bài quảng cáo sang trọng cho cả 04 ảnh mới ngay tại vị trí đầu trang web và khu vực Showroom chính hãng.',
+    },
     {
       id: 'dup-lo-22-anh-chan-he-thu-lua-tencel-gam-jacquard-5-mon-2026',
       groupTitle: 'Lô 22 Ảnh Mới Nhất Vừa Tải Lên (IMG_9506 – IMG_9527): Bộ Sưu Tập Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món Chần Bông Đính Nút Tròn Cao Cấp (CGL-JC-01 & CGL-JC-02)',
@@ -343,6 +355,22 @@ export const DEDUPLICATION_SUMMARY = {
 };
 
 export const MARKET_PRICE_SUMMARY_TABLE: MarketPriceSummaryRow[] = [
+  {
+    id: 'mp-phong-rem-sanh-cuoi-combo-phong-cuoi-ngoc-tuyen',
+    productGroup: '1. Phông Rèm Sảnh Cưới · Khánh Tiết & Combo Phòng Cưới Hoàng Gia "Ngọc Tuyến ❤ Lê Hoa"',
+    specification: 'Phông voan lụa 3D xếp ly + Khăn bàn gấm & Nơ ghế sảnh tiệc (380k–550k/m²) · Combo Chăn Ga Gối Đệm & Màn Khung Phòng Cưới (3,95Tr–8,90Tr)',
+    marketPrice: '520k/m² – 12,50Tr',
+    storePrice: '380k/m² – 8,90Tr',
+    warrantyAndService: 'May đo tại xưởng Ngọc Tuyến – Tuyến Hoa, khảo sát & thi công trọn gói sảnh tiệc + lắp tận phòng cưới',
+  },
+  {
+    id: 'mp-to-hop-showroom-flagship-3-tang-ngoc-tuyen-tuyen-hoa',
+    productGroup: '2. Tổ Hợp Showroom Flagship 3 Tầng Lô Góc 2 Mặt Tiền Ngọc Tuyến – Tuyến Hoa (Chợ Cháy)',
+    specification: 'Tầng 1: Tổng kho Đệm Lò Xo · Cao Su · Bông Ép | Tầng 2: Chăn Ga Lụa Tencel & Phòng Cưới | Tầng 3: Xưởng Phông Rèm – Mành Trúc – Rèm Tổ Ong',
+    marketPrice: 'Chiết khấu 25% – 40%',
+    storePrice: 'Giá Gốc Tại Xưởng',
+    warrantyAndService: 'Tòa nhà 3 tầng lô góc Chợ Cháy – Ứng Hòa – Hà Nội, miễn phí đo đạc & giao lắp tận nhà',
+  },
   {
     id: 'mp-chan-he-thu-lua-tencel-gam-jacquard-5-mon',
     productGroup: '1. Bộ Chăn Hè Thu Lụa Tencel Gấm Jacquard 5 Món Chần Bông Đính Nút (22 Màu Mới)',
@@ -667,7 +695,210 @@ export function calculateCanopyOrderTotal(input: CanopyPricingInput): CanopyPric
   };
 }
 
+export const OFFICIAL_WEBSITE_URL = 'https://tuyenhoa-weld.vercel.app/';
+
 export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
+  // ===========================================================================
+  // 00-WEDDING-AND-FLAGSHIP-SHOWROOM-2026. PHÔNG RÈM SẢNH CƯỚI HOÀNG GIA "NGỌC TUYẾN ❤ LÊ HOA" & TỔ HỢP SHOWROOM FLAGSHIP 3 TẦNG LÔ GÓC 2 MẶT TIỀN (SK-NT-01 & SR-NT-03)
+  // ===========================================================================
+  {
+    id: 'phong-rem-sanh-cuoi-hoang-gia-combo-phong-tan-hon-ngoc-tuyen-le-hoa-sknt01',
+    code: 'SK-NT-01',
+    category: 'cong-trinh-video',
+    categoryName: 'Rèm Cửa · Bạt Che · Công Trình Thực Tế',
+    title: 'Thiết Kế & Thi Công Phông Rèm Sảnh Tiệc Cưới Hoàng Gia "Lễ Thành Hôn Ngọc Tuyến ❤ Lê Hoa – Trăm Năm Hạnh Phúc" & Combo Chăn Ga Gối Đệm Phòng Cưới Uyên Ương Trọn Gói',
+    shortTitle: 'Phông Rèm Sảnh Cưới Hồng Phấn Vàng Hoàng Gia & Combo Phòng Cưới "Ngọc Tuyến ❤ Lê Hoa"',
+    priceDisplay: '380.000đ / m² – Combo Cưới 3.950.000đ',
+    marketPriceRange: 'Giá thị trường: 520.000đ – 750.000đ / m² (Combo Phòng Cưới: 5,8Tr – 12,5Tr)',
+    marketPriceNote: 'Tuyệt phẩm không gian Lễ Thành Hôn "Ngọc Tuyến ❤ Lê Hoa – Trăm Năm Hạnh Phúc – Hạnh Phúc Viên Mãn – Bên Nhau Trọn Đời": Sự giao thoa hoàn mỹ giữa nghệ thuật may đo Phông Rèm Voan Lụa Xếp Ly 3D ánh đèn vàng Champagne, khăn trải bàn gấm hoa hồng – nơ ghế đồng bộ và gói Combo Chăn Ga Gối Đệm & Màn Khung Phòng Tân Hôn trọn gói tại Xưởng Ngọc Tuyến – Tuyến Hoa.',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. May Đo & Thi Công Phông Rèm Voan Lụa Xếp Ly Sảnh Tiệc Cưới · Hội Trường · Nhà Hàng (Khổ lớn theo yêu cầu)',
+        marketPrice: '520.000đ – 750.000đ / m²',
+        storePrice: '380.000đ – 550.000đ / m² (Cả thanh ray & công lắp)',
+        note: 'Gồm hệ phông lụa hồng phấn / kem vàng chống nhăn + lớp voan lụa rủ mềm kết hợp dải đèn LED vàng ấm, yếm lượn sóng hoặc khung vòm Trái Tim song hỷ',
+      },
+      {
+        sizeOrOption: '2. Bộ Khăn Trải Bàn Tiệc Gấm Hoa Hồng Nổi · Quây Bàn Danh Dự Xếp Ly & Nơ Ghế Lụa Đồng Bộ Sảnh Cưới',
+        marketPrice: '480.000đ – 680.000đ / bộ bàn tiệc',
+        storePrice: '320.000đ – 450.000đ / bộ bàn tiệc',
+        note: 'Vải gấm Jacquard dệt hoa hồng chìm chống bám bẩn + chân váy quây bàn voan xếp ly đa tầng & nơ ghế voan lụa thắt nơ bướm sang trọng',
+      },
+      {
+        sizeOrOption: '3. Combo Phòng Tân Hôn Hạnh Phúc 01 (Bộ Chăn Ga Gối Cưới Lụa Tencel 7 Món + Đệm Bông Ép / Foam + Màn Khung Cưới)',
+        marketPrice: '5.850.000đ – 7.200.000đ / combo',
+        storePrice: '3.950.000đ – 4.850.000đ / combo',
+        note: 'Tặng kèm đôi ruột gối hơi Hàn Quốc + Miễn phí vận chuyển & lắp đặt màn khung – trải giường cưới tận phòng tân hôn',
+      },
+      {
+        sizeOrOption: '4. Combo Phòng Tân Hôn Hoàng Gia VIP 02 (Chăn Ga Lụa Tencel Alyda / Gấm Jacquard + Đệm Lò Xo Túi Độc Lập + Màn Khung + Rèm Cửa Phòng Cưới)',
+        marketPrice: '10.800.000đ – 13.500.000đ / combo',
+        storePrice: '7.450.000đ – 8.900.000đ / combo',
+        note: 'Trọn gói nội thất phòng cưới đồng bộ tông Hồng Phấn – Vàng Hoàng Gia hoặc Đỏ Rượu Vang, bảo hành đệm chính hãng tới 10 năm',
+      },
+    ],
+    numericPrice: 380000,
+    unitLabel: 'm² phông rèm sảnh cưới voan lụa 3D hoàn thiện (hoặc chọn Combo Phòng Cưới trọn gói)',
+    standardDimensions: 'May đo theo kích thước sảnh tiệc cưới, hội trường, rạp cưới gia tiên & phòng tân hôn (1m6×2m · 1m8×2m · 2m0×2m2)',
+    mediaType: 'image',
+    imageUrl: '/assets/aistudio/S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.png',
+    imageCaptions: {
+      '/assets/aistudio/S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.png': {
+        badge: 'Tuyệt Tác Sảnh Cưới · Lễ Thành Hôn Ngọc Tuyến ❤ Lê Hoa – Trăm Năm Hạnh Phúc',
+        caption: 'Không gian sảnh tiệc cưới hồng phấn – vàng hoàng gia lộng lẫy với phông rèm voan lụa xếp ly 3D kết hợp đèn LED ấm, vòm trái tim chữ Hỷ "Ngọc Tuyến ❤ Lê Hoa", bàn danh dự phủ voan hồng kết hoa tươi và hai dãy bàn tiệc trải gấm hoa hồng thắt nơ ghế đồng bộ',
+      },
+    },
+    highlightTag: 'Mới Nhất · Phông Rèm Sảnh Cưới & Combo Tân Hôn',
+    summary:
+      'Dấu ấn trăm năm hạnh phúc "Lễ Thành Hôn Ngọc Tuyến ❤ Lê Hoa": Xưởng Chăn Ga Gối Đệm & Phông Rèm Ngọc Tuyến – Tuyến Hoa chuyên thiết kế, may đo trọn gói Phông Rèm Sảnh Tiệc Cưới – Hội Trường Khánh Tiết, Khăn Bàn Gấm – Nơ Ghế Sự Kiện và Combo Chăn Ga Gối Đệm – Màn Khung – Rèm Cửa Phòng Tân Hôn giá gốc tại xưởng.',
+    visualAnnotations: [
+      {
+        label: '1. Hệ Phông Rèm Sân Khấu Voan Lụa Hồng Phấn Xếp Ly Đa Tầng & Vòm Trái Tim Đèn LED',
+        detail:
+          'Toàn bộ hậu cảnh sân khấu và hai vách sảnh tiệc được phủ lớp rèm lụa hồng phấn kết hợp voan tơ mềm mại, tạo chiều sâu 3D lộng lẫy dưới ánh đèn chùm pha lê và dải LED hắt sáng khung vòm "Lễ Thành Hôn Ngọc Tuyến ❤ Lê Hoa – Trăm Năm Hạnh Phúc".',
+      },
+      {
+        label: '2. Quây Bàn Danh Dự Voan Lụa Rủ Sàn, Khăn Trải Bàn Gấm Hoa Hồng & Nơ Ghế Thắt Thủ Công',
+        detail:
+          'Bàn cô dâu chú rể trên bục tam cấp được may đo quây voan hồng xếp múi đều tăm tắp; hai dãy bàn tiệc khách mời phủ vải gấm Jacquard dệt hoa hồng nổi kết hợp áo ghế trắng và nơ voan hồng phấn ton-sur-ton.',
+      },
+      {
+        label: '3. Dịch Vụ Trọn Gói Từ Sảnh Tiệc Cưới Đến Phòng Tân Hôn Hạnh Phúc Viên Mãn',
+        detail:
+          'Bên cạnh thi công phông rèm sảnh cưới – nhà hàng – hội trường, Ngọc Tuyến – Tuyến Hoa cung cấp trọn bộ Combo Phòng Cưới (Đệm lò xo/bông ép chính hãng + Chăn ga gối cưới Lụa Tencel/Gấm Jacquard + Màn khung rèm cưới) với mức chiết khấu ưu đãi tới 35% cho các cặp đôi.',
+      },
+    ],
+    specs: [
+      { label: 'Mã thiết kế', value: 'SK-NT-01 (Phông Rèm Sảnh Cưới Hoàng Gia "Ngọc Tuyến ❤ Lê Hoa" & Combo Phòng Cưới)' },
+      { label: 'Chất liệu phông rèm', value: 'Lụa Habutai / Gấm Jacquard chống nhăn kết hợp Voan Tơ Cao Cấp & Đèn LED trang trí' },
+      { label: 'Hạng mục thi công', value: 'Phông sân khấu cưới · Rèm vách sảnh tiệc · Quây bàn danh dự · Khăn bàn gấm · Áo & Nơ ghế' },
+      { label: 'Giá ưu đãi tại xưởng', value: 'Phông rèm sảnh tiệc: 380.000đ – 550.000đ/m² | Combo Phòng Cưới trọn gói: từ 3.950.000đ' },
+      { label: 'Tư vấn & Đặt lịch', value: 'Khảo sát tận nơi · May đo theo tông màu riêng · Hotline/Zalo: 0344.727.528 – 0989.655.388' },
+    ],
+    articleParagraphs: [
+      'Lấy cảm hứng từ câu chuyện tình yêu viên mãn và sự gắn kết bền chặt của hai thương hiệu song hành "Ngọc Tuyến ❤ Lê Hoa", không gian Sảnh Cưới Hồng Phấn – Vàng Hoàng Gia (Mã SK-NT-01) là minh chứng sống động cho tay nghề may đo phông rèm sự kiện đỉnh cao của Xưởng Ngọc Tuyến – Tuyến Hoa. Từng nếp voan lụa hồng phấn trên sân khấu chính, hai khung vòm đối xứng "Hạnh Phúc Viên Mãn – Bên Nhau Trọn Đời" cho tới khăn trải bàn gấm hoa hồng và nơ ghế lụa đều được cắt may chuẩn xác từng centimet.',
+      'Không chỉ kiến tạo những sảnh tiệc cưới, hội trường khánh tiết và rạp cưới gia tiên lộng lẫy, Showroom Chăn Ga Gối Đệm – Phông Rèm Ngọc Tuyến – Tuyến Hoa còn đồng hành cùng hàng ngàn cặp đôi bước vào cuộc sống hôn nhân với gói Combo Phòng Tân Hôn trọn gói. Chỉ với một lần ghé Showroom tại Chợ Cháy – Ứng Hòa – Hà Nội, cô dâu chú rể có thể chọn trọn bộ Đệm Lò Xo Túi Độc Lập, Bộ Chăn Ga Gối Cưới Lụa Tencel Thêu Hoàng Gia, Màn Khung Inox Bọc Ren và Rèm Cửa Phòng Cưới đồng điệu màu sắc với mức giá gốc tận xưởng.'
+    ],
+    facebookPostCopy:
+      '💒💖 [TUYỆT TÁC MÙA CƯỚI] PHÔNG RÈM SẢNH TIỆC CƯỚI HOÀNG GIA "NGỌC TUYẾN ❤ LÊ HOA – TRĂM NĂM HẠNH PHÚC" & COMBO PHÒNG TÂN HÔN TRỌN GÓI GIÁ XƯỞNG! 👑✨\n' +
+      '--------------------------------------------\n' +
+      '🌸 "Hạnh Phúc Viên Mãn – Bên Nhau Trọn Đời" – Cùng chiêm ngưỡng không gian Sảnh Cưới Hồng Phấn – Vàng Hoàng Gia lộng lẫy với hệ Phông Rèm Voan Lụa Xếp Ly 3D, Khăn Bàn Gấm Hoa Hồng & Nơ Ghế Lụa đồng bộ do Xưởng Ngọc Tuyến – Tuyến Hoa thiết kế & may đo:\n\n' +
+      '💎 ĐIỂM NHẤN THIẾT KẾ SẢNH CƯỚI & PHÒNG TÂN HÔN:\n' +
+      '   ✔️ Hệ phông rèm sân khấu & vách sảnh tiệc bằng lụa hồng phấn phối voan tơ đa tầng rủ mềm mại, kết hợp đèn LED vàng ấm tôn vinh vòm Trái Tim Song Hỷ "Lễ Thành Hôn Ngọc Tuyến ❤ Lê Hoa".\n' +
+      '   ✔️ Bàn danh dự cô dâu chú rể quây voan xếp múi bồng bềnh; hai dãy bàn tiệc trải khăn gấm Jacquard dệt hoa hồng nổi & nơ ghế voan lụa thắt nơ bướm kiêu sa.\n' +
+      '   ✔️ Nhận thiết kế – may đo phông rèm hội trường, nhà hàng tiệc cưới, rạp cưới gia tiên và trọn bộ Combo Chăn Ga Gối Đệm – Màn Khung – Rèm Cửa Phòng Cưới theo đúng tông màu yêu thích!\n\n' +
+      '💰 BẢNG GIÁ ƯU ĐÃI TẠI XƯỞNG NGỌC TUYẾN – TUYẾN HOA:\n' +
+      '   • Thi công Phông Rèm Voan Lụa Xếp Ly Sảnh Tiệc / Hội Trường: Chỉ 380.000đ – 550.000đ / m² (Trọn gói phụ kiện & lắp đặt)\n' +
+      '   • Bộ Khăn Trải Bàn Gấm Hoa Hồng + Quây Bàn & Nơ Ghế Sự Kiện: Chỉ 320.000đ – 450.000đ / bộ bàn tiệc\n' +
+      '   • Combo Phòng Tân Hôn Hạnh Phúc (Chăn Ga Cưới 7 Món + Đệm + Màn Khung): Chỉ từ 3.950.000đ / trọn bộ\n' +
+      '   • Combo Phòng Tân Hôn Hoàng Gia VIP (Chăn Ga Lụa Tencel/Gấm + Đệm Lò Xo Túi + Màn Khung + Rèm Phòng Cưới): Chỉ từ 7.450.000đ / trọn bộ (Tặng đôi gối hơi + Miễn phí lắp đặt tận phòng cưới!)\n\n' +
+      `🌐 Xem chi tiết hình ảnh & bảng giá tại Website: ${OFFICIAL_WEBSITE_URL}\n` +
+      '📍 Địa chỉ Showroom: Chợ Cháy – Huyện Ứng Hòa – Hà Nội\n' +
+      '📞 Hotline / Zalo tư vấn & đặt lịch khảo sát miễn phí: 0344.727.528 – 0989.655.388',
+  },
+  {
+    id: 'to-hop-showroom-flagship-3-tang-lo-goc-ngoc-tuyen-tuyen-hoa-srnt03',
+    code: 'SR-NT-03',
+    category: 'cong-trinh-video',
+    categoryName: 'Rèm Cửa · Bạt Che · Công Trình Thực Tế',
+    title: 'Tổ Hợp Showroom Flagship 3 Tầng Lô Góc 2 Mặt Tiền "Chăn Ga Gối Đệm – Phông Rèm Ngọc Tuyến – Tuyến Hoa" Tại Trung Tâm Chợ Cháy – Ứng Hòa – Hà Nội (03 Phối Cảnh Kiến Trúc Panorama, Mặt Dựng Lam Gỗ & Sa Bàn 3D)',
+    shortTitle: 'Tổ Hợp Showroom Flagship 3 Tầng Lô Góc 2 Mặt Tiền Ngọc Tuyến – Tuyến Hoa (3 Phối Cảnh Mới)',
+    priceDisplay: 'Giá Gốc Tại Xưởng · Giảm 25% – 40%',
+    marketPriceRange: 'Chiết khấu trực tiếp 25% – 40% so với giá niêm yết thị trường',
+    marketPriceNote: 'Tổ hợp Showroom 3 tầng quy mô bề thế bậc nhất khu vực Chợ Cháy – Ứng Hòa – Hà Nội: Quy tụ trọn bộ 03 phối cảnh kiến trúc mới nhất gồm Tòa nhà 3 tầng kính cường lực Panorama "CHĂN GA GỐI ĐỆM TUYẾN HOA – CHỢ CHÁY – ỨNG HÒA – HÀ NỘI", Tòa nhà 3 tầng lô góc 2 mặt tiền "CHĂN GA GỐI ĐỆM Ngọc Tuyến PHÔNG RÈM" mặt dựng lam gỗ – vách mây đan uốn lượn đèn LED và Sa bàn mô hình kiến trúc 3D thu nhỏ.',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. Tầng 1 – Tổng Kho Đệm Chính Hãng (ELAN · Vikosan · Sông Hồng · Kim Cương · Liên Á · Everon · Everhome)',
+        marketPrice: 'Giá niêm yết hãng: 2,10Tr – 16,29Tr',
+        storePrice: 'Chiết khấu 30% – 40% (Chỉ từ 1,35Tr – 10,85Tr)',
+        note: 'Trưng bày hàng chục mẫu giường đệm thực tế để Quý khách nằm thử trực tiếp, giao đệm miễn phí tận giường trong ngày',
+      },
+      {
+        sizeOrOption: '2. Tầng 2 – Trung Tâm Chăn Ga Gối Lụa Tencel Gấm Jacquard · Alyda 7 Món · Sky Silk & Không Gian Phòng Cưới',
+        marketPrice: 'Giá thị trường: 580.000đ – 4.200.000đ / bộ',
+        storePrice: 'Giá tại kho: 390.000đ – 2.150.000đ / bộ',
+        note: 'Hơn 300 mẫu chăn ga gối lụa, chiếu mây điều hòa, màn khung inox & màn hộp thông minh vân gỗ sẵn hàng đủ mọi kích thước',
+      },
+      {
+        sizeOrOption: '3. Tầng 3 – Xưởng Thiết Kế Phông Rèm · Mành Tre Trúc Nghệ Thuật · Rèm Tổ Ong · Giấy Dán Tường & Bạt Che',
+        marketPrice: 'Giá thị trường: 110.000đ – 1.150.000đ / m²',
+        storePrice: 'Giá gốc tại xưởng: 65.000đ – 750.000đ / m²',
+        note: 'Đội ngũ kỹ thuật viên mang quyển mẫu vải – mẫu giấy dán tường – mẫu mành trúc đến khảo sát, đo đạc & báo giá miễn phí tận nhà',
+      },
+    ],
+    numericPrice: 1000000,
+    unitLabel: 'điểm đến mua sắm trọn gói Chăn Ga Gối Đệm – Mành Rèm – Giấy Dán Tường chính hãng giá xưởng',
+    standardDimensions: 'Tòa nhà Showroom 3 Tầng Lô Góc 2 Mặt Tiền – Trung tâm Chợ Cháy, Huyện Ứng Hòa, TP. Hà Nội (Mở cửa 06:30 – 21:00 tất cả các ngày)',
+    mediaType: 'image',
+    imageUrl: '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.png',
+    secondaryImages: [
+      '/assets/aistudio/Gemini_Generated_Image_hul69ihul69ihul6_baf62305.png',
+      '/assets/aistudio/Gemini_Generated_Image_clbq1qclbq1qclbq_207ab3ca.png',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.png': {
+        badge: 'Phối Cảnh 01/03 · Tổ Hợp Showroom 3 Tầng Kính Panorama "Chăn Ga Gối Đệm Tuyến Hoa – Chợ Cháy – Ứng Hòa – Hà Nội"',
+        caption: 'Toàn cảnh tòa nhà Showroom Flagship 3 tầng lô góc 2 mặt tiền rực rỡ ánh đèn vàng lúc hoàng hôn tại trung tâm Chợ Cháy – Ứng Hòa – Hà Nội, hệ vách kính thông tầng trưng bày hàng chục mẫu giường đệm Luxury và rèm hoàng gia',
+      },
+      '/assets/aistudio/Gemini_Generated_Image_hul69ihul69ihul6_baf62305.png': {
+        badge: 'Phối Cảnh 02/03 · Kiến Trúc Mặt Dựng Lam Gỗ & Vách Mây Đan Nghệ Thuật "Chăn Ga Gối Đệm Ngọc Tuyến Phông Rèm"',
+        caption: 'Thiết kế kiến trúc đương đại 3 tầng lô góc với mặt dựng lam gỗ kết hợp vách lưới mây tre đan uốn lượn nghệ thuật, bảng hiệu chữ nổi phát sáng LED vàng ấm "CHĂN GA GỐI ĐỆM Ngọc Tuyến PHÔNG RÈM" cùng ban công xanh mát',
+      },
+      '/assets/aistudio/Gemini_Generated_Image_clbq1qclbq1qclbq_207ab3ca.png': {
+        badge: 'Phối Cảnh 03/03 · Sa Bàn Mô Hình Kiến Trúc 3D Thu Nhỏ Tòa Nhà Showroom Ngọc Tuyến',
+        caption: 'Góc chụp cận cảnh sa bàn mô hình kiến trúc 3D tỷ lệ thu nhỏ đặt trên bàn bản vẽ kỹ thuật, tái hiện chi tiết từng không gian trưng bày chăn ga gối đệm và hệ thống phông rèm tại 3 tầng Showroom Ngọc Tuyến',
+      },
+    },
+    highlightTag: 'Biểu Tượng Kiến Trúc · Showroom Flagship 3 Tầng',
+    summary:
+      'Chiêm ngưỡng trọn bộ 03 phối cảnh kiến trúc Tổ Hợp Showroom Flagship 3 Tầng Lô Góc 2 Mặt Tiền "Chăn Ga Gối Đệm – Phông Rèm Ngọc Tuyến – Tuyến Hoa" tại Chợ Cháy – Ứng Hòa – Hà Nội: Tòa nhà kính Panorama thông 3 tầng rực sáng lúc hoàng hôn, mặt dựng lam gỗ – vách mây đan uốn lượn nghệ thuật và sa bàn mô hình kiến trúc 3D tinh xảo.',
+    visualAnnotations: [
+      {
+        label: '1. Tòa Nhà 3 Tầng Kính Cường Lực Panorama Lô Góc 2 Mặt Tiền Tại Trung Tâm Chợ Cháy',
+        detail:
+          'Sở hữu vị trí đắc địa ngay ngã tư sầm uất với vỉa hè rộng rãi đỗ ô tô thoải mái, hệ mặt dựng kính cường lực thông suốt cả 3 tầng giúp khách hàng dễ dàng chiêm ngưỡng hàng chục không gian phòng ngủ mẫu và hệ phông rèm hoàng gia từ bên ngoài.',
+      },
+      {
+        label: '2. Ngôn Ngữ Kiến Trúc Lam Gỗ & Vách Mây Tre Đan Uốn Lượn Đậm Bản Sắc Thủ Công Ngọc Tuyến',
+        detail:
+          'Phối cảnh kiến trúc "CHĂN GA GỐI ĐỆM Ngọc Tuyến PHÔNG RÈM" gây ấn tượng mạnh với mảng mặt dựng vách mây tre đan kết hợp hệ lam đứng uốn cong mềm mại như dải lụa và mành trúc truyền thống, tôn vinh hai ngành hàng cốt lõi của thương hiệu.',
+      },
+      {
+        label: '3. Sa Bàn Mô Hình Kiến Trúc 3D Quy Hoạch Khoa Học 3 Tầng Trải Nghiệm Nội Thất',
+        detail:
+          'Từ bản vẽ kỹ thuật trên sa bàn 3D đến không gian thực tế, cả 3 tầng Showroom được phân khu rõ ràng: Tầng 1 trưng bày Đệm chính hãng & Quầy tư vấn, Tầng 2 trưng bày Chăn Ga Gối Lụa & Phòng Cưới mẫu, Tầng 3 trưng bày Phông Rèm – Mành Trúc – Giấy Dán Tường.',
+      },
+    ],
+    specs: [
+      { label: 'Mã bài đăng', value: 'SR-NT-03 (Tổ Hợp Showroom Flagship 3 Tầng Lô Góc Ngọc Tuyến – Tuyến Hoa)' },
+      { label: 'Quy mô trưng bày', value: 'Tòa nhà 3 tầng lô góc 2 mặt tiền kính Panorama · Hơn 2.500 mã Đệm, Chăn Ga, Mành Rèm, Giấy Dán Tường' },
+      { label: 'Địa chỉ chính thức', value: 'Trung tâm Chợ Cháy, Huyện Ứng Hòa, TP. Hà Nội (Có chỗ đỗ ô tô rộng rãi trước cửa)' },
+      { label: 'Chính sách dịch vụ', value: 'Mang mẫu tư vấn & đo đạc miễn phí tận nhà · Giao lắp hoàn thiện trong ngày · Bảo hành tới 12 năm' },
+      { label: 'Liên hệ trực tiếp', value: 'Hotline / Zalo: 0344.727.528 – 0989.655.388 (Mở cửa 06:30 – 21:00 tất cả các ngày)' },
+    ],
+    articleParagraphs: [
+      'Khẳng định vị thế thương hiệu Nội Thất Phòng Ngủ & Phông Rèm – Mành Trúc hàng đầu khu vực phía Nam Hà Nội, Tổ Hợp Showroom Flagship 3 Tầng Lô Góc 2 Mặt Tiền "Chăn Ga Gối Đệm – Phông Rèm Ngọc Tuyến – Tuyến Hoa" tại trung tâm Chợ Cháy – Ứng Hòa – Hà Nội mang đến không gian mua sắm hiện đại, sang trọng và đẳng cấp vượt trội. Với thiết kế mặt tiền kính cường lực Panorama kết hợp ngôn ngữ kiến trúc lam gỗ và vách mây đan uốn lượn nghệ thuật, toàn bộ tòa nhà 3 tầng tỏa sáng như một biểu tượng kiến trúc nội thất ấm áp giữa lòng phố thị.',
+      'Tại đây, Quý khách hàng được trực tiếp trải nghiệm và chạm tay vào hơn 2.500 dòng sản phẩm chính hãng: từ Đệm Lò Xo Túi Độc Lập ELAN VIP III, Vikosan, Sông Hồng, Nệm Cao Su Kim Cương, Liên Á, Bộ Chăn Ga Gối Lụa Tencel Gấm Jacquard, Alyda 7 Món cho tới hệ thống Mành Tre Trúc Phòng Thờ – Phòng Trà, Rèm Vải Âm Trần, Vách Tổ Ong Cửa Vòm và Giấy Dán Tường Hàn Quốc. Mọi sản phẩm đều được phân phối với mức giá gốc tại xưởng cùng dịch vụ đo đạc – lắp đặt tận tâm tại nhà.'
+    ],
+    facebookPostCopy:
+      '🏛️✨ [BIỂU TƯỢNG KIẾN TRÚC NỘI THẤT] TỔ HỢP SHOWROOM FLAGSHIP 3 TẦNG LÔ GÓC 2 MẶT TIỀN "CHĂN GA GỐI ĐỆM – PHÔNG RÈM NGỌC TUYẾN – TUYẾN HOA" TẠI CHỢ CHÁY – ỨNG HÒA – HÀ NỘI! 👑💎\n' +
+      '--------------------------------------------\n' +
+      '🌟 Tự hào giới thiệu trọn bộ 03 phối cảnh kiến trúc & sa bàn 3D của Tổ Hợp Showroom 3 Tầng Chăn Ga Gối Đệm – Phông Rèm Ngọc Tuyến – Tuyến Hoa:\n\n' +
+      '🏢 03 GÓC NHÌN KIẾN TRÚC ĐẲNG CẤP TRÊN WEBSITE:\n' +
+      '   • Phối cảnh 01: Tòa nhà Showroom 3 tầng kính Panorama lô góc 2 mặt tiền "CHĂN GA GỐI ĐỆM TUYẾN HOA – CHỢ CHÁY – ỨNG HÒA – HÀ NỘI" rực sáng ánh đèn vàng ấm áp lúc hoàng hôn.\n' +
+      '   • Phối cảnh 02: Thiết kế mặt dựng lam gỗ & vách mây tre đan uốn lượn nghệ thuật gắn chữ nổi phát sáng LED "CHĂN GA GỐI ĐỆM Ngọc Tuyến PHÔNG RÈM" kết hợp ban công xanh nhiệt đới.\n' +
+      '   • Phối cảnh 03: Sa bàn mô hình kiến trúc 3D tỷ lệ thu nhỏ đặt trên bàn bản vẽ kỹ thuật, quy hoạch khoa học 3 tầng trưng bày nội thất.\n\n' +
+      '💎 TRẢI NGHIỆM MUA SẮM TRỌN GÓI 3 TẦNG – GIÁ GỐC TẠI XƯỞNG:\n' +
+      '   ✔️ TẦNG 1: Tổng Kho Đệm Chính Hãng ELAN, Vikosan, Sông Hồng, Kim Cương, Liên Á, Everon, Everhome – Chiết khấu trực tiếp 30% – 40%!\n' +
+      '   ✔️ TẦNG 2: Thiên đường Chăn Ga Gối Lụa Tencel Gấm Jacquard, Alyda 7 Món, Sky Silk 60s, Chiếu Mây Điều Hòa & Màn Khung Phòng Cưới.\n' +
+      '   ✔️ TẦNG 3: Xưởng May Đo Phông Rèm Sự Kiện, Rèm Vải 2 Lớp, Rèm Cầu Vồng, Vách Tổ Ong, Mành Tre Trúc Nghệ Thuật & Giấy Dán Tường Hàn Quốc.\n\n' +
+      '🎁 ĐẶC QUYỀN DÀNH CHO QUÝ KHÁCH HÀNG:\n' +
+      '   • Miễn phí kỹ thuật viên mang mẫu vải, mẫu mành trúc & giấy dán tường tư vấn, đo đạc tận nhà.\n' +
+      '   • Miễn phí vận chuyển & lắp đặt hoàn thiện tận phòng ngủ – Bảo hành chính hãng lên tới 10 – 12 năm!\n\n' +
+      `🌐 Tham quan Showroom trực tuyến tại Website: ${OFFICIAL_WEBSITE_URL}\n` +
+      '📍 Địa chỉ Showroom: Trung tâm Chợ Cháy – Huyện Ứng Hòa – TP. Hà Nội (Vỉa hè lô góc đỗ ô tô thoải mái)\n' +
+      '📞 Hotline / Zalo tư vấn 24/7: 0344.727.528 – 0989.655.388',
+  },
   // ===========================================================================
   // 00-JACQUARD-TENCEL-2026. BỘ SƯU TẬP 22 MẪU CHĂN HÈ THU LỤA TENCEL GẤM JACQUARD 5 MÓN CHẦN BÔNG ĐÍNH NÚT TRÒN (MÃ CGL-JC-01 & CGL-JC-02)
   // ===========================================================================
@@ -8105,8 +8336,6 @@ export function getCanopyProductById(idOrCode: string): AnnotatedProductPost | u
     (item) => item.id.toLowerCase() === target || item.code.toLowerCase() === target
   );
 }
-
-export const OFFICIAL_WEBSITE_URL = 'https://tuyenhoa-weld.vercel.app/';
 
 export function generateFullCatalogFacebookPost(category: NewProductCategory = 'all'): string {
   const posts = filterAnnotatedProducts(category);

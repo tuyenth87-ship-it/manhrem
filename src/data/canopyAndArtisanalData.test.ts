@@ -42,11 +42,11 @@ test('Multi-set Màn khung order applies 50,000 VND/set discount and calculates 
   assert.equal(comboOrder.finalTotal, 3650000);
 });
 
-test('Deduplication removes all duplicate primary and secondary images across all 76 annotated posts', () => {
+test('Deduplication removes all duplicate primary and secondary images across all 78 annotated posts', () => {
   const dedupedPosts = getDeduplicatedProductPosts();
-  assert.equal(dedupedPosts.length, 76);
-  assert.equal(ANNOTATED_PRODUCT_POSTS.length, 76);
-  assert.equal(MARKET_PRICE_SUMMARY_TABLE.length, 32);
+  assert.equal(dedupedPosts.length, 78);
+  assert.equal(ANNOTATED_PRODUCT_POSTS.length, 78);
+  assert.equal(MARKET_PRICE_SUMMARY_TABLE.length, 34);
 
   // Verify no two posts share the exact same primary imageUrl
   const primaryImages = dedupedPosts.map((p) => p.imageUrl);
@@ -82,15 +82,35 @@ test('Deduplication removes all duplicate primary and secondary images across al
   }
 
   // Verify deduplication summary accounting
-  assert.equal(DEDUPLICATION_SUMMARY.totalUploaded, 470);
+  assert.equal(DEDUPLICATION_SUMMARY.totalUploaded, 474);
   assert.equal(DEDUPLICATION_SUMMARY.totalRemovedDuplicates, 66);
-  assert.equal(DEDUPLICATION_SUMMARY.totalUniquePublished, 404);
-  assert.equal(DEDUPLICATION_SUMMARY.groups.length, 23);
+  assert.equal(DEDUPLICATION_SUMMARY.totalUniquePublished, 408);
+  assert.equal(DEDUPLICATION_SUMMARY.groups.length, 24);
 });
 
 test('All annotated products have market price tiers, visual annotations, specs, and clear Facebook post copy', () => {
   const canopyAndBeddingItems = filterAnnotatedProducts('man-khung-1tr');
   assert.equal(canopyAndBeddingItems.length, 40);
+
+  // Verify the 2 newest Wedding Hall Drapery (SK-NT-01) & Flagship 3-Story Showroom (SR-NT-03) posts covering all 4 uploaded images
+  const skNt01 = getCanopyProductById('SK-NT-01');
+  assert.ok(skNt01);
+  assert.equal(skNt01?.numericPrice, 380000);
+  assert.equal(
+    skNt01?.imageUrl,
+    '/assets/aistudio/S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.png'
+  );
+  assert.equal(Object.keys(skNt01?.imageCaptions || {}).length, 1);
+
+  const srNt03 = getCanopyProductById('SR-NT-03');
+  assert.ok(srNt03);
+  assert.equal(srNt03?.numericPrice, 1000000);
+  assert.equal(
+    srNt03?.imageUrl,
+    '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.png'
+  );
+  assert.equal(srNt03?.secondaryImages?.length, 2);
+  assert.equal(Object.keys(srNt03?.imageCaptions || {}).length, 3);
 
   // Verify the 2 newest Luxury Jacquard Tencel 5-Piece Quilted Bedding Set posts (CGL-JC-01 & CGL-JC-02) covering all 22 uploaded images
   const cglJc01 = getCanopyProductById('CGL-JC-01');
@@ -324,10 +344,12 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.equal(videoVongXep?.mediaType, 'video');
   assert.equal(videoVongXep?.numericPrice, 550000);
 
-  // Verify the newly added Jacquard Tencel posts + ELAN Mattress posts + Wallpaper + bamboo blind posts are at the very top
+  // Verify the newly added Wedding Hall + Flagship Showroom + Jacquard Tencel posts + ELAN Mattress posts + Wallpaper + bamboo blind posts are at the very top
   assert.deepEqual(
-    ANNOTATED_PRODUCT_POSTS.slice(0, 13).map((p) => p.code),
+    ANNOTATED_PRODUCT_POSTS.slice(0, 15).map((p) => p.code),
     [
+      'SK-NT-01',
+      'SR-NT-03',
       'CGL-JC-01',
       'CGL-JC-02',
       'DEL-NT-01',
@@ -445,7 +467,7 @@ test('All annotated products have market price tiers, visual annotations, specs,
   }
 
   const projectItems = filterAnnotatedProducts('cong-trinh-video');
-  assert.equal(projectItems.length, 32);
+  assert.equal(projectItems.length, 34);
   for (const item of projectItems) {
     assert.ok(item.marketPriceTiers.length >= 3);
   }

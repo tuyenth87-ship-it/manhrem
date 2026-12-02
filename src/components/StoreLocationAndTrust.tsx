@@ -5,20 +5,52 @@ import { MapPin, Phone, Clock, MessageCircle, CheckCircle2 } from 'lucide-react'
 
 const SHOWROOM_PHOTOS = [
   {
+    id: 'showroom-flagship-panorama-3floors',
+    src: '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.png',
+    badge: 'Tổ Hợp Showroom Flagship 3 Tầng · Kính Panorama',
+    title: 'Showroom 3 Tầng Lô Góc "Chăn Ga Gối Đệm Tuyến Hoa – Chợ Cháy – Ứng Hòa"',
+    caption:
+      'Tòa nhà 3 tầng kính cường lực Panorama thông tầng rực sáng lúc hoàng hôn, trưng bày hàng chục mẫu giường đệm Luxury và hệ phông rèm hoàng gia tại trung tâm Chợ Cháy.',
+  },
+  {
+    id: 'showroom-architectural-rattan-3floors',
+    src: '/assets/aistudio/Gemini_Generated_Image_hul69ihul69ihul6_baf62305.png',
+    badge: 'Kiến Trúc Mặt Dựng Lam Gỗ & Vách Mây Đan 3 Tầng',
+    title: 'Tòa Nhà Lô Góc 2 Mặt Tiền "Chăn Ga Gối Đệm Ngọc Tuyến Phông Rèm"',
+    caption:
+      'Thiết kế mặt dựng lam gỗ kết hợp vách lưới mây đan uốn lượn nghệ thuật, bảng hiệu chữ nổi phát sáng LED vàng ấm cùng ban công xanh mát đỗ ô tô thuận tiện.',
+  },
+  {
+    id: 'showroom-3d-architectural-scale-model',
+    src: '/assets/aistudio/Gemini_Generated_Image_clbq1qclbq1qclbq_207ab3ca.png',
+    badge: 'Sa Bàn Mô Hình Kiến Trúc 3D Tỷ Lệ Thu Nhỏ',
+    title: 'Quy Hoạch 3 Tầng Trải Nghiệm Nội Thất Chăn Ga Gối Đệm & Phông Rèm',
+    caption:
+      'Mô hình kiến trúc 3D đặt trên bàn bản vẽ kỹ thuật, phân khu khoa học: Tầng 1 Tổng kho Đệm chính hãng, Tầng 2 Chăn Ga Lụa & Phòng Cưới, Tầng 3 Xưởng Phông Rèm & Mành Trúc.',
+  },
+  {
+    id: 'wedding-hall-drapery-ngoc-tuyen-le-hoa',
+    src: '/assets/aistudio/S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.png',
+    badge: 'Tuyệt Tác Phông Rèm Sảnh Cưới & Combo Tân Hôn',
+    title: 'Sảnh Cưới Hoàng Gia "Lễ Thành Hôn Ngọc Tuyến ❤ Lê Hoa – Trăm Năm Hạnh Phúc"',
+    caption:
+      'Thiết kế & thi công trọn gói phông rèm sảnh tiệc cưới voan lụa xếp ly 3D kết hợp đèn LED ấm, khăn trải bàn gấm hoa hồng – nơ ghế đồng bộ và Combo Phòng Cưới Uyên Ương.',
+  },
+  {
     id: 'showroom-interior-365',
     src: '/assets/aistudio/Showroom_Ch_n_Ga_G_i___m_Tuy_n_Hoa_0311597c.png',
-    badge: 'Không Gian Trưng Bày Bên Trong',
+    badge: 'Không Gian Trưng Bày Bên Trong Showroom',
     title: 'Showroom Chăn Ga Gối Đệm & Rèm Cửa Tuyến Hoa',
     caption:
-      'Trưng bày đầy đủ các dòng Chăn Ga Lụa, Đệm chính hãng và hệ Rèm Vải – Rèm Gỗ – Rèm Tổ Ong mẫu mới.',
+      'Trưng bày đầy đủ các dòng Chăn Ga Lụa Tencel, Đệm chính hãng và hệ Rèm Vải – Rèm Gỗ – Rèm Tổ Ong mẫu mới.',
   },
   {
     id: 'showroom-facade-2floors',
     src: '/assets/aistudio/Gemini_Generated_Image_v2fukev2fukev2fu_6f3f19ae.png',
-    badge: 'Mặt Tiền Showroom 2 Tầng',
-    title: 'Tòa Nhà 2 Tầng Mặt Đường Lớn Chợ Cháy, Ứng Hòa',
+    badge: 'Cơ Sở Mặt Đường Lớn Chợ Cháy',
+    title: 'Mặt Tiền 3 Gian Kính Rộng Rãi Thuận Tiện Đỗ Xe',
     caption:
-      'Mặt tiền 3 gian kính rộng rãi, vỉa hè thoáng đãng thuận tiện cho quý khách đỗ ô tô và xe máy ghé chọn mẫu.',
+      'Không gian trưng bày thoáng đãng ngay mặt phố Chợ Cháy, Ứng Hòa giúp Quý khách thoải mái trải nghiệm và chọn mẫu trực tiếp.',
   },
 ];
 
@@ -41,13 +73,13 @@ export const StoreLocationAndTrust: React.FC = () => {
             <div className="space-y-2">
               <div className="flex items-center gap-3 text-xs font-medium uppercase tracking-[0.16em] text-[#8C6224]">
                 <span className="w-8 h-[1px] bg-[#9A7232] shrink-0" aria-hidden="true" />
-                <span>Showroom Chính Hãng · Ngọc Tuyến – Tuyến Hoa</span>
+                <span>Tổ Hợp Showroom Flagship 3 Tầng · Ngọc Tuyến – Tuyến Hoa</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-display font-semibold text-[#181615]">
-                Không Gian Trưng Bày Chăn Ga Gối Đệm &amp; Mành Rèm Tuyến Hoa
+                Không Gian Trưng Bày Chăn Ga Gối Đệm &amp; Phông Rèm Ngọc Tuyến – Tuyến Hoa
               </h2>
               <p className="text-sm sm:text-base text-stone-600 font-normal">
-                Mời Quý khách ghé tham quan trực tiếp tại Chợ Cháy hoặc liên hệ để kỹ thuật viên mang mẫu tư vấn tận nhà.
+                Chiêm ngưỡng phối cảnh kiến trúc Showroom 3 tầng lô góc 2 mặt tiền, sa bàn 3D và sảnh tiệc cưới hoàng gia tại Chợ Cháy – Ứng Hòa – Hà Nội.
               </p>
             </div>
 
@@ -71,15 +103,15 @@ export const StoreLocationAndTrust: React.FC = () => {
             </div>
           </div>
 
-          {/* 2 Showroom Photos Side-by-Side with Clean Unboxed Captions */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {/* 6 Showroom & Wedding Hall Photos Grid with Clean Unboxed Captions */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {SHOWROOM_PHOTOS.map((photo, index) => (
               <motion.figure
                 key={photo.id}
                 initial={{ opacity: 0, y: 18 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.45, delay: index * 0.08 }}
+                transition={{ duration: 0.45, delay: index * 0.06 }}
                 data-testid={`showroom-figure-${photo.id}`}
                 className="luxury-card rounded-2xl overflow-hidden border border-[#E8E0D2] bg-white flex flex-col justify-between"
               >
@@ -91,14 +123,16 @@ export const StoreLocationAndTrust: React.FC = () => {
                     className="w-full h-full object-cover hover:scale-103 transition-transform duration-700"
                   />
                 </div>
-                <figcaption className="p-5 space-y-1.5 bg-white">
-                  <div className="text-xs font-medium uppercase tracking-[0.12em] text-[#8C6224]">
-                    {photo.badge}
+                <figcaption className="p-5 space-y-1.5 bg-white flex-1 flex flex-col justify-between">
+                  <div className="space-y-1.5">
+                    <div className="text-xs font-medium uppercase tracking-[0.12em] text-[#8C6224]">
+                      {photo.badge}
+                    </div>
+                    <h3 className="text-lg font-display font-semibold text-[#181615]">
+                      {photo.title}
+                    </h3>
                   </div>
-                  <h3 className="text-lg font-display font-semibold text-[#181615]">
-                    {photo.title}
-                  </h3>
-                  <p className="text-sm text-stone-600 leading-relaxed font-normal">
+                  <p className="text-sm text-stone-600 leading-relaxed font-normal pt-1">
                     {photo.caption}
                   </p>
                 </figcaption>

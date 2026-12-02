@@ -38,6 +38,8 @@ interface CanopyAndArtisanalShowcaseProps {
 type FontScaleMode = 'normal' | 'large' | 'xlarge';
 
 const BAKED_BRAND_CODES = new Set([
+  'SK-NT-01',
+  'SR-NT-03',
   'DEL-NT-01',
   'DEL-NT-02',
   'GDT-NT-01',

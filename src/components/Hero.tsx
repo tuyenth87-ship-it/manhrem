@@ -13,6 +13,24 @@ interface HeroProps {
 
 const HERO_GALLERY_SLIDES = [
   {
+    id: 'phong-rem-sanh-cuoi-hoang-gia-ngoc-tuyen-le-hoa-2026',
+    tabTarget: 'catalog',
+    image: '/assets/aistudio/S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.png',
+    kicker: 'Tuyệt Tác Mùa Cưới · Lễ Thành Hôn Ngọc Tuyến ❤ Lê Hoa',
+    title: 'Phông Rèm Sảnh Tiệc Cưới Hoàng Gia & Combo Phòng Tân Hôn Trọn Gói',
+    caption: 'May đo phông rèm voan lụa xếp ly 3D · Khăn bàn gấm hoa hồng & nơ ghế · Combo Chăn Ga Gối Đệm & Màn Khung Cưới.',
+    priceHighlight: '380k/m² · Combo 3,95Tr',
+  },
+  {
+    id: 'to-hop-showroom-flagship-3-tang-panorama-tuyen-hoa',
+    tabTarget: 'catalog',
+    image: '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.png',
+    kicker: 'Tổ Hợp Showroom Flagship 3 Tầng Lô Góc · Chợ Cháy, Ứng Hòa',
+    title: 'Showroom 3 Tầng Kính Panorama & Kiến Trúc Lam Gỗ Vách Mây Ngọc Tuyến',
+    caption: 'Tầng 1 Tổng kho Đệm chính hãng · Tầng 2 Chăn Ga Lụa Tencel & Phòng Cưới · Tầng 3 Xưởng Phông Rèm & Mành Trúc.',
+    priceHighlight: 'Giảm 25%–40%',
+  },
+  {
     id: 'chan-he-thu-lua-tencel-gam-jacquard-22-mau-2026',
     tabTarget: 'catalog',
     image: '/assets/aistudio/IMG_9507_1503f7a8.JPG',
@@ -31,15 +49,6 @@ const HERO_GALLERY_SLIDES = [
     priceHighlight: '2,45Tr–7,85Tr',
   },
   {
-    id: 'dem-nano-foam-massage-bong-ep-see-elan-hd',
-    tabTarget: 'catalog',
-    image: '/assets/aistudio/DEL_NT_02_dem_nano_foam_bong_ep_see_elan_hd.jpg',
-    kicker: 'Đệm Nano Foam Massage & Bông Ép Vỏ Chần SEE – ELAN',
-    title: 'Đệm Nano Foam Massage Cột Sống & Bông Ép Gấp 2 Vỏ Chần SEE01 · SEE05',
-    caption: 'Lõi Foam núm massage nâng đỡ đa điểm · Bông ép gấp 2 vỏ chần SEE01/SEE05 · Gấp 3 vỏ gấm.',
-    priceHighlight: '1,45Tr–3,95Tr',
-  },
-  {
     id: 'giay-dan-tuong-ngoc-tuyen-bang-gia-hd',
     tabTarget: 'catalog',
     image: '/assets/aistudio/GDT_NT_01_giay_dan_tuong_ngoc_tuyen_bang_gia_hd.jpg',
@@ -48,44 +57,35 @@ const HERO_GALLERY_SLIDES = [
     caption: 'Cuộn Hàn Quốc 16,5m² (850k–1.250k hoàn thiện cả dán) · Tranh lụa 3D · Giấy phòng thờ Hoa Sen.',
     priceHighlight: '65k–95k/m²',
   },
-  {
-    id: 'cong-trinh-nha-tho-tu-duong-ngoc-tuyen-hd',
-    tabTarget: 'catalog',
-    image: '/assets/aistudio/MT_NT_01_cong_trinh_nha_tho_tu_duong_ngoc_tuyen_hd.jpg',
-    kicker: 'Nghệ Thuật Trúc Thủ Công · Từ Đường & Biệt Thự',
-    title: 'Vách Bình Phong Trúc Chữ Thọ & Mành Tăm Tre Tam Liên Khung Triện',
-    caption: 'Chế tác thủ công từ trúc già xử lý chống mối mọt · Bộ 3 bức Tùng – Cúc – Trúc – Mai & Đầm Sen.',
-    priceHighlight: '240k–650k/m²',
-  },
 ];
 
 const QUICK_PRICE_LEDGER = [
   {
     index: '01',
+    label: 'Phông Rèm Cưới & Combo Tân Hôn',
+    price: '380.000đ/m² · Combo 3,95Tr',
+    sub: 'Sảnh cưới Ngọc Tuyến ❤ Lê Hoa & Phòng cưới',
+    tab: 'catalog',
+  },
+  {
+    index: '02',
     label: 'Chăn Lụa Tencel Gấm Jacquard',
     price: '1.250.000đ – 1.450.000đ',
     sub: 'Trọn bộ 5 món · 22 màu mới 2026',
     tab: 'catalog',
   },
   {
-    index: '02',
+    index: '03',
     label: 'Đệm Lò Xo & Nano Foam ELAN',
     price: '1.450.000đ – 7.850.000đ',
     sub: 'ELAN VIP III · ELANNOVA · SEE01/05',
     tab: 'catalog',
   },
   {
-    index: '03',
-    label: 'Giấy Dán Tường & Tranh Lụa 3D',
-    price: '65.000đ – 95.000đ / m²',
-    sub: 'Thi công trọn gói cả keo & công dán',
-    tab: 'catalog',
-  },
-  {
     index: '04',
-    label: 'Mành Tăm Tre & Vách Chữ Thọ',
-    price: '240.000đ – 650.000đ / m²',
-    sub: 'Tam Liên Khung Triện · Từ Đường 3 Gian',
+    label: 'Giấy Dán Tường & Mành Tăm Tre',
+    price: '65.000đ – 360.000đ / m²',
+    sub: 'Thi công trọn gói tại Showroom 3 Tầng',
     tab: 'catalog',
   },
 ];
@@ -131,18 +131,18 @@ export const Hero: React.FC<HeroProps> = ({
               {/* Unboxed Editorial Kicker */}
               <div className="flex items-center gap-3 text-xs font-medium tracking-[0.16em] uppercase text-[#8C6224]">
                 <span className="w-8 h-[1px] bg-[#9A7232] shrink-0" aria-hidden="true" />
-                <span>Showroom Chính Hãng · Chợ Cháy, Ứng Hòa, Hà Nội</span>
+                <span>Tổ Hợp Showroom Flagship 3 Tầng · Chợ Cháy, Ứng Hòa, Hà Nội</span>
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-display font-semibold text-[#181615] leading-[1.18] tracking-tight">
-                Không Gian Chăn Ga Lụa, Đệm Cao Cấp &amp; Mành Rèm{' '}
+                Không Gian Chăn Ga Lụa, Đệm Cao Cấp &amp; Phông Rèm{' '}
                 <span className="font-editorial italic font-semibold text-[#8C6224]">
                   Ngọc Tuyến – Tuyến Hoa
                 </span>
               </h1>
 
               <p className="text-sm sm:text-base lg:text-[16.5px] text-stone-600 font-normal leading-relaxed max-w-xl">
-                Tuyển chọn các bộ sưu tập Chăn Hè Thu Lụa Tencel Gấm Jacquard đính nút thủ công, Đệm lò xo túi độc lập ELAN – Vikosan, Giấy dán tường Hàn Quốc và Mành trúc nghệ thuật. Miễn phí mang mẫu, đo đạc và lắp đặt tận nơi.
+                Tổ hợp Showroom 3 tầng lô góc 2 mặt tiền chuyên thiết kế Phông Rèm Sảnh Cưới – Hội Trường, Combo Phòng Tân Hôn, Chăn Hè Thu Lụa Tencel Gấm Jacquard, Đệm Lò Xo ELAN – Vikosan, Giấy Dán Tường và Mành Trúc Nghệ Thuật.
               </p>
             </div>
 
@@ -150,7 +150,7 @@ export const Hero: React.FC<HeroProps> = ({
             <div className="grid grid-cols-3 gap-4 py-4 border-y border-[#E8E0D2] text-left">
               <div>
                 <div className="text-lg sm:text-xl font-mono font-semibold text-[#181615] tabular-nums">
-                  76+
+                  78+
                 </div>
                 <div className="text-xs text-stone-500 mt-0.5">
                   Bộ sưu tập chính hãng
@@ -158,7 +158,7 @@ export const Hero: React.FC<HeroProps> = ({
               </div>
               <div className="border-l border-[#E8E0D2] pl-4">
                 <div className="text-lg sm:text-xl font-mono font-semibold text-[#181615] tabular-nums">
-                  404
+                  408
                 </div>
                 <div className="text-xs text-stone-500 mt-0.5">
                   Mẫu ảnh &amp; công trình thực tế
@@ -166,10 +166,10 @@ export const Hero: React.FC<HeroProps> = ({
               </div>
               <div className="border-l border-[#E8E0D2] pl-4">
                 <div className="text-lg sm:text-xl font-mono font-semibold text-[#8C6224] tabular-nums">
-                  10 Năm
+                  3 Tầng
                 </div>
                 <div className="text-xs text-stone-500 mt-0.5">
-                  Bảo hành đệm &amp; phụ kiện
+                  Showroom lô góc Chợ Cháy
                 </div>
               </div>
             </div>
