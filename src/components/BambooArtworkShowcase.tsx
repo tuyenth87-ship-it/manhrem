@@ -113,37 +113,38 @@ ${item.specs.map((s) => `• ${s}`).join('\n')}
   };
 
   return (
-    <div className="py-10 bg-gradient-to-b from-amber-50/60 via-stone-50 to-white min-h-screen">
+    <div className="py-6 sm:py-8 bg-[#FAF8F5] rounded-2xl">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Top Header */}
-        <div className="text-center max-w-4xl mx-auto mb-10">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-100/90 text-amber-900 border border-amber-300 shadow-xs mb-3 text-sm font-semibold">
-            <Sparkles className="w-4 h4 text-amber-600 animate-pulse" />
-            <span>Kho Lưu Trữ 50 Bức Ảnh Mới • Mành Tre Trúc & Tranh Vẽ TMHC · MTTC Tuyến Hoa</span>
+        {/* Top Editorial Header */}
+        <div className="text-center max-w-4xl mx-auto mb-8 space-y-3">
+          <div className="inline-flex items-center gap-3 text-xs uppercase tracking-[0.16em] font-medium text-[#8C6224]">
+            <span className="w-8 h-[1px] bg-[#9A7232]" aria-hidden="true" />
+            <span>Bộ Sưu Tập Mành Tre Trúc &amp; Tranh Vẽ Thủ Công Tuyến Hoa</span>
+            <span className="w-8 h-[1px] bg-[#9A7232]" aria-hidden="true" />
           </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-stone-900 tracking-tight">
-            Tuyển Tập Mành Tre Nghệ Thuật & Công Trình Thực Tế
-          </h1>
-          <p className="mt-3 text-stone-600 text-base sm:text-lg leading-relaxed">
-            Khám phá 50 tác phẩm mành tăm tre Tam Liên Khung Triện, Cửa Sổ Bát Giác Lồng Chim, Liên Hoa Ngũ Ngư, tranh bàn thờ gia tiên cùng các công trình từ đường, nhà cổ 5 gian do chính nghệ nhân xưởng Tuyến Hoa – Ngọc Tuyến thi công.
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-display font-semibold text-[#181615] tracking-tight">
+            Tuyển Tập Mành Tre Nghệ Thuật &amp; Công Trình Thực Tế
+          </h2>
+          <p className="text-stone-600 text-sm sm:text-base leading-relaxed">
+            Khám phá 50 tác phẩm mành tăm tre Tam Liên Khung Triện, Cửa Sổ Bát Giác Lồng Chim, Liên Hoa Ngũ Ngư, tranh bàn thờ gia tiên cùng các công trình từ đường, nhà cổ 5 gian do nghệ nhân xưởng Ngọc Tuyến – Tuyến Hoa thực hiện.
           </p>
 
-          {/* Quick Stats Badges */}
-          <div className="mt-6 flex flex-wrap justify-center items-center gap-3 sm:gap-4 text-xs sm:text-sm">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-stone-200 text-stone-700 shadow-xs font-medium">
-              <Award className="w-4 h-4 text-amber-600" />
-              <strong>50</strong> Ảnh công trình & mẫu mã
+          {/* Refined Hairline Highlights Strip */}
+          <div className="pt-4 flex flex-wrap justify-center items-center gap-x-6 gap-y-2 text-xs text-stone-600 border-t border-[#E8E0D2]">
+            <span className="inline-flex items-center gap-1.5 font-medium">
+              <Award className="w-3.5 h-3.5 text-[#8C6224]" />
+              <strong className="text-[#181615]">50</strong> tác phẩm &amp; công trình
             </span>
-            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-stone-200 text-stone-700 shadow-xs font-medium">
-              <Flame className="w-4 h-4 text-rose-600" />
+            <span className="inline-flex items-center gap-1.5 font-medium">
+              <Flame className="w-3.5 h-3.5 text-[#8C6224]" />
               Tranh vẽ sơn dầu thủ công
             </span>
-            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-stone-200 text-stone-700 shadow-xs font-medium">
-              <Ruler className="w-4 h-4 text-emerald-600" />
+            <span className="inline-flex items-center gap-1.5 font-medium">
+              <Ruler className="w-3.5 h-3.5 text-[#8C6224]" />
               Đo đạc chuẩn Thước Lỗ Ban
             </span>
-            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-stone-200 text-stone-700 shadow-xs font-medium">
-              <ShieldCheck className="w-4 h-4 text-blue-600" />
+            <span className="inline-flex items-center gap-1.5 font-medium">
+              <ShieldCheck className="w-3.5 h-3.5 text-[#8C6224]" />
               Xưởng sản xuất trực tiếp tại Ứng Hòa
             </span>
           </div>

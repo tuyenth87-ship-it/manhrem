@@ -1,4 +1,20 @@
-import { X, Phone, MessageCircle, MapPin, Clock, ChevronRight, ShieldCheck, Ruler, Scale, Camera, Smartphone, Sparkles } from 'lucide-react';
+import React from 'react';
+import {
+  X,
+  Phone,
+  MessageCircle,
+  MapPin,
+  Clock,
+  ChevronRight,
+  ShieldCheck,
+  Ruler,
+  Camera,
+  Smartphone,
+  Blinds,
+  Palette,
+  BookOpen,
+  Scale,
+} from 'lucide-react';
 import { STORE_INFO, PRODUCTS } from '../data/products';
 import { REAL_PROJECTS } from '../data/realProjects';
 import { ProductCategory } from '../types/store';
@@ -27,18 +43,45 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
 }) => {
   if (!isOpen) return null;
 
+  const sectionShortcuts = [
+    {
+      tab: 'curtains-shades',
+      title: 'Rèm Cửa & Bạt Xếp',
+      subtitle: 'Rèm vải 600.000đ/m · Tự động · Bạt xếp',
+      icon: Blinds,
+    },
+    {
+      tab: 'artisanal-bamboo',
+      title: 'Mành Trúc & Hạt Gỗ',
+      subtitle: 'Tranh phong thủy · Mành hạt gỗ & nhựa',
+      icon: Palette,
+    },
+    {
+      tab: 'real-projects',
+      title: 'Công Trình Thực Tế',
+      subtitle: `${REAL_PROJECTS.length} hình ảnh thi công tại Ứng Hòa`,
+      icon: Camera,
+    },
+    {
+      tab: 'curtain-articles',
+      title: 'Cẩm Nang Chọn Mẫu',
+      subtitle: 'Tư vấn chất liệu, kích cỡ & bảo quản',
+      icon: BookOpen,
+    },
+  ];
+
   return (
     <div className="fixed inset-0 z-50 md:hidden">
       {/* Backdrop */}
       <div
-        className="absolute inset-0 bg-stone-900/60 backdrop-blur-xs transition-opacity"
+        className="absolute inset-0 bg-stone-900/50 backdrop-blur-xs transition-opacity"
         onClick={onClose}
       />
 
-      {/* Drawer */}
-      <div className="fixed inset-y-0 left-0 max-w-[85%] w-80 bg-white shadow-2xl flex flex-col justify-between overflow-y-auto animate-in slide-in-from-left duration-300">
+      {/* Quiet-Luxury Drawer */}
+      <div className="fixed inset-y-0 left-0 max-w-[85%] w-80 bg-[#FAF8F5] shadow-2xl flex flex-col justify-between overflow-y-auto border-r border-[#E8E0D2]">
         {/* Header */}
-        <div className="p-4 sm:p-5 border-b border-stone-200 bg-stone-50 flex items-center justify-between">
+        <div className="p-4 sm:p-5 border-b border-[#E8E0D2] bg-white flex items-center justify-between">
           <button
             type="button"
             onClick={() => {
@@ -48,132 +91,69 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
               }
             }}
             className="text-left cursor-pointer hover:opacity-90 transition-opacity"
-            title="Bấm để xem logo Tuyến Hoa"
+            title="Xem biểu trưng thương hiệu Ngọc Tuyến – Tuyến Hoa"
           >
             <BrandLogo variant="drawer" />
           </button>
           <button
             type="button"
             onClick={onClose}
-            className="w-8 h-8 rounded-full bg-stone-200 text-stone-600 flex items-center justify-center hover:bg-stone-300 transition-colors shrink-0 ml-2"
+            aria-label="Đóng danh mục"
+            className="w-9 h-9 rounded-xl bg-[#FAF8F5] border border-[#E5DEC9] text-[#181615] flex items-center justify-center hover:bg-[#F2ECE1] transition-colors shrink-0 ml-2 cursor-pointer"
           >
             <X className="w-4 h-4" />
           </button>
         </div>
 
-        {/* Categories Navigation */}
-        <div className="p-5 space-y-4 flex-1">
-          {/* Mobile PWA Install Banner */}
-          {onOpenInstallModal && (
-            <button
-              type="button"
-              onClick={() => {
-                onClose();
-                onOpenInstallModal();
-              }}
-              className="w-full p-3 bg-amber-500 hover:bg-amber-600 text-stone-950 font-bold rounded-xl text-left flex items-center justify-between shadow-xs transition-colors border border-amber-600/30"
-            >
-              <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-lg bg-stone-900 text-amber-400 flex items-center justify-center shrink-0 shadow-xs">
-                  <Smartphone className="w-4.5 h-4.5" />
-                </div>
-                <div>
-                  <div className="text-xs font-bold text-stone-950 flex items-center gap-1.5">
-                    <span>Cài App Tuyến Hoa</span>
-                    <span className="text-[10px] px-1.5 py-0.2 bg-stone-900 text-amber-300 rounded font-semibold">Miễn phí</span>
+        {/* Navigation Body */}
+        <div className="p-4 space-y-5 flex-1">
+          {/* Primary Sections */}
+          <div className="space-y-1.5">
+            <h3 className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#8C6224] px-1 mb-2">
+              Không Gian Trưng Bày
+            </h3>
+            {sectionShortcuts.map((item) => {
+              const Icon = item.icon;
+              return (
+                <button
+                  key={item.tab}
+                  type="button"
+                  onClick={() => {
+                    onSelectTab(item.tab);
+                    onClose();
+                  }}
+                  className="w-full p-3 bg-white hover:bg-[#FAF6EE] rounded-xl text-left flex items-center justify-between border border-[#E8E0D2] transition-colors cursor-pointer"
+                >
+                  <div className="flex items-center gap-3 min-w-0">
+                    <div className="w-9 h-9 rounded-lg bg-[#FAF6EE] border border-[#EAE2D3] text-[#8C6224] flex items-center justify-center shrink-0">
+                      <Icon className="w-4 h-4" />
+                    </div>
+                    <div className="min-w-0">
+                      <div className="text-xs font-semibold text-[#181615] truncate">
+                        {item.title}
+                      </div>
+                      <div className="text-[11px] text-stone-500 truncate">{item.subtitle}</div>
+                    </div>
                   </div>
-                  <div className="text-[10px] text-stone-800">Thêm vào màn hình chính điện thoại</div>
-                </div>
-              </div>
-              <ChevronRight className="w-4 h-4 text-stone-900" />
-            </button>
-          )}
+                  <ChevronRight className="w-4 h-4 text-stone-400 shrink-0" />
+                </button>
+              );
+            })}
+          </div>
 
-          {/* Real Projects Highlight Button */}
-          <button
-            type="button"
-            onClick={() => {
-              onSelectTab('real-projects');
-              onClose();
-            }}
-            className="w-full p-3 bg-gradient-to-r from-stone-900 to-amber-950 text-white rounded-xl text-left flex items-center justify-between border border-amber-400/40 shadow-xs"
-          >
-            <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
-                <Camera className="w-4.5 h-4.5" />
-              </div>
-              <div>
-                <div className="text-xs font-bold text-white flex items-center gap-1.5">
-                  <span>Ảnh Thật Công Trình</span>
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                </div>
-                <div className="text-[10px] text-stone-300">{REAL_PROJECTS.length} ảnh thợ thi công &amp; đo rèm tại Ứng Hòa</div>
-              </div>
-            </div>
-            <ChevronRight className="w-4 h-4 text-amber-300" />
-          </button>
-
-          {/* Curtain Guide & Articles Highlight Button */}
-          <button
-            type="button"
-            onClick={() => {
-              onSelectTab('curtain-articles');
-              onClose();
-            }}
-            className="w-full p-3 bg-gradient-to-r from-amber-900 via-stone-900 to-amber-950 text-white rounded-xl text-left flex items-center justify-between border border-amber-400/50 shadow-xs"
-          >
-            <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-amber-500/30 text-amber-300 flex items-center justify-center shrink-0">
-                <Sparkles className="w-4.5 h-4.5" />
-              </div>
-              <div>
-                <div className="text-xs font-bold text-white flex items-center gap-1.5">
-                  <span>Cẩm Nang & Bài Viết Rèm</span>
-                  <span className="text-[10px] px-1.5 py-0.2 bg-amber-400 text-stone-950 rounded font-bold">Mới</span>
-                </div>
-                <div className="text-[10px] text-amber-200">Tư vấn chất liệu, bảng kích cỡ & giá</div>
-              </div>
-            </div>
-            <ChevronRight className="w-4 h-4 text-amber-300" />
-          </button>
-
-          {/* Bead Curtains Highlight Button */}
-          <button
-            type="button"
-            onClick={() => {
-              onSelectTab('bead-curtains');
-              onClose();
-            }}
-            className="w-full p-3 bg-gradient-to-r from-stone-900 via-amber-950 to-stone-900 text-white rounded-xl text-left flex items-center justify-between border border-amber-400/50 shadow-xs"
-          >
-            <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-amber-500/30 text-amber-300 flex items-center justify-center shrink-0">
-                <Sparkles className="w-4.5 h-4.5" />
-              </div>
-              <div>
-                <div className="text-xs font-bold text-white flex items-center gap-1.5">
-                  <span>Mành Hạt Nhựa &amp; Gỗ Kết Tranh</span>
-                  <span className="text-[10px] px-1.5 py-0.2 bg-amber-400 text-stone-950 rounded font-bold">Từ 600k</span>
-                </div>
-                <div className="text-[10px] text-amber-200">Hạt giọt lệ, tròn, tranh Công &amp; Sen Hạc</div>
-              </div>
-            </div>
-            <ChevronRight className="w-4 h-4 text-amber-300" />
-          </button>
-
-          {/* Quick Actions */}
-          <div className="grid grid-cols-2 gap-2">
+          {/* Bespoke Advisory Quick Actions */}
+          <div className="grid grid-cols-2 gap-2.5">
             <button
               type="button"
               onClick={() => {
                 onSelectTab('curtain-calculator');
                 onClose();
               }}
-              className="p-3 bg-amber-50 border border-amber-200 rounded-xl text-left flex flex-col justify-between"
+              className="p-3.5 bg-white hover:bg-[#FAF6EE] border border-[#E8E0D2] rounded-xl text-left space-y-1 transition-colors cursor-pointer"
             >
-              <Ruler className="w-5 h-5 text-amber-800 mb-1" />
-              <span className="text-xs font-bold text-amber-950">Dự Toán Rèm</span>
-              <span className="text-[10px] text-stone-500">Tính giá theo mét</span>
+              <Ruler className="w-4 h-4 text-[#8C6224]" />
+              <div className="text-xs font-semibold text-[#181615]">Dự Toán Rèm</div>
+              <div className="text-[11px] text-stone-500">Tính nhanh theo mét</div>
             </button>
 
             <button
@@ -182,44 +162,69 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
                 if (onOpenChat) {
                   onClose();
                   onOpenChat();
+                } else {
+                  onSelectTab('mattress-comparison');
+                  onClose();
                 }
               }}
-              className="p-3 bg-stone-900 border border-stone-800 rounded-xl text-left flex flex-col justify-between text-white"
+              className="p-3.5 bg-[#181615] hover:bg-[#2A2623] border border-[#181615] rounded-xl text-left space-y-1 text-white transition-colors cursor-pointer"
             >
-              <div className="flex items-center justify-between mb-1">
-                <span className="text-amber-400 font-bold text-sm">AI 24/7</span>
-                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              </div>
-              <span className="text-xs font-bold text-white">Chat Tư Vấn</span>
-              <span className="text-[10px] text-stone-300">Hỏi giá đệm & rèm</span>
+              {onOpenChat ? (
+                <>
+                  <MessageCircle className="w-4 h-4 text-[#DFC082]" />
+                  <div className="text-xs font-semibold text-white">Tư Vấn Trực Tuyến</div>
+                  <div className="text-[11px] text-stone-300">Hỏi giá đệm &amp; rèm</div>
+                </>
+              ) : (
+                <>
+                  <Scale className="w-4 h-4 text-[#DFC082]" />
+                  <div className="text-xs font-semibold text-white">So Sánh Đệm</div>
+                  <div className="text-[11px] text-stone-300">Chọn dòng phù hợp</div>
+                </>
+              )}
             </button>
           </div>
 
           {/* Product Categories */}
           <div>
-            <h3 className="text-xs font-bold uppercase tracking-wider text-stone-400 mb-2">
-              Danh Mục Hàng Hóa
+            <h3 className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#8C6224] px-1 mb-2">
+              Danh Mục Sản Phẩm
             </h3>
-            <div className="space-y-1">
+            <div className="space-y-1 bg-white p-1.5 rounded-xl border border-[#E8E0D2]">
               {[
-                { id: 'all', label: 'Tất cả sản phẩm', count: PRODUCTS.length },
-                { id: 'dem', label: 'Đệm bông ép & cao su', count: PRODUCTS.filter((p) => p.category === 'dem').length },
-                { id: 'rem-cua', label: 'Mành rèm cửa & tổ ong', count: PRODUCTS.filter((p) => p.category === 'rem-cua').length },
-                { id: 'manh-chieu', label: 'Chiếu trúc & mành tre', count: PRODUCTS.filter((p) => p.category === 'manh-chieu').length },
-                { id: 'chan-ga-goi', label: 'Chăn ga gối Tencel', count: PRODUCTS.filter((p) => p.category === 'chan-ga-goi').length },
+                { id: 'all', label: 'Tất cả bộ sưu tập', count: PRODUCTS.length },
+                {
+                  id: 'dem',
+                  label: 'Đệm chính hãng',
+                  count: PRODUCTS.filter((p) => p.category === 'dem').length,
+                },
+                {
+                  id: 'rem-cua',
+                  label: 'Mành rèm cửa & tổ ong',
+                  count: PRODUCTS.filter((p) => p.category === 'rem-cua').length,
+                },
+                {
+                  id: 'manh-chieu',
+                  label: 'Chiếu trúc & mành tre',
+                  count: PRODUCTS.filter((p) => p.category === 'manh-chieu').length,
+                },
+                {
+                  id: 'chan-ga-goi',
+                  label: 'Chăn ga gối lụa Tencel',
+                  count: PRODUCTS.filter((p) => p.category === 'chan-ga-goi').length,
+                },
               ].map((cat) => (
                 <button
                   key={cat.id}
                   type="button"
                   onClick={() => {
                     onSelectCategory(cat.id as ProductCategory);
-                    onSelectTab('catalog');
                     onClose();
                   }}
-                  className={`w-full flex items-center justify-between p-3 rounded-xl text-xs font-medium transition-colors ${
+                  className={`w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
                     activeCategory === cat.id
-                      ? 'bg-stone-900 text-white font-bold'
-                      : 'text-stone-700 hover:bg-stone-100'
+                      ? 'bg-[#181615] text-white'
+                      : 'text-stone-700 hover:bg-[#FAF6EE]'
                   }`}
                 >
                   <span>{cat.label}</span>
@@ -229,63 +234,62 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
             </div>
           </div>
 
-          {/* Brands Quick Filter */}
-          <div>
-            <h3 className="text-xs font-bold uppercase tracking-wider text-stone-400 mb-2">
-              Thương Hiệu Nổi Bật
-            </h3>
-            <div className="flex flex-wrap gap-1.5">
-              {['Vikosan', 'Sông Hồng', 'Everon', 'Kymdan', 'Hương Trúc', 'Modero'].map((b) => (
-                <button
-                  key={b}
-                  type="button"
-                  onClick={() => {
-                    onSelectTab('catalog');
-                    onClose();
-                  }}
-                  className="px-2.5 py-1.5 bg-stone-100 hover:bg-stone-200 text-stone-800 rounded-lg text-[11px] font-medium"
-                >
-                  {b}
-                </button>
-              ))}
-            </div>
-          </div>
+          {/* Discreet PWA Install Link */}
+          {onOpenInstallModal && (
+            <button
+              type="button"
+              onClick={() => {
+                onClose();
+                onOpenInstallModal();
+              }}
+              className="w-full p-3 bg-white hover:bg-[#FAF6EE] text-[#181615] rounded-xl text-left flex items-center justify-between border border-[#E8E0D2] transition-colors cursor-pointer"
+            >
+              <div className="flex items-center gap-2.5">
+                <Smartphone className="w-4 h-4 text-[#8C6224] shrink-0" />
+                <div>
+                  <div className="text-xs font-semibold">Lưu Ứng Dụng Vào Màn Hình</div>
+                  <div className="text-[11px] text-stone-500">Truy cập nhanh trên điện thoại</div>
+                </div>
+              </div>
+              <ChevronRight className="w-4 h-4 text-stone-400" />
+            </button>
+          )}
 
           {/* Store Info */}
-          <div className="p-3.5 bg-stone-50 rounded-2xl border border-stone-200 space-y-2 text-xs text-stone-600">
+          <div className="p-3.5 bg-white rounded-xl border border-[#E8E0D2] space-y-2 text-xs text-stone-600">
             <div className="flex items-start gap-2">
-              <MapPin className="w-4 h-4 text-amber-700 shrink-0 mt-0.5" />
+              <MapPin className="w-4 h-4 text-[#8C6224] shrink-0 mt-0.5" />
               <span>Chợ Cháy, Huyện Ứng Hòa, Hà Nội</span>
             </div>
             <div className="flex items-center gap-2">
-              <Clock className="w-4 h-4 text-amber-700 shrink-0" />
-              <span>6:30 - 21:00 hàng ngày</span>
+              <Clock className="w-4 h-4 text-[#8C6224] shrink-0" />
+              <span>06:30 – 21:00 tất cả các ngày</span>
             </div>
             <div className="flex items-center gap-2">
-              <ShieldCheck className="w-4 h-4 text-emerald-700 shrink-0" />
-              <span>Khảo sát đo rèm tại nhà miễn phí</span>
+              <ShieldCheck className="w-4 h-4 text-[#8C6224] shrink-0" />
+              <span>Miễn phí mang mẫu &amp; đo đạc tận nhà</span>
             </div>
           </div>
         </div>
 
-        {/* Footer Direct CTA */}
-        <div className="p-4 border-t border-stone-200 bg-stone-50 space-y-2">
+        {/* Footer Direct Concierge CTA */}
+        <div className="p-4 border-t border-[#E6DFD2] bg-white space-y-2">
           <a
             href={`tel:${STORE_INFO.hotline}`}
-            className="w-full flex items-center justify-center gap-2 py-3 bg-amber-800 hover:bg-amber-900 text-white rounded-xl text-xs font-bold shadow-sm"
+            className="btn-luxury-primary w-full flex items-center justify-center gap-2 py-3 rounded-md text-xs font-medium"
           >
-            <Phone className="w-4 h-4" />
-            <span>Gọi Hotline: {STORE_INFO.hotlineDisplay}</span>
+            <Phone className="w-4 h-4 text-[#D9BA7C]" />
+            <span className="font-mono tabular-nums">Hotline: {STORE_INFO.hotlineDisplay}</span>
           </a>
 
           <a
             href={STORE_INFO.zaloUrl}
             target="_blank"
             rel="noreferrer"
-            className="w-full flex items-center justify-center gap-2 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow-sm"
+            className="btn-luxury-outline w-full flex items-center justify-center gap-2 py-2.5 rounded-md text-xs font-medium"
           >
             <MessageCircle className="w-4 h-4" />
-            <span>Chat Zalo Tuyến Hoa</span>
+            <span>Nhắn Tin Zalo Tuyến Hoa</span>
           </a>
         </div>
       </div>

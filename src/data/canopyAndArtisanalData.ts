@@ -65,10 +65,22 @@ export interface DeduplicatedImageGroup {
 }
 
 export const DEDUPLICATION_SUMMARY = {
-  totalUploaded: 474,
-  totalRemovedDuplicates: 66,
-  totalUniquePublished: 408,
+  totalUploaded: 477,
+  totalRemovedDuplicates: 67,
+  totalUniquePublished: 410,
   groups: [
+    {
+      id: 'dup-lo-3-anh-nha-may-showroom-xuong-tuong-ngoc-tuyen-2026',
+      groupTitle: 'Lô 03 Ảnh Mới Nhất Vừa Tải Lên: Tổ Hợp Nhà Máy Sản Xuất & Showroom May Rèm – Chăn Ga Gối Đệm Ngọc Tuyến Giữa Đồng Xanh (NM-NT-01) & Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến – Tinh Hoa Ẩm Thực Việt (TNT-XUONG-01)',
+      keptImage: 'Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.png',
+      removedCount: 1,
+      removedExamples: [
+        'Lọc bỏ 01 file ảnh nhân bản trùng 100% mã băm MD5 (8584c7691bc32fb00aa91fe43eeb608b): File Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh__1__458fd435.png trùng hoàn toàn với bản gốc Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.png.',
+        'Quy hoạch Bài Đăng Số 1 Đầu Trang (Mã NM-NT-01 – 01 Ảnh): Tổ Hợp Nhà Máy Sản Xuất & Showroom Ngọc Tuyến – May Gia Công Rèm Cửa, Chăn Ga Gối Đệm Quy Mô Lớn ("Chất lượng tạo nên thương hiệu · Rèm đẹp · Chăn ấm · Đệm êm · Không gian sang trọng").',
+        'Quy hoạch Bài Đăng Số 2 Đầu Trang (Mã TNT-XUONG-01 – 01 Ảnh): Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến – Tinh Hoa Ẩm Thực Việt ("Đậm đà hương vị quê hương" – Ủ chượp hàng trăm chum sành truyền thống & phơi nong đỗ tương vàng tự nhiên).',
+      ],
+      reason: 'Kiểm định mã MD5 lọc bỏ 01 bản sao trùng lặp của ảnh Nhà Máy Ngọc Tuyến, viết chú thích chi tiết, lập bảng giá xuất xưởng và đăng 02 bài viết quảng cáo trang trọng nhất ngay đầu trang web.',
+    },
     {
       id: 'dup-lo-4-anh-sanh-cuoi-showroom-3-tang-ngoc-tuyen-2026',
       groupTitle: 'Lô 04 Ảnh Mới Nhất Vừa Tải Lên: Phông Rèm Sảnh Tiệc Cưới Hoàng Gia "Lễ Thành Hôn Ngọc Tuyến ❤ Lê Hoa" (SK-NT-01) & Tổ Hợp Showroom Flagship 3 Tầng Lô Góc 2 Mặt Tiền Kèm Sa Bàn Kiến Trúc 3D Ngọc Tuyến – Tuyến Hoa (SR-NT-03)',
@@ -355,6 +367,22 @@ export const DEDUPLICATION_SUMMARY = {
 };
 
 export const MARKET_PRICE_SUMMARY_TABLE: MarketPriceSummaryRow[] = [
+  {
+    id: 'mp-to-hop-nha-may-showroom-may-rem-chan-ga-goi-dem-ngoc-tuyen',
+    productGroup: '1. Nhà Máy Sản Xuất & Showroom Ngọc Tuyến – May Gia Công Rèm Cửa, Chăn Ga Gối Đệm',
+    specification: 'Rèm vải (600k/m) · Rèm cầu vồng (520k/m²) · Rèm cuốn (280k/m²) · Mành trúc (220k–340k/m²) · Bạt cuốn (220k/m²) · Chăn Ga Gối Đệm giá xuất xưởng',
+    marketPrice: 'Chiết khấu 25% – 40%',
+    storePrice: 'Giá Gốc Nhà Máy',
+    warrantyAndService: 'Sản xuất trực tiếp trên dây chuyền công nghiệp, đội xe tải Ngọc Tuyến giao lắp tận nơi, BH 5–12 năm',
+  },
+  {
+    id: 'mp-xuong-san-xuat-tuong-truyen-thong-ngoc-tuyen-chum-sanh',
+    productGroup: '2. Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến – Tinh Hoa Ẩm Thực Việt',
+    specification: 'Chai Tương Truyền Thống 500ml (65.000đ) · Bình Lục Giác Quà Biếu 750ml (120.000đ) · Thùng Đại Lý / Nhà Hàng 10–20 Chai (Giá sỉ tận xưởng)',
+    marketPrice: '80.000đ – 180.000đ',
+    storePrice: '65.000đ – 120.000đ',
+    warrantyAndService: '100% đỗ tương vàng phơi nong & nếp cái hoa vàng ủ chum sành tự nhiên, không chất bảo quản',
+  },
   {
     id: 'mp-phong-rem-sanh-cuoi-combo-phong-cuoi-ngoc-tuyen',
     productGroup: '1. Phông Rèm Sảnh Cưới · Khánh Tiết & Combo Phòng Cưới Hoàng Gia "Ngọc Tuyến ❤ Lê Hoa"',
@@ -698,6 +726,200 @@ export function calculateCanopyOrderTotal(input: CanopyPricingInput): CanopyPric
 export const OFFICIAL_WEBSITE_URL = 'https://tuyenhoa-weld.vercel.app/';
 
 export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
+  // ===========================================================================
+  // 00-FACTORY-AND-TRADITIONAL-SOY-SAUCE-WORKSHOP-2026. TỔ HỢP NHÀ MÁY – SHOWROOM MAY RÈM CHĂN GA GỐI ĐỆM NGỌC TUYẾN & XƯỞNG SẢN XUẤT TƯƠNG TRUYỀN THỐNG NGỌC TUYẾN (NM-NT-01 & TNT-XUONG-01)
+  // ===========================================================================
+  {
+    id: 'to-hop-nha-may-showroom-ngoc-tuyen-may-rem-chan-ga-goi-dem-nmnt01',
+    code: 'NM-NT-01',
+    category: 'cong-trinh-video',
+    categoryName: 'Rèm Cửa · Bạt Che · Công Trình Thực Tế',
+    title: 'Tổ Hợp Nhà Máy Sản Xuất & Showroom Ngọc Tuyến – May Gia Công Rèm Cửa, Chăn Ga Gối Đệm Quy Mô Lớn ("Chất Lượng Tạo Nên Thương Hiệu – Rèm Đẹp • Chăn Ấm • Đệm Êm • Không Gian Sang Trọng")',
+    shortTitle: 'Nhà Máy – Showroom Ngọc Tuyến: Sản Xuất & May Gia Công Rèm, Chăn Ga Gối Đệm',
+    priceDisplay: 'Giá Xuất Xưởng · Rẻ Hơn 25% – 40%',
+    marketPriceRange: 'Chiết khấu trực tiếp 25% – 40% nhờ sản xuất & phân phối trực tiếp tại Nhà Máy Ngọc Tuyến',
+    marketPriceNote: 'Tổ hợp Nhà Máy – Showroom Ngọc Tuyến tọa lạc giữa không gian đồng xanh thoáng đãng, vận hành hệ thống điện mặt trời áp mái bền vững: Phía trước là Showroom mặt kính trưng bày trọn bộ Rèm Vải, Rèm Cầu Vồng, Rèm Cuốn, Mành Trúc, Bạt Cuốn và các mẫu Giường – Chăn – Ga – Gối – Đệm cao cấp; phía sau là Phân xưởng May Gia Công Công Nghiệp quy mô hàng chục máy may cùng đội xe tải thùng kín Ngọc Tuyến sẵn sàng giao lắp toàn miền Bắc.',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. Phân Xưởng May Gia Công Hệ Rèm Cửa: Rèm Vải Âm Trần · Rèm Cầu Vồng · Rèm Cuốn · Mành Trúc & Bạt Tự Cuốn',
+        marketPrice: '300.000đ – 1.150.000đ / m² (hoặc mét ngang)',
+        storePrice: '220.000đ – 850.000đ / m² (Giá gốc xuất xưởng cả lắp)',
+        note: 'Bạt tự cuốn & Mành trúc từ 220k/m² · Rèm cuốn văn phòng 280k/m² · Rèm cầu vồng Hàn Quốc 520k/m² · Rèm vải cản nắng 600k/m ngang hoàn thiện',
+      },
+      {
+        sizeOrOption: '2. Phân Xưởng Chăn Ga Gối Lụa Tencel Gấm Jacquard · Alyda 7 Món · Sky Silk 60s & Màn Khung Inox / Màn Hộp Vân Gỗ',
+        marketPrice: '580.000đ – 4.200.000đ / bộ',
+        storePrice: '390.000đ – 2.150.000đ / bộ',
+        note: 'May đo trực tiếp tại xưởng: Set Tencel EU 390k · Chăn hè thu Lụa Tencel Gấm Jacquard 5 món 1.250k · Màn khung Inox ròng rọc 1.000.000đ/bộ bao lắp',
+      },
+      {
+        sizeOrOption: '3. Tổng Kho Phân Phối Đệm Chính Hãng (ELAN · Vikosan · Sông Hồng · Kim Cương · Liên Á · Everon · Everhome)',
+        marketPrice: '2.100.000đ – 16.290.000đ / tấm',
+        storePrice: '1.350.000đ – 10.850.000đ / tấm (Chiết khấu 30% – 40%)',
+        note: 'Kho đệm quy mô lớn ngay cuối nhà máy, luôn sẵn đủ kích thước 1m2, 1m5, 1m6, 1m8, 2m0×2m2; xe tải chuyên dụng Ngọc Tuyến giao tận giường miễn phí',
+      },
+      {
+        sizeOrOption: '4. Hợp Tác Đại Lý · Cung Cấp Sỉ Cho Khách Sạn, Nhà Nghỉ, Trường Học, Văn Phòng & Dự Án Biệt Thự',
+        marketPrice: 'Báo giá dự án thông thường',
+        storePrice: 'Chiết khấu Sỉ / Dự Án ưu đãi đặc biệt tận Nhà Máy',
+        note: 'Năng lực sản xuất hàng trăm bộ rèm và chăn ga đệm mỗi ngày, xuất hóa đơn chứng từ đầy đủ, bảo hành dài hạn từ 5 – 12 năm',
+      },
+    ],
+    numericPrice: 600000,
+    unitLabel: 'sản phẩm may đo & xuất xưởng trực tiếp từ Nhà Máy – Showroom Ngọc Tuyến',
+    standardDimensions: 'Tổ hợp Nhà Máy & Showroom Ngọc Tuyến – Khu vực Chợ Cháy, Huyện Ứng Hòa, TP. Hà Nội (Có sân đỗ ô tô & xe tải rộng rãi)',
+    mediaType: 'image',
+    imageUrl: '/assets/aistudio/Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.png',
+    imageCaptions: {
+      '/assets/aistudio/Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.png': {
+        badge: 'Toàn Cảnh Flycam · Nhà Máy – Showroom Ngọc Tuyến May Rèm & Chăn Ga Gối Đệm Giữa Đồng Xanh',
+        caption: 'Tổ hợp Nhà Máy – Showroom Ngọc Tuyến quy mô lớn với mái điện mặt trời xanh bền vững: Mặt tiền kính trưng bày các không gian phòng ngủ mẫu ("Rèm đẹp • Chăn ấm • Đệm êm • Không gian sang trọng"), phân xưởng hàng chục công nhân may gia công rèm – chăn ga và xe tải thùng kín Ngọc Tuyến bốc xếp hàng ngay tại xưởng',
+      },
+    },
+    highlightTag: 'Quy Mô Nhà Máy · Giá Gốc Xuất Xưởng',
+    summary:
+      'Toàn cảnh Tổ Hợp Nhà Máy Sản Xuất & Showroom Ngọc Tuyến ("Chất lượng tạo nên thương hiệu – Uy tín • Chất lượng • Phát triển bền vững"): Kết hợp Showroom mặt kính trưng bày Rèm Vải, Rèm Cầu Vồng, Rèm Cuốn, Mành Trúc, Bạt Cuốn, Chăn Ga Gối Đệm với Phân xưởng May Gia Công Công Nghiệp và đội xe tải Ngọc Tuyến giao lắp tận nhà với giá gốc xuất xưởng.',
+    visualAnnotations: [
+      {
+        label: '1. Khu Showroom Mặt Tiền Kính Trưng Bày Thực Tế "Rèm Đẹp • Chăn Ấm • Đệm Êm • Không Gian Sang Trọng"',
+        detail:
+          'Mặt tiền nhà máy được thiết kế như một trung tâm nội thất hiện đại với hệ vách kính lớn, phân chia rõ hai nhóm ngành hàng chủ lực: Hệ Rèm (Rèm vải, Rèm cầu vồng, Rèm cuốn, Mành trúc, Bạt cuốn) và Hệ Phòng Ngủ (Chăn, Ga, Gối, Đệm, Nội thất) được bài trí thành từng phòng ngủ mẫu sang trọng.',
+      },
+      {
+        label: '2. Phân Xưởng Sản Xuất – May Gia Công Rèm & Chăn Ga Gối Đệm Quy Mô Công Nghiệp',
+        detail:
+          'Ngay phía sau Showroom là dây chuyền hàng chục bàn máy may công nghiệp hoạt động liên tục cùng đội ngũ thợ may lành nghề mặc đồng phục xanh Ngọc Tuyến, đảm bảo đường kim mũi chỉ sắc nét và tiến độ bàn giao nhanh chóng cho cả khách lẻ lẫn dự án lớn.',
+      },
+      {
+        label: '3. Kho Đệm Tổng Hợp, Đội Xe Tải Ngọc Tuyến Giao Tận Nơi & Hệ Thống Năng Lượng Xanh Bền Vững',
+        detail:
+          'Toàn bộ phần mái nhà máy được phủ hệ thống pin năng lượng mặt trời hiện đại đúng định hướng "Uy tín – Chất lượng – Phát triển bền vững", đi kèm kho đệm nguyên khối cuối xưởng và xe tải thùng kín thương hiệu Ngọc Tuyến vận chuyển miễn phí tận nhà khách hàng.',
+      },
+    ],
+    specs: [
+      { label: 'Mã bài đăng', value: 'NM-NT-01 (Tổ Hợp Nhà Máy Sản Xuất & Showroom May Rèm – Chăn Ga Gối Đệm Ngọc Tuyến)' },
+      { label: 'Năng lực sản xuất', value: 'Sản xuất & may gia công trực tiếp Rèm vải, Rèm cầu vồng, Rèm cuốn, Mành trúc, Bạt cuốn, Chăn ga gối đệm' },
+      { label: 'Phương châm thương hiệu', value: '"Chất lượng tạo nên thương hiệu" · "Uy tín – Chất lượng – Phát triển bền vững"' },
+      { label: 'Ưu thế giá thành', value: 'Mua hàng trực tiếp tại Nhà Máy không qua trung gian – Tiết kiệm 25% đến 40% chi phí' },
+      { label: 'Liên hệ Nhà Máy & Showroom', value: 'Khu vực Chợ Cháy, Ứng Hòa, Hà Nội · Hotline/Zalo: 0344.727.528 – 0989.655.388' },
+    ],
+    articleParagraphs: [
+      'Với tầm nhìn xây dựng một thương hiệu nội thất dệt may và mành rèm phát triển bền vững ngay tại quê hương Ứng Hòa – Hà Nội, Tổ Hợp Nhà Máy Sản Xuất & Showroom Ngọc Tuyến (Mã NM-NT-01) là sự kết hợp đồng bộ giữa dây chuyền sản xuất may gia công quy mô lớn và không gian trưng bày trải nghiệm tiêu chuẩn cao cấp. Ngay từ cổng đá hoa cương mặt đường lớn với dòng chữ vàng "Ngọc Tuyến: May Rèm – Chăn Ga Gối Đệm", khách hàng đã có thể cảm nhận sự bề thế, chỉn chu của một tổ hợp sản xuất chuyên nghiệp được phủ kín hệ thống điện năng lượng mặt trời xanh sạch trên toàn bộ mái xưởng.',
+      'Tại khu vực Showroom mặt kính phía trước, từng bộ giường đệm Luxury, chăn ga gối lụa Tencel và các hệ rèm vải âm trần, rèm cầu vồng, rèm cuốn, mành trúc, bạt cuốn được bài trí trực quan đúng như thông điệp "Rèm đẹp • Chăn ấm • Đệm êm • Không gian sang trọng". Kết nối liền mạch phía sau là phân xưởng may gia công với hàng chục công nhân lành nghề, khu tập kết kho đệm số lượng lớn và đội xe tải thùng kín Ngọc Tuyến luôn sẵn sàng lăn bánh, mang sản phẩm giá gốc từ nhà máy đến tận từng ngôi nhà Việt.'
+    ],
+    facebookPostCopy:
+      '🏭✨ [TỰ HÀO THƯƠNG HIỆU VIỆT] TỔ HỢP NHÀ MÁY SẢN XUẤT & SHOWROOM NGỌC TUYẾN – MAY GIA CÔNG RÈM CỬA, CHĂN GA GỐI ĐỆM QUY MÔ LỚN: MUA GIÁ GỐC TẬN XƯỞNG! 🚛💎\n' +
+      '--------------------------------------------\n' +
+      '🌟 "CHẤT LƯỢNG TẠO NÊN THƯƠNG HIỆU – UY TÍN • CHẤT LƯỢNG • PHÁT TRIỂN BỀN VỮNG"\n' +
+      'Mời Quý khách hàng và Đối tác cùng chiêm ngưỡng toàn cảnh Tổ Hợp Nhà Máy – Showroom Ngọc Tuyến tọa lạc giữa đồng xanh với quy trình khép kín từ xưởng sản xuất đến tận tay gia chủ:\n\n' +
+      '🏢 1. KHU SHOWROOM MẶT KÍNH SANG TRỌNG ("Rèm đẹp • Chăn ấm • Đệm êm • Không gian sang trọng"):\n' +
+      '   ✔️ Trưng bày trực quan hàng chục không gian phòng ngủ mẫu, giúp Quý khách trực tiếp chạm tay vào từng chất vải rèm, nằm thử từng dòng đệm trước khi chọn mua.\n' +
+      '   ✔️ Đầy đủ 10 nhóm sản phẩm chủ lực: Rèm vải · Rèm cầu vồng · Rèm cuốn · Mành trúc · Bạt cuốn · Chăn · Ga · Gối · Đệm · Nội thất phòng ngủ.\n\n' +
+      '⚙️ 2. PHÂN XƯỞNG SẢN XUẤT – MAY GIA CÔNG CÔNG NGHIỆP & ĐỘI XE TẢI NGỌC TUYẾN:\n' +
+      '   ✔️ Hệ thống hàng chục máy may công nghiệp hiện đại cùng đội ngũ thợ may lành nghề trực tiếp cắt may từng bộ rèm cửa, chăn ga gối theo đúng kích thước yêu cầu.\n' +
+      '   ✔️ Kho tập kết đệm quy mô lớn + Đội xe tải thùng kín thương hiệu Ngọc Tuyến giao hàng và lắp đặt miễn phí tận nhà!\n\n' +
+      '💰 BẢNG GIÁ GỐC XUẤT XƯỞNG TẠI NHÀ MÁY NGỌC TUYẾN (TIẾT KIỆM 25% – 40%):\n' +
+      '   • Rèm vải cản nắng hoàn thiện cả thanh treo & lắp đặt: Chỉ từ 600.000đ / mét ngang\n' +
+      '   • Rèm cầu vồng Hàn Quốc: 520.000đ/m² | Rèm cuốn chống nắng 100%: 280.000đ/m²\n' +
+      '   • Mành trúc tự nhiên & Bạt tự cuốn che nắng mưa: Chỉ từ 220.000đ – 340.000đ/m² cả lắp\n' +
+      '   • Chăn ga gối Lụa Tencel Gấm Jacquard / Sky Silk / Alyda 7 món: Chỉ từ 390.000đ – 2.150.000đ/bộ\n' +
+      '   • Đệm Lò Xo · Đệm Cao Su · Đệm Bông Ép chính hãng: Chiết khấu trực tiếp 30% – 40% tại kho nhà máy!\n\n' +
+      `🌐 Xem trọn bộ 80+ bộ sưu tập & bảng giá tại Website: ${OFFICIAL_WEBSITE_URL}\n` +
+      '📍 Địa chỉ Nhà Máy & Showroom: Khu vực Chợ Cháy – Huyện Ứng Hòa – TP. Hà Nội\n' +
+      '📞 Hotline / Zalo đặt hàng & hợp tác đại lý: 0344.727.528 – 0989.655.388',
+  },
+  {
+    id: 'xuong-san-xuat-tuong-truyen-thong-ngoc-tuyen-tinh-hoa-am-thuc-viet-tntxuong01',
+    code: 'TNT-XUONG-01',
+    category: 'tuong-ngoc-tuyen',
+    categoryName: 'Tương Ngọc Tuyến Thủ Công',
+    title: 'Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến – Tinh Hoa Ẩm Thực Việt ("Đậm Đà Hương Vị Quê Hương" – Ủ Chượp Hàng Trăm Chum Sành Cổ Truyền & Phơi Nong Đỗ Tương Vàng Tự Nhiên)',
+    shortTitle: 'Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến – "Đậm Đà Hương Vị Quê Hương"',
+    priceDisplay: '65.000đ / chai 500ml · 120.000đ / bình 750ml',
+    marketPriceRange: 'Giá thị trường đặc sản tương ủ chum sành tự nhiên: 85.000đ – 180.000đ',
+    marketPriceNote: 'Toàn cảnh Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến ("Tinh hoa ẩm thực Việt – Đậm đà hương vị quê hương"): Nơi gìn giữ bí quyết làm tương gia truyền lâu đời với sân phơi hàng chục nong đỗ tương vàng ươm và mốc nếp dưới nắng tự nhiên, hàng trăm chum sành nâu bóng khắc tên "Ngọc Tuyến" cùng hệ thống bồn gỗ – tháp bồn Inox thanh trùng đảm bảo "An toàn - Tự nhiên • Thơm ngon - Đậm đà • Vì sức khỏe cộng đồng".',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. Chai Tương Truyền Thống Ngọc Tuyến 500ml (Nắp đỏ niêm phong, nhãn vàng chính hiệu)',
+        marketPrice: '80.000đ – 90.000đ / chai',
+        storePrice: '65.000đ / chai 500ml',
+        note: 'Cốt tương sánh đặc màu nâu cánh gián óng ả, vị ngọt hậu tự nhiên từ đỗ tương quê và nếp cái hoa vàng ủ đủ nắng trong chum sành',
+      },
+      {
+        sizeOrOption: '2. Bình Tương Ngọc Tuyến Lục Giác Bọc Giấy Kraft Thủ Công 750ml (Phiên bản Quà Biếu Đặc Sản)',
+        marketPrice: '150.000đ – 180.000đ / bình',
+        storePrice: '120.000đ / bình 750ml',
+        note: 'Thiết kế bình thủy tinh lục giác chạm chữ Thọ sang trọng, thích hợp làm quà biếu người thân, đối tác dịp lễ Tết',
+      },
+      {
+        sizeOrOption: '3. Combo Gia Đình 05 Chai Tương Truyền Thống 500ml (Hoặc Thùng Sỉ Nhà Hàng / Quán Ăn 10 – 20 Chai)',
+        marketPrice: '400.000đ / 5 chai',
+        storePrice: '300.000đ / 5 chai (Chỉ 60.000đ/chai)',
+        note: 'Ưu đãi miễn phí giao hàng khi đặt kèm Chăn Ga Gối Đệm – Mành Rèm hoặc lấy sỉ cho nhà hàng, bếp ăn gia đình',
+      },
+    ],
+    numericPrice: 65000,
+    unitLabel: 'chai 500ml Tương Truyền Thống Ngọc Tuyến xuất xưởng trực tiếp từ chum sành',
+    standardDimensions: 'Chai tiêu chuẩn 500ml · Bình quà biếu 750ml · Ủ chượp tự nhiên từ 6 – 12 tháng tại Xưởng Tương Ngọc Tuyến',
+    mediaType: 'image',
+    imageUrl: '/assets/aistudio/X__ng_t__ng_Ng_c_Tuy_n_truy_n_th_ng_196aaa5d.png',
+    imageCaptions: {
+      '/assets/aistudio/X__ng_t__ng_Ng_c_Tuy_n_truy_n_th_ng_196aaa5d.png': {
+        badge: 'Toàn Cảnh Xưởng Tương · "Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến – Tinh Hoa Ẩm Thực Việt"',
+        caption: 'Không gian Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến với cổng gỗ chạm câu đối "Truyền thống lâu đời – Chất lượng vượt trội • Vì sức khỏe cộng đồng – Vì bữa ăn Việt thêm đậm đà", các nghệ nhân áo bà ba nâu đội nón lá đảo tương chum sành và phơi nong đỗ tương dưới nắng vàng',
+      },
+    },
+    highlightTag: 'Xưởng Tương Gia Truyền · 100% Tự Nhiên',
+    summary:
+      'Khám phá Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến – Tinh Hoa Ẩm Thực Việt ("Đậm đà hương vị quê hương"): Quy tụ hàng trăm chum sành cổ truyền, sân nắng phơi nong đỗ tương hạt vàng mẩy và quy trình ủ lên men tự nhiên 100% không chất bảo quản. Giá tại xưởng chỉ 65.000đ/chai 500ml và 120.000đ/bình quà biếu 750ml.',
+    visualAnnotations: [
+      {
+        label: '1. Kiến Trúc Nhà Gỗ Truyền Thống & Đôi Câu Đối Tâm Huyết "Vì Sức Khỏe Cộng Đồng – Vì Bữa Ăn Việt Thêm Đậm Đà"',
+        detail:
+          'Cổng xưởng nổi bật với biển hiệu gỗ mộc chạm logo bát tương nóng hổi "Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến – Tinh hoa ẩm thực Việt – Đậm đà hương vị quê hương" cùng hai liễn gỗ khẳng định triết lý nghề: "Truyền thống lâu đời – Chất lượng vượt trội" và "Vì sức khỏe cộng đồng – Vì bữa ăn Việt thêm đậm đà".',
+      },
+      {
+        label: '2. Sân Phơi Nong Đỗ Tương Vàng Ươm & Dàn Hàng Trăm Chum Sành Khắc Chữ "Ngọc Tuyến"',
+        detail:
+          'Dưới ánh nắng tự nhiên, từng nong tre đan đầy ắp hạt đậu tương quê tròn mẩy và mốc gạo nếp được các nghệ nhân mặc áo bà ba nâu, đội nón lá đảo đều tay trước khi ngấu cùng nước muối tinh khiết trong hàng trăm chum sành nâu bóng và thùng gỗ lớn.',
+      },
+      {
+        label: '3. Cam Kết 3 Chuẩn Vàng: Tương Truyền Thống • An Toàn Tự Nhiên • Thơm Ngon Đậm Đà (Hotline 0344.727.528)',
+        detail:
+          'Sự kết hợp giữa phương pháp ủ chum sành cổ truyền và tháp bồn Inox lọc nước tinh khiết phía sau giúp từng chai Tương Ngọc Tuyến đạt độ sánh mịn hoàn hảo, giữ trọn hương thơm nồng nàn khi chấm rau muống luộc, đậu phụ rán, thịt luộc hay kho cá đồng.',
+      },
+    ],
+    specs: [
+      { label: 'Mã bài đăng', value: 'TNT-XUONG-01 (Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến – Tinh Hoa Ẩm Thực Việt)' },
+      { label: 'Nguyên liệu tuyển chọn', value: '100% Đỗ tương vàng hạt mẩy + Gạo nếp cái hoa vàng + Muối biển sạch + Nước lọc tinh khiết' },
+      { label: 'Phương pháp chế biến', value: 'Phơi nong tre làm mốc tự nhiên & ủ chượp trong chum sành cổ truyền từ 6 – 12 tháng' },
+      { label: 'Giá niêm yết tại xưởng', value: '65.000đ / chai 500ml | 120.000đ / bình quà biếu 750ml | 300.000đ / combo 5 chai' },
+      { label: 'Đặt hàng chính gốc', value: 'Xưởng Tương Ngọc Tuyến – Ứng Hòa, Hà Nội · Hotline/Zalo: 0344.727.528' },
+    ],
+    articleParagraphs: [
+      'Giữa nhịp sống hiện đại, Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến (Mã TNT-XUONG-01) vẫn bền bỉ gìn giữ trọn vẹn hồn cốt của nghệ thuật làm tương bần – tương quê cổ truyền Bắc Bộ. Dưới mái nhà gỗ ngói đỏ mộc mạc mang dòng chữ "Tinh hoa ẩm thực Việt – Đậm đà hương vị quê hương", hàng trăm chiếc chum sành đất nung nâu bóng được xếp thành từng hàng thẳng tắp bên cạnh những nong tre phơi đầy hạt đỗ tương vàng óng ánh dưới nắng sớm.',
+      'Mỗi giọt Tương Ngọc Tuyến là kết tinh của nắng trời, gió quê và bàn tay cần mẫn của những người thợ lành nghề chăm chút đảo tương mỗi ngày theo đúng tôn chỉ "Vì sức khỏe cộng đồng – Vì bữa ăn Việt thêm đậm đà". Không sử dụng chất tạo màu hay hương liệu công nghiệp, cốt tương khi rót ra bát có độ sánh đặc như mật ong, dậy mùi thơm dịu của mốc nếp và vị ngọt hậu đậm đà của đạm đậu nành tự nhiên, làm dậy vị mọi món chấm và món kho truyền thống của gia đình Việt.'
+    ],
+    facebookPostCopy:
+      '🏺🌾 [TINH HOA ẨM THỰC VIỆT] THăm XƯỞNG SẢN XUẤT TƯƠNG TRUYỀN THỐNG NGỌC TUYẾN – "ĐẬM ĐÀ HƯƠNG VỊ QUÊ HƯƠNG", Ủ CHUM SÀNH TỰ NHIÊN 100%! 🥢💛\n' +
+      '--------------------------------------------\n' +
+      '🌞 "Tương Ngọc Tuyến: Truyền thống lâu đời – Chất lượng vượt trội • Vì sức khỏe cộng đồng – Vì bữa ăn Việt thêm đậm đà"\n' +
+      'Mời bà con và Quý khách gần xa cùng ghé thăm không gian Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến những ngày nắng đẹp:\n\n' +
+      '💎 BÍ QUYẾT LÀM NÊN GIỌT TƯƠNG NGỌC TUYẾN SÁNH ĐẶC NHƯ MẬT:\n' +
+      '   ✔️ 100% Hạt đỗ tương quê tròn mẩy được chọn lọc kỹ lưỡng, rang chín đều và phơi trên những nong tre truyền thống dưới nắng vàng rực rỡ.\n' +
+      '   ✔️ Ủ mốc gạo nếp cái hoa vàng tự nhiên, ngấu chượp ròng rã nhiều tháng trời trong hàng trăm chiếc chum sành đất nung nâu bóng, được các nghệ nhân khuấy đảo đều tay mỗi sớm.\n' +
+      '   ✔️ Cam kết 3 chuẩn vàng: Tương truyền thống – An toàn, Tự nhiên (Không chất bảo quản, không phẩm màu) – Thơm ngon, Đậm đà!\n\n' +
+      '🍲 DÙNG CHO MÓN GÌ CŨNG NGON KHÓ CƯỠNG:\n' +
+      '   • Chấm rau muống luộc, cà pháo, đậu phụ rán nóng, thịt ba chỉ luộc, bê thui, bánh đúc...\n' +
+      '   • Kho cá trắm, cá chép riềng mẻ tạo màu nâu cánh gián óng ả và hương thơm nức mũi cả gian bếp!\n\n' +
+      '💰 BẢNG GIÁ TẠI XƯỞNG TƯƠNG NGỌC TUYẾN:\n' +
+      '   • Chai tiêu chuẩn 500ml (Nắp đỏ niêm phong, nhãn vàng chính hiệu): Chỉ 65.000đ / chai\n' +
+      '   • Bình thủy tinh lục giác chữ Thọ 750ml (Bọc giấy Kraft làm quà biếu sang trọng): Chỉ 120.000đ / bình\n' +
+      '   • Combo tiết kiệm 05 chai 500ml: Chỉ 300.000đ (Còn 60.000đ/chai!)\n\n' +
+      `🌐 Đặt hàng trực tuyến tại Website: ${OFFICIAL_WEBSITE_URL}\n` +
+      '📍 Địa chỉ Xưởng & Showroom: Khu vực Chợ Cháy – Huyện Ứng Hòa – TP. Hà Nội\n' +
+      '📞 Hotline / Zalo đặt Tương Ngọc Tuyến giao tận nhà: 0344.727.528',
+  },
   // ===========================================================================
   // 00-WEDDING-AND-FLAGSHIP-SHOWROOM-2026. PHÔNG RÈM SẢNH CƯỚI HOÀNG GIA "NGỌC TUYẾN ❤ LÊ HOA" & TỔ HỢP SHOWROOM FLAGSHIP 3 TẦNG LÔ GÓC 2 MẶT TIỀN (SK-NT-01 & SR-NT-03)
   // ===========================================================================

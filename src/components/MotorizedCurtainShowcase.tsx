@@ -447,8 +447,8 @@ export const MotorizedCurtainShowcase: React.FC<MotorizedCurtainShowcaseProps> =
 
               {/* Voice Command Floating Banner */}
               {activeVoiceCommand && (
-                <div className="absolute top-9 left-1/2 -translate-x-1/2 z-30 bg-stone-950/90 text-white px-4 py-2 rounded-full border border-emerald-400/60 shadow-xl flex items-center gap-2 text-xs font-semibold">
-                  <Mic className="w-4 h-4 text-emerald-400 animate-pulse" />
+                <div className="absolute top-9 left-1/2 -translate-x-1/2 z-30 bg-stone-950/90 text-white px-4 py-2 rounded-full border border-[#DFC082]/60 shadow-xl flex items-center gap-2 text-xs font-medium">
+                  <Mic className="w-4 h-4 text-[#DFC082]" />
                   <span>&ldquo;{activeVoiceCommand}&rdquo;</span>
                 </div>
               )}

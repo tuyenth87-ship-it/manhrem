@@ -5,51 +5,71 @@ import { BrandLogo } from './BrandLogo';
 
 interface FooterProps {
   onSelectCategory: (category: string) => void;
+  onSelectTab?: (tab: string) => void;
+  onOpenLogoModal?: () => void;
 }
 
-export const Footer: React.FC<FooterProps> = ({ onSelectCategory }) => {
+export const Footer: React.FC<FooterProps> = ({
+  onSelectCategory,
+  onSelectTab,
+  onOpenLogoModal,
+}) => {
   return (
-    <footer className="bg-gradient-to-b from-[#FAF5EA] to-[#F3E9D6] text-stone-700 pt-12 pb-9 border-t-2 border-[#E2D4B8] text-sm sm:text-base">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {/* Col 1: Store Intro with Brand Logo */}
-          <div className="space-y-3.5">
-            <BrandLogo variant="footer" />
-            <p className="text-stone-700 leading-relaxed pt-1 font-medium">
-              Showroom chuyên kinh doanh Mành Rèm cao cấp, Chăn Ga Gối Đệm chính hãng tại Chợ Cháy, Huyện Ứng Hòa, TP Hà Nội.
+    <footer className="bg-[#0D0B09] text-stone-400 pt-14 pb-10 border-t border-[#B69152]/30 text-sm">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
+          {/* Col 1: Brand Identity Crest & Address */}
+          <div className="space-y-5">
+            {onOpenLogoModal ? (
+              <button
+                type="button"
+                onClick={onOpenLogoModal}
+                className="text-left hover:opacity-90 transition-opacity cursor-pointer"
+                title="Xem & tải biểu trưng thương hiệu Ngọc Tuyến – Tuyến Hoa"
+              >
+                <BrandLogo variant="footer" tone="gold-on-dark" />
+              </button>
+            ) : (
+              <BrandLogo variant="footer" tone="gold-on-dark" />
+            )}
+
+            <p className="text-stone-400 leading-relaxed text-[13.5px]">
+              Tổ hợp Nhà Máy may Rèm Cửa – Chăn Ga Gối Đệm, Showroom 3 tầng lô góc và Xưởng Tương
+              Truyền Thống Ngọc Tuyến tại Chợ Cháy, Ứng Hòa, Hà Nội.
             </p>
-            <div className="pt-1 space-y-2 text-stone-800 font-medium">
+
+            <div className="pt-1 space-y-2.5 text-stone-300 text-[13.5px]">
               <div className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#8A5A14] shrink-0 mt-1" />
+                <MapPin className="w-4 h-4 text-[#D9BA7C] shrink-0 mt-0.5" />
                 <span>{STORE_INFO.address}</span>
               </div>
               <div className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#8A5A14] shrink-0" />
+                <Phone className="w-4 h-4 text-[#D9BA7C] shrink-0" />
                 <a
                   href={`tel:${STORE_INFO.hotline}`}
-                  className="hover:text-[#1C1917] font-mono font-extrabold text-[#7A4E0E] text-base"
+                  className="luxury-underline font-mono font-semibold text-[#D9BA7C] hover:text-[#FBF9F5] text-base tabular-nums transition-colors"
                 >
                   {STORE_INFO.hotlineDisplay}
                 </a>
               </div>
               <div className="flex items-center gap-2.5">
-                <Clock className="w-4 h-4 text-[#8A5A14] shrink-0" />
+                <Clock className="w-4 h-4 text-[#D9BA7C] shrink-0" />
                 <span>{STORE_INFO.openingHours}</span>
               </div>
             </div>
           </div>
 
-          {/* Col 2: Mattress Brands */}
-          <div className="space-y-3.5">
-            <h4 className="text-base font-extrabold text-[#1C1917] uppercase tracking-wider">
-              Các Dòng Đệm Chính Hãng
+          {/* Col 2: Mattress & Bedding */}
+          <div className="space-y-4">
+            <h4 className="text-[11px] font-semibold text-[#FBF9F5] uppercase tracking-[0.18em]">
+              Đệm &amp; Chăn Ga Chính Hãng
             </h4>
-            <ul className="space-y-2.5 text-stone-700 font-medium">
+            <ul className="space-y-3 text-stone-400">
               <li>
                 <button
                   type="button"
                   onClick={() => onSelectCategory('dem')}
-                  className="hover:text-[#8A5A14] transition-colors text-left cursor-pointer"
+                  className="luxury-underline hover:text-[#FBF9F5] transition-colors text-left cursor-pointer pb-0.5"
                 >
                   Đệm lò xo &amp; cao su Everhome chính hãng
                 </button>
@@ -58,7 +78,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory }) => {
                 <button
                   type="button"
                   onClick={() => onSelectCategory('dem')}
-                  className="hover:text-[#8A5A14] transition-colors text-left cursor-pointer"
+                  className="luxury-underline hover:text-[#FBF9F5] transition-colors text-left cursor-pointer pb-0.5"
                 >
                   Đệm bông ép Vikosan Nano Hàn Quốc
                 </button>
@@ -67,97 +87,113 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory }) => {
                 <button
                   type="button"
                   onClick={() => onSelectCategory('dem')}
-                  className="hover:text-[#8A5A14] transition-colors text-left cursor-pointer"
+                  className="luxury-underline hover:text-[#FBF9F5] transition-colors text-left cursor-pointer pb-0.5"
                 >
-                  Đệm bông tinh khiết Sông Hồng thế hệ 3
+                  Đệm bông tinh khiết Sông Hồng &amp; Kymdan
                 </button>
               </li>
               <li>
                 <button
                   type="button"
-                  onClick={() => onSelectCategory('dem')}
-                  className="hover:text-[#8A5A14] transition-colors text-left cursor-pointer"
+                  onClick={() => onSelectCategory('chan-ga-goi')}
+                  className="luxury-underline hover:text-[#FBF9F5] transition-colors text-left cursor-pointer pb-0.5"
                 >
-                  Đệm cao su thiên nhiên 100% Kymdan Deluxe
+                  Chăn ga lụa Tencel Gấm Jacquard 5 món
                 </button>
               </li>
             </ul>
           </div>
 
-          {/* Col 3: Curtains & Mats */}
-          <div className="space-y-3.5">
-            <h4 className="text-base font-extrabold text-[#1C1917] uppercase tracking-wider">
-              Mành Rèm &amp; Chiếu Mây
+          {/* Col 3: Curtains, Bamboo & Heritage */}
+          <div className="space-y-4">
+            <h4 className="text-[11px] font-semibold text-[#FBF9F5] uppercase tracking-[0.18em]">
+              Mành Rèm &amp; Di Sản Truyền Thống
             </h4>
-            <ul className="space-y-2.5 text-stone-700 font-medium">
+            <ul className="space-y-3 text-stone-400">
               <li>
                 <button
                   type="button"
-                  onClick={() => onSelectCategory('rem-cua')}
-                  className="hover:text-[#8A5A14] transition-colors text-left cursor-pointer"
+                  onClick={() =>
+                    onSelectTab ? onSelectTab('fabric-600k') : onSelectCategory('rem-cua')
+                  }
+                  className="luxury-underline hover:text-[#FBF9F5] transition-colors text-left cursor-pointer pb-0.5"
                 >
-                  Rèm vải cản nắng 600.000đ/m hoàn thiện
+                  Rèm vải cản sáng từ 600.000đ/m hoàn thiện
                 </button>
               </li>
               <li>
                 <button
                   type="button"
-                  onClick={() => onSelectCategory('rem-cua')}
-                  className="hover:text-[#8A5A14] transition-colors text-left cursor-pointer"
+                  onClick={() =>
+                    onSelectTab ? onSelectTab('motorized-curtains') : onSelectCategory('rem-cua')
+                  }
+                  className="luxury-underline hover:text-[#FBF9F5] transition-colors text-left cursor-pointer pb-0.5"
                 >
-                  Vách rèm tổ ong ngăn lạnh điều hòa 650k/m²
+                  Rèm tự động thông minh &amp; Bạt xếp di động
                 </button>
               </li>
               <li>
                 <button
                   type="button"
-                  onClick={() => onSelectCategory('rem-cua')}
-                  className="hover:text-[#8A5A14] transition-colors text-left cursor-pointer"
+                  onClick={() =>
+                    onSelectTab ? onSelectTab('bamboo-artworks') : onSelectCategory('manh-chieu')
+                  }
+                  className="luxury-underline hover:text-[#FBF9F5] transition-colors text-left cursor-pointer pb-0.5"
                 >
-                  Rèm cầu vồng Hàn Quốc &amp; Rèm gỗ tự nhiên
+                  Mành tre vẽ tranh phong thủy &amp; Hạt gỗ
                 </button>
               </li>
               <li>
                 <button
                   type="button"
-                  onClick={() => onSelectCategory('manh-chieu')}
-                  className="hover:text-[#8A5A14] transition-colors text-left cursor-pointer"
+                  onClick={() => (onSelectTab ? onSelectTab('catalog') : onSelectCategory('all'))}
+                  className="luxury-underline hover:text-[#FBF9F5] transition-colors text-left cursor-pointer pb-0.5"
                 >
-                  Chiếu mây điều hòa 450k/bộ &amp; Màn khung 1Tr
+                  Tương truyền thống Ngọc Tuyến ủ chum sành
                 </button>
               </li>
             </ul>
           </div>
 
           {/* Col 4: Commitments & Service */}
-          <div className="space-y-3.5">
-            <h4 className="text-base font-extrabold text-[#1C1917] uppercase tracking-wider">
-              Chính Sách &amp; Cam Kết
+          <div className="space-y-4">
+            <h4 className="text-[11px] font-semibold text-[#FBF9F5] uppercase tracking-[0.18em]">
+              Cam Kết Phục Vụ
             </h4>
-            <div className="space-y-3 text-stone-700 font-medium">
-              <div className="flex items-start gap-2.5">
-                <ShieldCheck className="w-5 h-5 text-emerald-700 shrink-0 mt-0.5" />
-                <span>Cam kết chính hãng 100%, bảo hành theo chuẩn nhà máy từ 5 đến 15 năm.</span>
+            <div className="space-y-4 text-stone-400">
+              <div className="flex items-start gap-2.5 text-[13.5px]">
+                <ShieldCheck className="w-4 h-4 text-[#D9BA7C] shrink-0 mt-0.5" />
+                <span>
+                  Sản phẩm chính hãng, chế độ bảo hành minh bạch từ 5 đến 15 năm theo tiêu chuẩn nhà
+                  máy.
+                </span>
               </div>
-              <div className="p-4 bg-white rounded-2xl border border-[#D8C5A3] space-y-1 text-sm shadow-2xs">
-                <div className="font-extrabold text-[#7A4E0E]">Khảo Sát Tận Nhà Miễn Phí</div>
-                <div className="text-stone-700">
-                  Kỹ thuật viên Tuyến Hoa mang mẫu vải rèm, đệm và chiếu trực tiếp đến nhà khảo sát, đo đạc miễn phí.
+              <div className="p-4 bg-[#161310] rounded-md border border-[#2C2620] space-y-1.5 text-xs leading-relaxed">
+                <div className="font-semibold text-[#D9BA7C] uppercase tracking-[0.1em]">
+                  Khảo Sát Tận Nhà Miễn Phí
+                </div>
+                <div className="text-stone-400">
+                  Đội ngũ kỹ thuật viên mang mẫu vải rèm và tư vấn đo đạc trực tiếp tận nơi tại Ứng
+                  Hòa và khu vực Hà Nội.
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Bottom copyright */}
-        <div className="pt-6 border-t border-[#DFCEAF] flex flex-col sm:flex-row items-center justify-between gap-4 text-stone-600 text-xs sm:text-sm font-semibold">
+        {/* Bottom Copyright Hairline */}
+        <div className="pt-7 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-stone-500 text-xs md:pr-44">
           <div>
-            &copy; {new Date().getFullYear()} Showroom Mành Rèm - Chăn Ga Gối Đệm Tuyến Hoa · Chợ Cháy, Ứng Hòa, Hà Nội.
+            &copy; {new Date().getFullYear()} Ngọc Tuyến – Tuyến Hoa · Chợ Cháy, Ứng Hòa, Hà Nội.
           </div>
-          <div className="flex items-center gap-4 text-[#1C1917] font-bold">
-            <span>Hotline: {STORE_INFO.hotlineDisplay}</span>
-            <span aria-hidden="true">·</span>
-            <span>Giao &amp; Lắp Đặt Tận Nhà</span>
+          <div className="flex items-center gap-4 text-stone-300 font-medium">
+            <span className="font-mono tabular-nums text-[#D9BA7C]">
+              Hotline: {STORE_INFO.hotlineDisplay}
+            </span>
+            <span aria-hidden="true" className="text-stone-700">
+              ·
+            </span>
+            <span>Giao Hàng &amp; Lắp Đặt Tận Nhà</span>
           </div>
         </div>
       </div>

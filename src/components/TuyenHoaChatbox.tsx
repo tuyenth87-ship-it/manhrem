@@ -37,6 +37,7 @@ interface TuyenHoaChatboxProps {
   onAddToCart?: (item: CartItem) => void;
   onSelectProduct?: (product: Product) => void;
   onRequestMeasurement?: (type: string, note: string) => void;
+  hideFloatingTrigger?: boolean;
 }
 
 const QUICK_QUESTIONS = [
@@ -55,6 +56,7 @@ export const TuyenHoaChatbox: React.FC<TuyenHoaChatboxProps> = ({
   onAddToCart,
   onSelectProduct,
   onRequestMeasurement,
+  hideFloatingTrigger = false,
 }) => {
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
@@ -226,8 +228,8 @@ export const TuyenHoaChatbox: React.FC<TuyenHoaChatboxProps> = ({
 
   return (
     <>
-      {/* Floating Trigger Button (Desktop only: on mobile, users access Chat via bottom bar and top announcement) */}
-      {!isOpen && (
+      {/* Floating Trigger Button (hidden when unified FloatingContact dock is active) */}
+      {!isOpen && !hideFloatingTrigger && (
         <aside aria-label="Nút mở khung chat tư vấn Tuyến Hoa" className="hidden md:block">
           <button
             onClick={onOpen}

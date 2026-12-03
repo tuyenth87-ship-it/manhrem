@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useRef } from 'react';
+import React, { useState, useMemo, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import {
   AnnotatedProductPost,
@@ -13,6 +13,8 @@ import {
 } from '../data/canopyAndArtisanalData';
 import { CartItem } from '../types/store';
 import {
+  ArrowUpRight,
+  CalendarCheck,
   CheckCircle2,
   ChevronDown,
   ChevronUp,
@@ -23,7 +25,9 @@ import {
   ImagePlus,
   Search,
   ShoppingBag,
+  SlidersHorizontal,
   Sparkles,
+  Tag,
   Truck,
   Type,
   X,
@@ -33,11 +37,31 @@ interface CanopyAndArtisanalShowcaseProps {
   onAddToCart: (item: CartItem) => void;
   onRequestMeasurement: (curtainType: string, note: string) => void;
   onShowToast?: (msg: string) => void;
+  externalCategory?: NewProductCategory;
+  onCategoryChange?: (cat: NewProductCategory) => void;
+  onOpenWarehouse?: () => void;
 }
 
 type FontScaleMode = 'normal' | 'large' | 'xlarge';
 
+const INITIAL_VISIBLE_COUNT = 9;
+const PAGE_INCREMENT = 9;
+const MAX_CARD_THUMBS = 5;
+
+// Non-retail institutional, showroom, factory & custom event showcases -> polite consultation CTA
+const CONSULTATION_ONLY_CODES = new Set([
+  'NM-NT-01',
+  'SR-NT-03',
+  'SR-TH-01',
+  'SR-TH-02',
+  'SK-NT-01',
+  'QT-NT-01',
+  'KS-VH-01',
+]);
+
 const BAKED_BRAND_CODES = new Set([
+  'NM-NT-01',
+  'TNT-XUONG-01',
   'SK-NT-01',
   'SR-NT-03',
   'DEL-NT-01',
@@ -82,23 +106,23 @@ const DEDUPLICATED_POSTS = getDeduplicatedProductPosts();
 const CATEGORY_TABS: { id: NewProductCategory; label: string; count: number }[] = [
   {
     id: 'all',
-    label: `Tất Cả (${DEDUPLICATED_POSTS.length})`,
+    label: 'Tất Cả Bộ Sưu Tập',
     count: DEDUPLICATED_POSTS.length,
   },
   {
     id: 'man-khung-1tr',
-    label: `Đệm · Chiếu · Màn Khung (${DEDUPLICATED_POSTS.filter((p) => p.category === 'man-khung-1tr').length})`,
+    label: 'Đệm · Chăn Ga · Màn Khung',
     count: DEDUPLICATED_POSTS.filter((p) => p.category === 'man-khung-1tr').length,
   },
   {
-    id: 'tuong-ngoc-tuyen',
-    label: `Tương Ngọc Tuyến (${DEDUPLICATED_POSTS.filter((p) => p.category === 'tuong-ngoc-tuyen').length})`,
-    count: DEDUPLICATED_POSTS.filter((p) => p.category === 'tuong-ngoc-tuyen').length,
+    id: 'cong-trinh-video',
+    label: 'Rèm · Bạt · Showroom',
+    count: DEDUPLICATED_POSTS.filter((p) => p.category === 'cong-trinh-video').length,
   },
   {
-    id: 'cong-trinh-video',
-    label: `Rèm · Bạt · Showroom (${DEDUPLICATED_POSTS.filter((p) => p.category === 'cong-trinh-video').length})`,
-    count: DEDUPLICATED_POSTS.filter((p) => p.category === 'cong-trinh-video').length,
+    id: 'tuong-ngoc-tuyen',
+    label: 'Tương Truyền Thống Ngọc Tuyến',
+    count: DEDUPLICATED_POSTS.filter((p) => p.category === 'tuong-ngoc-tuyen').length,
   },
 ];
 
@@ -106,13 +130,26 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
   onAddToCart,
   onRequestMeasurement,
   onShowToast,
+  externalCategory,
+  onCategoryChange,
+  onOpenWarehouse,
 }) => {
-  const [selectedCategory, setSelectedCategory] = useState<NewProductCategory>('all');
+  const [selectedCategory, setSelectedCategory] = useState<NewProductCategory>(
+    externalCategory || 'all'
+  );
   const [searchQuery, setSearchQuery] = useState('');
+  const [visibleCount, setVisibleCount] = useState<number>(INITIAL_VISIBLE_COUNT);
   const [fontScale, setFontScale] = useState<FontScaleMode>('normal');
+
+  // Collapsible 36-item Price Ledger Accordion (clean default viewport)
+  const [showPriceLedger, setShowPriceLedger] = useState<boolean>(false);
+  const [showAllPrices, setShowAllPrices] = useState<boolean>(false);
+
+  // Opt-in Shop Owner Publishing Mode (hidden by default for refined customer experience)
+  const [isOwnerMode, setIsOwnerMode] = useState<boolean>(false);
   const [showMasterPostBox, setShowMasterPostBox] = useState<boolean>(false);
   const [showDedupReport, setShowDedupReport] = useState<boolean>(false);
-  const [showAllPrices, setShowAllPrices] = useState<boolean>(false);
+  const [showModalFbCopy, setShowModalFbCopy] = useState<boolean>(false);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [activeArticleModal, setActiveArticleModal] = useState<AnnotatedProductPost | null>(null);
   const [activeGalleryImg, setActiveGalleryImg] = useState<string | null>(null);
@@ -141,13 +178,37 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
   const [tuong500Count, setTuong500Count] = useState<number>(0);
   const [tuongGiftCount, setTuongGiftCount] = useState<number>(0);
 
+  // Sync with external Mega-Menu / Hero category selection
+  useEffect(() => {
+    if (externalCategory && externalCategory !== selectedCategory) {
+      setSelectedCategory(externalCategory);
+    }
+  }, [externalCategory]);
+
+  // Reset pagination whenever category or search changes
+  useEffect(() => {
+    setVisibleCount(INITIAL_VISIBLE_COUNT);
+  }, [selectedCategory, searchQuery]);
+
+  const handleSelectCategory = (cat: NewProductCategory) => {
+    setSelectedCategory(cat);
+    onCategoryChange?.(cat);
+  };
+
   const filteredPosts = useMemo(
     () => filterAnnotatedProducts(selectedCategory, searchQuery),
     [selectedCategory, searchQuery]
   );
 
+  const visiblePosts = useMemo(
+    () => filteredPosts.slice(0, visibleCount),
+    [filteredPosts, visibleCount]
+  );
+
+  const remainingCount = Math.max(0, filteredPosts.length - visiblePosts.length);
+
   const visiblePriceRows = useMemo(
-    () => (showAllPrices ? MARKET_PRICE_SUMMARY_TABLE : MARKET_PRICE_SUMMARY_TABLE.slice(0, 4)),
+    () => (showAllPrices ? MARKET_PRICE_SUMMARY_TABLE : MARKET_PRICE_SUMMARY_TABLE.slice(0, 8)),
     [showAllPrices]
   );
 
@@ -185,10 +246,10 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
 
   const cardTitleClass =
     fontScale === 'xlarge'
-      ? 'text-lg sm:text-xl'
+      ? 'text-xl sm:text-2xl'
       : fontScale === 'large'
-      ? 'text-base sm:text-lg'
-      : 'text-[15px] sm:text-base';
+      ? 'text-lg sm:text-xl'
+      : 'text-base sm:text-[17.5px]';
 
   const handleCopyPost = (post: AnnotatedProductPost) => {
     const fullCopyText = post.facebookPostCopy.includes(OFFICIAL_WEBSITE_URL)
@@ -200,7 +261,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
     setCopiedId(post.id);
     setTimeout(() => setCopiedId(null), 2500);
     if (onShowToast) {
-      onShowToast(`Đã sao chép bài đăng "${post.shortTitle}" (kèm link Website)!`);
+      onShowToast(`Đã sao chép bài đăng "${post.shortTitle}" (kèm liên kết Website).`);
     }
   };
 
@@ -211,7 +272,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
     setCopiedId('website-url');
     setTimeout(() => setCopiedId(null), 2500);
     if (onShowToast) {
-      onShowToast(`Đã sao chép link Website: ${OFFICIAL_WEBSITE_URL}`);
+      onShowToast(`Đã sao chép địa chỉ Website: ${OFFICIAL_WEBSITE_URL}`);
     }
   };
 
@@ -222,7 +283,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
     setCopiedId('master-post');
     setTimeout(() => setCopiedId(null), 2500);
     if (onShowToast) {
-      onShowToast('Đã sao chép Bài Đăng Tổng Hợp & Bảng Giá!');
+      onShowToast('Đã sao chép Bài Đăng Tổng Hợp & Bảng Giá.');
     }
   };
 
@@ -243,7 +304,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
       const ctx = canvas.getContext('2d');
       if (!ctx) return;
 
-      ctx.fillStyle = '#FAF6EE';
+      ctx.fillStyle = '#FBF9F5';
       ctx.fillRect(0, 0, 1200, 900);
       const scale = Math.max(1200 / img.width, 900 / img.height);
       const drawW = img.width * scale;
@@ -253,40 +314,40 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
       ctx.drawImage(img, drawX, drawY, drawW, drawH);
 
       if (!alreadyBaked) {
-        ctx.fillStyle = 'rgba(255, 252, 245, 0.96)';
+        ctx.fillStyle = 'rgba(251, 249, 245, 0.96)';
         ctx.fillRect(0, 0, 1200, 82);
-        ctx.fillStyle = '#C5943A';
+        ctx.fillStyle = '#B69152';
         ctx.fillRect(0, 78, 1200, 4);
 
-        ctx.fillStyle = '#1C1917';
-        ctx.font = '800 28px "Be Vietnam Pro", sans-serif';
+        ctx.fillStyle = '#13110F';
+        ctx.font = '700 28px "Playfair Display", Georgia, serif';
         ctx.fillText(topBrandText, 28, 52);
 
-        ctx.fillStyle = '#F3DFB8';
+        ctx.fillStyle = '#F2EDE4';
         ctx.beginPath();
-        ctx.roundRect(880, 16, 292, 50, 12);
+        ctx.roundRect(880, 16, 292, 50, 8);
         ctx.fill();
-        ctx.fillStyle = '#1C1917';
-        ctx.font = '900 22px "Be Vietnam Pro", sans-serif';
+        ctx.fillStyle = '#13110F';
+        ctx.font = '700 22px "Plus Jakarta Sans", sans-serif';
         ctx.fillText('ĐT/Zalo: 0344.727.528', 902, 48);
 
-        ctx.fillStyle = 'rgba(255, 252, 245, 0.95)';
+        ctx.fillStyle = 'rgba(251, 249, 245, 0.96)';
         ctx.fillRect(0, 730, 1200, 170);
-        ctx.fillStyle = '#C5943A';
+        ctx.fillStyle = '#B69152';
         ctx.fillRect(0, 730, 1200, 4);
 
-        ctx.fillStyle = '#1C1917';
-        ctx.font = '800 32px "Be Vietnam Pro", sans-serif';
+        ctx.fillStyle = '#13110F';
+        ctx.font = '700 32px "Playfair Display", Georgia, serif';
         ctx.fillText(productTitleText.slice(0, 56), 36, 782);
 
-        ctx.fillStyle = '#8A5A14';
-        ctx.font = '800 26px "Be Vietnam Pro", sans-serif';
+        ctx.fillStyle = '#8B672E';
+        ctx.font = '700 25px "Plus Jakarta Sans", sans-serif';
         ctx.fillText(priceAndSpecText.slice(0, 68), 36, 828);
 
-        ctx.fillStyle = '#44403C';
-        ctx.font = '600 20px "Be Vietnam Pro", sans-serif';
+        ctx.fillStyle = '#57534E';
+        ctx.font = '500 20px "Plus Jakarta Sans", sans-serif';
         ctx.fillText(
-          'Showroom Tuyến Hoa – Chợ Cháy, Ứng Hòa, Hà Nội (Miễn phí giao & lắp đặt tận nhà)',
+          'Showroom Ngọc Tuyến – Tuyến Hoa · Chợ Cháy, Ứng Hòa, Hà Nội',
           36,
           868
         );
@@ -301,7 +362,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
       document.body.removeChild(link);
 
       if (onShowToast) {
-        onShowToast(`Đã tải ảnh có chữ Tuyến Hoa (${fileName})!`);
+        onShowToast(`Đã tải ảnh có thương hiệu Tuyến Hoa (${fileName}).`);
       }
     };
     img.src = imgSrc;
@@ -313,7 +374,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
     const imgCaption = post.imageCaptions?.[targetImg];
     renderAndDownloadStampedPng(
       targetImg,
-      'SHOWROOM & XƯỞNG TUYẾN HOA CHÍNH HÃNG',
+      'SHOWROOM & XƯỞNG NGỌC TUYẾN – TUYẾN HOA',
       imgCaption ? `${post.shortTitle} – ${imgCaption.badge}` : `${post.shortTitle} (${post.code})`,
       `Giá Tuyến Hoa: ${post.priceDisplay} · ${post.standardDimensions}`,
       `Tuyen-Hoa-${post.code}.png`,
@@ -333,7 +394,14 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
     reader.readAsDataURL(file);
   };
 
-  const handleAddPostProductToCart = (post: AnnotatedProductPost) => {
+  const handlePrimaryPostAction = (post: AnnotatedProductPost) => {
+    if (CONSULTATION_ONLY_CODES.has(post.code)) {
+      onRequestMeasurement(
+        post.shortTitle,
+        `Mã tham chiếu ${post.code} – ${post.standardDimensions} (${post.priceDisplay})`
+      );
+      return;
+    }
     onAddToCart({
       productId: post.id,
       productName: `${post.shortTitle} (${post.code})`,
@@ -343,14 +411,14 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
       price: post.numericPrice,
       quantity: 1,
       category: post.category === 'man-khung-1tr' ? 'chan-ga-goi' : 'rem-cua',
-      customNote: `Mã SP: ${post.code} - ${post.priceDisplay}`,
+      customNote: `Mã sản phẩm: ${post.code} - ${post.priceDisplay}`,
     });
   };
 
   const handleAddComboToCart = () => {
     if (pricingResult.finalTotal <= 0) {
       if (onShowToast) {
-        onShowToast('Vui lòng chọn ít nhất 1 sản phẩm!');
+        onShowToast('Quý khách vui lòng chọn ít nhất 1 sản phẩm để dự toán.');
       }
       return;
     }
@@ -370,693 +438,844 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
 
   return (
     <section
-      aria-label="Bảng Giá & Bài Đăng Sản Phẩm Chèn Chữ Tuyến Hoa"
-      className="space-y-8 sm:space-y-10"
+      aria-label="Bộ Sưu Tập & Bảng Giá Niêm Yết Ngọc Tuyến – Tuyến Hoa"
+      className="space-y-9 sm:space-y-12"
     >
-      {/* 1. QUIET-LUXURY HEADER + MARKET PRICE LEDGER */}
-      <motion.div
-        initial={{ opacity: 0, y: 14 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-        className="bg-white rounded-2xl border border-[#EAE3D5] overflow-hidden shadow-[0_12px_36px_-16px_rgba(28,25,23,0.06)]"
-      >
-        <div className="bg-gradient-to-r from-[#FAF7F2] via-[#FFFFFF] to-[#F7F2E8] text-[#1C1917] p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-[#EAE3D5]">
-          <div className="space-y-1">
-            <div className="text-[11px] sm:text-xs uppercase tracking-[0.16em] font-semibold text-[#8C6224]">
-              BẢNG GIÁ NIÊM YẾT · CHÍNH HÃNG TUYẾN HOA
+      {/* 1. EDITORIAL MAISON SECTION HEADER (UNBOXED, SERENE, AIRY) */}
+      <div className="space-y-6">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6 border-b border-[#E6DFD2]">
+          <div className="space-y-2.5 max-w-2xl">
+            <div className="flex items-center gap-3 text-[11px] uppercase tracking-[0.2em] font-semibold text-[#8B672E]">
+              <span className="w-8 h-[1px] bg-[#B69152] shrink-0" aria-hidden="true" />
+              <span>BỘ SƯU TẬP TUYỂN CHỌN · {DEDUPLICATED_POSTS.length} MẪU THỰC TẾ</span>
             </div>
-            <h2 className="text-xl sm:text-2xl font-display font-semibold text-[#1C1917] tracking-tight">
-              Danh Mục Sản Phẩm Độc Bản &amp; Báo Giá Nhanh
+            <h2 className="text-3xl sm:text-4xl font-editorial font-semibold text-[#13110F] tracking-[-0.02em]">
+              Nghệ Thuật Phòng Ngủ &amp; Không Gian Sống
             </h2>
+            <p className="text-sm sm:text-[15px] text-stone-600 leading-relaxed">
+              Khám phá các dòng đệm chính hãng, chăn ga lụa Tencel, phông rèm may đo trực tiếp từ
+              nhà máy và đặc sản tương cổ truyền Ngọc Tuyến.
+            </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2 shrink-0">
-            {/* Font Size Toggle */}
-            <div className="flex items-center bg-[#FAF8F5] p-1 rounded-xl border border-[#E5DEC9]">
-              <Type className="w-3.5 h-3.5 text-[#8C6224] mx-2" />
-              <button
-                type="button"
-                onClick={() => setFontScale('normal')}
-                className={`px-2.5 py-1 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
-                  fontScale === 'normal'
-                    ? 'bg-white text-[#1C1917] border border-[#D8C6A5] shadow-2xs'
-                    : 'text-stone-500 hover:text-[#1C1917]'
-                }`}
-              >
-                Vừa
-              </button>
-              <button
-                type="button"
-                onClick={() => setFontScale('large')}
-                className={`px-2.5 py-1 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
-                  fontScale === 'large'
-                    ? 'bg-white text-[#1C1917] border border-[#D8C6A5] shadow-2xs'
-                    : 'text-stone-500 hover:text-[#1C1917]'
-                }`}
-              >
-                Chữ To
-              </button>
-              <button
-                type="button"
-                onClick={() => setFontScale('xlarge')}
-                className={`px-2.5 py-1 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
-                  fontScale === 'xlarge'
-                    ? 'bg-white text-[#1C1917] border border-[#D8C6A5] shadow-2xs'
-                    : 'text-stone-500 hover:text-[#1C1917]'
-                }`}
-              >
-                Rất To
-              </button>
-            </div>
-
+          {/* Discreet Architectural Utility Controls */}
+          <div className="flex flex-wrap items-center gap-2.5 shrink-0">
             <button
               type="button"
-              onClick={() => setShowPhotoStamper((prev) => !prev)}
-              data-testid="toggle-photo-stamper-btn"
-              className="px-3.5 py-2 rounded-xl bg-white hover:bg-[#FAF6EE] text-[#1C1917] border border-[#E2D6C1] font-medium text-xs flex items-center gap-1.5 transition-colors cursor-pointer"
+              onClick={() => setShowPriceLedger((prev) => !prev)}
+              aria-expanded={showPriceLedger}
+              className={`px-3.5 py-2 rounded-md text-xs font-medium flex items-center gap-1.5 transition-all duration-300 cursor-pointer border ${
+                showPriceLedger
+                  ? 'bg-[#13110F] text-[#FBF9F5] border-[#13110F]'
+                  : 'bg-white hover:bg-[#FAF6EE] hover:border-[#B69152] text-[#13110F] border-[#DFD6C3]'
+              }`}
             >
-              <ImagePlus className="w-3.5 h-3.5 text-[#8C6224]" />
-              <span>{showPhotoStamper ? 'Đóng Chèn Chữ' : 'Chèn Chữ Lên Ảnh'}</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={handleCopyMasterPost}
-              data-testid="copy-master-post-btn"
-              className="btn-luxury-primary px-3.5 py-2 rounded-xl font-medium text-xs flex items-center gap-1.5 cursor-pointer"
-            >
-              {copiedId === 'master-post' ? (
-                <>
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>Đã Copy</span>
-                </>
+              <Tag
+                className={`w-3.5 h-3.5 ${showPriceLedger ? 'text-[#D9BA7C]' : 'text-[#8B672E]'}`}
+              />
+              <span>Bảng Giá {MARKET_PRICE_SUMMARY_TABLE.length} Hạng Mục</span>
+              {showPriceLedger ? (
+                <ChevronUp className="w-3.5 h-3.5 opacity-80" />
               ) : (
-                <>
-                  <Copy className="w-3.5 h-3.5 text-[#D8B779]" />
-                  <span>Copy Bảng Giá</span>
-                </>
+                <ChevronDown className="w-3.5 h-3.5 opacity-80" />
               )}
             </button>
 
-            <button
-              type="button"
-              onClick={handleCopyWebsiteUrl}
-              data-testid="copy-website-url-btn"
-              className="px-3 py-2 rounded-xl bg-white hover:bg-[#FAF6EE] text-[#8C6224] border border-[#E2D6C1] font-medium text-xs flex items-center gap-1.5 transition-colors cursor-pointer"
-              title={OFFICIAL_WEBSITE_URL}
-            >
-              {copiedId === 'website-url' ? (
-                <>
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-700" />
-                  <span>Đã Copy Link Web</span>
-                </>
-              ) : (
-                <>
-                  <Copy className="w-3.5 h-3.5 text-[#8C6224]" />
-                  <span>tuyenhoa-weld.vercel.app</span>
-                </>
-              )}
-            </button>
+            {onOpenWarehouse && (
+              <button
+                type="button"
+                onClick={onOpenWarehouse}
+                className="px-3.5 py-2 rounded-md text-xs font-medium bg-white hover:bg-[#FAF6EE] hover:border-[#B69152] text-[#13110F] border border-[#DFD6C3] flex items-center gap-1.5 transition-all duration-300 cursor-pointer"
+              >
+                <span>Kho Đệm &amp; Hãng</span>
+                <ArrowUpRight className="w-3.5 h-3.5 text-[#8B672E]" />
+              </button>
+            )}
 
-            <button
-              type="button"
-              onClick={() => setShowMasterPostBox((prev) => !prev)}
-              className="px-3 py-2 rounded-xl bg-white hover:bg-[#FAF6EE] text-[#1C1917] font-medium text-xs cursor-pointer border border-[#E2D6C1]"
+            {/* Polite Font Size Toggle for Older Customers */}
+            <div
+              className="flex items-center bg-white p-0.5 rounded-md border border-[#DFD6C3]"
+              role="group"
+              aria-label="Điều chỉnh cỡ chữ"
             >
-              {showMasterPostBox ? 'Ẩn bài' : 'Bài tổng hợp'}
-            </button>
-          </div>
-        </div>
-
-        {/* CONCISE DEDUPLICATION REPORT BANNER */}
-        <div
-          data-testid="deduplication-report-banner"
-          className="bg-[#FCF8F0] text-[#1C1917] px-5 py-2.5 sm:px-7 border-b border-[#EAE0CE] flex flex-col sm:flex-row sm:items-center justify-between gap-2"
-        >
-          <div className="flex items-center gap-2 text-xs sm:text-sm text-stone-700 font-medium">
-            <Filter className="w-3.5 h-3.5 text-[#8A5A14] shrink-0" />
-            <span>
-              Đã lọc <strong className="text-[#1C1917]">{DEDUPLICATION_SUMMARY.totalRemovedDuplicates} ảnh trùng</strong> · Hiển thị{' '}
-              <strong className="text-[#8A5A14]">{DEDUPLICATED_POSTS.length} bộ sưu tập</strong> ({DEDUPLICATION_SUMMARY.totalUniquePublished} ảnh &amp; video chuẩn)
-            </span>
-          </div>
-          <button
-            type="button"
-            onClick={() => setShowDedupReport((prev) => !prev)}
-            data-testid="toggle-dedup-details-btn"
-            className="px-3 py-1 rounded-lg bg-white hover:bg-[#FAF2E1] text-[#1C1917] font-bold text-xs whitespace-nowrap cursor-pointer self-start sm:self-auto border border-[#D5C29F] transition-colors"
-          >
-            {showDedupReport ? 'Thu gọn' : 'Chi tiết lọc trùng'}
-          </button>
-        </div>
-
-        <AnimatePresence>
-          {showDedupReport && (
-            <motion.div
-              key="dedup-panel"
-              initial={{ opacity: 0, height: 0 }}
-              animate={{ opacity: 1, height: 'auto' }}
-              exit={{ opacity: 0, height: 0 }}
-              transition={{ duration: 0.3 }}
-              data-testid="deduplication-details-panel"
-              className="p-5 sm:p-6 bg-[#FCF9F3] border-b border-[#EAE0CE] grid grid-cols-1 md:grid-cols-2 gap-3.5 overflow-hidden"
-            >
-              {DEDUPLICATION_SUMMARY.groups.map((grp) => (
-                <div
-                  key={grp.id}
-                  className="bg-white p-4 rounded-2xl border border-[#E2D4B8] flex flex-col justify-between gap-2"
-                >
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="font-extrabold text-[#1C1917] text-sm sm:text-base">
-                      {grp.groupTitle}
-                    </span>
-                    <span className="px-2.5 py-1 rounded-lg bg-[#FAF2E1] text-[#8A5A14] border border-[#D9BF8C] font-mono font-extrabold text-xs sm:text-sm shrink-0">
-                      {grp.removedCount > 0 ? `Đã cắt ${grp.removedCount} bản trùng` : 'Đã gộp góc chụp'}
-                    </span>
-                  </div>
-                  <p className="text-xs sm:text-sm text-stone-700 font-medium">{grp.reason}</p>
-                  {grp.removedExamples && grp.removedExamples.length > 0 && (
-                    <ul className="text-xs text-stone-600 space-y-1 pl-4 list-disc">
-                      {grp.removedExamples.map((ex, i) => (
-                        <li key={i}>{ex}</li>
-                      ))}
-                    </ul>
-                  )}
-                </div>
-              ))}
-            </motion.div>
-          )}
-        </AnimatePresence>
-
-        {/* Interactive Custom Photo Brand Stamper with Bright Light Surfaces */}
-        <AnimatePresence>
-          {showPhotoStamper && (
-            <motion.div
-              key="photo-stamper"
-              initial={{ opacity: 0, height: 0 }}
-              animate={{ opacity: 1, height: 'auto' }}
-              exit={{ opacity: 0, height: 0 }}
-              transition={{ duration: 0.35 }}
-              data-testid="custom-photo-stamper-panel"
-              className="p-5 sm:p-7 bg-[#FCF9F3] border-b border-[#EAE0CE] space-y-5 overflow-hidden"
-            >
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <div>
-                  <h3 className="text-lg sm:text-xl font-display font-extrabold text-[#1C1917] flex items-center gap-2">
-                    <Sparkles className="w-5 h-5 text-[#8A5A14]" />
-                    <span>Đóng Dấu Thương Hiệu &quot;Tuyến Hoa&quot; Lên Ảnh</span>
-                  </h3>
-                  <p className="text-sm sm:text-base text-stone-700">
-                    Tải ảnh lên, chỉnh dòng chú thích và tải về file .PNG nền sáng rõ nét.
-                  </p>
-                </div>
-                <input
-                  ref={fileInputRef}
-                  type="file"
-                  accept="image/*"
-                  onChange={handleCustomPhotoUpload}
-                  className="hidden"
-                />
+              <Type className="w-3.5 h-3.5 text-[#8B672E] mx-2" />
+              {(
+                [
+                  { id: 'normal', label: 'Vừa' },
+                  { id: 'large', label: 'To' },
+                  { id: 'xlarge', label: 'Rất To' },
+                ] as { id: FontScaleMode; label: string }[]
+              ).map((opt) => (
                 <button
+                  key={opt.id}
                   type="button"
-                  onClick={() => fileInputRef.current?.click()}
-                  className="px-4 py-2.5 rounded-xl bg-[#F3DFB8] hover:bg-[#E8CE9B] text-[#1C1917] border border-[#C69C4E] font-extrabold text-sm flex items-center gap-2 cursor-pointer self-start"
-                >
-                  <ImagePlus className="w-4 h-4 text-[#7A4E0E]" />
-                  <span>Chọn Ảnh Từ Máy</span>
-                </button>
-              </div>
-
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                <div className="lg:col-span-6 space-y-3.5">
-                  <div>
-                    <label className="block text-sm font-bold text-[#1C1917] mb-1">
-                      1. Tiêu đề thương hiệu:
-                    </label>
-                    <input
-                      type="text"
-                      value={customBrandTitle}
-                      onChange={(e) => setCustomBrandTitle(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#D6C4A4] text-sm sm:text-base font-bold text-[#1C1917]"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-sm font-bold text-[#1C1917] mb-1">
-                      2. Tên sản phẩm:
-                    </label>
-                    <input
-                      type="text"
-                      value={customProductLine}
-                      onChange={(e) => setCustomProductLine(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#D6C4A4] text-sm sm:text-base font-bold text-[#1C1917]"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-sm font-bold text-[#1C1917] mb-1">
-                      3. Giá niêm yết &amp; SĐT:
-                    </label>
-                    <input
-                      type="text"
-                      value={customPriceBadge}
-                      onChange={(e) => setCustomPriceBadge(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#D6C4A4] text-sm sm:text-base font-bold text-[#1C1917]"
-                    />
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() =>
-                      renderAndDownloadStampedPng(
-                        customStampImgUrl,
-                        customBrandTitle,
-                        customProductLine,
-                        customPriceBadge,
-                        'Anh-San-Pham-Tuyen-Hoa.png',
-                        false
-                      )
-                    }
-                    className="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-[#F3E1BE] to-[#E8CB92] hover:from-[#ECD5AA] hover:to-[#DFBD7A] text-[#1C1917] border border-[#C59B4D] font-extrabold text-sm sm:text-base flex items-center justify-center gap-2 cursor-pointer transition-colors"
-                  >
-                    <Download className="w-4 h-4 text-[#7A4E0E]" />
-                    <span>Tải Ảnh Đã Chèn Chữ &quot;Tuyến Hoa&quot; (.PNG)</span>
-                  </button>
-                </div>
-
-                <div className="lg:col-span-6">
-                  <div className="relative aspect-4/3 rounded-2xl overflow-hidden border-2 border-[#C69C4E] bg-[#FAF6EE] shadow-md">
-                    <img
-                      src={customStampImgUrl}
-                      alt="Xem trước ảnh đóng dấu Tuyến Hoa"
-                      className="w-full h-full object-cover"
-                    />
-                    <div className="absolute top-0 inset-x-0 bg-white/95 border-b-2 border-[#C69C4E] px-3.5 py-2 flex items-center justify-between gap-2">
-                      <span className="text-xs sm:text-sm font-extrabold text-[#1C1917] truncate">
-                        {customBrandTitle}
-                      </span>
-                      <span className="px-2.5 py-0.5 rounded-lg bg-[#F3DFB8] text-[#1C1917] border border-[#C69C4E] text-xs font-extrabold shrink-0">
-                        0344.727.528
-                      </span>
-                    </div>
-                    <div className="absolute bottom-0 inset-x-0 bg-white/95 border-t border-[#C69C4E] p-3.5 text-[#181615]">
-                      <div className="space-y-0.5">
-                        <div className="text-sm sm:text-base font-semibold text-[#181615] leading-snug">
-                          {customProductLine}
-                        </div>
-                        <div className="text-xs sm:text-sm font-medium text-[#8C6224]">
-                          {customPriceBadge}
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
-
-        {/* Airy, Concise Price Summary Grid */}
-        <div className="p-5 sm:p-7 bg-[#FCFBF8] space-y-4">
-          <motion.div layout className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
-            <AnimatePresence initial={false}>
-              {visiblePriceRows.map((row) => (
-                <motion.div
-                  key={row.id}
-                  layout
-                  initial={{ opacity: 0, y: 8 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, scale: 0.96 }}
-                  transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-                  className="bg-white px-4 py-3.5 rounded-2xl border border-[#EAE0CE] hover:border-[#C59B4D] transition-colors flex flex-col justify-between gap-2 shadow-2xs"
-                >
-                  <div className="font-bold text-[#1C1917] text-sm sm:text-base leading-snug line-clamp-1">
-                    {row.productGroup.replace(/^\d+\.\s*/, '')}
-                  </div>
-                  <div className="flex items-baseline justify-between gap-2 pt-1 whitespace-nowrap">
-                    <span className="text-xs sm:text-sm font-mono font-semibold text-[#181615] tabular-nums">
-                      {row.storePrice}
-                    </span>
-                    <span className="text-[11px] text-stone-400 line-through font-mono tabular-nums">
-                      {row.marketPrice}
-                    </span>
-                  </div>
-                </motion.div>
-              ))}
-            </AnimatePresence>
-          </motion.div>
-
-          <div className="flex justify-center pt-1">
-            <button
-              type="button"
-              onClick={() => setShowAllPrices((prev) => !prev)}
-              className="px-5 py-2 rounded-full bg-[#FAF2E1] hover:bg-[#F3E3C3] text-[#1C1917] border border-[#D5BA84] text-xs sm:text-sm font-extrabold flex items-center gap-2 transition-colors cursor-pointer shadow-2xs"
-            >
-              <span>
-                {showAllPrices
-                  ? 'Thu gọn bảng giá'
-                  : `Xem đầy đủ ${MARKET_PRICE_SUMMARY_TABLE.length} hạng mục`}
-              </span>
-              {showAllPrices ? (
-                <ChevronUp className="w-4 h-4 text-[#8A5A14]" />
-              ) : (
-                <ChevronDown className="w-4 h-4 text-[#8A5A14]" />
-              )}
-            </button>
-          </div>
-        </div>
-
-        {/* Collapsible Master Post Box */}
-        <AnimatePresence>
-          {showMasterPostBox && (
-            <motion.div
-              key="master-post-box"
-              initial={{ opacity: 0, height: 0 }}
-              animate={{ opacity: 1, height: 'auto' }}
-              exit={{ opacity: 0, height: 0 }}
-              transition={{ duration: 0.3 }}
-              className="p-5 sm:p-7 border-t border-[#EAE0CE] bg-[#FCF9F3] overflow-hidden"
-            >
-              <pre
-                data-testid="master-facebook-post-content"
-                className={`whitespace-pre-wrap font-sans text-[#1C1917] bg-white p-5 rounded-2xl border border-[#E2D4B8] ${bodyTextClass}`}
-              >
-                {masterFacebookPost}
-              </pre>
-            </motion.div>
-          )}
-        </AnimatePresence>
-      </motion.div>
-
-      {/* 2. REFINED CATEGORY & SEARCH BAR */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white p-3.5 sm:p-4 rounded-2xl border border-[#EAE3D5] shadow-[0_6px_20px_-10px_rgba(28,25,23,0.04)]">
-        <div className="flex items-center gap-1.5 overflow-x-auto pb-1 sm:pb-0 scrollbar-none">
-          {CATEGORY_TABS.map((tab) => {
-            const isActive = selectedCategory === tab.id;
-            return (
-              <button
-                key={tab.id}
-                type="button"
-                onClick={() => setSelectedCategory(tab.id)}
-                className={`relative px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition-all whitespace-nowrap shrink-0 cursor-pointer ${
-                  isActive
-                    ? 'text-[#FAF8F5]'
-                    : 'bg-[#FAF8F5] text-stone-600 hover:bg-[#F2ECE1] hover:text-[#1C1917]'
-                }`}
-              >
-                {isActive && (
-                  <motion.div
-                    layoutId="showcaseCategoryPill"
-                    transition={{ type: 'spring', stiffness: 380, damping: 30 }}
-                    className="absolute inset-0 rounded-xl bg-[#1C1917] shadow-2xs"
-                  />
-                )}
-                <span className="relative z-10">{tab.label}</span>
-              </button>
-            );
-          })}
-        </div>
-
-        <div className="relative w-full sm:w-68">
-          <Search className="w-3.5 h-3.5 text-[#8C6224] absolute left-3.5 top-3" />
-          <input
-            type="text"
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Tìm đệm, chiếu mây, màn khung..."
-            aria-label="Tìm kiếm sản phẩm"
-            className="w-full pl-9 pr-8 py-2 text-xs sm:text-sm font-normal bg-[#FAF8F5] border border-[#E5DEC9] rounded-xl text-[#1C1917] placeholder:text-stone-400 focus:outline-hidden focus:border-[#B5945B]"
-          />
-          {searchQuery && (
-            <button
-              type="button"
-              onClick={() => setSearchQuery('')}
-              className="absolute right-2.5 top-2 text-stone-400 hover:text-[#1C1917]"
-            >
-              <X className="w-4 h-4" />
-            </button>
-          )}
-        </div>
-      </div>
-
-      {/* 3. QUIET-LUXURY PRODUCT CARDS WITH SEAMLESS CROSSFADE */}
-      <motion.div
-        layout
-        className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7"
-      >
-        <AnimatePresence mode="popLayout">
-          {filteredPosts.map((post, index) => {
-            const allCardImages = [post.imageUrl, ...(post.secondaryImages || [])];
-            const currentCardImg = cardPreviewImages[post.id] || post.imageUrl;
-            return (
-              <motion.article
-                layout
-                key={post.id}
-                initial={{ opacity: 0, y: 14, scale: 0.99 }}
-                animate={{ opacity: 1, y: 0, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.97 }}
-                transition={{
-                  duration: 0.4,
-                  delay: Math.min(index * 0.025, 0.18),
-                  ease: [0.16, 1, 0.3, 1],
-                }}
-                data-testid={`annotated-post-card-${post.code}`}
-                className="luxury-card bg-white overflow-hidden flex flex-col justify-between"
-              >
-                <div>
-                  {/* Media Frame with Seamless Image Crossfade */}
-                  <div className="relative aspect-4/3 bg-[#F7F4ED] overflow-hidden group border-b border-[#EFE9DC]">
-                    {post.mediaType === 'video' && post.videoUrl ? (
-                      <video
-                        src={post.videoUrl}
-                        poster={post.imageUrl}
-                        controls
-                        preload="metadata"
-                        playsInline
-                        className="w-full h-full object-cover"
-                      />
-                    ) : (
-                      <AnimatePresence initial={false}>
-                        <motion.img
-                          key={currentCardImg}
-                          src={currentCardImg}
-                          alt={post.shortTitle}
-                          referrerPolicy="no-referrer"
-                          initial={{ opacity: 0, scale: 1.02 }}
-                          animate={{ opacity: 1, scale: 1 }}
-                          exit={{ opacity: 0 }}
-                          transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-                          onClick={() => {
-                            setActiveArticleModal(post);
-                            setActiveGalleryImg(currentCardImg);
-                          }}
-                          className="absolute inset-0 w-full h-full object-cover cursor-pointer group-hover:scale-104 transition-transform duration-700"
-                        />
-                      </AnimatePresence>
-                    )}
-
-                    {post.mediaType === 'video' && (
-                      <div className="absolute top-3 right-3 pointer-events-none z-10">
-                        <span className="px-2.5 py-0.5 rounded-md bg-black/70 text-white text-[11px] font-medium tracking-wider">
-                          VIDEO
-                        </span>
-                      </div>
-                    )}
-                  </div>
-
-                  {/* Interactive Thumbnail Swatch Bar */}
-                  {allCardImages.length > 1 && (
-                    <div className="px-4 sm:px-5 pt-3.5 flex items-center gap-2 overflow-x-auto no-scrollbar">
-                      <span className="text-[11px] font-medium text-stone-500 uppercase tracking-wider shrink-0">
-                        Mẫu ({allCardImages.length}):
-                      </span>
-                      {allCardImages.map((imgUrl, idx) => {
-                        const isSelected = currentCardImg === imgUrl;
-                        return (
-                          <button
-                            key={imgUrl}
-                            type="button"
-                            onClick={() =>
-                              setCardPreviewImages((prev) => ({
-                                ...prev,
-                                [post.id]: imgUrl,
-                              }))
-                            }
-                            className={`relative w-11 h-9 rounded-lg overflow-hidden border transition-all duration-200 shrink-0 cursor-pointer ${
-                              isSelected
-                                ? 'border-[#181615] ring-2 ring-[#9A7232]/35 scale-105 opacity-100'
-                                : 'border-[#E5DEC9] opacity-70 hover:opacity-100'
-                            }`}
-                            title={
-                              post.imageCaptions?.[imgUrl]?.badge || `Xem mẫu ảnh số ${idx + 1}`
-                            }
-                          >
-                            <img
-                              src={imgUrl}
-                              alt={`${post.code} - mẫu ${idx + 1}`}
-                              referrerPolicy="no-referrer"
-                              className="w-full h-full object-cover"
-                            />
-                          </button>
-                        );
-                      })}
-                    </div>
-                  )}
-
-                  {/* Concise Animated Per-Image Caption Box */}
-                  {post.imageCaptions?.[currentCardImg] && (
-                    <AnimatePresence mode="wait" initial={false}>
-                      <motion.div
-                        key={currentCardImg}
-                        initial={{ opacity: 0, y: 3 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        exit={{ opacity: 0, y: -3 }}
-                        transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-                        data-testid={`image-caption-box-${post.code}`}
-                        className="mx-4 sm:mx-5 mt-3 px-3.5 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EAE2D3] space-y-0.5"
-                      >
-                        <div className="text-xs font-semibold text-[#181615] truncate">
-                          {post.imageCaptions[currentCardImg].badge}
-                        </div>
-                        <p className="text-[11px] sm:text-xs text-stone-600 font-normal leading-relaxed line-clamp-1">
-                          {post.imageCaptions[currentCardImg].caption}
-                        </p>
-                      </motion.div>
-                    </AnimatePresence>
-                  )}
-
-                  {/* Tailored, Scannable Card Body with Clean Unboxed Metadata */}
-                  <div className="p-4 sm:p-5 space-y-3.5">
-                    <div>
-                      <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-[0.06em] font-medium text-[#8C6224] truncate">
-                        <span>{post.code}</span>
-                        <span aria-hidden="true">·</span>
-                        <span>{allCardImages.length} mẫu</span>
-                        <span aria-hidden="true">·</span>
-                        <span className="text-stone-500 truncate">{post.highlightTag}</span>
-                      </div>
-                      <h3
-                        onClick={() => {
-                          setActiveArticleModal(post);
-                          setActiveGalleryImg(currentCardImg);
-                        }}
-                        className={`font-display font-semibold text-[#181615] leading-snug mt-1 line-clamp-2 cursor-pointer hover:text-[#8C6224] transition-colors ${cardTitleClass}`}
-                      >
-                        {post.shortTitle}
-                      </h3>
-                    </div>
-
-                    {/* Clean Price Box + Scannable Size/Tier Breakdown */}
-                    <div className="bg-[#FCF9F4] border border-[#EDE3D2] rounded-xl px-3.5 py-2.5 space-y-2">
-                      <div className="flex items-baseline justify-between gap-2 overflow-hidden">
-                        <div className="text-base sm:text-lg font-semibold text-[#734F1A] font-mono tabular-nums whitespace-nowrap">
-                          {post.priceDisplay}
-                        </div>
-                        <div className="text-right text-xs text-stone-400 truncate">
-                          <span className="line-through font-mono">
-                            {(post.marketPriceTiers[0]?.marketPrice || '1.300.000đ').split('–')[0].trim()}
-                          </span>
-                        </div>
-                      </div>
-                      {post.marketPriceTiers.length > 0 && (
-                        <div className="pt-1.5 border-t border-[#EFE6D6] space-y-1">
-                          {post.marketPriceTiers.slice(0, 2).map((tier, tIdx) => (
-                            <div
-                              key={tIdx}
-                              className="flex items-center justify-between gap-2 text-[11px] sm:text-xs"
-                            >
-                              <span className="text-stone-600 truncate">
-                                {tier.sizeOrOption.replace(/^\d+\.\s*/, '')}
-                              </span>
-                              <span className="font-mono font-semibold text-[#1C1917] tabular-nums shrink-0">
-                                {tier.storePrice}
-                              </span>
-                            </div>
-                          ))}
-                        </div>
-                      )}
-                    </div>
-                  </div>
-                </div>
-
-                {/* Refined Action Bar */}
-                <div
-                  className={`px-4 pb-4 sm:px-5 sm:pb-5 pt-2.5 grid gap-1.5 border-t border-[#F2ECE1] ${
-                    post.mediaType === 'image' ? 'grid-cols-4' : 'grid-cols-3'
+                  onClick={() => setFontScale(opt.id)}
+                  className={`px-2 py-1 rounded text-[11px] font-medium transition-colors cursor-pointer ${
+                    fontScale === opt.id
+                      ? 'bg-[#13110F] text-[#FBF9F5]'
+                      : 'text-stone-500 hover:text-[#13110F]'
                   }`}
                 >
+                  {opt.label}
+                </button>
+              ))}
+            </div>
+
+            {/* Discreet Opt-In Shop Owner Publishing Studio Toggle */}
+            <button
+              type="button"
+              onClick={() => setIsOwnerMode((prev) => !prev)}
+              data-testid="toggle-owner-mode-btn"
+              className={`px-3 py-2 rounded-md text-xs font-medium flex items-center gap-1.5 transition-all duration-300 cursor-pointer border ${
+                isOwnerMode
+                  ? 'bg-[#13110F] text-[#FBF9F5] border-[#13110F]'
+                  : 'bg-white hover:bg-[#FAF6EE] hover:border-[#B69152] text-stone-600 border-[#DFD6C3]'
+              }`}
+              title="Mở công cụ đăng bài Facebook/Zalo, chèn chữ thương hiệu và quản lý bộ ảnh dành riêng cho Chủ Shop"
+            >
+              <SlidersHorizontal
+                className={`w-3.5 h-3.5 ${isOwnerMode ? 'text-[#D9BA7C]' : 'text-[#8B672E]'}`}
+              />
+              <span>{isOwnerMode ? 'Tắt Đăng Bài' : 'Chế Độ Đăng Bài'}</span>
+            </button>
+          </div>
+        </div>
+
+        {/* EXPANDABLE 36-ITEM MARKET PRICE LEDGER ACCORDION */}
+        <AnimatePresence>
+          {showPriceLedger && (
+            <motion.div
+              key="price-ledger-drawer"
+              initial={{ opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: 'auto' }}
+              exit={{ opacity: 0, height: 0 }}
+              transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+              className="overflow-hidden"
+            >
+              <div className="bg-white rounded-lg border border-[#E6DFD2] p-5 sm:p-6 space-y-5 shadow-[0_14px_34px_-22px_rgba(19,17,15,0.12)]">
+                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#EFE9DC] pb-3.5">
+                  <div>
+                    <div className="text-[11px] uppercase tracking-[0.16em] font-semibold text-[#8B672E]">
+                      Bảng Giá Niêm Yết Trực Tiếp Tại Xưởng &amp; Showroom
+                    </div>
+                    <p className="text-xs text-stone-500 mt-0.5">
+                      Minh bạch giá bán tại Ngọc Tuyến – Tuyến Hoa so với giá niêm yết thị trường.
+                    </p>
+                  </div>
                   <button
                     type="button"
-                    onClick={() => handleAddPostProductToCart(post)}
-                    className="btn-luxury-primary py-2 px-2 rounded-xl font-medium text-xs flex items-center justify-center gap-1 whitespace-nowrap cursor-pointer"
+                    onClick={() => setShowPriceLedger(false)}
+                    className="text-xs text-stone-500 hover:text-[#13110F] flex items-center gap-1 cursor-pointer"
                   >
-                    <ShoppingBag className="w-3.5 h-3.5 text-[#D8B779] shrink-0" />
-                    <span>Đặt Mua</span>
+                    <span>Đóng bảng giá</span>
+                    <X className="w-3.5 h-3.5" />
+                  </button>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                  {visiblePriceRows.map((row) => (
+                    <div
+                      key={row.id}
+                      className="bg-[#FBF9F5] px-4 py-3.5 rounded-md border border-[#EAE2D3] hover:border-[#B69152] hover:bg-white transition-all duration-300 flex flex-col justify-between gap-2"
+                    >
+                      <div className="font-medium text-[#13110F] text-xs sm:text-[13px] leading-snug line-clamp-1">
+                        {row.productGroup.replace(/^\d+\.\s*/, '')}
+                      </div>
+                      <div className="flex items-baseline justify-between gap-2 pt-1 whitespace-nowrap">
+                        <span className="text-xs sm:text-sm font-mono font-semibold text-[#8B672E] tabular-nums">
+                          {row.storePrice}
+                        </span>
+                        <span className="text-[11px] text-stone-400 line-through font-mono tabular-nums">
+                          {row.marketPrice}
+                        </span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="flex justify-center pt-1">
+                  <button
+                    type="button"
+                    onClick={() => setShowAllPrices((prev) => !prev)}
+                    className="btn-luxury-outline px-5 py-2 rounded-md text-xs font-medium flex items-center gap-2 cursor-pointer"
+                  >
+                    <span>
+                      {showAllPrices
+                        ? 'Thu gọn bảng giá'
+                        : `Xem đầy đủ ${MARKET_PRICE_SUMMARY_TABLE.length} hạng mục niêm yết`}
+                    </span>
+                    {showAllPrices ? (
+                      <ChevronUp className="w-3.5 h-3.5" />
+                    ) : (
+                      <ChevronDown className="w-3.5 h-3.5" />
+                    )}
+                  </button>
+                </div>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
+
+        {/* OPT-IN SHOP OWNER PUBLISHING STUDIO (Hidden by default for shoppers) */}
+        <AnimatePresence>
+          {isOwnerMode && (
+            <motion.div
+              key="owner-studio-bar"
+              initial={{ opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: 'auto' }}
+              exit={{ opacity: 0, height: 0 }}
+              transition={{ duration: 0.25 }}
+              data-testid="owner-publishing-studio"
+              className="overflow-hidden rounded-lg border border-[#DFD6C3] bg-white shadow-xs"
+            >
+              <div className="px-5 py-3.5 sm:px-6 flex flex-wrap items-center justify-between gap-3 border-b border-[#EFE6D6] bg-[#FBF9F5]">
+                <div className="text-xs font-semibold text-[#8B672E] uppercase tracking-[0.14em]">
+                  Công Cụ Chủ Shop · Đăng Bài &amp; Đóng Dấu Ảnh
+                </div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setShowPhotoStamper((prev) => !prev)}
+                    data-testid="toggle-photo-stamper-btn"
+                    className="px-3 py-1.5 rounded-md bg-white hover:bg-[#FAF6EE] hover:border-[#B69152] text-[#13110F] border border-[#DFD6C3] font-medium text-xs flex items-center gap-1.5 transition-colors cursor-pointer"
+                  >
+                    <ImagePlus className="w-3.5 h-3.5 text-[#8B672E]" />
+                    <span>{showPhotoStamper ? 'Đóng Chèn Chữ' : 'Chèn Chữ Lên Ảnh'}</span>
                   </button>
 
                   <button
                     type="button"
-                    onClick={() => handleCopyPost(post)}
-                    className="py-2 px-2 rounded-xl bg-[#FAF8F5] hover:bg-[#F2ECE1] text-[#1C1917] font-medium text-xs flex items-center justify-center gap-1 whitespace-nowrap cursor-pointer border border-[#E5DEC9] transition-colors"
-                    title="Copy bài đăng Facebook / Zalo"
+                    onClick={handleCopyMasterPost}
+                    data-testid="copy-master-post-btn"
+                    className="btn-luxury-primary px-3 py-1.5 rounded-md font-medium text-xs flex items-center gap-1.5 cursor-pointer"
                   >
-                    {copiedId === post.id ? (
+                    {copiedId === 'master-post' ? (
                       <>
-                        <CheckCircle2 className="w-3.5 h-3.5 text-emerald-700 shrink-0" />
+                        <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
                         <span>Đã Copy</span>
                       </>
                     ) : (
                       <>
-                        <Copy className="w-3.5 h-3.5 text-[#8C6224] shrink-0" />
-                        <span>Copy Bài</span>
+                        <Copy className="w-3.5 h-3.5 text-[#D9BA7C]" />
+                        <span>Copy Bảng Giá</span>
                       </>
                     )}
                   </button>
 
-                  {post.mediaType === 'image' && (
-                    <button
-                      type="button"
-                      onClick={() => handleDownloadPostBrandedImage(post, currentCardImg)}
-                      className="py-2 px-2 rounded-xl bg-[#FAF8F5] hover:bg-[#F2ECE1] text-[#1C1917] font-medium text-xs flex items-center justify-center gap-1 whitespace-nowrap cursor-pointer border border-[#E5DEC9] transition-colors"
-                      title="Tải ảnh đang chọn đã chèn chữ Tuyến Hoa về máy"
-                    >
-                      <Download className="w-3.5 h-3.5 text-[#8C6224] shrink-0" />
-                      <span>Tải Ảnh</span>
-                    </button>
-                  )}
+                  <button
+                    type="button"
+                    onClick={handleCopyWebsiteUrl}
+                    data-testid="copy-website-url-btn"
+                    className="px-3 py-1.5 rounded-md bg-white hover:bg-[#FAF6EE] text-[#8B672E] border border-[#DFD6C3] font-medium text-xs flex items-center gap-1.5 transition-colors cursor-pointer"
+                    title={OFFICIAL_WEBSITE_URL}
+                  >
+                    {copiedId === 'website-url' ? (
+                      <>
+                        <CheckCircle2 className="w-3.5 h-3.5 text-emerald-700" />
+                        <span>Đã Copy Link Web</span>
+                      </>
+                    ) : (
+                      <>
+                        <Copy className="w-3.5 h-3.5 text-[#8B672E]" />
+                        <span>tuyenhoa-weld.vercel.app</span>
+                      </>
+                    )}
+                  </button>
 
                   <button
                     type="button"
-                    onClick={() => {
-                      setActiveArticleModal(post);
-                      setActiveGalleryImg(currentCardImg);
-                    }}
-                    className="py-2 px-2 rounded-xl bg-[#FAF8F5] hover:bg-[#F2ECE1] text-[#1C1917] font-medium text-xs flex items-center justify-center gap-1 whitespace-nowrap cursor-pointer border border-[#E5DEC9] transition-colors"
-                    title="Xem chi tiết & bảng giá"
+                    onClick={() => setShowMasterPostBox((prev) => !prev)}
+                    className="px-3 py-1.5 rounded-md bg-white hover:bg-[#FAF6EE] text-[#13110F] font-medium text-xs cursor-pointer border border-[#DFD6C3]"
                   >
-                    <FileText className="w-3.5 h-3.5 text-[#8C6224] shrink-0" />
-                    <span>Chi Tiết</span>
+                    {showMasterPostBox ? 'Ẩn bài tổng hợp' : 'Xem bài tổng hợp'}
                   </button>
                 </div>
-              </motion.article>
-            );
-          })}
-        </AnimatePresence>
-      </motion.div>
+              </div>
 
-      {/* 4. BRIGHT LIGHT-MODE CALCULATOR: TÍNH NHANH ĐƠN MÀN KHUNG 1TR/BỘ */}
+              {/* Deduplication Audit Banner (Visible only in Owner Mode) */}
+              <div
+                data-testid="deduplication-report-banner"
+                className="px-5 py-2.5 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-stone-600"
+              >
+                <div className="flex items-center gap-2">
+                  <Filter className="w-3.5 h-3.5 text-[#8B672E] shrink-0" />
+                  <span>
+                    Đã lọc{' '}
+                    <strong className="text-[#13110F]">
+                      {DEDUPLICATION_SUMMARY.totalRemovedDuplicates} ảnh trùng
+                    </strong>{' '}
+                    · Hiển thị{' '}
+                    <strong className="text-[#8B672E]">{DEDUPLICATED_POSTS.length} bộ sưu tập</strong>{' '}
+                    ({DEDUPLICATION_SUMMARY.totalUniquePublished} ảnh &amp; video chuẩn)
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setShowDedupReport((prev) => !prev)}
+                  data-testid="toggle-dedup-details-btn"
+                  className="px-3 py-1 rounded-md bg-[#FBF9F5] hover:bg-[#F2EDE4] text-[#13110F] font-medium text-xs whitespace-nowrap cursor-pointer self-start sm:self-auto border border-[#DFD6C3] transition-colors"
+                >
+                  {showDedupReport ? 'Thu gọn' : 'Chi tiết lọc trùng'}
+                </button>
+              </div>
+
+              {/* Deduplication Details Panel */}
+              <AnimatePresence>
+                {showDedupReport && (
+                  <motion.div
+                    key="dedup-panel"
+                    initial={{ opacity: 0, height: 0 }}
+                    animate={{ opacity: 1, height: 'auto' }}
+                    exit={{ opacity: 0, height: 0 }}
+                    transition={{ duration: 0.25 }}
+                    data-testid="deduplication-details-panel"
+                    className="p-5 sm:p-6 bg-[#FBF9F5] border-t border-[#EAE0CE] grid grid-cols-1 md:grid-cols-2 gap-3.5 overflow-hidden"
+                  >
+                    {DEDUPLICATED_POSTS.length > 0 &&
+                      DEDUPLICATION_SUMMARY.groups.map((grp) => (
+                        <div
+                          key={grp.id}
+                          className="bg-white p-4 rounded-md border border-[#E6DFD2] flex flex-col justify-between gap-2"
+                        >
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="font-semibold text-[#13110F] text-sm">
+                              {grp.groupTitle}
+                            </span>
+                            <span className="px-2 py-0.5 rounded bg-[#FBF9F5] text-[#8B672E] border border-[#E6DFD2] font-mono font-medium text-xs shrink-0">
+                              {grp.removedCount > 0
+                                ? `Đã cắt ${grp.removedCount} bản trùng`
+                                : 'Đã gộp góc chụp'}
+                            </span>
+                          </div>
+                          <p className="text-xs text-stone-600">{grp.reason}</p>
+                          {grp.removedExamples && grp.removedExamples.length > 0 && (
+                            <ul className="text-xs text-stone-500 space-y-1 pl-4 list-disc">
+                              {grp.removedExamples.map((ex, i) => (
+                                <li key={i}>{ex}</li>
+                              ))}
+                            </ul>
+                          )}
+                        </div>
+                      ))}
+                  </motion.div>
+                )}
+              </AnimatePresence>
+
+              {/* Interactive Custom Photo Brand Stamper */}
+              <AnimatePresence>
+                {showPhotoStamper && (
+                  <motion.div
+                    key="photo-stamper"
+                    initial={{ opacity: 0, height: 0 }}
+                    animate={{ opacity: 1, height: 'auto' }}
+                    exit={{ opacity: 0, height: 0 }}
+                    transition={{ duration: 0.3 }}
+                    data-testid="custom-photo-stamper-panel"
+                    className="p-5 sm:p-7 bg-[#FBF9F5] border-t border-[#EAE0CE] space-y-5 overflow-hidden"
+                  >
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                      <div>
+                        <h3 className="text-lg font-editorial font-semibold text-[#13110F] flex items-center gap-2">
+                          <Sparkles className="w-4 h-4 text-[#8B672E]" />
+                          <span>Đóng Dấu Thương Hiệu &quot;Tuyến Hoa&quot; Lên Ảnh</span>
+                        </h3>
+                        <p className="text-sm text-stone-600">
+                          Tải ảnh lên, chỉnh dòng chú thích và tải về file .PNG nền sáng rõ nét.
+                        </p>
+                      </div>
+                      <input
+                        ref={fileInputRef}
+                        type="file"
+                        accept="image/*"
+                        onChange={handleCustomPhotoUpload}
+                        className="hidden"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => fileInputRef.current?.click()}
+                        className="btn-luxury-outline px-4 py-2 rounded-md font-medium text-sm flex items-center gap-2 cursor-pointer self-start"
+                      >
+                        <ImagePlus className="w-4 h-4" />
+                        <span>Chọn Ảnh Từ Máy</span>
+                      </button>
+                    </div>
+
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                      <div className="lg:col-span-6 space-y-3.5">
+                        <div>
+                          <label className="block text-xs font-medium text-stone-600 mb-1">
+                            1. Tiêu đề thương hiệu:
+                          </label>
+                          <input
+                            type="text"
+                            value={customBrandTitle}
+                            onChange={(e) => setCustomBrandTitle(e.target.value)}
+                            className="w-full px-3.5 py-2 rounded-md bg-white border border-[#DFD6C3] text-sm font-medium text-[#13110F] focus:border-[#B69152] focus:outline-hidden"
+                          />
+                        </div>
+                        <div>
+                          <label className="block text-xs font-medium text-stone-600 mb-1">
+                            2. Tên sản phẩm:
+                          </label>
+                          <input
+                            type="text"
+                            value={customProductLine}
+                            onChange={(e) => setCustomProductLine(e.target.value)}
+                            className="w-full px-3.5 py-2 rounded-md bg-white border border-[#DFD6C3] text-sm font-medium text-[#13110F] focus:border-[#B69152] focus:outline-hidden"
+                          />
+                        </div>
+                        <div>
+                          <label className="block text-xs font-medium text-stone-600 mb-1">
+                            3. Giá niêm yết &amp; SĐT:
+                          </label>
+                          <input
+                            type="text"
+                            value={customPriceBadge}
+                            onChange={(e) => setCustomPriceBadge(e.target.value)}
+                            className="w-full px-3.5 py-2 rounded-md bg-white border border-[#DFD6C3] text-sm font-medium text-[#13110F] focus:border-[#B69152] focus:outline-hidden"
+                          />
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() =>
+                            renderAndDownloadStampedPng(
+                              customStampImgUrl,
+                              customBrandTitle,
+                              customProductLine,
+                              customPriceBadge,
+                              'Anh-San-Pham-Tuyen-Hoa.png',
+                              false
+                            )
+                          }
+                          className="btn-luxury-primary w-full py-2.5 px-4 rounded-md font-medium text-sm flex items-center justify-center gap-2 cursor-pointer"
+                        >
+                          <Download className="w-4 h-4 text-[#D9BA7C]" />
+                          <span>Tải Ảnh Đã Chèn Chữ &quot;Tuyến Hoa&quot; (.PNG)</span>
+                        </button>
+                      </div>
+
+                      <div className="lg:col-span-6">
+                        <div className="relative aspect-4/3 rounded-lg overflow-hidden border border-[#DFD6C3] bg-[#FBF9F5] shadow-sm">
+                          <img
+                            src={customStampImgUrl}
+                            alt="Xem trước ảnh đóng dấu Tuyến Hoa"
+                            loading="lazy"
+                            decoding="async"
+                            className="w-full h-full object-cover"
+                          />
+                          <div className="absolute top-0 inset-x-0 bg-white/95 border-b border-[#DFD6C3] px-3.5 py-2 flex items-center justify-between gap-2">
+                            <span className="text-xs font-semibold text-[#13110F] truncate">
+                              {customBrandTitle}
+                            </span>
+                            <span className="px-2 py-0.5 rounded bg-[#FBF9F5] text-[#8B672E] border border-[#E6DFD2] text-xs font-mono font-semibold shrink-0">
+                              0344.727.528
+                            </span>
+                          </div>
+                          <div className="absolute bottom-0 inset-x-0 bg-white/95 border-t border-[#DFD6C3] p-3.5 text-[#13110F]">
+                            <div className="space-y-0.5">
+                              <div className="text-sm font-semibold text-[#13110F] leading-snug">
+                                {customProductLine}
+                              </div>
+                              <div className="text-xs font-medium text-[#8B672E]">
+                                {customPriceBadge}
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+
+              {/* Collapsible Master Post Box */}
+              <AnimatePresence>
+                {showMasterPostBox && (
+                  <motion.div
+                    key="master-post-box"
+                    initial={{ opacity: 0, height: 0 }}
+                    animate={{ opacity: 1, height: 'auto' }}
+                    exit={{ opacity: 0, height: 0 }}
+                    transition={{ duration: 0.25 }}
+                    className="p-5 sm:p-7 border-t border-[#EAE0CE] bg-[#FBF9F5] overflow-hidden"
+                  >
+                    <pre
+                      data-testid="master-facebook-post-content"
+                      className={`whitespace-pre-wrap font-sans text-[#13110F] bg-white p-5 rounded-md border border-[#E2D4B8] ${bodyTextClass}`}
+                    >
+                      {masterFacebookPost}
+                    </pre>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </motion.div>
+          )}
+        </AnimatePresence>
+
+        {/* 2. HAIRLINE EDITORIAL CATEGORY TABS & MINIMAL SEARCH */}
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-[#E6DFD2] pb-3">
+          <div className="flex items-center gap-6 sm:gap-8 overflow-x-auto pb-1 lg:pb-0 scrollbar-none">
+            {CATEGORY_TABS.map((tab) => {
+              const isActive = selectedCategory === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  type="button"
+                  data-active={isActive ? 'true' : undefined}
+                  onClick={() => handleSelectCategory(tab.id)}
+                  className={`luxury-underline pb-2.5 text-[13.5px] sm:text-sm tracking-[0.01em] transition-colors whitespace-nowrap shrink-0 cursor-pointer flex items-baseline gap-1.5 ${
+                    isActive
+                      ? 'text-[#13110F] font-semibold'
+                      : 'text-stone-500 font-medium hover:text-[#13110F]'
+                  }`}
+                >
+                  <span>{tab.label}</span>
+                  <span
+                    className={`font-mono text-[11px] tabular-nums ${
+                      isActive ? 'text-[#8B672E]' : 'text-stone-400'
+                    }`}
+                  >
+                    ({tab.count})
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="relative w-full lg:w-72 shrink-0">
+            <Search className="w-3.5 h-3.5 text-[#8B672E] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <input
+              type="text"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Tìm đệm, chăn lụa, rèm, tương..."
+              aria-label="Tìm kiếm bộ sưu tập"
+              className="w-full pl-9 pr-8 py-2 text-xs sm:text-[13px] font-normal bg-white border border-[#DFD6C3] rounded-md text-[#13110F] placeholder:text-stone-400 focus:outline-hidden focus:border-[#B69152] transition-colors"
+            />
+            {searchQuery && (
+              <button
+                type="button"
+                onClick={() => setSearchQuery('')}
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-stone-400 hover:text-[#13110F] cursor-pointer"
+                aria-label="Xóa từ khóa"
+              >
+                <X className="w-3.5 h-3.5" />
+              </button>
+            )}
+          </div>
+        </div>
+      </div>
+
+      {/* 3. ARCHITECTURAL LOOKBOOK GALLERY CARDS (PAGINATED) */}
+      {visiblePosts.length === 0 ? (
+        <div className="bg-white rounded-lg border border-[#E6DFD2] p-14 text-center space-y-4">
+          <p className="text-stone-600 text-base font-editorial">
+            Chưa tìm thấy bộ sưu tập phù hợp với từ khóa của Quý khách.
+          </p>
+          <button
+            type="button"
+            onClick={() => {
+              handleSelectCategory('all');
+              setSearchQuery('');
+            }}
+            className="btn-luxury-primary px-6 py-2.5 rounded-md text-xs sm:text-sm font-medium cursor-pointer"
+          >
+            Xem toàn bộ bộ sưu tập
+          </button>
+        </div>
+      ) : (
+        <div className="space-y-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 lg:gap-8">
+            {visiblePosts.map((post) => {
+              const allCardImages = [post.imageUrl, ...(post.secondaryImages || [])];
+              const displayedThumbs = allCardImages.slice(0, MAX_CARD_THUMBS);
+              const extraThumbCount = Math.max(0, allCardImages.length - MAX_CARD_THUMBS);
+              const currentCardImg = cardPreviewImages[post.id] || post.imageUrl;
+              const isConsultOnly = CONSULTATION_ONLY_CODES.has(post.code);
+              const activeCaption = post.imageCaptions?.[currentCardImg];
+
+              return (
+                <article
+                  key={post.id}
+                  data-testid={`annotated-post-card-${post.code}`}
+                  className="luxury-card group/card overflow-hidden flex flex-col justify-between"
+                >
+                  <div>
+                    {/* Architectural 4:3 Media Frame with Slow Smooth Hover Zoom */}
+                    <div className="relative aspect-4/3 bg-[#F2EDE4] overflow-hidden border-b border-[#EFE9DC]">
+                      {post.mediaType === 'video' && post.videoUrl ? (
+                        <video
+                          src={post.videoUrl}
+                          poster={post.imageUrl}
+                          controls
+                          preload="none"
+                          playsInline
+                          className="w-full h-full object-cover"
+                        />
+                      ) : (
+                        <img
+                          src={currentCardImg}
+                          alt={post.shortTitle}
+                          loading="lazy"
+                          decoding="async"
+                          referrerPolicy="no-referrer"
+                          onClick={() => {
+                            setActiveArticleModal(post);
+                            setActiveGalleryImg(currentCardImg);
+                            setShowModalFbCopy(false);
+                          }}
+                          className="w-full h-full object-cover cursor-pointer group-hover/card:scale-105 transition-transform duration-700 ease-out"
+                        />
+                      )}
+
+                      {post.mediaType === 'video' && (
+                        <div className="absolute top-3 right-3 pointer-events-none z-10">
+                          <span className="px-2.5 py-0.5 rounded bg-[#13110F]/80 text-[#FBF9F5] text-[10px] font-semibold tracking-[0.14em]">
+                            VIDEO
+                          </span>
+                        </div>
+                      )}
+                    </div>
+
+                    {/* Compact Thumbnail Swatches (Max 5 + "+N" trigger) */}
+                    {allCardImages.length > 1 && (
+                      <div className="px-5 pt-3.5 flex items-center gap-1.5">
+                        {displayedThumbs.map((imgUrl, idx) => {
+                          const isSelected = currentCardImg === imgUrl;
+                          return (
+                            <button
+                              key={imgUrl}
+                              type="button"
+                              onClick={() =>
+                                setCardPreviewImages((prev) => ({
+                                  ...prev,
+                                  [post.id]: imgUrl,
+                                }))
+                              }
+                              className={`relative w-10 h-7 rounded overflow-hidden border transition-all duration-200 shrink-0 cursor-pointer ${
+                                isSelected
+                                  ? 'border-[#13110F] ring-1 ring-[#B69152]/60 opacity-100'
+                                  : 'border-[#E6DFD2] opacity-65 hover:opacity-100 hover:border-[#B69152]'
+                              }`}
+                              title={
+                                post.imageCaptions?.[imgUrl]?.badge || `Xem góc ảnh số ${idx + 1}`
+                              }
+                            >
+                              <img
+                                src={imgUrl}
+                                alt={`${post.code} - ảnh ${idx + 1}`}
+                                loading="lazy"
+                                decoding="async"
+                                referrerPolicy="no-referrer"
+                                className="w-full h-full object-cover"
+                              />
+                            </button>
+                          );
+                        })}
+                        {extraThumbCount > 0 && (
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setActiveArticleModal(post);
+                              setActiveGalleryImg(currentCardImg);
+                              setShowModalFbCopy(false);
+                            }}
+                            className="h-7 px-2 rounded bg-[#FBF9F5] hover:bg-[#13110F] hover:text-[#FBF9F5] hover:border-[#13110F] border border-[#E6DFD2] text-[11px] font-mono font-medium text-[#8B672E] cursor-pointer shrink-0 transition-colors"
+                            title={`Xem tất cả ${allCardImages.length} ảnh thực tế`}
+                          >
+                            +{extraThumbCount}
+                          </button>
+                        )}
+                      </div>
+                    )}
+
+                    {/* Airy Editorial Card Body */}
+                    <div className="p-5 sm:p-6 space-y-3">
+                      {/* Unboxed Metadata */}
+                      <div className="flex items-center gap-1.5 text-[10.5px] uppercase tracking-[0.12em] font-semibold text-[#8B672E] truncate">
+                        <span>{post.code}</span>
+                        <span aria-hidden="true" className="text-[#D4C5AA]">
+                          ·
+                        </span>
+                        <span>{allCardImages.length} tư liệu</span>
+                        <span aria-hidden="true" className="text-[#D4C5AA]">
+                          ·
+                        </span>
+                        <span className="text-stone-500 font-medium truncate">
+                          {post.highlightTag}
+                        </span>
+                      </div>
+
+                      {/* Serif Title with Warm Gold Hover Transition */}
+                      <h3
+                        onClick={() => {
+                          setActiveArticleModal(post);
+                          setActiveGalleryImg(currentCardImg);
+                          setShowModalFbCopy(false);
+                        }}
+                        className={`font-editorial font-semibold text-[#13110F] leading-snug line-clamp-2 cursor-pointer group-hover/card:text-[#8B672E] transition-colors duration-300 ${cardTitleClass}`}
+                      >
+                        {post.shortTitle}
+                      </h3>
+
+                      {/* Concise Subtitle / Active Photo Note */}
+                      <p
+                        data-testid={`image-caption-box-${post.code}`}
+                        className="text-xs text-stone-500 leading-relaxed line-clamp-2 min-h-[2.45rem]"
+                      >
+                        {activeCaption
+                          ? `${activeCaption.badge} — ${activeCaption.caption}`
+                          : post.standardDimensions}
+                      </p>
+
+                      {/* Refined Single Price Ledger Row */}
+                      <div className="pt-3 border-t border-[#EFE9DC] flex items-baseline justify-between gap-2">
+                        <div
+                          className={`font-semibold text-[#8B672E] font-mono tabular-nums ${
+                            post.priceDisplay.length > 26
+                              ? 'text-xs sm:text-[13px] leading-snug'
+                              : 'text-base sm:text-[17px] truncate'
+                          }`}
+                        >
+                          {post.priceDisplay}
+                        </div>
+                        {!isConsultOnly &&
+                          post.priceDisplay.length <= 26 &&
+                          post.marketPriceTiers[0]?.marketPrice && (
+                            <span className="text-[11px] text-stone-400 line-through font-mono tabular-nums shrink-0">
+                              {post.marketPriceTiers[0].marketPrice.split('–')[0].trim()}
+                            </span>
+                          )}
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Clean Customer Action Bar (Liquid Sweep Buttons) + Opt-In Owner Bar */}
+                  <div className="px-5 sm:px-6 pb-5 sm:pb-6 pt-0 space-y-2.5">
+                    <div className="grid grid-cols-2 gap-2.5">
+                      <button
+                        type="button"
+                        onClick={() => handlePrimaryPostAction(post)}
+                        className="btn-luxury-primary py-2.5 px-3 rounded-md font-medium text-xs sm:text-[13px] flex items-center justify-center gap-1.5 whitespace-nowrap cursor-pointer"
+                      >
+                        {isConsultOnly ? (
+                          <>
+                            <CalendarCheck className="w-3.5 h-3.5 text-[#D9BA7C] shrink-0" />
+                            <span>Đặt Lịch Tư Vấn</span>
+                          </>
+                        ) : (
+                          <>
+                            <ShoppingBag className="w-3.5 h-3.5 text-[#D9BA7C] shrink-0" />
+                            <span>Đặt Mua</span>
+                          </>
+                        )}
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setActiveArticleModal(post);
+                          setActiveGalleryImg(currentCardImg);
+                          setShowModalFbCopy(false);
+                        }}
+                        className="btn-luxury-outline py-2.5 px-3 rounded-md font-medium text-xs sm:text-[13px] flex items-center justify-center gap-1.5 whitespace-nowrap cursor-pointer"
+                      >
+                        <FileText className="w-3.5 h-3.5 shrink-0" />
+                        <span>Chi Tiết</span>
+                      </button>
+                    </div>
+
+                    {/* Owner-Only Quick Copy & Download Strip */}
+                    {isOwnerMode && (
+                      <div className="grid grid-cols-2 gap-2 pt-2 border-t border-dashed border-[#E6DFD2]">
+                        <button
+                          type="button"
+                          onClick={() => handleCopyPost(post)}
+                          className="py-1.5 px-2 rounded bg-[#FBF9F5] hover:bg-[#F2EDE4] text-[#13110F] font-medium text-xs flex items-center justify-center gap-1 whitespace-nowrap cursor-pointer border border-[#E6DFD2] transition-colors"
+                        >
+                          {copiedId === post.id ? (
+                            <>
+                              <CheckCircle2 className="w-3.5 h-3.5 text-emerald-700 shrink-0" />
+                              <span>Đã Copy</span>
+                            </>
+                          ) : (
+                            <>
+                              <Copy className="w-3.5 h-3.5 text-[#8B672E] shrink-0" />
+                              <span>Copy Bài</span>
+                            </>
+                          )}
+                        </button>
+
+                        {post.mediaType === 'image' ? (
+                          <button
+                            type="button"
+                            onClick={() => handleDownloadPostBrandedImage(post, currentCardImg)}
+                            className="py-1.5 px-2 rounded bg-[#FBF9F5] hover:bg-[#F2EDE4] text-[#13110F] font-medium text-xs flex items-center justify-center gap-1 whitespace-nowrap cursor-pointer border border-[#E6DFD2] transition-colors"
+                          >
+                            <Download className="w-3.5 h-3.5 text-[#8B672E] shrink-0" />
+                            <span>Tải Ảnh</span>
+                          </button>
+                        ) : (
+                          <div className="py-1.5 px-2 rounded bg-[#FBF9F5] text-stone-400 text-xs text-center">
+                            Tư liệu Video
+                          </div>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+
+          {/* Refined Pagination Bar */}
+          {remainingCount > 0 && (
+            <div className="flex flex-col items-center justify-center gap-4 pt-4">
+              <p className="text-xs text-stone-500 font-mono tabular-nums tracking-[0.04em]">
+                ĐANG HIỂN THỊ {visiblePosts.length} / {filteredPosts.length} BỘ SƯU TẬP
+              </p>
+              <div className="flex flex-wrap items-center justify-center gap-4">
+                <button
+                  type="button"
+                  data-testid="load-more-collections-btn"
+                  onClick={() => setVisibleCount((prev) => prev + PAGE_INCREMENT)}
+                  className="btn-luxury-outline px-7 py-3 rounded-md text-xs sm:text-sm font-medium flex items-center gap-2 cursor-pointer"
+                >
+                  <span>Xem thêm bộ sưu tập (còn {remainingCount} mẫu)</span>
+                  <ChevronDown className="w-4 h-4" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setVisibleCount(filteredPosts.length)}
+                  className="luxury-underline py-2 text-xs sm:text-sm font-medium text-[#8B672E] hover:text-[#13110F] transition-colors cursor-pointer"
+                >
+                  Hiển thị tất cả
+                </button>
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* 4. ARCHITECTURAL ESTIMATOR: DỰ TOÁN MÀN KHUNG & COMBO (LIGHT + OBSIDIAN CONTRAST) */}
       <div
         id="bo-tinh-gia-man-khung"
-        className="bg-white rounded-3xl border-2 border-[#E2D4B8] p-5 sm:p-7 shadow-[0_12px_32px_-12px_rgba(140,98,36,0.08)]"
+        className="bg-white rounded-lg border border-[#E6DFD2] overflow-hidden shadow-[0_18px_42px_-26px_rgba(19,17,15,0.14)]"
       >
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-          <div className="lg:col-span-7 space-y-4">
-            <div>
-              <div className="text-xs sm:text-sm uppercase tracking-wider font-extrabold text-[#8A5A14]">
-                TÍNH NHANH CHI PHÍ TỰ ĐỘNG
+        <div className="grid grid-cols-1 lg:grid-cols-12">
+          {/* Left Configuration Surface */}
+          <div className="lg:col-span-7 p-6 sm:p-8 space-y-5">
+            <div className="space-y-1.5">
+              <div className="flex items-center gap-2.5 text-[11px] uppercase tracking-[0.18em] font-semibold text-[#8B672E]">
+                <span className="w-6 h-[1px] bg-[#B69152]" aria-hidden="true" />
+                <span>Dự Toán Chi Phí Tại Gia</span>
               </div>
-              <h3 className="text-xl sm:text-2xl font-display font-extrabold text-[#1C1917] mt-0.5">
-                Dự Toán Đơn Màn Khung 1.000.000đ/Bộ (1,8m × 2,0m) &amp; Combo
+              <h3 className="text-2xl sm:text-[26px] font-editorial font-semibold text-[#13110F]">
+                Dự Toán Màn Khung 1.000.000đ/Bộ (1,8m × 2,0m) &amp; Combo
               </h3>
-              <p className="text-sm sm:text-base text-stone-700 font-medium">
-                Giảm ngay <strong className="text-[#8A5A14] font-extrabold">50.000đ/bộ</strong> khi lắp từ 2 bộ màn khung trở lên.
+              <p className="text-sm text-stone-600">
+                Ưu đãi <strong className="text-[#8B672E] font-semibold">50.000đ/bộ</strong> khi lắp
+                đặt từ 2 bộ màn khung trở lên — miễn phí giao lắp tận nhà.
               </p>
             </div>
 
@@ -1066,27 +1285,32 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                   key={model.code}
                   type="button"
                   onClick={() => setSelectedCanopyCode(model.code)}
-                  className={`p-2.5 rounded-xl border-2 text-left transition-all flex items-center gap-2 cursor-pointer ${
+                  className={`p-2 rounded-md border text-left transition-all duration-200 flex items-center gap-2 cursor-pointer ${
                     selectedCanopyCode === model.code
-                      ? 'bg-[#F4E3C1] text-[#1C1917] border-[#B88938] shadow-2xs'
-                      : 'bg-[#FCF9F3] text-stone-800 border-[#E2D4B8] hover:bg-[#FAF2E1]'
+                      ? 'bg-[#13110F] text-[#FBF9F5] border-[#13110F]'
+                      : 'bg-[#FBF9F5] text-[#13110F] border-[#E6DFD2] hover:border-[#B69152]'
                   }`}
                 >
                   <img
                     src={model.imageUrl}
                     alt={model.shortTitle}
+                    loading="lazy"
+                    decoding="async"
                     referrerPolicy="no-referrer"
-                    className="w-9 h-9 rounded-lg object-cover shrink-0"
+                    className="w-9 h-9 rounded object-cover shrink-0"
                   />
-                  <span className="text-xs sm:text-sm font-extrabold truncate">{model.code}</span>
+                  <span className="text-xs font-semibold truncate">{model.code}</span>
                 </button>
               ))}
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-              <div className="bg-[#FCF9F3] p-3 rounded-xl border border-[#E2D4B8]">
-                <label htmlFor="canopy-sets-input" className="block text-xs sm:text-sm font-bold text-[#1C1917]">
-                  Màn khung (1Tr):
+              <div className="bg-[#FBF9F5] p-3 rounded-md border border-[#E6DFD2]">
+                <label
+                  htmlFor="canopy-sets-input"
+                  className="block text-[11.5px] font-medium text-stone-700"
+                >
+                  Màn khung (1.000.000đ)
                 </label>
                 <input
                   id="canopy-sets-input"
@@ -1095,13 +1319,16 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                   max={20}
                   value={canopySets}
                   onChange={(e) => setCanopySets(Math.max(0, parseInt(e.target.value, 10) || 0))}
-                  className="w-full mt-1.5 text-center font-mono font-extrabold text-base py-1.5 bg-white border border-[#D5C29F] rounded-lg text-[#1C1917]"
+                  className="w-full mt-1.5 text-center font-mono font-semibold text-base py-1.5 bg-white border border-[#DFD6C3] rounded text-[#13110F] focus:border-[#B69152] focus:outline-hidden"
                 />
               </div>
 
-              <div className="bg-[#FCF9F3] p-3 rounded-xl border border-[#E2D4B8]">
-                <label htmlFor="curtain-meters-input" className="block text-xs sm:text-sm font-bold text-[#1C1917]">
-                  Rèm cửa (600k/m):
+              <div className="bg-[#FBF9F5] p-3 rounded-md border border-[#E6DFD2]">
+                <label
+                  htmlFor="curtain-meters-input"
+                  className="block text-[11.5px] font-medium text-stone-700"
+                >
+                  Rèm cửa (600.000đ/m)
                 </label>
                 <input
                   id="curtain-meters-input"
@@ -1111,13 +1338,16 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                   max={50}
                   value={curtainMeters}
                   onChange={(e) => setCurtainMeters(Math.max(0, parseFloat(e.target.value) || 0))}
-                  className="w-full mt-1.5 text-center font-mono font-extrabold text-base py-1.5 bg-white border border-[#D5C29F] rounded-lg text-[#1C1917]"
+                  className="w-full mt-1.5 text-center font-mono font-semibold text-base py-1.5 bg-white border border-[#DFD6C3] rounded text-[#13110F] focus:border-[#B69152] focus:outline-hidden"
                 />
               </div>
 
-              <div className="bg-[#FCF9F3] p-3 rounded-xl border border-[#E2D4B8]">
-                <label htmlFor="tuong-500-input" className="block text-xs sm:text-sm font-bold text-[#1C1917]">
-                  Tương 500ml (65k):
+              <div className="bg-[#FBF9F5] p-3 rounded-md border border-[#E6DFD2]">
+                <label
+                  htmlFor="tuong-500-input"
+                  className="block text-[11.5px] font-medium text-stone-700"
+                >
+                  Tương 500ml (65.000đ)
                 </label>
                 <input
                   id="tuong-500-input"
@@ -1125,14 +1355,19 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                   min={0}
                   max={50}
                   value={tuong500Count}
-                  onChange={(e) => setTuong500Count(Math.max(0, parseInt(e.target.value, 10) || 0))}
-                  className="w-full mt-1.5 text-center font-mono font-extrabold text-base py-1.5 bg-white border border-[#D5C29F] rounded-lg text-[#1C1917]"
+                  onChange={(e) =>
+                    setTuong500Count(Math.max(0, parseInt(e.target.value, 10) || 0))
+                  }
+                  className="w-full mt-1.5 text-center font-mono font-semibold text-base py-1.5 bg-white border border-[#DFD6C3] rounded text-[#13110F] focus:border-[#B69152] focus:outline-hidden"
                 />
               </div>
 
-              <div className="bg-[#FCF9F3] p-3 rounded-xl border border-[#E2D4B8]">
-                <label htmlFor="tuong-gift-input" className="block text-xs sm:text-sm font-bold text-[#1C1917]">
-                  Bình biếu (120k):
+              <div className="bg-[#FBF9F5] p-3 rounded-md border border-[#E6DFD2]">
+                <label
+                  htmlFor="tuong-gift-input"
+                  className="block text-[11.5px] font-medium text-stone-700"
+                >
+                  Bình biếu (120.000đ)
                 </label>
                 <input
                   id="tuong-gift-input"
@@ -1140,32 +1375,42 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                   min={0}
                   max={50}
                   value={tuongGiftCount}
-                  onChange={(e) => setTuongGiftCount(Math.max(0, parseInt(e.target.value, 10) || 0))}
-                  className="w-full mt-1.5 text-center font-mono font-extrabold text-base py-1.5 bg-white border border-[#D5C29F] rounded-lg text-[#1C1917]"
+                  onChange={(e) =>
+                    setTuongGiftCount(Math.max(0, parseInt(e.target.value, 10) || 0))
+                  }
+                  className="w-full mt-1.5 text-center font-mono font-semibold text-base py-1.5 bg-white border border-[#DFD6C3] rounded text-[#13110F] focus:border-[#B69152] focus:outline-hidden"
                 />
               </div>
             </div>
           </div>
 
-          {/* Bright Warm Champagne Summary Panel */}
-          <div className="lg:col-span-5 bg-gradient-to-br from-[#FBF6EB] via-[#F7EDD8] to-[#F2E2C2] text-[#1C1917] rounded-2xl p-5 sm:p-6 flex flex-col justify-between gap-4 border-2 border-[#D4B06A]">
-            <div className="flex items-baseline justify-between">
-              <span className="text-base font-extrabold text-[#6E4710]">Tổng Dự Toán:</span>
-              <span
-                data-testid="canopy-calculator-total"
-                className="text-2xl sm:text-3xl font-extrabold text-[#7A4E0E] font-mono tabular-nums"
-              >
-                {pricingResult.finalTotal.toLocaleString('vi-VN')}đ
-              </span>
+          {/* Right Deep Obsidian Summary Panel */}
+          <div className="lg:col-span-5 bg-[#13110F] text-[#FBF9F5] p-6 sm:p-8 flex flex-col justify-between gap-6 border-t lg:border-t-0 lg:border-l border-[#2B2520]">
+            <div className="space-y-4">
+              <div className="text-[11px] uppercase tracking-[0.2em] text-[#D9BA7C] font-semibold">
+                Tổng Dự Toán Trọn Gói
+              </div>
+              <div className="flex items-baseline justify-between gap-3 pb-4 border-b border-white/10">
+                <span className="text-sm text-stone-300">Thành tiền ước tính</span>
+                <span
+                  data-testid="canopy-calculator-total"
+                  className="text-3xl sm:text-4xl font-editorial font-semibold text-[#D9BA7C] tabular-nums"
+                >
+                  {pricingResult.finalTotal.toLocaleString('vi-VN')}đ
+                </span>
+              </div>
+              <p className="text-xs sm:text-sm text-stone-300 leading-relaxed">
+                {pricingResult.summaryLine}
+              </p>
             </div>
-            <p className="text-sm font-semibold text-stone-700">{pricingResult.summaryLine}</p>
+
             <div className="grid grid-cols-2 gap-3">
               <button
                 type="button"
                 onClick={handleAddComboToCart}
-                className="py-3 px-3 rounded-xl bg-white hover:bg-[#FAF2E1] text-[#1C1917] border-2 border-[#C59B4D] font-extrabold text-sm sm:text-base flex items-center justify-center gap-1.5 cursor-pointer transition-colors shadow-2xs"
+                className="btn-luxury-champagne py-3 px-3 rounded-md font-semibold text-xs sm:text-[13px] flex items-center justify-center gap-1.5 cursor-pointer"
               >
-                <ShoppingBag className="w-4 h-4 text-[#7A4E0E]" />
+                <ShoppingBag className="w-4 h-4 shrink-0" />
                 <span>Thêm Giỏ Hàng</span>
               </button>
               <button
@@ -1176,17 +1421,17 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                     pricingResult.summaryLine
                   )
                 }
-                className="py-3 px-3 rounded-xl bg-[#EED6A7] hover:bg-[#E5C68B] text-[#1C1917] border-2 border-[#B88938] font-extrabold text-sm sm:text-base flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
+                className="btn-luxury-glass py-3 px-3 rounded-md font-medium text-xs sm:text-[13px] flex items-center justify-center gap-1.5 cursor-pointer"
               >
-                <Truck className="w-4 h-4 text-[#7A4E0E]" />
-                <span>Gọi Thợ Lắp</span>
+                <Truck className="w-4 h-4 shrink-0" />
+                <span>Đặt Lịch Lắp</span>
               </button>
             </div>
           </div>
         </div>
       </div>
 
-      {/* Bright Light-Mode Website Article & Post Modal */}
+      {/* 5. REFINED DETAIL & EDITORIAL ARTICLE MODAL */}
       <AnimatePresence>
         {activeArticleModal && (
           <motion.div
@@ -1197,24 +1442,25 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.25 }}
-            className="fixed inset-0 z-50 bg-stone-900/50 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 overflow-y-auto"
+            transition={{ duration: 0.2 }}
+            className="fixed inset-0 z-50 bg-[#13110F]/65 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 overflow-y-auto"
             onClick={() => setActiveArticleModal(null)}
           >
             <motion.div
-              initial={{ opacity: 0, y: 24, scale: 0.96 }}
+              initial={{ opacity: 0, y: 18, scale: 0.97 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
-              exit={{ opacity: 0, y: 16, scale: 0.97 }}
-              transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-              className="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border-2 border-[#C69C4E] p-5 sm:p-7 space-y-5"
+              exit={{ opacity: 0, y: 12, scale: 0.98 }}
+              transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+              className="bg-white rounded-lg max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-[#DFD6C3] p-5 sm:p-8 space-y-6"
               onClick={(e) => e.stopPropagation()}
             >
               <div className="flex items-start justify-between gap-4 border-b border-[#EAE0CE] pb-4">
                 <div>
-                  <div className="text-xs sm:text-sm font-mono font-extrabold text-[#8A5A14]">
-                    MÃ: {activeArticleModal.code} · THƯƠNG HIỆU TUYẾN HOA · {activeArticleModal.marketPriceRange}
+                  <div className="text-[11px] font-mono font-semibold text-[#8B672E] tracking-[0.12em] uppercase">
+                    MÃ: {activeArticleModal.code} · NGỌC TUYẾN – TUYẾN HOA ·{' '}
+                    {activeArticleModal.marketPriceRange}
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-display font-extrabold text-[#1C1917] mt-1">
+                  <h3 className="text-2xl sm:text-[26px] font-editorial font-semibold text-[#13110F] mt-1.5">
                     {activeArticleModal.title}
                   </h3>
                 </div>
@@ -1222,13 +1468,13 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                   type="button"
                   onClick={() => setActiveArticleModal(null)}
                   aria-label="Đóng"
-                  className="p-2.5 rounded-xl bg-[#FAF6EE] hover:bg-[#EFE4CE] text-[#1C1917] border border-[#D8C5A3] cursor-pointer shrink-0"
+                  className="p-2 rounded-md bg-[#FBF9F5] hover:bg-[#13110F] hover:text-[#FBF9F5] text-[#13110F] border border-[#E6DFD2] cursor-pointer shrink-0 transition-colors"
                 >
                   <X className="w-5 h-5" />
                 </button>
               </div>
 
-              <div className="rounded-2xl overflow-hidden bg-[#FAF6EE] border border-[#E2D4B8] aspect-16/10 max-h-[380px] flex items-center justify-center relative">
+              <div className="rounded-md overflow-hidden bg-[#FBF9F5] border border-[#EAE2D3] aspect-16/10 max-h-[380px] flex items-center justify-center relative">
                 {activeArticleModal.mediaType === 'video' &&
                 activeArticleModal.videoUrl &&
                 (!activeGalleryImg || activeGalleryImg === activeArticleModal.imageUrl) ? (
@@ -1241,28 +1487,22 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                     className="w-full h-full object-contain"
                   />
                 ) : (
-                  <AnimatePresence mode="wait">
-                    <motion.img
-                      key={activeGalleryImg || activeArticleModal.imageUrl}
-                      src={activeGalleryImg || activeArticleModal.imageUrl}
-                      alt={activeArticleModal.title}
-                      referrerPolicy="no-referrer"
-                      initial={{ opacity: 0, scale: 1.03 }}
-                      animate={{ opacity: 1, scale: 1 }}
-                      exit={{ opacity: 0 }}
-                      transition={{ duration: 0.3 }}
-                      className="w-full h-full object-contain"
-                    />
-                  </AnimatePresence>
+                  <img
+                    key={activeGalleryImg || activeArticleModal.imageUrl}
+                    src={activeGalleryImg || activeArticleModal.imageUrl}
+                    alt={activeArticleModal.title}
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-contain"
+                  />
                 )}
               </div>
 
               {activeArticleModal.imageCaptions?.[
                 activeGalleryImg || activeArticleModal.imageUrl
               ] && (
-                <div className="p-4 rounded-2xl bg-[#FAF4E4] border border-[#D8BE8B] space-y-1">
-                  <div className="text-sm sm:text-base font-extrabold text-[#7A4E0E] flex items-center gap-2">
-                    <Sparkles className="w-4 h-4 text-[#8A5A14] shrink-0" />
+                <div className="p-4 rounded-md bg-[#FBF9F5] border border-[#E6DFD2] space-y-1">
+                  <div className="text-sm font-semibold text-[#8B672E] flex items-center gap-2">
+                    <Sparkles className="w-4 h-4 shrink-0" />
                     <span>
                       {
                         activeArticleModal.imageCaptions[
@@ -1271,7 +1511,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                       }
                     </span>
                   </div>
-                  <p className="text-sm sm:text-base text-[#1C1917] font-medium">
+                  <p className="text-sm text-stone-700 leading-relaxed">
                     {
                       activeArticleModal.imageCaptions[
                         activeGalleryImg || activeArticleModal.imageUrl
@@ -1281,136 +1521,174 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                 </div>
               )}
 
-              {activeArticleModal.secondaryImages && activeArticleModal.secondaryImages.length > 0 && (
-                <div className="space-y-2">
-                  <div className="text-sm font-bold text-[#1C1917]">
-                    Các góc chụp thực tế thuộc bộ sản phẩm ({activeArticleModal.secondaryImages.length + 1} tư liệu):
-                  </div>
-                  <div className="flex items-center gap-2 overflow-x-auto pb-1">
-                    {[activeArticleModal.imageUrl, ...activeArticleModal.secondaryImages].map(
-                      (imgUrl, idx) => (
-                        <button
-                          key={imgUrl}
-                          type="button"
-                          onClick={() => setActiveGalleryImg(imgUrl)}
-                          className={`w-20 h-15 rounded-xl overflow-hidden border-2 shrink-0 cursor-pointer transition-all relative ${
-                            (activeGalleryImg || activeArticleModal.imageUrl) === imgUrl
-                              ? 'border-[#8A5A14] scale-105'
-                              : 'border-[#E2D4B8] opacity-75 hover:opacity-100'
-                          }`}
-                        >
-                          <img
-                            src={imgUrl}
-                            alt={`${activeArticleModal.shortTitle} - Góc ${idx + 1}`}
-                            className="w-full h-full object-cover"
-                          />
-                          {idx === 0 && activeArticleModal.mediaType === 'video' && (
-                            <span className="absolute bottom-0.5 inset-x-0.5 bg-white/90 text-[#1C1917] text-[10px] font-extrabold rounded px-1 text-center">
-                              VIDEO
-                            </span>
-                          )}
-                        </button>
-                      )
-                    )}
-                  </div>
-                </div>
-              )}
-
-              <div className="flex flex-wrap items-center justify-between gap-2 bg-[#FCF8F0] p-4 rounded-2xl border border-[#E2D4B8]">
-                <span className="text-sm sm:text-base font-extrabold text-[#1C1917]">
-                  Tải hình ảnh &amp; sao chép bài viết Tuyến Hoa:
-                </span>
-                <div className="flex flex-wrap items-center gap-2">
-                  {activeArticleModal.mediaType === 'image' && (
-                    <button
-                      type="button"
-                      onClick={() =>
-                        handleDownloadPostBrandedImage(
-                          activeArticleModal,
-                          activeGalleryImg || activeArticleModal.imageUrl
+              {activeArticleModal.secondaryImages &&
+                activeArticleModal.secondaryImages.length > 0 && (
+                  <div className="space-y-2">
+                    <div className="text-[11px] font-semibold text-stone-500 uppercase tracking-[0.14em]">
+                      Góc chụp thực tế ({activeArticleModal.secondaryImages.length + 1} tư liệu)
+                    </div>
+                    <div className="flex items-center gap-2 overflow-x-auto pb-1">
+                      {[activeArticleModal.imageUrl, ...activeArticleModal.secondaryImages].map(
+                        (imgUrl, idx) => (
+                          <button
+                            key={imgUrl}
+                            type="button"
+                            onClick={() => setActiveGalleryImg(imgUrl)}
+                            className={`w-20 h-15 rounded overflow-hidden border shrink-0 cursor-pointer transition-all relative ${
+                              (activeGalleryImg || activeArticleModal.imageUrl) === imgUrl
+                                ? 'border-[#13110F] ring-2 ring-[#B69152]/40'
+                                : 'border-[#E6DFD2] opacity-75 hover:opacity-100'
+                            }`}
+                          >
+                            <img
+                              src={imgUrl}
+                              alt={`${activeArticleModal.shortTitle} - Góc ${idx + 1}`}
+                              loading="lazy"
+                              decoding="async"
+                              className="w-full h-full object-cover"
+                            />
+                            {idx === 0 && activeArticleModal.mediaType === 'video' && (
+                              <span className="absolute bottom-0.5 inset-x-0.5 bg-[#13110F]/85 text-[#FBF9F5] text-[10px] font-semibold rounded px-1 text-center">
+                                VIDEO
+                              </span>
+                            )}
+                          </button>
                         )
-                      }
-                      className="px-4 py-2.5 rounded-xl bg-white hover:bg-[#FAF2E1] text-[#1C1917] border border-[#C69C4E] text-xs sm:text-sm font-extrabold flex items-center gap-1.5 cursor-pointer"
-                    >
-                      <Download className="w-4 h-4 text-[#8A5A14]" />
-                      <span>Tải Ảnh Đang Xem Có Chữ Tuyến Hoa</span>
-                    </button>
-                  )}
-                  <button
-                    type="button"
-                    onClick={() => handleCopyPost(activeArticleModal)}
-                    className="px-4 py-2.5 rounded-xl bg-[#F3DFB8] hover:bg-[#E8CE9B] text-[#1C1917] border border-[#C69C4E] text-xs sm:text-sm font-extrabold flex items-center gap-1.5 cursor-pointer"
-                  >
-                    <Copy className="w-4 h-4 text-[#7A4E0E]" />
-                    <span>Copy Bài Đăng Facebook/Zalo</span>
-                  </button>
+                      )}
+                    </div>
+                  </div>
+                )}
+
+              {/* Primary Customer Action Row */}
+              <div className="flex flex-wrap items-center justify-between gap-3 bg-[#FBF9F5] p-4 rounded-md border border-[#E6DFD2]">
+                <div>
+                  <div className="text-xs text-stone-500">
+                    Giá tham khảo tại Ngọc Tuyến – Tuyến Hoa
+                  </div>
+                  <div className="text-xl font-semibold font-mono text-[#8B672E] tabular-nums">
+                    {activeArticleModal.priceDisplay}
+                  </div>
                 </div>
+                <button
+                  type="button"
+                  onClick={() => {
+                    handlePrimaryPostAction(activeArticleModal);
+                    setActiveArticleModal(null);
+                  }}
+                  className="btn-luxury-primary px-6 py-2.5 rounded-md text-sm font-medium flex items-center gap-2 cursor-pointer"
+                >
+                  {CONSULTATION_ONLY_CODES.has(activeArticleModal.code) ? (
+                    <>
+                      <CalendarCheck className="w-4 h-4 text-[#D9BA7C]" />
+                      <span>Đặt Lịch Tư Vấn &amp; Khảo Sát</span>
+                    </>
+                  ) : (
+                    <>
+                      <ShoppingBag className="w-4 h-4 text-[#D9BA7C]" />
+                      <span>Thêm Vào Giỏ Hàng</span>
+                    </>
+                  )}
+                </button>
               </div>
 
-              <div className="bg-[#FCF8F0] rounded-2xl p-4 sm:p-5 border border-[#E2D4B8] space-y-2.5">
-                <div className="text-base font-extrabold text-[#1C1917]">
-                  Chú Thích Chi Tiết ({activeArticleModal.code}):
+              {/* Specifications & Annotations */}
+              <div className="bg-[#FBF9F5] rounded-md p-4 sm:p-5 border border-[#EAE2D3] space-y-2.5">
+                <div className="text-xs font-semibold text-[#13110F] uppercase tracking-[0.14em]">
+                  Thông Tin Chi Tiết ({activeArticleModal.code})
                 </div>
-                <ul className="space-y-2 text-sm sm:text-base text-stone-800">
+                <ul className="space-y-2 text-sm text-stone-700">
                   {activeArticleModal.visualAnnotations.map((note, idx) => (
                     <li key={idx} className="flex items-start gap-2.5">
-                      <CheckCircle2 className="w-4 h-4 text-[#8A5A14] shrink-0 mt-1" />
+                      <CheckCircle2 className="w-4 h-4 text-[#8B672E] shrink-0 mt-0.5" />
                       <span>
-                        <strong>{note.label}:</strong> {note.detail}
+                        <strong className="font-semibold text-[#13110F]">{note.label}:</strong>{' '}
+                        {note.detail}
                       </span>
                     </li>
                   ))}
                 </ul>
               </div>
 
-              <div className="space-y-2.5 bg-white p-4 sm:p-5 rounded-2xl border border-[#E2D4B8]">
-                <div className="text-base font-extrabold text-[#1C1917]">
-                  Bài Viết Giới Thiệu Trên Website Tuyến Hoa:
+              {/* Editorial Description */}
+              <div className="space-y-2.5 bg-white p-4 sm:p-5 rounded-md border border-[#EAE2D3]">
+                <div className="text-xs font-semibold text-[#13110F] uppercase tracking-[0.14em]">
+                  Giới Thiệu Sản Phẩm
                 </div>
                 {activeArticleModal.articleParagraphs.map((para, idx) => (
-                  <p key={idx} className="text-sm sm:text-base text-stone-800 leading-relaxed">
+                  <p key={idx} className="text-sm sm:text-base text-stone-700 leading-relaxed">
                     {para}
                   </p>
                 ))}
               </div>
 
-              <div className="bg-[#FDF8EE] rounded-2xl p-4 sm:p-5 border border-[#D8B670] space-y-2.5">
+              {/* Full Price Tier Ledger */}
+              <div className="bg-[#FBF9F5] rounded-md p-4 sm:p-5 border border-[#E6DFD2] space-y-2.5">
                 <div className="flex items-center justify-between">
-                  <span className="text-base font-extrabold text-[#1C1917]">Bảng Giá Theo Kích Thước:</span>
-                  <span className="text-xl font-extrabold text-[#7A4E0E] font-mono">
+                  <span className="text-xs font-semibold text-[#13110F] uppercase tracking-[0.14em]">
+                    Bảng Giá Theo Kích Thước &amp; Hạng Mục
+                  </span>
+                  <span className="text-lg font-semibold text-[#8B672E] font-mono">
                     {activeArticleModal.priceDisplay}
                   </span>
                 </div>
-                <div className="divide-y divide-[#EAE0CE] text-sm sm:text-base">
+                <div className="divide-y divide-[#EAE0CE] text-sm">
                   {activeArticleModal.marketPriceTiers.map((tier, idx) => (
                     <div key={idx} className="py-2.5 flex items-center justify-between gap-2">
-                      <span className="font-bold text-[#1C1917]">{tier.sizeOrOption}</span>
-                      <span className="font-mono">
+                      <span className="font-medium text-[#13110F]">{tier.sizeOrOption}</span>
+                      <span className="font-mono shrink-0">
                         <span className="line-through text-stone-400 mr-2">{tier.marketPrice}</span>
-                        <strong className="text-[#7A4E0E]">{tier.storePrice}</strong>
+                        <strong className="text-[#8B672E] font-semibold">{tier.storePrice}</strong>
                       </span>
                     </div>
                   ))}
                 </div>
               </div>
 
-              <div className="bg-[#FAF4E6] text-[#1C1917] rounded-2xl p-4 sm:p-5 border border-[#D8B670] space-y-2.5">
-                <div className="flex items-center justify-between">
-                  <span className="text-sm sm:text-base font-extrabold text-[#8A5A14]">
-                    NỘI DUNG BÀI ĐĂNG FACEBOOK / ZALO:
+              {/* Discreet Share / Owner Publishing Tools inside Modal */}
+              <div className="border-t border-[#EAE0CE] pt-4 space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="text-xs font-medium text-stone-500">
+                    Công cụ chia sẻ &amp; đăng bài:
                   </span>
-                  <button
-                    type="button"
-                    onClick={() => handleCopyPost(activeArticleModal)}
-                    className="px-3.5 py-1.5 rounded-xl bg-white hover:bg-[#F3DFB8] text-[#1C1917] border border-[#C69C4E] text-xs sm:text-sm font-extrabold flex items-center gap-1.5 cursor-pointer"
-                  >
-                    <Copy className="w-3.5 h-3.5 text-[#7A4E0E]" />
-                    <span>Copy Bài Viết</span>
-                  </button>
+                  <div className="flex flex-wrap items-center gap-2">
+                    {activeArticleModal.mediaType === 'image' && (
+                      <button
+                        type="button"
+                        onClick={() =>
+                          handleDownloadPostBrandedImage(
+                            activeArticleModal,
+                            activeGalleryImg || activeArticleModal.imageUrl
+                          )
+                        }
+                        className="btn-luxury-outline px-3.5 py-2 rounded-md text-xs font-medium flex items-center gap-1.5 cursor-pointer"
+                      >
+                        <Download className="w-3.5 h-3.5" />
+                        <span>Tải Ảnh Đang Xem</span>
+                      </button>
+                    )}
+                    <button
+                      type="button"
+                      onClick={() => handleCopyPost(activeArticleModal)}
+                      className="btn-luxury-gold px-3.5 py-2 rounded-md text-xs font-medium flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <Copy className="w-3.5 h-3.5 text-[#8B672E]" />
+                      <span>Copy Bài Đăng Facebook/Zalo</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setShowModalFbCopy((prev) => !prev)}
+                      className="px-3 py-2 text-xs font-medium text-[#8B672E] hover:text-[#13110F] cursor-pointer"
+                    >
+                      {showModalFbCopy ? 'Ẩn văn bản mẫu' : 'Xem văn bản mẫu'}
+                    </button>
+                  </div>
                 </div>
-                <pre className="text-sm sm:text-base text-[#1C1917] whitespace-pre-wrap font-sans leading-relaxed bg-white p-4 rounded-xl border border-[#E2D4B8]">
-                  {activeArticleModal.facebookPostCopy}
-                </pre>
+
+                {(isOwnerMode || showModalFbCopy) && (
+                  <pre className="text-xs sm:text-sm text-stone-700 whitespace-pre-wrap font-sans leading-relaxed bg-[#FBF9F5] p-4 rounded-md border border-[#EAE2D3]">
+                    {activeArticleModal.facebookPostCopy}
+                  </pre>
+                )}
               </div>
             </motion.div>
           </motion.div>

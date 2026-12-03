@@ -3,7 +3,27 @@ import { motion } from 'motion/react';
 import { STORE_INFO } from '../data/products';
 import { MapPin, Phone, Clock, MessageCircle, CheckCircle2 } from 'lucide-react';
 
+interface StoreLocationAndTrustProps {
+  embedded?: boolean;
+}
+
 const SHOWROOM_PHOTOS = [
+  {
+    id: 'nha-may-showroom-ngoc-tuyen-dong-xanh',
+    src: '/assets/aistudio/Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.png',
+    badge: 'Tổ Hợp Nhà Máy & Showroom · Năng Lượng Xanh',
+    title: 'Nhà Máy – Showroom Ngọc Tuyến: May Rèm & Chăn Ga Gối Đệm',
+    caption:
+      'Tổ hợp sản xuất may gia công rèm cửa, chăn ga gối đệm quy mô công nghiệp kết hợp Showroom mặt kính trưng bày phòng ngủ mẫu và đội xe tải Ngọc Tuyến giao lắp tận nhà.',
+  },
+  {
+    id: 'xuong-san-xuat-tuong-truyen-thong-ngoc-tuyen',
+    src: '/assets/aistudio/X__ng_t__ng_Ng_c_Tuy_n_truy_n_th_ng_196aaa5d.png',
+    badge: 'Xưởng Sản Xuất Gia Truyền · Tinh Hoa Ẩm Thực Việt',
+    title: 'Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến – "Đậm Đà Hương Vị Quê Hương"',
+    caption:
+      'Không gian ủ chượp hàng trăm chum sành cổ truyền và sân phơi nong đỗ tương vàng tự nhiên theo tôn chỉ "Vì sức khỏe cộng đồng – Vì bữa ăn Việt thêm đậm đà".',
+  },
   {
     id: 'showroom-flagship-panorama-3floors',
     src: '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.png',
@@ -54,119 +74,142 @@ const SHOWROOM_PHOTOS = [
   },
 ];
 
-export const StoreLocationAndTrust: React.FC = () => {
+export const StoreLocationAndTrust: React.FC<StoreLocationAndTrustProps> = ({
+  embedded = false,
+}) => {
   return (
     <section
-      aria-label="Hình ảnh Showroom Tuyến Hoa và Địa chỉ liên hệ"
-      className="py-9 md:py-12 bg-[#FAF5EA]/70 border-t border-[#E5DEC9]"
+      aria-label="Không Gian Showroom và Nhà Máy Ngọc Tuyến – Tuyến Hoa"
+      className={
+        embedded
+          ? 'bg-[#13110F] text-[#FBF9F5] rounded-lg border border-[#2C2620] overflow-hidden py-10 px-6 sm:p-10 lg:p-12'
+          : 'bg-[#13110F] text-[#FBF9F5] py-16 sm:py-20 lg:py-24 border-t border-[#2A241E]'
+      }
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className={embedded ? 'space-y-10' : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12'}>
+        {/* Top Architectural Header & Concierge CTAs */}
         <motion.div
-          initial={{ opacity: 0, y: 24 }}
+          initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-          className="bg-white rounded-3xl border-2 border-[#E2D4B8] shadow-[0_12px_36px_-12px_rgba(140,98,36,0.08)] p-5 sm:p-7 space-y-6"
+          className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-white/10"
         >
-          {/* Top Header & Contact Info Row */}
-          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-[#EAE0CE]">
-            <div className="space-y-2">
-              <div className="flex items-center gap-3 text-xs font-medium uppercase tracking-[0.16em] text-[#8C6224]">
-                <span className="w-8 h-[1px] bg-[#9A7232] shrink-0" aria-hidden="true" />
-                <span>Tổ Hợp Showroom Flagship 3 Tầng · Ngọc Tuyến – Tuyến Hoa</span>
-              </div>
-              <h2 className="text-2xl sm:text-3xl font-display font-semibold text-[#181615]">
-                Không Gian Trưng Bày Chăn Ga Gối Đệm &amp; Phông Rèm Ngọc Tuyến – Tuyến Hoa
-              </h2>
-              <p className="text-sm sm:text-base text-stone-600 font-normal">
-                Chiêm ngưỡng phối cảnh kiến trúc Showroom 3 tầng lô góc 2 mặt tiền, sa bàn 3D và sảnh tiệc cưới hoàng gia tại Chợ Cháy – Ứng Hòa – Hà Nội.
-              </p>
+          <div className="space-y-3 max-w-2xl">
+            <div className="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#D9BA7C]">
+              <span className="w-8 h-[1px] bg-[#D9BA7C] shrink-0" aria-hidden="true" />
+              <span>Tổ Hợp Nhà Máy &amp; Showroom 3 Tầng · Ngọc Tuyến – Tuyến Hoa</span>
             </div>
-
-            <div className="flex flex-wrap items-center gap-3 shrink-0">
-              <a
-                href={`tel:${STORE_INFO.hotline}`}
-                className="btn-luxury-primary px-5 py-3 rounded-xl text-sm font-medium flex items-center gap-2 transition-colors whitespace-nowrap"
-              >
-                <Phone className="w-4 h-4 text-[#DFC082]" />
-                <span className="font-mono tabular-nums">Hotline: {STORE_INFO.hotlineDisplay}</span>
-              </a>
-              <a
-                href={STORE_INFO.zaloUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="px-5 py-3 bg-[#FAF8F5] hover:bg-[#F2ECE1] text-[#181615] border border-[#D8CBB5] rounded-xl text-sm font-medium flex items-center gap-2 transition-colors whitespace-nowrap"
-              >
-                <MessageCircle className="w-4 h-4 text-[#8C6224]" />
-                <span>Nhắn Zalo Báo Giá</span>
-              </a>
-            </div>
+            <h2 className="text-3xl sm:text-4xl font-editorial font-semibold text-[#FBF9F5] leading-tight">
+              Không Gian Trưng Bày &amp; Xưởng Sản Xuất Trực Tiếp Tại Chợ Cháy
+            </h2>
+            <p className="text-sm sm:text-[15px] text-stone-300/90 leading-relaxed">
+              Chiêm ngưỡng tổ hợp Nhà Máy may rèm &amp; chăn ga, Showroom 3 tầng lô góc 2 mặt tiền,
+              Xưởng Tương truyền thống và không gian sảnh tiệc cưới tại Ứng Hòa, Hà Nội.
+            </p>
           </div>
 
-          {/* 6 Showroom & Wedding Hall Photos Grid with Clean Unboxed Captions */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {SHOWROOM_PHOTOS.map((photo, index) => (
-              <motion.figure
-                key={photo.id}
-                initial={{ opacity: 0, y: 18 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.45, delay: index * 0.06 }}
-                data-testid={`showroom-figure-${photo.id}`}
-                className="luxury-card rounded-2xl overflow-hidden border border-[#E8E0D2] bg-white flex flex-col justify-between"
-              >
-                <div className="relative aspect-16/10 bg-[#FAF8F5] overflow-hidden border-b border-[#EFE9DC]">
-                  <img
-                    src={photo.src}
-                    alt={photo.title}
-                    referrerPolicy="no-referrer"
-                    className="w-full h-full object-cover hover:scale-103 transition-transform duration-700"
-                  />
-                </div>
-                <figcaption className="p-5 space-y-1.5 bg-white flex-1 flex flex-col justify-between">
-                  <div className="space-y-1.5">
-                    <div className="text-xs font-medium uppercase tracking-[0.12em] text-[#8C6224]">
-                      {photo.badge}
-                    </div>
-                    <h3 className="text-lg font-display font-semibold text-[#181615]">
-                      {photo.title}
-                    </h3>
-                  </div>
-                  <p className="text-sm text-stone-600 leading-relaxed font-normal pt-1">
-                    {photo.caption}
-                  </p>
-                </figcaption>
-              </motion.figure>
-            ))}
-          </div>
-
-          {/* Bottom Large Store Info Boxes */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5 text-sm sm:text-base text-stone-800">
-            <div className="flex items-start gap-3 bg-[#FCF9F3] p-4 rounded-2xl border border-[#E2D4B8]">
-              <MapPin className="w-5 h-5 text-[#8A5A14] shrink-0 mt-0.5" />
-              <div>
-                <strong className="text-[#1C1917] font-extrabold block">Địa chỉ Showroom:</strong>
-                <span>Chợ Cháy, Huyện Ứng Hòa, Hà Nội</span>
-              </div>
-            </div>
-
-            <div className="flex items-start gap-3 bg-[#FCF9F3] p-4 rounded-2xl border border-[#E2D4B8]">
-              <Clock className="w-5 h-5 text-[#8A5A14] shrink-0 mt-0.5" />
-              <div>
-                <strong className="text-[#1C1917] font-extrabold block">Giờ mở cửa:</strong>
-                <span>06:30 – 21:00 (Tất cả các ngày)</span>
-              </div>
-            </div>
-
-            <div className="flex items-start gap-3 bg-[#FDF6E7] p-4 rounded-2xl border border-[#D8B670]">
-              <CheckCircle2 className="w-5 h-5 text-[#7A4E0E] shrink-0 mt-0.5" />
-              <div>
-                <strong className="text-[#1C1917] font-extrabold block">Dịch vụ tận nơi:</strong>
-                <span>Miễn phí mang mẫu, đo đạc &amp; lắp đặt</span>
-              </div>
-            </div>
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
+            <a
+              href={`tel:${STORE_INFO.hotline}`}
+              className="btn-luxury-champagne px-5 py-3 rounded-md text-xs sm:text-sm font-semibold flex items-center gap-2 whitespace-nowrap"
+            >
+              <Phone className="w-4 h-4 shrink-0" />
+              <span className="font-mono tabular-nums">Hotline: {STORE_INFO.hotlineDisplay}</span>
+            </a>
+            <a
+              href={STORE_INFO.zaloUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="btn-luxury-glass px-5 py-3 rounded-md text-xs sm:text-sm font-medium flex items-center gap-2 whitespace-nowrap"
+            >
+              <MessageCircle className="w-4 h-4 text-[#D9BA7C] shrink-0" />
+              <span>Nhắn Zalo Báo Giá</span>
+            </a>
           </div>
         </motion.div>
+
+        {/* Dark Obsidian Gallery Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+          {SHOWROOM_PHOTOS.map((photo, index) => (
+            <motion.figure
+              key={photo.id}
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.45, delay: Math.min(index * 0.04, 0.24) }}
+              data-testid={`showroom-figure-${photo.id}`}
+              className="group rounded-lg overflow-hidden border border-[#2C2620] hover:border-[#B69152] bg-[#1B1815] transition-all duration-400 hover:-translate-y-1 flex flex-col justify-between"
+            >
+              <div className="relative aspect-16/10 bg-[#0F0D0B] overflow-hidden border-b border-[#2C2620]">
+                <img
+                  src={photo.src}
+                  alt={photo.title}
+                  loading="lazy"
+                  decoding="async"
+                  referrerPolicy="no-referrer"
+                  className="w-full h-full object-cover group-hover:scale-106 transition-transform duration-700 ease-out"
+                />
+                <div
+                  className="absolute inset-0 bg-gradient-to-t from-[#13110F]/45 via-transparent to-transparent opacity-60 group-hover:opacity-25 transition-opacity duration-500 pointer-events-none"
+                  aria-hidden="true"
+                />
+              </div>
+              <figcaption className="p-4 sm:p-5 space-y-2 flex-1 flex flex-col justify-between">
+                <div className="space-y-1.5">
+                  <div className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#D9BA7C] line-clamp-1">
+                    {photo.badge}
+                  </div>
+                  <h3 className="text-[15px] font-editorial font-semibold text-[#FBF9F5] group-hover:text-[#E5C98E] transition-colors leading-snug line-clamp-2">
+                    {photo.title}
+                  </h3>
+                </div>
+                <p className="text-xs text-stone-400 leading-relaxed line-clamp-3 pt-1">
+                  {photo.caption}
+                </p>
+              </figcaption>
+            </motion.figure>
+          ))}
+        </div>
+
+        {/* Bottom Architectural 3-Column Hairline Info Strip */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-white/10 border border-white/10 rounded-lg overflow-hidden text-sm">
+          <div className="flex items-start gap-3.5 bg-[#181512] p-5 hover:bg-[#1F1B17] transition-colors">
+            <MapPin className="w-5 h-5 text-[#D9BA7C] shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-[#FBF9F5] font-semibold block text-xs uppercase tracking-[0.12em]">
+                Địa chỉ Showroom
+              </strong>
+              <span className="text-stone-300 text-sm mt-1 block">
+                Chợ Cháy, Huyện Ứng Hòa, Hà Nội
+              </span>
+            </div>
+          </div>
+
+          <div className="flex items-start gap-3.5 bg-[#181512] p-5 hover:bg-[#1F1B17] transition-colors">
+            <Clock className="w-5 h-5 text-[#D9BA7C] shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-[#FBF9F5] font-semibold block text-xs uppercase tracking-[0.12em]">
+                Giờ mở cửa
+              </strong>
+              <span className="text-stone-300 text-sm mt-1 block">
+                06:30 – 21:00 (Tất cả các ngày)
+              </span>
+            </div>
+          </div>
+
+          <div className="flex items-start gap-3.5 bg-[#181512] p-5 hover:bg-[#1F1B17] transition-colors">
+            <CheckCircle2 className="w-5 h-5 text-[#D9BA7C] shrink-0 mt-0.5" />
+            <div>
+              <strong className="text-[#FBF9F5] font-semibold block text-xs uppercase tracking-[0.12em]">
+                Dịch vụ tận nơi
+              </strong>
+              <span className="text-stone-300 text-sm mt-1 block">
+                Miễn phí mang mẫu, đo đạc &amp; lắp đặt
+              </span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

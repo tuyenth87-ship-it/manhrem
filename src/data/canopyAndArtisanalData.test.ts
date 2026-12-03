@@ -42,11 +42,11 @@ test('Multi-set Màn khung order applies 50,000 VND/set discount and calculates 
   assert.equal(comboOrder.finalTotal, 3650000);
 });
 
-test('Deduplication removes all duplicate primary and secondary images across all 78 annotated posts', () => {
+test('Deduplication removes all duplicate primary and secondary images across all 80 annotated posts', () => {
   const dedupedPosts = getDeduplicatedProductPosts();
-  assert.equal(dedupedPosts.length, 78);
-  assert.equal(ANNOTATED_PRODUCT_POSTS.length, 78);
-  assert.equal(MARKET_PRICE_SUMMARY_TABLE.length, 34);
+  assert.equal(dedupedPosts.length, 80);
+  assert.equal(ANNOTATED_PRODUCT_POSTS.length, 80);
+  assert.equal(MARKET_PRICE_SUMMARY_TABLE.length, 36);
 
   // Verify no two posts share the exact same primary imageUrl
   const primaryImages = dedupedPosts.map((p) => p.imageUrl);
@@ -82,17 +82,36 @@ test('Deduplication removes all duplicate primary and secondary images across al
   }
 
   // Verify deduplication summary accounting
-  assert.equal(DEDUPLICATION_SUMMARY.totalUploaded, 474);
-  assert.equal(DEDUPLICATION_SUMMARY.totalRemovedDuplicates, 66);
-  assert.equal(DEDUPLICATION_SUMMARY.totalUniquePublished, 408);
-  assert.equal(DEDUPLICATION_SUMMARY.groups.length, 24);
+  assert.equal(DEDUPLICATION_SUMMARY.totalUploaded, 477);
+  assert.equal(DEDUPLICATION_SUMMARY.totalRemovedDuplicates, 67);
+  assert.equal(DEDUPLICATION_SUMMARY.totalUniquePublished, 410);
+  assert.equal(DEDUPLICATION_SUMMARY.groups.length, 25);
 });
 
 test('All annotated products have market price tiers, visual annotations, specs, and clear Facebook post copy', () => {
   const canopyAndBeddingItems = filterAnnotatedProducts('man-khung-1tr');
   assert.equal(canopyAndBeddingItems.length, 40);
 
-  // Verify the 2 newest Wedding Hall Drapery (SK-NT-01) & Flagship 3-Story Showroom (SR-NT-03) posts covering all 4 uploaded images
+  // Verify the 2 newest Factory-Showroom (NM-NT-01) & Traditional Soy Sauce Workshop (TNT-XUONG-01) posts
+  const nmNt01 = getCanopyProductById('NM-NT-01');
+  assert.ok(nmNt01);
+  assert.equal(nmNt01?.numericPrice, 600000);
+  assert.equal(
+    nmNt01?.imageUrl,
+    '/assets/aistudio/Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.png'
+  );
+  assert.equal(Object.keys(nmNt01?.imageCaptions || {}).length, 1);
+
+  const tntXuong01 = getCanopyProductById('TNT-XUONG-01');
+  assert.ok(tntXuong01);
+  assert.equal(tntXuong01?.numericPrice, 65000);
+  assert.equal(
+    tntXuong01?.imageUrl,
+    '/assets/aistudio/X__ng_t__ng_Ng_c_Tuy_n_truy_n_th_ng_196aaa5d.png'
+  );
+  assert.equal(Object.keys(tntXuong01?.imageCaptions || {}).length, 1);
+
+  // Verify the 2 Wedding Hall Drapery (SK-NT-01) & Flagship 3-Story Showroom (SR-NT-03) posts covering all 4 uploaded images
   const skNt01 = getCanopyProductById('SK-NT-01');
   assert.ok(skNt01);
   assert.equal(skNt01?.numericPrice, 380000);
@@ -344,10 +363,12 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.equal(videoVongXep?.mediaType, 'video');
   assert.equal(videoVongXep?.numericPrice, 550000);
 
-  // Verify the newly added Wedding Hall + Flagship Showroom + Jacquard Tencel posts + ELAN Mattress posts + Wallpaper + bamboo blind posts are at the very top
+  // Verify the newly added Factory-Showroom + Soy Sauce Workshop + Wedding Hall + Flagship Showroom + Jacquard Tencel posts are at the very top
   assert.deepEqual(
-    ANNOTATED_PRODUCT_POSTS.slice(0, 15).map((p) => p.code),
+    ANNOTATED_PRODUCT_POSTS.slice(0, 17).map((p) => p.code),
     [
+      'NM-NT-01',
+      'TNT-XUONG-01',
       'SK-NT-01',
       'SR-NT-03',
       'CGL-JC-01',
@@ -461,13 +482,13 @@ test('All annotated products have market price tiers, visual annotations, specs,
   }
 
   const tuongItems = filterAnnotatedProducts('tuong-ngoc-tuyen');
-  assert.equal(tuongItems.length, 4);
+  assert.equal(tuongItems.length, 5);
   for (const item of tuongItems) {
     assert.ok(item.marketPriceTiers.length >= 3);
   }
 
   const projectItems = filterAnnotatedProducts('cong-trinh-video');
-  assert.equal(projectItems.length, 34);
+  assert.equal(projectItems.length, 35);
   for (const item of projectItems) {
     assert.ok(item.marketPriceTiers.length >= 3);
   }
