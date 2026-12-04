@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Calculator, CheckCircle2, PhoneCall, Ruler, Sparkles, Plus, Minus } from 'lucide-react';
-import { STORE_INFO } from '../data/products';
+import { STORE_INFO } from '../data/storeInfo';
 import { CartItem } from '../types/store';
 
 interface CurtainEstimatorProps {

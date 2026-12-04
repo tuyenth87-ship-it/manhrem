@@ -1,7 +1,7 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { BAMBOO_ARTWORKS, BAMBOO_CATEGORIES, BambooArtwork, BambooCategory } from '../data/bambooCurtainArtworks';
-import { STORE_INFO } from '../data/products';
+import { STORE_INFO } from '../data/storeInfo';
 import { 
   Search, 
   Sparkles, 

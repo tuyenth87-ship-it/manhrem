@@ -35,25 +35,26 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
       <div className="fixed inset-y-0 right-0 max-w-full flex w-full sm:max-w-md">
         <div className="w-full bg-white shadow-2xl flex flex-col justify-between overflow-hidden">
           {/* Header */}
-          <div className="px-4 sm:px-6 py-3.5 border-b border-stone-200 flex items-center justify-between bg-stone-50/90">
+          <div className="px-4 sm:px-6 py-3.5 border-b border-[#E3DDD2] flex items-center justify-between bg-[#FAF7F2]">
             <div className="flex items-center gap-2">
-              <ShoppingBag className="w-5 h-5 text-amber-900" />
-              <h2 className="text-sm sm:text-base font-bold text-stone-900">
+              <ShoppingBag className="w-5 h-5 text-[#842029]" />
+              <h2 className="text-sm sm:text-base font-editorial font-semibold text-[#11382B]">
                 Giỏ Hàng Tuyến Hoa ({totalItemCount})
               </h2>
             </div>
             <button
               type="button"
               onClick={onClose}
-              className="min-w-[40px] min-h-[40px] flex items-center justify-center rounded-full text-stone-500 hover:text-stone-800 hover:bg-stone-200/60 transition-colors"
+              aria-label="Đóng giỏ hàng"
+              className="min-w-[40px] min-h-[40px] flex items-center justify-center rounded-full text-stone-500 hover:text-[#11382B] hover:bg-[#EFE9DC] transition-colors cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
           </div>
 
           {/* Location trust strip */}
-          <div className="px-4 py-2 bg-amber-50/80 border-b border-amber-100 flex items-center gap-2 text-[11px] sm:text-xs text-amber-950 font-medium">
-            <MapPin className="w-4 h-4 text-amber-700 shrink-0" />
+          <div className="px-4 py-2 bg-[#F4EFE6] border-b border-[#E3DDD2] flex items-center gap-2 text-[11px] sm:text-xs text-[#11382B] font-medium">
+            <MapPin className="w-4 h-4 text-[#842029] shrink-0" />
             <span>Miễn phí giao hàng &amp; kê đệm tại huyện Ứng Hòa</span>
           </div>
 
@@ -61,17 +62,17 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
           <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-3.5">
             {items.length === 0 ? (
               <div className="h-full flex flex-col items-center justify-center text-center py-12 space-y-3">
-                <div className="w-14 h-14 rounded-full bg-stone-100 flex items-center justify-center text-stone-400">
+                <div className="w-14 h-14 rounded-full bg-[#FAF7F2] border border-[#E3DDD2] flex items-center justify-center text-[#842029]">
                   <ShoppingBag className="w-7 h-7" />
                 </div>
-                <h3 className="text-sm font-semibold text-stone-800">Giỏ hàng chưa có sản phẩm nào</h3>
+                <h3 className="text-sm font-semibold text-[#11382B]">Giỏ hàng chưa có sản phẩm nào</h3>
                 <p className="text-xs text-stone-500 max-w-xs">
                   Chọn các mẫu đệm Vikosan, Everon, rèm cầu vồng hoặc chiếu trúc tại Tuyến Hoa Chợ Cháy.
                 </p>
                 <button
                   type="button"
                   onClick={onClose}
-                  className="min-h-[44px] px-5 py-2.5 bg-stone-900 text-white rounded-xl text-xs font-semibold hover:bg-stone-800 transition-colors"
+                  className="btn-luxury-primary min-h-[44px] px-5 py-2.5 rounded-md text-xs font-semibold cursor-pointer"
                 >
                   Tiếp Tục Xem Hàng
                 </button>
@@ -80,18 +81,18 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
               items.map((item) => (
                 <div
                   key={`${item.productId}-${item.variantId}`}
-                  className="p-3 sm:p-3.5 rounded-2xl border border-stone-200 bg-stone-50/50 flex flex-col justify-between space-y-3"
+                  className="p-3 sm:p-3.5 rounded-xl border border-[#E3DDD2] bg-[#FAF7F2]/70 flex flex-col justify-between space-y-3"
                 >
                   <div className="flex justify-between items-start gap-2">
                     <div>
-                      <h4 className="text-xs sm:text-sm font-semibold text-stone-900 leading-snug">
+                      <h4 className="text-xs sm:text-sm font-semibold text-[#11382B] leading-snug">
                         {item.productName}
                       </h4>
                       <div className="text-[11px] sm:text-xs text-stone-500 mt-0.5">
-                        Quy cách: <span className="text-stone-800 font-medium">{item.size}</span>
+                        Quy cách: <span className="text-[#11382B] font-medium">{item.size}</span>
                       </div>
                       {item.customNote && (
-                        <div className="text-[10px] text-amber-800 mt-1 italic">
+                        <div className="text-[10px] text-[#842029] mt-1 italic">
                           {item.customNote}
                         </div>
                       )}
@@ -99,26 +100,26 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                     <button
                       type="button"
                       onClick={() => onRemoveItem(item.productId, item.variantId)}
-                      className="min-w-[36px] min-h-[36px] flex items-center justify-center text-stone-400 hover:text-rose-600 transition-colors -mr-1 -mt-1"
+                      className="min-w-[36px] min-h-[36px] flex items-center justify-center text-stone-400 hover:text-[#842029] transition-colors -mr-1 -mt-1 cursor-pointer"
                       title="Xóa"
                     >
                       <Trash2 className="w-4 h-4" />
                     </button>
                   </div>
 
-                  <div className="flex items-center justify-between pt-2 border-t border-stone-200/60">
+                  <div className="flex items-center justify-between pt-2 border-t border-[#E3DDD2]/70">
                     {/* Stepper with 44px hitboxes */}
-                    <div className="flex items-center border border-stone-300 rounded-xl bg-white overflow-hidden">
+                    <div className="flex items-center border border-[#D4CCBD] rounded-lg bg-white overflow-hidden">
                       <button
                         type="button"
                         onClick={() =>
                           onUpdateQuantity(item.productId, item.variantId, item.quantity - 1)
                         }
-                        className="min-w-[38px] min-h-[38px] flex items-center justify-center text-stone-600 hover:bg-stone-100 active:bg-stone-200 transition-colors"
+                        className="min-w-[38px] min-h-[38px] flex items-center justify-center text-[#11382B] hover:bg-[#FAF7F2] transition-colors cursor-pointer"
                       >
                         <Minus className="w-3.5 h-3.5" />
                       </button>
-                      <span className="px-3 py-0.5 text-xs font-bold font-mono text-stone-900">
+                      <span className="px-3 py-0.5 text-xs font-bold font-mono text-[#11382B]">
                         {item.quantity}
                       </span>
                       <button
@@ -126,7 +127,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                         onClick={() =>
                           onUpdateQuantity(item.productId, item.variantId, item.quantity + 1)
                         }
-                        className="min-w-[38px] min-h-[38px] flex items-center justify-center text-stone-600 hover:bg-stone-100 active:bg-stone-200 transition-colors"
+                        className="min-w-[38px] min-h-[38px] flex items-center justify-center text-[#11382B] hover:bg-[#FAF7F2] transition-colors cursor-pointer"
                       >
                         <Plus className="w-3.5 h-3.5" />
                       </button>
@@ -134,7 +135,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
 
                     {/* Price */}
                     <div className="text-right">
-                      <div className="text-xs sm:text-sm font-bold text-stone-900 font-mono tabular-nums">
+                      <div className="text-xs sm:text-sm font-bold text-[#842029] font-mono tabular-nums">
                         {(item.price * item.quantity).toLocaleString('vi-VN')} đ
                       </div>
                       {item.quantity > 1 && (
@@ -151,7 +152,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
 
           {/* Sticky Checkout Footer */}
           {items.length > 0 && (
-            <div className="p-4 sm:p-6 border-t border-stone-200 bg-stone-50/90 space-y-3.5">
+            <div className="p-4 sm:p-6 border-t border-[#E3DDD2] bg-[#FAF7F2] space-y-3.5">
               <div className="space-y-1 text-xs">
                 <div className="flex justify-between text-stone-600">
                   <span>Tạm tính tiền hàng:</span>
@@ -159,28 +160,28 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                 </div>
                 <div className="flex justify-between text-stone-600">
                   <span>Vận chuyển tại Ứng Hòa:</span>
-                  <span className="text-emerald-700 font-medium">Miễn phí 100%</span>
+                  <span className="text-[#11382B] font-medium">Miễn phí 100%</span>
                 </div>
-                <div className="flex justify-between text-sm sm:text-base font-bold text-stone-900 pt-1.5 border-t border-stone-200">
+                <div className="flex justify-between text-sm sm:text-base font-bold text-[#11382B] pt-1.5 border-t border-[#E3DDD2]">
                   <span>Tổng thanh toán:</span>
-                  <span className="font-mono tabular-nums text-base sm:text-lg text-amber-950">
+                  <span className="font-mono tabular-nums text-base sm:text-lg text-[#842029]">
                     {totalAmount.toLocaleString('vi-VN')} đ
                   </span>
                 </div>
               </div>
 
               <div className="flex items-center gap-1.5 text-[10px] sm:text-[11px] text-stone-500">
-                <ShieldCheck className="w-3.5 h-3.5 text-emerald-700 shrink-0" />
+                <ShieldCheck className="w-3.5 h-3.5 text-[#11382B] shrink-0" />
                 <span>Kiểm tra hàng nguyên tem mác trước khi thanh toán.</span>
               </div>
 
               <button
                 type="button"
                 onClick={onProceedToCheckout}
-                className="w-full min-h-[48px] flex items-center justify-center gap-2 py-3 px-4 bg-stone-900 hover:bg-stone-800 active:bg-stone-950 text-white rounded-2xl text-xs sm:text-sm font-semibold transition-all shadow-md"
+                className="btn-luxury-primary w-full min-h-[48px] flex items-center justify-center gap-2 py-3 px-4 rounded-md text-xs sm:text-sm font-semibold cursor-pointer shadow-md"
               >
                 <span>Đặt Hàng &amp; Giao Tận Nhà</span>
-                <ArrowRight className="w-4 h-4" />
+                <ArrowRight className="w-4 h-4 text-[#DFB96E]" />
               </button>
             </div>
           )}

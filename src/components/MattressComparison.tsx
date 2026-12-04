@@ -1,6 +1,6 @@
 import React from 'react';
 import { ShieldCheck, Award, CheckCircle2, Star, Phone } from 'lucide-react';
-import { STORE_INFO } from '../data/products';
+import { STORE_INFO } from '../data/storeInfo';
 
 interface MattressBrandComparison {
   brand: string;

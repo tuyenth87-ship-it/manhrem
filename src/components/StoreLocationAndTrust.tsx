@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { STORE_INFO } from '../data/products';
-import { MapPin, Phone, Clock, MessageCircle, CheckCircle2 } from 'lucide-react';
+import { STORE_INFO } from '../data/storeInfo';
+import { MapPin, Phone, Clock, MessageCircle, CheckCircle2, Navigation } from 'lucide-react';
 
 interface StoreLocationAndTrustProps {
   embedded?: boolean;
@@ -82,8 +82,8 @@ export const StoreLocationAndTrust: React.FC<StoreLocationAndTrustProps> = ({
       aria-label="Không Gian Showroom và Nhà Máy Ngọc Tuyến – Tuyến Hoa"
       className={
         embedded
-          ? 'bg-[#13110F] text-[#FBF9F5] rounded-lg border border-[#2C2620] overflow-hidden py-10 px-6 sm:p-10 lg:p-12'
-          : 'bg-[#13110F] text-[#FBF9F5] py-16 sm:py-20 lg:py-24 border-t border-[#2A241E]'
+          ? 'bg-[#0E2E23] text-[#FAF7F2] rounded-lg border border-[#225543] overflow-hidden py-10 px-6 sm:p-10 lg:p-12'
+          : 'section-defer bg-[#0E2E23] text-[#FAF7F2] py-16 sm:py-20 lg:py-24 border-t border-[#1E4C3C]'
       }
     >
       <div className={embedded ? 'space-y-10' : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12'}>
@@ -93,17 +93,17 @@ export const StoreLocationAndTrust: React.FC<StoreLocationAndTrustProps> = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-white/10"
+          className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-white/12"
         >
           <div className="space-y-3 max-w-2xl">
-            <div className="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#D9BA7C]">
-              <span className="w-8 h-[1px] bg-[#D9BA7C] shrink-0" aria-hidden="true" />
+            <div className="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#DFB96E]">
+              <span className="w-8 h-[1px] bg-[#DFB96E] shrink-0" aria-hidden="true" />
               <span>Tổ Hợp Nhà Máy &amp; Showroom 3 Tầng · Ngọc Tuyến – Tuyến Hoa</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl font-editorial font-semibold text-[#FBF9F5] leading-tight">
+            <h2 className="text-3xl sm:text-4xl font-editorial font-semibold text-[#FAF7F2] leading-tight">
               Không Gian Trưng Bày &amp; Xưởng Sản Xuất Trực Tiếp Tại Chợ Cháy
             </h2>
-            <p className="text-sm sm:text-[15px] text-stone-300/90 leading-relaxed">
+            <p className="text-sm sm:text-[15px] text-[#C8DBD3] leading-relaxed">
               Chiêm ngưỡng tổ hợp Nhà Máy may rèm &amp; chăn ga, Showroom 3 tầng lô góc 2 mặt tiền,
               Xưởng Tương truyền thống và không gian sảnh tiệc cưới tại Ứng Hòa, Hà Nội.
             </p>
@@ -118,18 +118,27 @@ export const StoreLocationAndTrust: React.FC<StoreLocationAndTrustProps> = ({
               <span className="font-mono tabular-nums">Hotline: {STORE_INFO.hotlineDisplay}</span>
             </a>
             <a
+              href={STORE_INFO.googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-luxury-glass px-5 py-3 rounded-md text-xs sm:text-sm font-medium flex items-center gap-2 whitespace-nowrap"
+            >
+              <Navigation className="w-4 h-4 text-[#DFB96E] shrink-0" />
+              <span>Chỉ Đường Maps</span>
+            </a>
+            <a
               href={STORE_INFO.zaloUrl}
               target="_blank"
               rel="noreferrer"
               className="btn-luxury-glass px-5 py-3 rounded-md text-xs sm:text-sm font-medium flex items-center gap-2 whitespace-nowrap"
             >
-              <MessageCircle className="w-4 h-4 text-[#D9BA7C] shrink-0" />
-              <span>Nhắn Zalo Báo Giá</span>
+              <MessageCircle className="w-4 h-4 text-[#DFB96E] shrink-0" />
+              <span>Zalo Báo Giá</span>
             </a>
           </div>
         </motion.div>
 
-        {/* Dark Obsidian Gallery Grid */}
+        {/* Deep Imperial Emerald Gallery Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
           {SHOWROOM_PHOTOS.map((photo, index) => (
             <motion.figure
@@ -139,9 +148,9 @@ export const StoreLocationAndTrust: React.FC<StoreLocationAndTrustProps> = ({
               viewport={{ once: true }}
               transition={{ duration: 0.45, delay: Math.min(index * 0.04, 0.24) }}
               data-testid={`showroom-figure-${photo.id}`}
-              className="group rounded-lg overflow-hidden border border-[#2C2620] hover:border-[#B69152] bg-[#1B1815] transition-all duration-400 hover:-translate-y-1 flex flex-col justify-between"
+              className="group rounded-lg overflow-hidden border border-[#225543] hover:border-[#DFB96E] bg-[#143C2F] transition-all duration-400 hover:-translate-y-1 flex flex-col justify-between"
             >
-              <div className="relative aspect-16/10 bg-[#0F0D0B] overflow-hidden border-b border-[#2C2620]">
+              <div className="relative aspect-16/10 bg-[#0B261D] overflow-hidden border-b border-[#225543]">
                 <img
                   src={photo.src}
                   alt={photo.title}
@@ -151,20 +160,20 @@ export const StoreLocationAndTrust: React.FC<StoreLocationAndTrustProps> = ({
                   className="w-full h-full object-cover group-hover:scale-106 transition-transform duration-700 ease-out"
                 />
                 <div
-                  className="absolute inset-0 bg-gradient-to-t from-[#13110F]/45 via-transparent to-transparent opacity-60 group-hover:opacity-25 transition-opacity duration-500 pointer-events-none"
+                  className="absolute inset-0 bg-gradient-to-t from-[#0B261D]/45 via-transparent to-transparent opacity-60 group-hover:opacity-25 transition-opacity duration-500 pointer-events-none"
                   aria-hidden="true"
                 />
               </div>
               <figcaption className="p-4 sm:p-5 space-y-2 flex-1 flex flex-col justify-between">
                 <div className="space-y-1.5">
-                  <div className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#D9BA7C] line-clamp-1">
+                  <div className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#DFB96E] line-clamp-1">
                     {photo.badge}
                   </div>
-                  <h3 className="text-[15px] font-editorial font-semibold text-[#FBF9F5] group-hover:text-[#E5C98E] transition-colors leading-snug line-clamp-2">
+                  <h3 className="text-[15px] font-editorial font-semibold text-[#FAF7F2] group-hover:text-[#EAD098] transition-colors leading-snug line-clamp-2">
                     {photo.title}
                   </h3>
                 </div>
-                <p className="text-xs text-stone-400 leading-relaxed line-clamp-3 pt-1">
+                <p className="text-xs text-[#B3C8BF] leading-relaxed line-clamp-3 pt-1">
                   {photo.caption}
                 </p>
               </figcaption>
@@ -173,38 +182,43 @@ export const StoreLocationAndTrust: React.FC<StoreLocationAndTrustProps> = ({
         </div>
 
         {/* Bottom Architectural 3-Column Hairline Info Strip */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-white/10 border border-white/10 rounded-lg overflow-hidden text-sm">
-          <div className="flex items-start gap-3.5 bg-[#181512] p-5 hover:bg-[#1F1B17] transition-colors">
-            <MapPin className="w-5 h-5 text-[#D9BA7C] shrink-0 mt-0.5" />
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-[#225543] border border-[#225543] rounded-lg overflow-hidden text-sm">
+          <a
+            href={STORE_INFO.googleMapsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-start gap-3.5 bg-[#123529] p-5 hover:bg-[#174435] transition-colors group"
+          >
+            <MapPin className="w-5 h-5 text-[#DFB96E] shrink-0 mt-0.5" />
             <div>
-              <strong className="text-[#FBF9F5] font-semibold block text-xs uppercase tracking-[0.12em]">
-                Địa chỉ Showroom
+              <strong className="text-[#FAF7F2] font-semibold block text-xs uppercase tracking-[0.12em]">
+                Địa chỉ Showroom · Google Maps
               </strong>
-              <span className="text-stone-300 text-sm mt-1 block">
-                Chợ Cháy, Huyện Ứng Hòa, Hà Nội
+              <span className="text-[#C8DBD3] group-hover:text-[#DFB96E] text-sm mt-1 block transition-colors underline underline-offset-4">
+                Chợ Cháy, Huyện Ứng Hòa, Hà Nội →
               </span>
             </div>
-          </div>
+          </a>
 
-          <div className="flex items-start gap-3.5 bg-[#181512] p-5 hover:bg-[#1F1B17] transition-colors">
-            <Clock className="w-5 h-5 text-[#D9BA7C] shrink-0 mt-0.5" />
+          <div className="flex items-start gap-3.5 bg-[#123529] p-5 hover:bg-[#174435] transition-colors">
+            <Clock className="w-5 h-5 text-[#DFB96E] shrink-0 mt-0.5" />
             <div>
-              <strong className="text-[#FBF9F5] font-semibold block text-xs uppercase tracking-[0.12em]">
+              <strong className="text-[#FAF7F2] font-semibold block text-xs uppercase tracking-[0.12em]">
                 Giờ mở cửa
               </strong>
-              <span className="text-stone-300 text-sm mt-1 block">
+              <span className="text-[#C8DBD3] text-sm mt-1 block">
                 06:30 – 21:00 (Tất cả các ngày)
               </span>
             </div>
           </div>
 
-          <div className="flex items-start gap-3.5 bg-[#181512] p-5 hover:bg-[#1F1B17] transition-colors">
-            <CheckCircle2 className="w-5 h-5 text-[#D9BA7C] shrink-0 mt-0.5" />
+          <div className="flex items-start gap-3.5 bg-[#123529] p-5 hover:bg-[#174435] transition-colors">
+            <CheckCircle2 className="w-5 h-5 text-[#DFB96E] shrink-0 mt-0.5" />
             <div>
-              <strong className="text-[#FBF9F5] font-semibold block text-xs uppercase tracking-[0.12em]">
+              <strong className="text-[#FAF7F2] font-semibold block text-xs uppercase tracking-[0.12em]">
                 Dịch vụ tận nơi
               </strong>
-              <span className="text-stone-300 text-sm mt-1 block">
+              <span className="text-[#C8DBD3] text-sm mt-1 block">
                 Miễn phí mang mẫu, đo đạc &amp; lắp đặt
               </span>
             </div>

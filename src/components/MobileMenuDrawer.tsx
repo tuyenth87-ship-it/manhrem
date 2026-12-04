@@ -14,9 +14,9 @@ import {
   Palette,
   BookOpen,
   Scale,
+  Navigation,
 } from 'lucide-react';
-import { STORE_INFO, PRODUCTS } from '../data/products';
-import { REAL_PROJECTS } from '../data/realProjects';
+import { STORE_INFO } from '../data/storeInfo';
 import { ProductCategory } from '../types/store';
 import { BrandLogo } from './BrandLogo';
 
@@ -59,7 +59,7 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
     {
       tab: 'real-projects',
       title: 'Công Trình Thực Tế',
-      subtitle: `${REAL_PROJECTS.length} hình ảnh thi công tại Ứng Hòa`,
+      subtitle: 'Hình ảnh thi công tại Ứng Hòa & Hà Nội',
       icon: Camera,
     },
     {
@@ -74,14 +74,14 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
     <div className="fixed inset-0 z-50 md:hidden">
       {/* Backdrop */}
       <div
-        className="absolute inset-0 bg-stone-900/50 backdrop-blur-xs transition-opacity"
+        className="absolute inset-0 bg-[#0B261D]/55 backdrop-blur-xs transition-opacity"
         onClick={onClose}
       />
 
       {/* Quiet-Luxury Drawer */}
-      <div className="fixed inset-y-0 left-0 max-w-[85%] w-80 bg-[#FAF8F5] shadow-2xl flex flex-col justify-between overflow-y-auto border-r border-[#E8E0D2]">
+      <div className="fixed inset-y-0 left-0 max-w-[85%] w-80 bg-[#FAF7F2] shadow-2xl flex flex-col justify-between overflow-y-auto border-r border-[#E3DDD2]">
         {/* Header */}
-        <div className="p-4 sm:p-5 border-b border-[#E8E0D2] bg-white flex items-center justify-between">
+        <div className="p-4 sm:p-5 border-b border-[#E3DDD2] bg-white flex items-center justify-between">
           <button
             type="button"
             onClick={() => {
@@ -99,7 +99,7 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
             type="button"
             onClick={onClose}
             aria-label="Đóng danh mục"
-            className="w-9 h-9 rounded-xl bg-[#FAF8F5] border border-[#E5DEC9] text-[#181615] flex items-center justify-center hover:bg-[#F2ECE1] transition-colors shrink-0 ml-2 cursor-pointer"
+            className="w-9 h-9 rounded-xl bg-[#FAF7F2] border border-[#E3DDD2] text-[#11382B] flex items-center justify-center hover:bg-[#F1EAE0] transition-colors shrink-0 ml-2 cursor-pointer"
           >
             <X className="w-4 h-4" />
           </button>
@@ -109,7 +109,7 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
         <div className="p-4 space-y-5 flex-1">
           {/* Primary Sections */}
           <div className="space-y-1.5">
-            <h3 className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#8C6224] px-1 mb-2">
+            <h3 className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#842029] px-1 mb-2">
               Không Gian Trưng Bày
             </h3>
             {sectionShortcuts.map((item) => {
@@ -122,14 +122,14 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
                     onSelectTab(item.tab);
                     onClose();
                   }}
-                  className="w-full p-3 bg-white hover:bg-[#FAF6EE] rounded-xl text-left flex items-center justify-between border border-[#E8E0D2] transition-colors cursor-pointer"
+                  className="w-full p-3 bg-white hover:bg-[#FAF7F2] rounded-xl text-left flex items-center justify-between border border-[#E3DDD2] transition-colors cursor-pointer"
                 >
                   <div className="flex items-center gap-3 min-w-0">
-                    <div className="w-9 h-9 rounded-lg bg-[#FAF6EE] border border-[#EAE2D3] text-[#8C6224] flex items-center justify-center shrink-0">
+                    <div className="w-9 h-9 rounded-lg bg-[#FAF7F2] border border-[#E3DDD2] text-[#842029] flex items-center justify-center shrink-0">
                       <Icon className="w-4 h-4" />
                     </div>
                     <div className="min-w-0">
-                      <div className="text-xs font-semibold text-[#181615] truncate">
+                      <div className="text-xs font-semibold text-[#11382B] truncate">
                         {item.title}
                       </div>
                       <div className="text-[11px] text-stone-500 truncate">{item.subtitle}</div>
@@ -149,10 +149,10 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
                 onSelectTab('curtain-calculator');
                 onClose();
               }}
-              className="p-3.5 bg-white hover:bg-[#FAF6EE] border border-[#E8E0D2] rounded-xl text-left space-y-1 transition-colors cursor-pointer"
+              className="p-3.5 bg-white hover:bg-[#FAF7F2] border border-[#E3DDD2] rounded-xl text-left space-y-1 transition-colors cursor-pointer"
             >
-              <Ruler className="w-4 h-4 text-[#8C6224]" />
-              <div className="text-xs font-semibold text-[#181615]">Dự Toán Rèm</div>
+              <Ruler className="w-4 h-4 text-[#842029]" />
+              <div className="text-xs font-semibold text-[#11382B]">Dự Toán Rèm</div>
               <div className="text-[11px] text-stone-500">Tính nhanh theo mét</div>
             </button>
 
@@ -167,19 +167,19 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
                   onClose();
                 }
               }}
-              className="p-3.5 bg-[#181615] hover:bg-[#2A2623] border border-[#181615] rounded-xl text-left space-y-1 text-white transition-colors cursor-pointer"
+              className="p-3.5 bg-[#11382B] hover:bg-[#194E3C] border border-[#11382B] rounded-xl text-left space-y-1 text-[#FAF7F2] transition-colors cursor-pointer"
             >
               {onOpenChat ? (
                 <>
-                  <MessageCircle className="w-4 h-4 text-[#DFC082]" />
+                  <MessageCircle className="w-4 h-4 text-[#DFB96E]" />
                   <div className="text-xs font-semibold text-white">Tư Vấn Trực Tuyến</div>
-                  <div className="text-[11px] text-stone-300">Hỏi giá đệm &amp; rèm</div>
+                  <div className="text-[11px] text-[#C5D8CF]">Hỏi giá đệm &amp; rèm</div>
                 </>
               ) : (
                 <>
-                  <Scale className="w-4 h-4 text-[#DFC082]" />
+                  <Scale className="w-4 h-4 text-[#DFB96E]" />
                   <div className="text-xs font-semibold text-white">So Sánh Đệm</div>
-                  <div className="text-[11px] text-stone-300">Chọn dòng phù hợp</div>
+                  <div className="text-[11px] text-[#C5D8CF]">Chọn dòng phù hợp</div>
                 </>
               )}
             </button>
@@ -187,32 +187,16 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
 
           {/* Product Categories */}
           <div>
-            <h3 className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#8C6224] px-1 mb-2">
+            <h3 className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#842029] px-1 mb-2">
               Danh Mục Sản Phẩm
             </h3>
-            <div className="space-y-1 bg-white p-1.5 rounded-xl border border-[#E8E0D2]">
+            <div className="space-y-1 bg-white p-1.5 rounded-xl border border-[#E3DDD2]">
               {[
-                { id: 'all', label: 'Tất cả bộ sưu tập', count: PRODUCTS.length },
-                {
-                  id: 'dem',
-                  label: 'Đệm chính hãng',
-                  count: PRODUCTS.filter((p) => p.category === 'dem').length,
-                },
-                {
-                  id: 'rem-cua',
-                  label: 'Mành rèm cửa & tổ ong',
-                  count: PRODUCTS.filter((p) => p.category === 'rem-cua').length,
-                },
-                {
-                  id: 'manh-chieu',
-                  label: 'Chiếu trúc & mành tre',
-                  count: PRODUCTS.filter((p) => p.category === 'manh-chieu').length,
-                },
-                {
-                  id: 'chan-ga-goi',
-                  label: 'Chăn ga gối lụa Tencel',
-                  count: PRODUCTS.filter((p) => p.category === 'chan-ga-goi').length,
-                },
+                { id: 'all', label: 'Tất cả bộ sưu tập' },
+                { id: 'dem', label: 'Đệm chính hãng' },
+                { id: 'rem-cua', label: 'Mành rèm cửa & tổ ong' },
+                { id: 'manh-chieu', label: 'Chiếu trúc & mành tre' },
+                { id: 'chan-ga-goi', label: 'Chăn ga gối lụa Tencel' },
               ].map((cat) => (
                 <button
                   key={cat.id}
@@ -223,12 +207,12 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
                   }}
                   className={`w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
                     activeCategory === cat.id
-                      ? 'bg-[#181615] text-white'
-                      : 'text-stone-700 hover:bg-[#FAF6EE]'
+                      ? 'bg-[#11382B] text-[#FAF7F2]'
+                      : 'text-[#2D473D] hover:bg-[#FAF7F2]'
                   }`}
                 >
                   <span>{cat.label}</span>
-                  <span className="font-mono text-[11px] opacity-70">({cat.count})</span>
+                  <ChevronRight className="w-3.5 h-3.5 opacity-60" />
                 </button>
               ))}
             </div>
@@ -242,10 +226,10 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
                 onClose();
                 onOpenInstallModal();
               }}
-              className="w-full p-3 bg-white hover:bg-[#FAF6EE] text-[#181615] rounded-xl text-left flex items-center justify-between border border-[#E8E0D2] transition-colors cursor-pointer"
+              className="w-full p-3 bg-white hover:bg-[#FAF7F2] text-[#11382B] rounded-xl text-left flex items-center justify-between border border-[#E3DDD2] transition-colors cursor-pointer"
             >
               <div className="flex items-center gap-2.5">
-                <Smartphone className="w-4 h-4 text-[#8C6224] shrink-0" />
+                <Smartphone className="w-4 h-4 text-[#842029] shrink-0" />
                 <div>
                   <div className="text-xs font-semibold">Lưu Ứng Dụng Vào Màn Hình</div>
                   <div className="text-[11px] text-stone-500">Truy cập nhanh trên điện thoại</div>
@@ -255,42 +239,61 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
             </button>
           )}
 
-          {/* Store Info */}
-          <div className="p-3.5 bg-white rounded-xl border border-[#E8E0D2] space-y-2 text-xs text-stone-600">
-            <div className="flex items-start gap-2">
-              <MapPin className="w-4 h-4 text-[#8C6224] shrink-0 mt-0.5" />
-              <span>Chợ Cháy, Huyện Ứng Hòa, Hà Nội</span>
-            </div>
+          {/* Store Info + Google Maps */}
+          <div className="p-3.5 bg-white rounded-xl border border-[#E3DDD2] space-y-2.5 text-xs text-stone-600">
+            <a
+              href={STORE_INFO.googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-start gap-2 text-[#11382B] hover:text-[#842029] font-medium transition-colors"
+            >
+              <MapPin className="w-4 h-4 text-[#842029] shrink-0 mt-0.5" />
+              <span className="underline underline-offset-2">
+                Chợ Cháy, Huyện Ứng Hòa, Hà Nội (Mở Google Maps)
+              </span>
+            </a>
             <div className="flex items-center gap-2">
-              <Clock className="w-4 h-4 text-[#8C6224] shrink-0" />
+              <Clock className="w-4 h-4 text-[#842029] shrink-0" />
               <span>06:30 – 21:00 tất cả các ngày</span>
             </div>
             <div className="flex items-center gap-2">
-              <ShieldCheck className="w-4 h-4 text-[#8C6224] shrink-0" />
+              <ShieldCheck className="w-4 h-4 text-[#842029] shrink-0" />
               <span>Miễn phí mang mẫu &amp; đo đạc tận nhà</span>
             </div>
           </div>
         </div>
 
         {/* Footer Direct Concierge CTA */}
-        <div className="p-4 border-t border-[#E6DFD2] bg-white space-y-2">
+        <div className="p-4 border-t border-[#E3DDD2] bg-white space-y-2">
           <a
             href={`tel:${STORE_INFO.hotline}`}
             className="btn-luxury-primary w-full flex items-center justify-center gap-2 py-3 rounded-md text-xs font-medium"
           >
-            <Phone className="w-4 h-4 text-[#D9BA7C]" />
+            <Phone className="w-4 h-4 text-[#DFB96E]" />
             <span className="font-mono tabular-nums">Hotline: {STORE_INFO.hotlineDisplay}</span>
           </a>
 
-          <a
-            href={STORE_INFO.zaloUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="btn-luxury-outline w-full flex items-center justify-center gap-2 py-2.5 rounded-md text-xs font-medium"
-          >
-            <MessageCircle className="w-4 h-4" />
-            <span>Nhắn Tin Zalo Tuyến Hoa</span>
-          </a>
+          <div className="grid grid-cols-2 gap-2">
+            <a
+              href={STORE_INFO.googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-luxury-outline flex items-center justify-center gap-1.5 py-2.5 rounded-md text-xs font-medium"
+            >
+              <Navigation className="w-3.5 h-3.5" />
+              <span>Chỉ Đường</span>
+            </a>
+
+            <a
+              href={STORE_INFO.zaloUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="btn-luxury-outline flex items-center justify-center gap-1.5 py-2.5 rounded-md text-xs font-medium"
+            >
+              <MessageCircle className="w-3.5 h-3.5" />
+              <span>Zalo Shop</span>
+            </a>
+          </div>
         </div>
       </div>
     </div>

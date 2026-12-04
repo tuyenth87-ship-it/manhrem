@@ -1,6 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { STORE_INFO } from '../data/products';
+import { STORE_INFO } from '../data/storeInfo';
 import { CartItem } from '../types/store';
 import {
   Sparkles,

@@ -34,7 +34,7 @@ import {
   filterAwningPhotoArticles,
   filterCuratedAwningVideos,
 } from '../data/awningCanopy';
-import { STORE_INFO } from '../data/products';
+import { STORE_INFO } from '../data/storeInfo';
 import { CartItem } from '../types/store';
 
 interface AwningCanopyShowcase350kProps {

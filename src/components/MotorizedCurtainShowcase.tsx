@@ -36,7 +36,7 @@ import {
   getSmartSchedulePresetPosition,
 } from '../data/motorizedCurtains';
 import { CartItem } from '../types/store';
-import { STORE_INFO } from '../data/products';
+import { STORE_INFO } from '../data/storeInfo';
 
 interface MotorizedCurtainShowcaseProps {
   onAddToCart: (item: CartItem) => void;

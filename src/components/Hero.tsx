@@ -133,7 +133,7 @@ export const Hero: React.FC<HeroProps> = ({
     <section className="relative w-full">
       {/* FULL-BLEED CINEMATIC EDITORIAL HERO */}
       <div
-        className="relative w-full h-[540px] sm:h-[600px] lg:h-[660px] bg-[#13110F] overflow-hidden"
+        className="relative w-full h-[540px] sm:h-[600px] lg:h-[660px] bg-[#0B261D] overflow-hidden"
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
       >
@@ -150,25 +150,27 @@ export const Hero: React.FC<HeroProps> = ({
             <img
               src={currentSlide.image}
               alt={`${currentSlide.headline} ${currentSlide.italicAccent}`}
+              fetchPriority="high"
+              decoding="async"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover animate-ken-burns"
             />
-            {/* Measured Dual-Axis Architectural Scrim for Crisp WCAG AA/AAA Contrast */}
-            <div className="absolute inset-0 bg-[#13110F]/45 md:bg-transparent" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#13110F]/92 via-[#13110F]/65 to-[#13110F]/20" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#13110F]/82 via-transparent to-[#13110F]/30" />
+            {/* Measured Dual-Axis Deep Imperial Emerald Scrim for Crisp WCAG AA/AAA Contrast */}
+            <div className="absolute inset-0 bg-[#0B261D]/45 md:bg-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#092119]/92 via-[#0C2A20]/66 to-[#0B261D]/18" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#092119]/82 via-transparent to-[#0B261D]/28" />
           </motion.div>
         </AnimatePresence>
 
         {/* Foreground Editorial Typography & Controls */}
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex flex-col justify-between py-10 sm:py-14 lg:py-16">
           {/* Top Subtle Architectural Chapter Counter */}
-          <div className="flex items-center justify-between text-[11px] uppercase tracking-[0.22em] text-[#D9BA7C]">
-            <div className="flex items-center gap-3">
-              <span className="w-8 h-[1px] bg-[#D9BA7C]/80" aria-hidden="true" />
-              <span className="font-medium">Ngọc Tuyến – Tuyến Hoa Maison</span>
+          <div className="flex items-center justify-between gap-3 text-[10.5px] sm:text-[11px] uppercase tracking-[0.14em] sm:tracking-[0.22em] text-[#DFB96E]">
+            <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
+              <span className="w-6 sm:w-8 h-[1px] bg-[#DFB96E]/80 shrink-0" aria-hidden="true" />
+              <span className="font-medium truncate">Ngọc Tuyến – Tuyến Hoa Maison</span>
             </div>
-            <span className="font-mono tabular-nums text-[#FBF9F5]/80">
+            <span className="font-mono tabular-nums text-[#FAF7F2]/85 shrink-0">
               {currentSlide.chapter} / 0{HERO_SLIDES.length}
             </span>
           </div>
@@ -184,18 +186,18 @@ export const Hero: React.FC<HeroProps> = ({
                 transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
                 className="space-y-4"
               >
-                <div className="text-[11px] sm:text-xs font-medium uppercase tracking-[0.18em] text-[#D9BA7C]">
+                <div className="text-[11px] sm:text-xs font-medium uppercase tracking-[0.18em] text-[#DFB96E]">
                   {currentSlide.kicker}
                 </div>
 
-                <h1 className="text-[2rem] sm:text-[2.85rem] lg:text-[3.55rem] font-editorial font-semibold text-[#FBF9F5] leading-[1.14] tracking-[-0.015em]">
+                <h1 className="text-[2rem] sm:text-[2.85rem] lg:text-[3.5rem] font-editorial font-semibold text-[#FAF7F2] leading-[1.18] tracking-[-0.012em]">
                   {currentSlide.headline}{' '}
-                  <span className="block italic font-medium text-[#E5C88F] mt-1">
+                  <span className="block italic font-medium text-[#EAD098] mt-1">
                     {currentSlide.italicAccent}
                   </span>
                 </h1>
 
-                <p className="text-sm sm:text-base text-[#E6DFD4]/90 leading-relaxed max-w-xl font-light">
+                <p className="text-sm sm:text-base text-[#E2ECE7]/92 leading-relaxed max-w-xl font-light">
                   {currentSlide.subtitle}
                 </p>
               </motion.div>
@@ -219,7 +221,7 @@ export const Hero: React.FC<HeroProps> = ({
                 }
                 className="btn-luxury-glass px-5 sm:px-6 py-3.5 rounded-md text-xs sm:text-sm font-medium tracking-[0.03em] flex items-center gap-2 cursor-pointer"
               >
-                <CalendarCheck className="w-4 h-4 text-[#D9BA7C]" />
+                <CalendarCheck className="w-4 h-4 text-[#DFB96E]" />
                 <span>Đặt Lịch Khảo Sát Tận Nhà</span>
               </button>
             </div>
@@ -242,8 +244,8 @@ export const Hero: React.FC<HeroProps> = ({
                       <span
                         className={`text-[10px] font-mono tabular-nums transition-colors ${
                           isActive
-                            ? 'text-[#D9BA7C] font-semibold'
-                            : 'text-white/45 group-hover:text-white/80'
+                            ? 'text-[#DFB96E] font-semibold'
+                            : 'text-white/50 group-hover:text-white/85'
                         }`}
                       >
                         {slide.chapter}
@@ -253,7 +255,7 @@ export const Hero: React.FC<HeroProps> = ({
                       {isActive ? (
                         <div
                           key={`prog-${activeSlideIndex}-${isPaused}`}
-                          className={`h-full bg-[#D9BA7C] ${
+                          className={`h-full bg-[#DFB96E] ${
                             isPaused ? 'w-full' : 'w-full animate-slide-progress'
                           }`}
                         />
@@ -275,7 +277,7 @@ export const Hero: React.FC<HeroProps> = ({
                     (prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length
                   )
                 }
-                className="w-10 h-10 rounded-full border border-white/25 bg-[#13110F]/40 backdrop-blur-xs text-[#FBF9F5] hover:bg-[#D9BA7C] hover:border-[#D9BA7C] hover:text-[#13110F] flex items-center justify-center transition-all duration-300 cursor-pointer"
+                className="w-10 h-10 rounded-full border border-white/25 bg-[#0B261D]/45 backdrop-blur-xs text-[#FAF7F2] hover:bg-[#DFB96E] hover:border-[#DFB96E] hover:text-[#0E2E23] flex items-center justify-center transition-all duration-300 cursor-pointer"
               >
                 <ChevronLeft className="w-4 h-4" />
               </button>
@@ -283,7 +285,7 @@ export const Hero: React.FC<HeroProps> = ({
                 type="button"
                 aria-label="Ảnh tiếp theo"
                 onClick={() => setActiveSlideIndex((prev) => (prev + 1) % HERO_SLIDES.length)}
-                className="w-10 h-10 rounded-full border border-white/25 bg-[#13110F]/40 backdrop-blur-xs text-[#FBF9F5] hover:bg-[#D9BA7C] hover:border-[#D9BA7C] hover:text-[#13110F] flex items-center justify-center transition-all duration-300 cursor-pointer"
+                className="w-10 h-10 rounded-full border border-white/25 bg-[#0B261D]/45 backdrop-blur-xs text-[#FAF7F2] hover:bg-[#DFB96E] hover:border-[#DFB96E] hover:text-[#0E2E23] flex items-center justify-center transition-all duration-300 cursor-pointer"
               >
                 <ChevronRight className="w-4 h-4" />
               </button>
@@ -292,10 +294,10 @@ export const Hero: React.FC<HeroProps> = ({
         </div>
       </div>
 
-      {/* SEAMLESS 4-COLUMN ARCHITECTURAL PILLARS STRIP (No Box-Inside-Box Clutter) */}
-      <div className="bg-white border-b border-[#E6DFD2]">
+      {/* SEAMLESS 4-COLUMN ARCHITECTURAL PILLARS STRIP */}
+      <div className="bg-white border-b border-[#E3DDD2]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[#EAE3D5]">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[#EAE3D7]">
             {[
               {
                 index: '01',
@@ -339,23 +341,23 @@ export const Hero: React.FC<HeroProps> = ({
                 key={pillar.index}
                 type="button"
                 onClick={pillar.onClick}
-                className="group relative py-6 sm:px-6 first:sm:pl-0 last:sm:pr-0 text-left hover:bg-[#FAF7F1] transition-colors duration-300 cursor-pointer"
+                className="group relative py-6 sm:px-6 first:sm:pl-0 last:sm:pr-0 text-left hover:bg-[#FAF7F2] transition-colors duration-300 cursor-pointer"
               >
-                {/* Animated Top Gold Hairline Accent on Hover */}
+                {/* Animated Top Imperial Burgundy-Gold Hairline Accent on Hover */}
                 <span
                   aria-hidden="true"
-                  className="absolute top-0 left-0 right-0 h-[2px] bg-[#B69152] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300"
+                  className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#842029] to-[#C59643] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300"
                 />
                 <div className="flex items-center justify-between gap-2 mb-1.5">
-                  <span className="text-[11px] font-mono font-medium text-[#9C7838] tracking-[0.14em]">
+                  <span className="text-[11px] font-mono font-medium text-[#8F6824] tracking-[0.14em]">
                     {pillar.index}
                   </span>
-                  <ArrowUpRight className="w-4 h-4 text-stone-300 group-hover:text-[#8B672E] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
+                  <ArrowUpRight className="w-4 h-4 text-stone-300 group-hover:text-[#842029] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
                 </div>
-                <div className="text-[15px] font-editorial font-semibold text-[#13110F] group-hover:text-[#8B672E] transition-colors">
+                <div className="text-[15px] font-editorial font-semibold text-[#11382B] group-hover:text-[#842029] transition-colors">
                   {pillar.title}
                 </div>
-                <div className="text-sm font-mono font-semibold text-[#8B672E] tabular-nums mt-1">
+                <div className="text-sm font-mono font-semibold text-[#842029] tabular-nums mt-1">
                   {pillar.price}
                 </div>
                 <p className="text-xs text-stone-500 mt-1.5 leading-relaxed">

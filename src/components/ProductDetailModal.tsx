@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Product, ProductVariant, CartItem } from '../types/store';
-import { STORE_INFO } from '../data/products';
+import { STORE_INFO } from '../data/storeInfo';
 import { X, Check, ShieldCheck, Truck, PhoneCall, Ruler, Star, Plus, Minus, MessageCircle } from 'lucide-react';
 
 interface ProductDetailModalProps {

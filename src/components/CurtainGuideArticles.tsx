@@ -20,7 +20,7 @@ import {
   Sliders
 } from 'lucide-react';
 import { CURTAIN_ARTICLES, CurtainArticle, CurtainSizeGuide } from '../data/curtainArticles';
-import { STORE_INFO } from '../data/products';
+import { STORE_INFO } from '../data/storeInfo';
 
 interface CurtainGuideArticlesProps {
   onSelectEstimator?: (estimatorId: string) => void;

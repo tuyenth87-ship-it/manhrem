@@ -1,23 +1,29 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
-  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
-  --font-mono: 'Plus Jakarta Sans', ui-monospace, SFMono-Regular, monospace;
+  --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-mono: 'Be Vietnam Pro', ui-monospace, SFMono-Regular, monospace;
 }
 
 @layer base {
   :root {
-    --maison-canvas: #FBF9F5;
+    /* 1987 Đinh Mão (Lư Trung Hỏa) Luxury Palette:
+       Deep Imperial Emerald (Hành Mộc sinh Hỏa) + Imperial Lacquer Burgundy (Hành Hỏa bản mệnh)
+       + Burnished Gold + Warm Silk Ivory */
+    --maison-canvas: #FAF7F2;
     --maison-surface: #FFFFFF;
-    --maison-stone: #F2EDE4;
-    --maison-obsidian: #13110F;
-    --maison-obsidian-soft: #1E1B18;
-    --maison-gold: #B69152;
-    --maison-gold-deep: #8B672E;
-    --maison-gold-light: #D9BA7C;
-    --maison-hairline: #E6DFD2;
+    --maison-linen: #F3EDE3;
+    --maison-emerald: #11382B;
+    --maison-emerald-deep: #0B261D;
+    --maison-emerald-mid: #194E3C;
+    --maison-burgundy: #842029;
+    --maison-burgundy-soft: #9E2A35;
+    --maison-gold: #C59643;
+    --maison-gold-deep: #8F6824;
+    --maison-gold-light: #DFB96E;
+    --maison-hairline: #E3DDD2;
     --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
   }
 
@@ -42,42 +48,42 @@
     text-rendering: optimizeLegibility;
     font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
     background-color: var(--maison-canvas);
-    color: var(--maison-obsidian);
+    color: var(--maison-emerald);
     line-height: 1.68;
   }
 
   body {
     font-family: var(--font-sans);
     font-weight: 400;
-    letter-spacing: 0.005em;
+    letter-spacing: 0.002em;
   }
 
-  /* Accessible Brushed-Gold Focus Rings */
+  /* Accessible Emerald & Gold Focus Rings */
   :where(a, button, input, select, textarea):focus-visible {
-    outline: 2px solid #9C7838;
+    outline: 2px solid #C59643;
     outline-offset: 2px;
   }
 
-  /* Flagship Editorial Serif Headings */
+  /* Vietnamese-Native Luxury Editorial Serif Headings (Lora) */
   h1, h2, .font-display, .font-editorial {
     font-family: var(--font-serif);
     font-weight: 600;
-    letter-spacing: -0.015em;
-    line-height: 1.2;
+    letter-spacing: -0.012em;
+    line-height: 1.24;
     text-wrap: balance;
   }
 
   h3, h4 {
     font-family: var(--font-serif);
     font-weight: 600;
-    letter-spacing: -0.01em;
-    line-height: 1.3;
+    letter-spacing: -0.008em;
+    line-height: 1.32;
   }
 
   .font-mono, .tabular-nums {
     font-family: var(--font-mono);
     font-variant-numeric: tabular-nums;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.005em;
   }
 
   p, li {
@@ -92,6 +98,16 @@
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* ============================================================================
+   PERFORMANCE & RENDERING OPTIMIZATION
+   ============================================================================ */
+
+/* Defer off-screen heavy layout/paint until scrolled into proximity */
+.section-defer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
 }
 
 /* ============================================================================
@@ -114,14 +130,14 @@
   height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #FBF9F5;
+  background: #FAF7F2;
 }
 ::-webkit-scrollbar-thumb {
-  background: #D8CFC0;
+  background: #D5CCBC;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #9C7838;
+  background: #11382B;
 }
 
 .no-scrollbar::-webkit-scrollbar,
@@ -135,18 +151,22 @@
 }
 
 /* ============================================================================
-   HIGH-CRAFT LUXURY MAISON INTERACTIONS & HOVER TRANSITIONS
+   1987 ĐINH MÃO HAUTE-COUTURE INTERACTIONS (EMERALD · BURGUNDY · GOLD)
    ============================================================================ */
 
 .luxury-gold-text {
-  color: #8B672E;
+  color: #8F6824;
 }
 
 .luxury-gold-dark-text {
-  color: #6B4D1C;
+  color: #704E17;
 }
 
-/* Animated Gold Hairline Underline for Links & Menu Items */
+.luxury-burgundy-text {
+  color: #842029;
+}
+
+/* Animated Imperial Burgundy / Gold Hairline Underline for Links & Menu Items */
 .luxury-underline {
   position: relative;
 }
@@ -157,7 +177,7 @@
   bottom: -2px;
   width: 100%;
   height: 1.5px;
-  background-color: #B69152;
+  background: linear-gradient(90deg, #842029 0%, #C59643 100%);
   transform: scaleX(0);
   transform-origin: right center;
   transition: transform 0.34s var(--ease-luxury);
@@ -168,10 +188,10 @@
   transform-origin: left center;
 }
 
-/* Architectural Gallery Card with Subtle Lift & Gold Hairline Shift */
+/* Architectural Gallery Card with Subtle Lift & Emerald-Gold Hairline Shift */
 .luxury-card {
   background-color: #FFFFFF;
-  border: 1px solid #EAE3D5;
+  border: 1px solid #E5DFD3;
   border-radius: 0.5rem;
   transition: transform 0.36s var(--ease-luxury),
               box-shadow 0.36s var(--ease-luxury),
@@ -181,19 +201,19 @@
 
 .luxury-card:hover {
   transform: translateY(-4px);
-  border-color: #C5A059;
-  box-shadow: 0 24px 48px -22px rgba(19, 17, 15, 0.16),
-              0 4px 14px -4px rgba(182, 145, 82, 0.1);
+  border-color: #C59643;
+  box-shadow: 0 24px 48px -22px rgba(17, 56, 43, 0.16),
+              0 4px 14px -4px rgba(197, 150, 67, 0.12);
 }
 
-/* Primary Obsidian Button with Silky Brushed-Gold Liquid Sweep on Hover */
+/* Primary Imperial Emerald Button with Silky Imperial Burgundy Liquid Sweep on Hover */
 .btn-luxury-primary {
   position: relative;
   overflow: hidden;
   isolation: isolate;
-  background-color: #13110F;
-  color: #FBF9F5;
-  border: 1px solid #13110F;
+  background-color: #11382B;
+  color: #FAF7F2;
+  border: 1px solid #11382B;
   transition: transform 0.24s var(--ease-luxury),
               border-color 0.28s var(--ease-luxury),
               box-shadow 0.28s var(--ease-luxury),
@@ -205,15 +225,15 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(120deg, #8B672E 0%, #B69152 100%);
+  background: linear-gradient(120deg, #842029 0%, #9E2A35 100%);
   transform: translateX(-101%);
   transition: transform 0.38s var(--ease-luxury);
 }
 
 .btn-luxury-primary:hover {
-  border-color: #B69152;
+  border-color: #842029;
   transform: translateY(-1px);
-  box-shadow: 0 12px 26px -10px rgba(139, 103, 46, 0.45);
+  box-shadow: 0 12px 26px -10px rgba(132, 32, 41, 0.42);
 }
 
 .btn-luxury-primary:hover::before {
@@ -224,14 +244,14 @@
   transform: translateY(0);
 }
 
-/* Refined Porcelain Outline Button -> Glides smoothly into Deep Obsidian on Hover */
+/* Refined Porcelain Outline Button -> Glides smoothly into Deep Imperial Emerald on Hover */
 .btn-luxury-outline {
   position: relative;
   overflow: hidden;
   isolation: isolate;
   background-color: #FFFFFF;
-  color: #13110F;
-  border: 1px solid #D9CEBA;
+  color: #11382B;
+  border: 1px solid #D4CCBD;
   transition: color 0.3s var(--ease-luxury),
               border-color 0.3s var(--ease-luxury),
               transform 0.24s var(--ease-luxury),
@@ -243,14 +263,14 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background-color: #13110F;
+  background-color: #11382B;
   transform: translateY(101%);
   transition: transform 0.34s var(--ease-luxury);
 }
 
 .btn-luxury-outline:hover {
-  color: #FBF9F5;
-  border-color: #13110F;
+  color: #FAF7F2;
+  border-color: #11382B;
   transform: translateY(-1px);
 }
 
@@ -258,14 +278,14 @@
   transform: translateY(0);
 }
 
-/* Champagne Gold Button for Dark Surfaces (Hero / Obsidian Bands) */
+/* Burnished Gold Button for Dark Emerald Surfaces (Hero / Showroom / Footer) */
 .btn-luxury-champagne {
   position: relative;
   overflow: hidden;
   isolation: isolate;
-  background-color: #D9BA7C;
-  color: #13110F;
-  border: 1px solid #D9BA7C;
+  background-color: #DFB96E;
+  color: #0E2E23;
+  border: 1px solid #DFB96E;
   transition: color 0.28s var(--ease-luxury),
               border-color 0.28s var(--ease-luxury),
               transform 0.24s var(--ease-luxury),
@@ -277,26 +297,27 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background-color: #FBF9F5;
+  background-color: #FAF7F2;
   transform: translateX(-101%);
   transition: transform 0.36s var(--ease-luxury);
 }
 
 .btn-luxury-champagne:hover {
-  border-color: #FBF9F5;
+  border-color: #FAF7F2;
+  color: #11382B;
   transform: translateY(-1px);
-  box-shadow: 0 14px 32px -10px rgba(217, 186, 124, 0.38);
+  box-shadow: 0 14px 32px -10px rgba(223, 185, 110, 0.38);
 }
 
 .btn-luxury-champagne:hover::before {
   transform: translateX(0);
 }
 
-/* Frosted Architectural Glass Button for Dark Media Overlays */
+/* Frosted Architectural Emerald Glass Button for Dark Media Overlays */
 .btn-luxury-glass {
-  background-color: rgba(19, 17, 15, 0.38);
-  color: #FBF9F5;
-  border: 1px solid rgba(251, 249, 245, 0.34);
+  background-color: rgba(11, 38, 29, 0.44);
+  color: #FAF7F2;
+  border: 1px solid rgba(250, 247, 242, 0.36);
   backdrop-filter: blur(10px);
   transition: background-color 0.28s var(--ease-luxury),
               border-color 0.28s var(--ease-luxury),
@@ -305,26 +326,26 @@
 }
 
 .btn-luxury-glass:hover {
-  background-color: #FBF9F5;
-  color: #13110F;
-  border-color: #FBF9F5;
+  background-color: #FAF7F2;
+  color: #11382B;
+  border-color: #FAF7F2;
   transform: translateY(-1px);
 }
 
-/* Secondary Brushed Champagne Surface Button */
+/* Secondary Warm Ivory Surface Button */
 .btn-luxury-gold {
-  background-color: #FAF6EE;
-  color: #13110F;
-  border: 1px solid #DDD1BC;
+  background-color: #F6F0E4;
+  color: #11382B;
+  border: 1px solid #DCD2BF;
   transition: background-color 0.26s var(--ease-luxury),
               border-color 0.26s var(--ease-luxury),
               color 0.26s var(--ease-luxury);
 }
 
 .btn-luxury-gold:hover {
-  background-color: #F1E7D5;
-  border-color: #B69152;
-  color: #6B4D1C;
+  background-color: #EDE3D0;
+  border-color: #C59643;
+  color: #842029;
 }
 
 /* Subtle Ken-Burns Slow Ambient Zoom for Hero Media */

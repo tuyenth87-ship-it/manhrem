@@ -13,7 +13,7 @@ import {
   Zap,
   ArrowRight
 } from 'lucide-react';
-import { STORE_INFO } from '../data/products';
+import { STORE_INFO } from '../data/storeInfo';
 
 interface PWAInstallModalProps {
   isOpen: boolean;

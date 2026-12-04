@@ -208,7 +208,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   return (
     <header
       ref={navRef}
-      className="sticky top-0 z-40 bg-white/96 backdrop-blur-xl border-b border-[#E8E0D2] transition-colors"
+      className="sticky top-0 z-40 bg-white/96 backdrop-blur-xl border-b border-[#E3DDD2] transition-colors"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between gap-8 h-16 sm:h-20">
@@ -217,7 +217,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button
               type="button"
               onClick={onOpenMobileMenu}
-              className="min-w-[40px] min-h-[40px] -ml-1 flex items-center justify-center rounded-md text-[#161412] bg-[#FAF8F4] border border-[#E5DEC9] hover:bg-[#F3ECE0] transition-colors shrink-0 cursor-pointer"
+              className="min-w-[40px] min-h-[40px] -ml-1 flex items-center justify-center rounded-md text-[#11382B] bg-[#FAF7F2] border border-[#E3DDD2] hover:bg-[#F1EAE0] transition-colors shrink-0 cursor-pointer"
               aria-label="Mở menu điều hướng"
             >
               <Menu className="w-5 h-5" />
@@ -246,7 +246,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Desktop Zone 2: 5 Clean Single-Line Architectural Links with Editorial Mega-Dropdowns */}
           <nav
             aria-label="Menu chính"
-            className="hidden md:flex items-center gap-7 lg:gap-9 text-[13.5px] font-medium text-stone-600"
+            className="hidden md:flex items-center gap-7 lg:gap-9 text-[13.5px] font-medium text-[#4A5E56]"
           >
             {MENU_ITEMS.map((item) => {
               const active = isNavItemActive(item);
@@ -273,16 +273,16 @@ export const Navbar: React.FC<NavbarProps> = ({
                         setOpenDropdownId(null);
                       }
                     }}
-                    className={`luxury-underline group flex items-center gap-1.5 py-2.5 tracking-[0.02em] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                    className={`luxury-underline group flex items-center gap-1.5 py-2.5 tracking-[0.015em] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                       active || isOpen
-                        ? 'text-[#13110F] font-semibold'
-                        : 'text-stone-600 hover:text-[#13110F]'
+                        ? 'text-[#11382B] font-semibold'
+                        : 'text-[#4A5E56] hover:text-[#11382B]'
                     }`}
                   >
                     <span>{item.label}</span>
                     {hasDropdown && (
                       <ChevronDown
-                        className={`w-3.5 h-3.5 text-[#8B672E] transition-transform duration-300 ${
+                        className={`w-3.5 h-3.5 text-[#842029] transition-transform duration-300 ${
                           isOpen ? 'rotate-180' : ''
                         }`}
                       />
@@ -299,27 +299,27 @@ export const Navbar: React.FC<NavbarProps> = ({
                         transition={{ duration: 0.16, ease: [0.16, 1, 0.3, 1] }}
                         className="absolute left-1/2 -translate-x-1/2 top-full pt-2.5 z-50 w-[340px] lg:w-[370px]"
                       >
-                        <div className="bg-white border border-[#E5DEC9] rounded-lg shadow-[0_24px_48px_-16px_rgba(20,18,16,0.16)] overflow-hidden">
-                          <div className="px-5 py-3 bg-[#FAF8F4] border-b border-[#EFE8DB] text-[10px] uppercase tracking-[0.18em] font-semibold text-[#8C6224]">
+                        <div className="bg-white border border-[#E3DDD2] rounded-lg shadow-[0_24px_48px_-16px_rgba(17,56,43,0.16)] overflow-hidden">
+                          <div className="px-5 py-3 bg-[#FAF7F2] border-b border-[#EDE6DA] text-[10px] uppercase tracking-[0.18em] font-semibold text-[#842029]">
                             {item.dropdown.kicker}
                           </div>
-                          <div className="divide-y divide-[#F3EDE2]">
+                          <div className="divide-y divide-[#F2ECE2]">
                             {item.dropdown.links.map((sub) => (
                               <button
                                 key={sub.label}
                                 type="button"
                                 onClick={() => handleDropdownSelect(sub)}
-                                className="w-full px-5 py-3.5 text-left hover:bg-[#FAF8F4] transition-colors flex items-start justify-between gap-3 group/sub cursor-pointer"
+                                className="w-full px-5 py-3.5 text-left hover:bg-[#FAF7F2] transition-colors flex items-start justify-between gap-3 group/sub cursor-pointer"
                               >
                                 <div className="space-y-0.5">
-                                  <div className="text-[13.5px] font-semibold text-[#161412] group-hover/sub:text-[#8C6224] transition-colors">
+                                  <div className="text-[13.5px] font-semibold text-[#11382B] group-hover/sub:text-[#842029] transition-colors">
                                     {sub.label}
                                   </div>
                                   <div className="text-[11.5px] text-stone-500 leading-snug">
                                     {sub.description}
                                   </div>
                                 </div>
-                                <ArrowRight className="w-3.5 h-3.5 text-[#C5A059] opacity-0 -translate-x-1 group-hover/sub:opacity-100 group-hover/sub:translate-x-0 transition-all shrink-0 mt-1" />
+                                <ArrowRight className="w-3.5 h-3.5 text-[#842029] opacity-0 -translate-x-1 group-hover/sub:opacity-100 group-hover/sub:translate-x-0 transition-all shrink-0 mt-1" />
                               </button>
                             ))}
                           </div>
@@ -340,10 +340,10 @@ export const Navbar: React.FC<NavbarProps> = ({
               className="btn-luxury-primary relative flex items-center justify-center gap-2 min-h-[40px] px-4 sm:px-5 py-2 text-xs sm:text-[13px] font-medium tracking-[0.02em] rounded-md active:scale-98 whitespace-nowrap shrink-0 cursor-pointer"
               aria-label="Xem giỏ hàng"
             >
-              <ShoppingBag className="w-4 h-4 text-[#DFC082]" />
+              <ShoppingBag className="w-4 h-4 text-[#DFB96E]" />
               <span>Giỏ Hàng</span>
               {cartCount > 0 && (
-                <span className="min-w-5 h-5 px-1.5 rounded-full bg-[#9A7232] text-white text-[11px] font-semibold font-mono tabular-nums flex items-center justify-center">
+                <span className="min-w-5 h-5 px-1.5 rounded-full bg-[#842029] text-white text-[11px] font-semibold font-mono tabular-nums flex items-center justify-center">
                   {cartCount}
                 </span>
               )}

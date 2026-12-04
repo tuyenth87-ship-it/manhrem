@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Eye, Sun, Moon, Sparkles, Sliders, Check, ArrowRight, Phone } from 'lucide-react';
-import { STORE_INFO } from '../data/products';
+import { STORE_INFO } from '../data/storeInfo';
 
 interface RoomScene {
   id: string;

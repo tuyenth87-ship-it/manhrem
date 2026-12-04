@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { CartItem, CustomerOrderInfo, PlacedOrder } from '../types/store';
-import { STORE_INFO } from '../data/products';
+import { STORE_INFO } from '../data/storeInfo';
 import { X, CheckCircle, ShieldCheck, MapPin, Phone, User, CreditCard, Banknote, CalendarCheck, ArrowRight } from 'lucide-react';
 
 interface CheckoutModalProps {
