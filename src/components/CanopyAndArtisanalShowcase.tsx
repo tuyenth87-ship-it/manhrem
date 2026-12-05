@@ -54,6 +54,8 @@ const PAGE_INCREMENT = 9;
 
 // Non-retail institutional, showroom, factory & custom event showcases -> polite consultation CTA
 const CONSULTATION_ONLY_CODES = new Set([
+  'TET-2027-01',
+  'TET-2027-02',
   'NM-NT-01',
   'SR-NT-03',
   'SR-TH-01',
@@ -64,6 +66,8 @@ const CONSULTATION_ONLY_CODES = new Set([
 ]);
 
 const BAKED_BRAND_CODES = new Set([
+  'TET-2027-01',
+  'TET-2027-02',
   'NM-NT-01',
   'TNT-XUONG-01',
   'SK-NT-01',
@@ -940,6 +944,222 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
             </motion.div>
           )}
         </AnimatePresence>
+
+        {/* 1B. KHÚC THƠ LỤC BÁT CHÚC MỪNG NĂM MỚI XUÂN ĐINH MÙI 2027 & GHI CHÚ 04 ẤN PHẨM LỊCH TẾT */}
+        <div
+          data-testid="tet-2027-luc-bat-showcase"
+          className="bg-white rounded-xl border border-[#DFD6C7] shadow-[0_14px_34px_-16px_rgba(17,56,43,0.12)] overflow-hidden"
+        >
+          <div className="px-5 py-4 sm:px-7 sm:py-5 bg-gradient-to-r from-[#0E2E23] via-[#133A2C] to-[#0E2E23] text-[#FAF7F2] flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#C59643]/35">
+            <div className="space-y-1">
+              <div className="text-[11px] font-semibold tracking-[0.14em] uppercase text-[#DFB96E]">
+                Chuyên Đề Đặc Biệt · Chúc Mừng Năm Mới Xuân Đinh Mùi 2027
+              </div>
+              <h3 className="text-lg sm:text-2xl font-display font-bold text-[#FAF7F2] tracking-[-0.01em]">
+                Thơ Lục Bát Chúc Xuân &amp; Bộ 04 Ấn Phẩm Lịch Tết Ngọc Tuyến – Tuyến Hoa
+              </h3>
+            </div>
+            <div className="flex flex-wrap items-center gap-2 shrink-0">
+              {(() => {
+                const tetPost1 = DEDUPLICATED_POSTS.find((p) => p.code === 'TET-2027-01');
+                if (!tetPost1) return null;
+                return (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => handleCopyPost(tetPost1)}
+                      data-testid="copy-tet-luc-bat-btn"
+                      className="btn-luxury-champagne px-3.5 py-2 rounded-md text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <Copy className="w-3.5 h-3.5 shrink-0" />
+                      <span>
+                        {copiedId === tetPost1.id ? 'Đã Copy Thơ & Bài Đăng' : 'Copy Thơ Lục Bát'}
+                      </span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setActiveArticleModal(tetPost1);
+                        setActiveGalleryImg(tetPost1.imageUrl);
+                        setShowModalFbCopy(false);
+                      }}
+                      className="btn-luxury-glass px-3.5 py-2 rounded-md text-xs font-medium flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <span>Xem Trọn Bộ Bài Viết</span>
+                      <ArrowRight className="w-3.5 h-3.5 text-[#DFB96E]" />
+                    </button>
+                  </>
+                );
+              })()}
+            </div>
+          </div>
+
+          <div className="p-5 sm:p-7 space-y-6">
+            {/* Two Soaring Lục Bát Poems */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+              <div className="p-5 rounded-lg bg-[#FAF7F2] border border-[#E6DFD2] space-y-3">
+                <div className="flex items-center justify-between gap-2 border-b border-[#EAE2D3] pb-2.5">
+                  <span className="text-xs font-semibold text-[#842029] tracking-[0.04em]">
+                    01. Khúc Lục Bát Chúc Xuân Đinh Mùi 2027 · Tuyến Hoa Dệt Mộng Bình Yên
+                  </span>
+                  <span className="text-[11px] font-mono text-[#8F6824]">Mã: TET-2027-01</span>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5 text-[13.5px] sm:text-[14.5px] text-[#11382B] leading-relaxed italic font-medium">
+                  <div>
+                    <p>Xuân sang én liệng lưng trời,</p>
+                    <p className="pl-3 text-stone-700 not-italic">
+                      Đinh Mùi gõ cửa, rạng ngời sắc hương.
+                    </p>
+                    <p className="mt-1.5">Non sông gấm vóc muôn phương,</p>
+                    <p className="pl-3 text-stone-700 not-italic">
+                      Mười hai tháng lịch mở đường phúc vinh.
+                    </p>
+                    <p className="mt-1.5">Đào hồng kết nụ bình minh,</p>
+                    <p className="pl-3 text-stone-700 not-italic">
+                      Mai vàng trước ngõ đượm tình quê hương.
+                    </p>
+                    <p className="mt-1.5">Tuyến Hoa dệt những yêu thương,</p>
+                    <p className="pl-3 text-[#842029] font-semibold not-italic">
+                      Chăn êm nệm ấm, rèm vương nắng hồng.
+                    </p>
+                  </div>
+                  <div>
+                    <p>Giấc ngon trọn vẹn đêm đông,</p>
+                    <p className="pl-3 text-stone-700 not-italic">
+                      Bốn mùa sum họp, tơ hồng bền duyên.
+                    </p>
+                    <p className="mt-1.5">Chúc cho trăm họ bình yên,</p>
+                    <p className="pl-3 text-stone-700 not-italic">
+                      An khang thịnh vượng, phúc điền nở hoa.
+                    </p>
+                    <p className="mt-1.5">Tài lộc đầy ắp mọi nhà,</p>
+                    <p className="pl-3 text-[#842029] font-semibold not-italic">
+                      Vạn sự như ý, xuân ca ngập tràn!
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="p-5 rounded-lg bg-[#FAF7F2] border border-[#E6DFD2] space-y-3">
+                <div className="flex items-center justify-between gap-2 border-b border-[#EAE2D3] pb-2.5">
+                  <span className="text-xs font-semibold text-[#842029] tracking-[0.04em]">
+                    02. Khúc Lục Bát Bốn Mùa Xe Chở Yêu Thương · AI Ngọc Tuyến 2027
+                  </span>
+                  <span className="text-[11px] font-mono text-[#8F6824]">Mã: TET-2027-02</span>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5 text-[13.5px] sm:text-[14.5px] text-[#11382B] leading-relaxed italic font-medium">
+                  <div>
+                    <p>Bốn mùa bánh lăn dặm trường,</p>
+                    <p className="pl-3 text-[#842029] font-semibold not-italic">
+                      Xe hồng Ngọc Tuyến chở thương về nhà.
+                    </p>
+                    <p className="mt-1.5">Mùa Xuân đào thắm nở hoa,</p>
+                    <p className="pl-3 text-stone-700 not-italic">
+                      Áo dài chúc Tết, chăn là gấm nhung.
+                    </p>
+                    <p className="mt-1.5">Mùa Hạ biển biếc nắng hồng,</p>
+                    <p className="pl-3 text-stone-700 not-italic">
+                      Lụa mềm Tencel mát lòng đêm thanh.
+                    </p>
+                    <p className="mt-1.5">Mùa Thu lá đổ vàng cành,</p>
+                    <p className="pl-3 text-stone-700 not-italic">
+                      Rèm buông êm ả, mộng lành bình yên.
+                    </p>
+                  </div>
+                  <div>
+                    <p>Mùa Đông tuyết phủ ngoài hiên,</p>
+                    <p className="pl-3 text-stone-700 not-italic">
+                      Đệm êm chăn ấm nối liền yêu thương.
+                    </p>
+                    <p className="mt-1.5">Công nghệ chắp cánh muôn phương,</p>
+                    <p className="pl-3 text-stone-700 not-italic">
+                      Sáng tạo đổi mới mở đường tương lai.
+                    </p>
+                    <p className="mt-1.5">Tuyến Hoa – Ngọc Tuyến sánh vai,</p>
+                    <p className="pl-3 text-[#842029] font-semibold not-italic">
+                      Chúc năm Đinh Mùi phát tài vạn niên!
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* 4 Calendar Artworks with Detailed Notes (Ghi Chú 4 Ấn Phẩm Lịch Tết 2027) */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {[
+                {
+                  postCode: 'TET-2027-01',
+                  imgUrl: '/assets/aistudio/L_ch_T_t_2027_Tuy_n_Hoa_R_c_R__bac55063.webp',
+                  kicker: 'Ghi Chú Ấn Phẩm 01 · Lịch Tết Đinh Mùi',
+                  title: 'Chăn Ga Gối Đệm Tuyến Hoa – 12 Tháng 12 Lời Chúc Vàng',
+                  note: 'Qui tụ 12 bức tranh danh thắng cùng 12 lời chúc phúc lộc (An Khang Thịnh Vượng, Vạn Sự Như Ý, Tài Lộc Dồi Dào, Phát Tài Phát Lộc...) và thông điệp "Giấc ngủ ngon – Cuộc sống đẹp hơn".',
+                },
+                {
+                  postCode: 'TET-2027-01',
+                  imgUrl: '/assets/aistudio/L_ch_T_t_2027__Non_N__c_Vi_t_Nam_87c59690.webp',
+                  kicker: 'Ghi Chú Ấn Phẩm 02 · Non Nước Việt Nam',
+                  title: 'Tuyến Hoa – Lịch Tết 2027 Non Nước Việt Nam 12 Tháng',
+                  note: '12 tờ lịch thiết kế trên nền giấy cổ điển mang triện đỏ "TUYẾN HOA – LỊCH TẾT 2027": Từ hoa đào vùng cao tháng Giêng, đầm sen tháng Năm, lúa vàng tháng Chín đến hồ tuyết tháng Chạp.',
+                },
+                {
+                  postCode: 'TET-2027-02',
+                  imgUrl: '/assets/aistudio/Gemini_Generated_Image_q0bdc6q0bdc6q0bd_65f67820.webp',
+                  kicker: 'Ghi Chú Ấn Phẩm 03 · Album 4 Mùa',
+                  title: 'Chuyến Xe Bán Tải Đỏ AI Ngọc Tuyến Lăn Bánh 4 Mùa',
+                  note: 'Xe bán tải Ford Ranger đỏ biển số "AI NGỌC TUYẾN" chở đầy ắp chăn đệm gấm vóc đi qua Mùa Xuân phố cổ áo dài, Mùa Hạ biển xanh hoa phượng, Mùa Thu lá phong vàng và Mùa Đông tuyết trắng.',
+                },
+                {
+                  postCode: 'TET-2027-02',
+                  imgUrl: '/assets/aistudio/L_ch_qu_ng_c_o_Ng_c_Tuy_n_b_n_m_a_45874cdd.webp',
+                  kicker: 'Ghi Chú Ấn Phẩm 04 · Công Nghệ AI',
+                  title: 'Bốn Mùa Xuân Hạ Thu Đông – Cùng Công Nghệ AI',
+                  note: 'Kết hợp Robot trợ lý AI Ngọc Tuyến, xe bán tải xanh trước biệt thự hiện đại và 12 tờ lịch in dấu ấn "Chăn Ga Gối Đệm Mành Rèm Tuyến Hoa – 📞 0344727528" suốt 12 mùa hoa trái.',
+                },
+              ].map((item) => {
+                const targetPost = DEDUPLICATED_POSTS.find((p) => p.code === item.postCode);
+                return (
+                  <div
+                    key={item.imgUrl}
+                    onClick={() => {
+                      if (targetPost) {
+                        setActiveArticleModal(targetPost);
+                        setActiveGalleryImg(item.imgUrl);
+                        setShowModalFbCopy(false);
+                      }
+                    }}
+                    className="group bg-[#FAF7F2] hover:bg-white rounded-lg border border-[#E5DEC9] hover:border-[#C59643] overflow-hidden flex flex-col justify-between transition-all duration-300 cursor-pointer"
+                  >
+                    <div>
+                      <div className="aspect-4/3 bg-[#EFE9DE] overflow-hidden border-b border-[#EAE2D3]">
+                        <img
+                          src={item.imgUrl}
+                          alt={item.title}
+                          loading="lazy"
+                          decoding="async"
+                          referrerPolicy="no-referrer"
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        />
+                      </div>
+                      <div className="p-3.5 space-y-1.5">
+                        <div className="text-[11px] font-semibold text-[#8F6824]">
+                          {item.kicker}
+                        </div>
+                        <h4 className="text-[13.5px] font-display font-semibold text-[#11382B] group-hover:text-[#842029] transition-colors leading-snug">
+                          {item.title}
+                        </h4>
+                        <p className="text-xs text-stone-600 leading-relaxed">{item.note}</p>
+                      </div>
+                    </div>
+                    <div className="px-3.5 pb-3 pt-1 flex items-center justify-between text-[11.5px] font-semibold text-[#842029]">
+                      <span>Xem ảnh lớn &amp; ghi chú</span>
+                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
 
         {/* 2. TACTILE SEGMENTED CATEGORY TABS & SEARCH */}
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3.5 sm:gap-4">

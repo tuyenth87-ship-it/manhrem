@@ -14,6 +14,44 @@ export interface RealProjectItem {
 
 export const REAL_PROJECTS: RealProjectItem[] = [
   {
+    id: 'proj-lich-tet-2027-tho-luc-bat-tuyen-hoa',
+    title: 'Chúc Mừng Năm Mới Xuân Đinh Mùi 2027: Thơ Lục Bát Chúc Xuân & Bộ Lịch Tết Tuyến Hoa 12 Tháng Non Nước Việt Nam',
+    tag: 'Thơ Lục Bát & Lịch Tết 2027 Tuyến Hoa',
+    category: 'story',
+    location: 'Showroom Chăn Ga Gối Đệm – Mành Rèm Tuyến Hoa, Chợ Cháy, Ứng Hòa, Hà Nội',
+    image: '/assets/aistudio/L_ch_T_t_2027_Tuy_n_Hoa_R_c_R__bac55063.webp',
+    aspect: 'square',
+    description:
+      '“Xuân sang én liệng lưng trời / Đinh Mùi gõ cửa, rạng ngời sắc hương / Non sông gấm vóc muôn phương / Mười hai tháng lịch mở đường phúc vinh / Tuyến Hoa dệt những yêu thương / Chăn êm nệm ấm, rèm vương nắng hồng.” Bộ đôi ấn phẩm Lịch Tết 2027 kết tinh 12 danh thắng Việt Nam cùng 12 lời chúc vàng suốt 12 tháng.',
+    specs: [
+      'Tháng 1–4: An Khang Thịnh Vượng · Vạn Sự Như Ý · Tài Lộc Dồi Dào · Phát Tài Phát Lộc',
+      'Tháng 5–8: Hạnh Phúc Bình An · Vạn Sự Tốt Lành · Thịnh Vượng An Khang · May Mắn Thành Công',
+      'Tháng 9–12: Bình An Hạnh Phúc · Tiến Bước Vững Vàng · Thành Công Rực Rỡ · An Lành Hạnh Phúc',
+      'Tặng miễn phí ấn phẩm Lịch Tết 2027 tri ân quý khách hàng mua sắm tại Tuyến Hoa',
+    ],
+    date: 'Xuân Đinh Mùi 2027',
+    featured: true,
+  },
+  {
+    id: 'proj-album-lich-tet-bon-mua-ai-ngoc-tuyen-2027',
+    title: 'Album Lịch Tết 2027 Bốn Mùa Xuân Hạ Thu Đông: Chuyến Xe Bán Tải Đỏ Chăn Ga Gối Đệm AI Ngọc Tuyến Chở Ấm Áp Mọi Miền',
+    tag: 'Album Lịch Bốn Mùa · AI Ngọc Tuyến',
+    category: 'story',
+    location: 'Tổ hợp Nhà Máy & Showroom Ngọc Tuyến – Tuyến Hoa, Ứng Hòa, Hà Nội',
+    image: '/assets/aistudio/Gemini_Generated_Image_q0bdc6q0bdc6q0bd_65f67820.webp',
+    aspect: 'landscape',
+    description:
+      '“Bốn mùa bánh lăn dặm trường / Xe hồng Ngọc Tuyến chở thương về nhà / Mùa Xuân đào thắm nở hoa / Mùa Hạ biển biếc, Mùa Thu lá vàng / Mùa Đông tuyết phủ ngoài hiên / Đệm êm chăn ấm nối liền yêu thương.” Kết hợp tinh thần Sáng Tạo – Đổi Mới – Phát Triển cùng Công Nghệ AI kiến tạo tương lai.',
+    specs: [
+      'Mùa Xuân phố cổ áo dài chúc Tết · Mùa Hạ đường biển hoa phượng đỏ rực rỡ',
+      'Mùa Thu đại lộ lá phong vàng lãng mạn · Mùa Đông bản làng tuyết trắng ấm tình người',
+      '12 tháng in dấu ấn Chăn Ga Gối Đệm Mành Rèm Tuyến Hoa – Hotline: 0344.727.528',
+      'Miễn phí xe bán tải Ngọc Tuyến giao chăn ga gối đệm & lắp đặt mành rèm tận nhà 4 mùa',
+    ],
+    date: 'Xuân Đinh Mùi 2027',
+    featured: true,
+  },
+  {
     id: 'proj-noi-that-thong-minh-man-hop-van-go-tuyen-hoa',
     title: 'Nội Thất Thông Minh Tuyến Hoa: Màn Hộp Thông Minh Vân Gỗ Thu Gọn Đầu Giường 3 Giây (1.350.000đ/Bộ)',
     tag: 'Nội Thất Thông Minh · Màn Hộp Vân Gỗ',

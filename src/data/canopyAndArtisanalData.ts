@@ -65,10 +65,22 @@ export interface DeduplicatedImageGroup {
 }
 
 export const DEDUPLICATION_SUMMARY = {
-  totalUploaded: 477,
+  totalUploaded: 481,
   totalRemovedDuplicates: 67,
-  totalUniquePublished: 410,
+  totalUniquePublished: 414,
   groups: [
+    {
+      id: 'dup-lo-4-anh-lich-tet-2027-tho-luc-bat-ngoc-tuyen-tuyen-hoa',
+      groupTitle: 'Chuyên Đề Thơ Lục Bát Chúc Mừng Năm Mới Xuân Đinh Mùi 2027 & Bộ 04 Tuyệt Tác Lịch Tết Ngọc Tuyến – Tuyến Hoa (TET-2027-01 & TET-2027-02)',
+      keptImage: 'L_ch_T_t_2027_Tuy_n_Hoa_R_c_R__bac55063.png',
+      removedCount: 0,
+      removedExamples: [
+        'Kiểm định 04 ấn phẩm Lịch Tết 2027 vừa tải lên: Cả 04 bức ảnh đều là 04 tác phẩm thiết kế độc bản hoàn toàn khác nhau (0 ảnh trùng lặp), đã tối ưu sang định dạng WebP siêu nhẹ giữ nguyên độ nét 4K.',
+        'Quy hoạch Bài Đăng Số 1 Đầu Trang (Mã TET-2027-01 – 02 Ấn Phẩm Lịch Tết 12 Tháng): Thơ Lục Bát Chúc Mừng Năm Mới Xuân Đinh Mùi 2027 & Bộ Đôi Lịch Tết "Chăn Ga Gối Đệm Tuyến Hoa – Giấc Ngủ Ngon, Cuộc Sống Đẹp Hơn" + "Tuyến Hoa – Non Nước Việt Nam 12 Tháng".',
+        'Quy hoạch Bài Đăng Số 2 Đầu Trang (Mã TET-2027-02 – 02 Ấn Phẩm Lịch Bốn Mùa Xuân Hạ Thu Đông & Công Nghệ AI): Thơ Lục Bát Bốn Mùa Chở Ấm Áp & Album Lịch Tết 2027 "Chăn Ga Gối Đệm AI Ngọc Tuyến – Cùng Công Nghệ AI Kiến Tạo Tương Lai" (Xe bán tải đỏ chở chăn ga gối đệm qua 4 mùa Xuân – Hạ – Thu – Đông).',
+      ],
+      reason: 'Sáng tác thơ Lục Bát chúc mừng năm mới Xuân Đinh Mùi 2027 với lời văn bay bổng, giàu vần điệu truyền thống kết hợp ghi chú chi tiết từng tháng, từng mùa trên cả 04 ấn phẩm Lịch Tết 2027 và đưa lên vị trí trang trọng nhất đầu website.',
+    },
     {
       id: 'dup-lo-manh-truc-man-hop-thong-minh-2026',
       groupTitle: 'Chuyên Đề Mới Nhất Vừa Lên Bài Đầu Trang: Nội Thất Thông Minh Tuyến Hoa (02 Video & 06 Ảnh Thực Tế Màn Hộp Thông Minh Vân Gỗ Khắc Laser CNC, Xưởng Lắp Ráp Inox 304 & Biệt Thự 3 Tầng Mành Trúc – Rèm Âm Trần – Rèm Sáo Gỗ – Điện Mặt Trời)',
@@ -728,6 +740,252 @@ export const LINKED_AISTUDIO_APP_URL =
   'https://aistudio.google.com/apps/82df7f01-224f-40b4-a83c-01f40a7ff41b?showPreview=true&showAssistant=true';
 
 export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
+  // ===========================================================================
+  // 00-TET-2027-LUC-BAT-POETRY-NGOC-TUYEN-TUYEN-HOA. CHUYÊN ĐỀ THƠ LỤC BÁT CHÚC MỪNG NĂM MỚI XUÂN ĐINH MÙI 2027 & BỘ 04 ẤN PHẨM LỊCH TẾT NGỌC TUYẾN – TUYẾN HOA:
+  //   1. TET-2027-01: [THƠ LỤC BÁT CHÚC MỪNG NĂM MỚI XUÂN ĐINH MÙI 2027] BỘ LỊCH TẾT TUYẾN HOA RỰC RỠ 12 LỜI CHÚC VÀNG & NON NƯỚC VIỆT NAM 12 THÁNG
+  //   2. TET-2027-02: [THƠ LỤC BÁT BỐN MÙA XUÂN HẠ THU ĐÔNG 2027] ALBUM LỊCH TẾT CHĂN GA GỐI ĐỆM – MÀNH RÈM AI NGỌC TUYẾN & CHUYẾN XE ĐỎ CHỞ ẤM ÁP KHẮP MỌI MIỀN
+  // ===========================================================================
+  {
+    id: 'tho-luc-bat-chuc-mung-nam-moi-2027-lich-tet-tuyen-hoa-tet01',
+    code: 'TET-2027-01',
+    category: 'man-khung-1tr',
+    categoryName: 'Chúc Mừng Năm Mới 2027 · Thơ Lục Bát & Lịch Tết Tuyến Hoa',
+    title: '[Thơ Lục Bát Chúc Mừng Năm Mới Xuân Đinh Mùi 2027] Bộ Lịch Tết Chăn Ga Gối Đệm Tuyến Hoa Rực Rỡ 12 Lời Chúc Vàng & Non Nước Việt Nam 12 Tháng – Giấc Ngủ Ngon, Cuộc Sống Đẹp Hơn',
+    shortTitle: 'Thơ Lục Bát Chúc Xuân 2027 & Bộ Lịch Tết Tuyến Hoa 12 Tháng',
+    priceDisplay: 'Quà Tặng Tri Ân Xuân 2027',
+    marketPriceRange: 'Tặng kèm Lịch Tết 2027 & Lì Xì Lộc Xuân cho mọi đơn hàng Chăn Ga Gối Đệm – Mành Rèm',
+    marketPriceNote: 'Ấn phẩm Lịch Tết Đinh Mùi 2027 độc quyền của Chăn Ga Gối Đệm Tuyến Hoa kết hợp tuyệt tác Thơ Lục Bát Chúc Xuân bay bổng: Tôn vinh 12 danh lam thắng cảnh Non Nước Việt Nam từ Tháng 1 đến Tháng 12 cùng 12 lời chúc phúc lộc cát tường và thông điệp "Giấc ngủ ngon – Cuộc sống đẹp hơn · Mang đến cho bạn không gian sống ấm áp và hạnh phúc!".',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. Quà Tặng Ấn Phẩm Lịch Tết 2027 Đinh Mùi "Tuyến Hoa Rực Rỡ & Non Nước Việt Nam"',
+        marketPrice: '250.000đ / bộ lịch treo tường',
+        storePrice: 'Tặng Miễn Phí 100%',
+        note: 'Dành tặng quý khách hàng thân thiết mua sắm Chăn Ga Gối Đệm, Màn Hộp Thông Minh & Mành Rèm dịp Tết',
+      },
+      {
+        sizeOrOption: '2. Combo Đón Xuân An Khang: Bộ Chăn Ga Lụa Tencel Gấm Hoàng Gia 5 Món + Tặng Lịch Tết 2027',
+        marketPrice: '2.200.000đ – 2.500.000đ',
+        storePrice: '1.250.000đ – 1.450.000đ / bộ',
+        note: 'Lụa Tencel 60s bóng mịn 22 màu phong thủy đón lộc đầu năm, tặng kèm Lịch Tết 2027 & túi đựng sang trọng',
+      },
+      {
+        sizeOrOption: '3. Combo Tân Trang Phòng Ngủ Đón Tết: Đệm Chính Hãng (ELAN / Everhome / Vikosan / Sông Hồng) + Màn Hộp Vân Gỗ',
+        marketPrice: 'Chiết khấu 15% ngoài thị trường',
+        storePrice: 'Giảm 25% – 40% + Tặng Lịch Tết & Gối',
+        note: 'Miễn phí xe bán tải Ngọc Tuyến – Tuyến Hoa chở và lắp đặt tận phòng ngủ trước thềm năm mới',
+      },
+    ],
+    numericPrice: 1250000,
+    unitLabel: 'Bộ sưu tập Chăn Ga Gối Đệm đón Xuân 2027 kèm Ấn phẩm Lịch Tết tri ân',
+    standardDimensions: 'Ấn phẩm Lịch Tết 2027 Đinh Mùi 12 Tháng · Thơ Lục Bát Chúc Xuân Tuyến Hoa',
+    mediaType: 'image',
+    imageUrl: '/assets/aistudio/L_ch_T_t_2027_Tuy_n_Hoa_R_c_R__bac55063.webp',
+    secondaryImages: [
+      '/assets/aistudio/L_ch_T_t_2027__Non_N__c_Vi_t_Nam_87c59690.webp',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/L_ch_T_t_2027_Tuy_n_Hoa_R_c_R__bac55063.webp': {
+        badge: 'Ấn Phẩm 1/2 · Lịch Tết 2027 Đinh Mùi "Chăn Ga Gối Đệm Tuyến Hoa – Giấc Ngủ Ngon, Cuộc Sống Đẹp Hơn"',
+        caption: 'Ghi chú tác phẩm: Đầu lịch rực rỡ sắc đào hồng và mai vàng bên chiếc giường êm ái Tuyến Hoa đón bình minh. Mười hai ô lịch tháng là 12 bức tranh danh thắng kết hợp 12 lời chúc vàng: Tháng 1 An Khang Thịnh Vượng (Cầu Thê Húc) · Tháng 2 Vạn Sự Như Ý (Chùa cổ mai vàng) · Tháng 3 Tài Lộc Dồi Dào (Tháp Rùa Hồ Gươm) · Tháng 4 Phát Tài Phát Lộc (Đồng hoa vàng) · Tháng 5 Hạnh Phúc Bình An (Đầm sen hồng) · Tháng 6 Vạn Sự Tốt Lành (Thác bạc) · Tháng 7 Thịnh Vượng An Khang (Ruộng bậc thang) · Tháng 8 May Mắn Thành Công (Hồ sen thuyền chèo) · Tháng 9 Bình An Hạnh Phúc (Mùa vàng lúa chín) · Tháng 10 Tiến Bước Vững Vàng (Hồ thu lá vàng) · Tháng 11 Thành Công Rực Rỡ (Suối thu lá đỏ) · Tháng 12 An Lành Hạnh Phúc (Hồ thông tuyết trắng). Chân lịch kết dải lụa sen hồng: "Tuyến Hoa – Mang đến cho bạn không gian sống ấm áp và hạnh phúc!".',
+      },
+      '/assets/aistudio/L_ch_T_t_2027__Non_N__c_Vi_t_Nam_87c59690.webp': {
+        badge: 'Ấn Phẩm 2/2 · Bộ Lịch Nghệ Thuật "Tuyến Hoa – Lịch Tết 2027: Non Nước Việt Nam 12 Tháng"',
+        caption: 'Ghi chú tác phẩm: Bộ lịch 12 tháng thiết kế trên nền giấy mỹ thuật kem cổ điển với hoa văn vân mây đỏ vàng ở góc và dòng chữ "TUYẾN HOA – LỊCH TẾT 2027". Từng tháng mở ra một bức họa non sông cẩm tú: Tháng 1 Bình minh hoa đào bản cao · Tháng 2 Đình chùa cổ kính đèn lồng đỏ · Tháng 3 Suối ngàn hoa mận trắng · Tháng 4 Đồng lúa xanh yên bình · Tháng 5 Đầm sen thủy đình · Tháng 6 Thác nước đại ngàn · Tháng 7 Nắng sớm ruộng bậc thang · Tháng 8 Thuyền nan hồ sen · Tháng 9 Lúa vàng trĩu hạt · Tháng 10 Thu vàng vọng nguyệt · Tháng 11 Rừng phong suối đá · Tháng 12 Tuyết trắng rừng thông.',
+      },
+    },
+    highlightTag: 'Thơ Lục Bát Chúc Xuân 2027 · Lịch Tết Tuyến Hoa',
+    summary:
+      'Khúc thơ Lục Bát chúc mừng năm mới Xuân Đinh Mùi 2027 bay bổng gửi gắm trọn tấm lòng tri ân của Showroom Chăn Ga Gối Đệm – Mành Rèm Tuyến Hoa: "Xuân sang én liệng lưng trời / Đinh Mùi gõ cửa, rạng ngời sắc hương / Non sông gấm vóc muôn phương / Mười hai tháng lịch mở đường phúc vinh / Tuyến Hoa dệt những yêu thương / Chăn êm nệm ấm, rèm vương nắng hồng...".',
+    visualAnnotations: [
+      {
+        label: 'Bài Thơ Lục Bát Chúc Mừng Năm Mới Xuân Đinh Mùi 2027 – Tuyến Hoa Dệt Mộng Bình Yên',
+        detail:
+          '“Xuân sang én liệng lưng trời, / Đinh Mùi gõ cửa, rạng ngời sắc hương. / Non sông gấm vóc muôn phương, / Mười hai tháng lịch mở đường phúc vinh. / Đào hồng kết nụ bình minh, / Mai vàng trước ngõ đượm tình quê hương. / Tuyến Hoa dệt những yêu thương, / Chăn êm nệm ấm, rèm vương nắng hồng. / Giấc ngon trọn vẹn đêm đông, / Bốn mùa sum họp, tơ hồng bền duyên. / Chúc cho trăm họ bình yên, / An khang thịnh vượng, phúc điền nở hoa. / Tài lộc đầy ắp mọi nhà, / Vạn sự như ý, xuân ca ngập tràn!”',
+      },
+      {
+        label: 'Ghi chú Ấn phẩm 1 (Lịch Tết 2027 Tuyến Hoa Rực Rỡ – Đinh Mùi): 12 Tháng – 12 Lời Chúc Vàng Cát Tường',
+        detail:
+          'Mỗi tờ lịch là một lời chúc đầu xuân trang trọng: Tháng 1 An Khang Thịnh Vượng · Tháng 2 Vạn Sự Như Ý · Tháng 3 Tài Lộc Dồi Dào · Tháng 4 Phát Tài Phát Lộc · Tháng 5 Hạnh Phúc Bình An · Tháng 6 Vạn Sự Tốt Lành · Tháng 7 Thịnh Vượng An Khang · Tháng 8 May Mắn Thành Công · Tháng 9 Bình An Hạnh Phúc · Tháng 10 Tiến Bước Vững Vàng · Tháng 11 Thành Công Rực Rỡ · Tháng 12 An Lành Hạnh Phúc.',
+      },
+      {
+        label: 'Ghi chú Ấn phẩm 2 (Tuyến Hoa – Lịch Tết 2027 Non Nước Việt Nam): Hành trình 12 mùa hương sắc quê hương',
+        detail:
+          'Từ sắc đào sương sớm vùng cao tháng Giêng, đầm sen hồng tháng Năm, thác bạc tháng Sáu, mùa vàng ruộng bậc thang tháng Chín đến rừng phong lá đỏ tháng Mười Một và hồ tuyết tháng Chạp — biểu trưng cho sự đồng hành bền bỉ quanh năm của Tuyến Hoa bên giấc ngủ ấm êm của mỗi gia đình Việt.',
+      },
+    ],
+    specs: [
+      { label: 'Mã bài đăng Xuân', value: 'TET-2027-01 (Thơ Lục Bát Chúc Mừng Năm Mới 2027 & Bộ Lịch Tết Tuyến Hoa 12 Tháng)' },
+      { label: 'Chủ đề năm mới', value: 'Xuân Đinh Mùi 2027 – Giấc Ngủ Ngon, Cuộc Sống Đẹp Hơn, Ấm Áp & Hạnh Phúc' },
+      { label: 'Thể loại văn chương', value: 'Thơ Lục Bát truyền thống 14 câu bay bổng + Ghi chú chi tiết 12 tháng Non Nước Việt Nam' },
+      { label: 'Chương trình tri ân', value: 'Tặng Lịch Tết 2027 & Ưu đãi 25%–40% toàn bộ Chăn Ga Gối Đệm – Mành Rèm đón Tết' },
+      { label: 'Địa chỉ & Liên hệ', value: 'Showroom Ngọc Tuyến – Tuyến Hoa: Chợ Cháy, Ứng Hòa, Hà Nội (ĐT/Zalo: 0344.727.528)' },
+    ],
+    articleParagraphs: [
+      'Khi những cánh én đầu tiên chao nghiêng giữa bầu trời trong biếc và sắc đào phai, mai vàng bắt đầu bung nở bên hiên nhà, Showroom Chăn Ga Gối Đệm – Mành Rèm Tuyến Hoa trân trọng gửi tới quý khách hàng, bà con quê hương Ứng Hòa cùng mọi miền Tổ quốc bộ ấn phẩm "Lịch Tết Đinh Mùi 2027 – Non Nước Việt Nam" kèm khúc thơ Lục Bát chúc xuân đầy cảm xúc:\n\n' +
+        '🌸 “Xuân sang én liệng lưng trời,\n' +
+        'Đinh Mùi gõ cửa, rạng ngời sắc hương.\n' +
+        'Non sông gấm vóc muôn phương,\n' +
+        'Mười hai tháng lịch mở đường phúc vinh.\n' +
+        'Đào hồng kết nụ bình minh,\n' +
+        'Mai vàng trước ngõ đượm tình quê hương.\n' +
+        'Tuyến Hoa dệt những yêu thương,\n' +
+        'Chăn êm nệm ấm, rèm vương nắng hồng.\n' +
+        'Giấc ngon trọn vẹn đêm đông,\n' +
+        'Bốn mùa sum họp, tơ hồng bền duyên.\n' +
+        'Chúc cho trăm họ bình yên,\n' +
+        'An khang thịnh vượng, phúc điền nở hoa.\n' +
+        'Tài lộc đầy ắp mọi nhà,\n' +
+        'Vạn sự như ý, xuân ca ngập tràn!” 🌸',
+      'Qua hai bộ lịch "Chăn Ga Gối Đệm Tuyến Hoa – Lịch Tết 2027 Đinh Mùi" và "Tuyến Hoa – Non Nước Việt Nam", mỗi tháng đi qua không chỉ là sự chuyển mình kỳ diệu của thiên nhiên đất Việt — từ cầu Thê Húc, Tháp Rùa Hồ Gươm, đầm sen mùa hạ, thác bạc đại ngàn, ruộng bậc thang lúa chín vàng tới rừng thu lá đỏ — mà còn là lời nguyện ước chân thành của Tuyến Hoa: Mang đến cho mỗi tổ ấm những bộ chăn ga lụa Tencel mềm mại, những tấm đệm êm vững chãi và những khung rèm sang trọng để giữ trọn hơi ấm đoàn viên suốt 365 ngày.'
+    ],
+    facebookPostCopy:
+      '🌸🎊 [THƠ LỤC BÁT CHÚC MỪNG NĂM MỚI XUÂN ĐINH MÙI 2027 – CHĂN GA GỐI ĐỆM & MÀNH RÈM TUYẾN HOA] 🎊🌸\n' +
+      '--------------------------------------------\n' +
+      '📜 KHÚC LỤC BÁT CHÚC XUÂN ĐINH MÙI 2027:\n' +
+      '   "Xuân sang én liệng lưng trời,\n' +
+      '   Đinh Mùi gõ cửa, rạng ngời sắc hương.\n' +
+      '   Non sông gấm vóc muôn phương,\n' +
+      '   Mười hai tháng lịch mở đường phúc vinh.\n' +
+      '   Đào hồng kết nụ bình minh,\n' +
+      '   Mai vàng trước ngõ đượm tình quê hương.\n' +
+      '   Tuyến Hoa dệt những yêu thương,\n' +
+      '   Chăn êm nệm ấm, rèm vương nắng hồng.\n' +
+      '   Giấc ngon trọn vẹn đêm đông,\n' +
+      '   Bốn mùa sum họp, tơ hồng bền duyên.\n' +
+      '   Chúc cho trăm họ bình yên,\n' +
+      '   An khang thịnh vượng, phúc điền nở hoa.\n' +
+      '   Tài lộc đầy ắp mọi nhà,\n' +
+      '   Vạn sự như ý, xuân ca ngập tràn!"\n' +
+      '--------------------------------------------\n' +
+      '🖼️ GHI CHÚ BỘ ĐÔI ẤN PHẨM LỊCH TẾT 2027 TUYẾN HOA:\n' +
+      '1️⃣ Ấn phẩm "Chăn Ga Gối Đệm Tuyến Hoa – Giấc ngủ ngon, Cuộc sống đẹp hơn (Lịch Tết 2027 Đinh Mùi)": Kết tinh 12 bức tranh non nước Việt Nam cùng 12 lời chúc vàng suốt 12 tháng (An Khang Thịnh Vượng – Vạn Sự Như Ý – Tài Lộc Dồi Dào – Phát Tài Phát Lộc – Hạnh Phúc Bình An – Vạn Sự Tốt Lành – Thịnh Vượng An Khang – May Mắn Thành Công – Bình An Hạnh Phúc – Tiến Bước Vững Vàng – Thành Công Rực Rỡ – An Lành Hạnh Phúc).\n' +
+      '2️⃣ Ấn phẩm "Tuyến Hoa – Lịch Tết 2027 Non Nước Việt Nam": Hành trình 12 mùa hoa trái và danh thắng đất Việt từ bình minh đào nở tháng Giêng, đầm sen tháng Năm, mùa vàng ruộng bậc thang tháng Chín đến rừng thông tuyết trắng tháng Chạp.\n' +
+      '--------------------------------------------\n' +
+      '🎁 ĐÓN XUÂN SANG – RƯỚC LỘC VÀNG CÙNG TUYẾN HOA: Ưu đãi giảm 25% – 40% toàn bộ Đệm Chính Hãng, Chăn Ga Lụa Tencel, Màn Hộp Thông Minh & Rèm Cửa May Đo + Tặng lịch Tết tri ân!\n' +
+      '📍 Showroom Ngọc Tuyến – Tuyến Hoa: Chợ Cháy, Ứng Hòa, Hà Nội\n' +
+      `🔗 Ứng dụng Nội Thất Thông Minh Tuyến Hoa: ${LINKED_AISTUDIO_APP_URL}\n` +
+      '📞 Hotline / Zalo Anh Tuyến phục vụ tận nhà: 0344.727.528!',
+  },
+  {
+    id: 'album-lich-tet-2027-bon-mua-xuan-ha-thu-dong-ai-ngoc-tuyen-tet02',
+    code: 'TET-2027-02',
+    category: 'cong-trinh-video',
+    categoryName: 'Chúc Mừng Năm Mới 2027 · Bốn Mùa & Công Nghệ AI Ngọc Tuyến',
+    title: '[Thơ Lục Bát Bốn Mùa Xuân Hạ Thu Đông 2027] Album Lịch Tết Chăn Ga Gối Đệm – Mành Rèm AI Ngọc Tuyến – Tuyến Hoa: Cùng Công Nghệ AI Kiến Tạo Tương Lai & Chuyến Xe Đỏ Chở Ấm Áp Khắp Mọi Miền',
+    shortTitle: 'Album Lịch Tết 2027 Bốn Mùa & Thơ Lục Bát AI Ngọc Tuyến',
+    priceDisplay: 'Miễn Phí Giao Lắp 4 Mùa',
+    marketPriceRange: 'Sáng Tạo – Đổi Mới – Phát Triển · Cùng Công Nghệ AI Kiến Tạo Tương Lai',
+    marketPriceNote: 'Tuyệt tác Album Lịch Tết 2027 "Kính Chúc An Khang Thịnh Vượng" & "Bốn Mùa Xuân – Hạ – Thu – Đông Ngọc Tuyến": Khắc họa hình ảnh chiếc xe bán tải Chăn Ga Gối Đệm AI Ngọc Tuyến lăn bánh không ngừng nghỉ qua 4 mùa Xuân đào thắm – Hạ biển xanh – Thu lá vàng – Đông tuyết trắng, kết hợp trí tuệ nhân tạo AI hiện đại để mang chăn êm, đệm ấm, mành rèm sang trọng đến tận cửa mọi gia đình.',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. Mùa Xuân & Mùa Hạ: Bộ Chăn Ga Lụa Tencel Mát Lưng, Chiếu Mây Điều Hòa & Rèm Cản Nắng 100%',
+        marketPrice: 'Giá thị trường: 650k – 2.200k',
+        storePrice: 'Chỉ từ 450.000đ – 1.250.000đ',
+        note: 'Xe bán tải Ngọc Tuyến giao tận nhà mùa Xuân lễ hội & mùa Hạ nắng vàng rực rỡ',
+      },
+      {
+        sizeOrOption: '2. Mùa Thu & Mùa Đông: Đệm Lò Xo Túi / Cao Su / Bông Ép Chính Hãng & Chăn Đông Lông Vũ Đại Hàn',
+        marketPrice: 'Giá hãng: 2.500k – 12.500k',
+        storePrice: 'Chiết khấu 25% – 40% tại xưởng',
+        note: 'Giữ trọn hơi ấm gia đình qua mùa Thu lá đổ và mùa Đông giá lạnh (Bảo hành 5–15 năm)',
+      },
+      {
+        sizeOrOption: '3. Dịch Vụ Xe Bán Tải Ngọc Tuyến – Tuyến Hoa & Tư Vấn Nội Thất Thông Minh AI Trực Tuyến 24/7',
+        marketPrice: 'Phí vận chuyển & khảo sát: 300.000đ',
+        storePrice: 'Miễn Phí 100% Tận Nhà',
+        note: 'Gọi/Zalo 0344.727.528 mang mẫu đo đạc, giao đệm & lắp rèm tận phòng ngủ suốt 4 mùa',
+      },
+    ],
+    numericPrice: 600000,
+    unitLabel: 'Dịch vụ Chăn Ga Gối Đệm – Mành Rèm 4 mùa Xuân Hạ Thu Đông (Giao lắp miễn phí)',
+    standardDimensions: 'Album Lịch Tết 2027 Bốn Mùa Xuân – Hạ – Thu – Đông · Chăn Ga Gối Đệm AI Ngọc Tuyến',
+    mediaType: 'image',
+    imageUrl: '/assets/aistudio/Gemini_Generated_Image_q0bdc6q0bdc6q0bd_65f67820.webp',
+    secondaryImages: [
+      '/assets/aistudio/L_ch_qu_ng_c_o_Ng_c_Tuy_n_b_n_m_a_45874cdd.webp',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/Gemini_Generated_Image_q0bdc6q0bdc6q0bd_65f67820.webp': {
+        badge: 'Ấn Phẩm 1/2 · Album Lịch Tết 2027 "Kính Chúc An Khang Thịnh Vượng – Chăn Ga Gối Đệm AI Ngọc Tuyến"',
+        caption: 'Ghi chú tác phẩm: Trung tâm bức tranh là chiếc xe bán tải Ford Ranger màu đỏ may mắn mang biển hiệu "CHĂN GA GỐI ĐỆM NGỌC TUYẾN – AI NGỌC TUYẾN" chở đầy ắp chăn đệm gấm vóc. Bốn góc là 4 bức họa hành trình phục vụ bà con suốt 4 mùa kèm bảng lịch quý: Mùa Xuân (xe lăn bánh qua phố cổ rợp hoa đào, hoa mai và đèn lồng đỏ, bà con mặc áo dài du xuân chúc Tết) · Mùa Hạ (xe chở chăn ga xanh mát băng qua cung đường biển nắng vàng rợp hoa phượng đỏ) · Mùa Thu (xe chở chăn nệm sắc vàng ấm áp đi dưới hàng cây lá phong mùa thu lãng mạn) · Mùa Đông (xe vượt tuyết trắng mang chăn bông đệm ấm tới từng mái nhà).',
+      },
+      '/assets/aistudio/L_ch_qu_ng_c_o_Ng_c_Tuy_n_b_n_m_a_45874cdd.webp': {
+        badge: 'Ấn Phẩm 2/2 · Lịch Tết "Bốn Mùa Xuân – Hạ – Thu – Đông Ngọc Tuyến: Cùng Công Nghệ AI Kiến Tạo Tương Lai"',
+        caption: 'Ghi chú tác phẩm: Banner phía trên kết hợp hài hòa giữa cành đào xuân truyền thống, biểu tượng trí tuệ nhân tạo AI, chiếc xe bán tải xanh Ngọc Tuyến trước biệt thự hiện đại và trợ lý Robot AI Ngọc Tuyến thân thiện với khẩu hiệu "Sáng Tạo – Đổi Mới – Phát Triển · Cùng Công Nghệ AI – Kiến Tạo Tương Lai". Mười hai tờ lịch tháng bên dưới đều in trang trọng thương hiệu "Chăn Ga Gối Đệm Mành Rèm Tuyến Hoa – 📞 0344727528" gắn với 12 chủ đề bốn mùa: Tháng 1 Xuân An Khang Thịnh Vượng · Tháng 2 Tết Sum Vầy · Tháng 3 Mùa Hoa Ban · Tháng 4 Mùa Hạ Rực Rỡ · Tháng 5 Mùa Sen Thanh Khiết · Tháng 6 Mùa Thác Nước · Tháng 7 Mùa Vàng Bội Thu · Tháng 8 Mùa Biển Gọi · Tháng 9 Mùa Lúa Chín · Tháng 10 Mùa Cúc Họa Mi · Tháng 11 Mùa Lá Đỏ · Tháng 12 Đông Ấm Yêu Thương.',
+      },
+    },
+    highlightTag: 'Thơ Lục Bát Bốn Mùa · Album Lịch Tết AI Ngọc Tuyến',
+    summary:
+      'Bài thơ Lục Bát "Bốn Mùa Xe Chở Yêu Thương" viết riêng cho Album Lịch Tết 2027 của Chăn Ga Gối Đệm – Mành Rèm Ngọc Tuyến – Tuyến Hoa: "Bốn mùa bánh lăn dặm trường / Xe hồng Ngọc Tuyến chở thương về nhà / Mùa Xuân đào thắm nở hoa / Áo dài chúc Tết, chăn là gấm nhung / Mùa Hạ biển biếc nắng hồng / Lụa mềm Tencel mát lòng đêm thanh / Mùa Thu lá đổ vàng cành / Rèm buông êm ả, mộng lành bình yên / Mùa Đông tuyết phủ ngoài hiên / Đệm êm chăn ấm nối liền yêu thương...".',
+    visualAnnotations: [
+      {
+        label: 'Bài Thơ Lục Bát Bốn Mùa Xuân – Hạ – Thu – Đông: Chuyến Xe Ngọc Tuyến Chở Ấm Áp Về Mọi Nhà',
+        detail:
+          '“Bốn mùa bánh lăn dặm trường, / Xe hồng Ngọc Tuyến chở thương về nhà. / Mùa Xuân đào thắm nở hoa, / Áo dài chúc Tết, chăn là gấm nhung. / Mùa Hạ biển biếc nắng hồng, / Lụa mềm Tencel mát lòng đêm thanh. / Mùa Thu lá đổ vàng cành, / Rèm buông êm ả, mộng lành bình yên. / Mùa Đông tuyết phủ ngoài hiên, / Đệm êm chăn ấm nối liền yêu thương. / Công nghệ chắp cánh muôn phương, / Sáng tạo đổi mới mở đường tương lai. / Tuyến Hoa – Ngọc Tuyến sánh vai, / Chúc năm Đinh Mùi phát tài vạn niên!”',
+      },
+      {
+        label: 'Ghi chú Album Lịch Tết 2027 Chuyến Xe Bán Tải Đỏ AI Ngọc Tuyến (Ảnh 1): Biểu tượng tận tâm phục vụ 4 mùa',
+        detail:
+          'Dù là ngày Xuân phố phường trẩy hội, trưa Hạ nắng biển rực lửa, chiều Thu lá vàng rơi hay đêm Đông giá rét, chiếc xe bán tải Chăn Ga Gối Đệm Ngọc Tuyến vẫn luôn chất đầy những tấm đệm êm, bộ chăn ga lụa gấm để giao tận giường cho từng gia đình.',
+      },
+      {
+        label: 'Ghi chú Lịch Quảng Cáo Bốn Mùa Cùng Công Nghệ AI (Ảnh 2): Kết nối truyền thống Chợ Cháy với kỷ nguyên số',
+        detail:
+          'Tiên phong ứng dụng công nghệ AI vào tư vấn phối rèm cửa, chọn đệm chuẩn y khoa và đặt hàng trực tuyến (Hotline/Zalo 0344.727.528), đồng hành qua 12 mùa hoa trái Việt Nam từ Xuân An Khang Thịnh Vượng đến Đông Ấm Yêu Thương.',
+      },
+    ],
+    specs: [
+      { label: 'Mã bài đăng Xuân', value: 'TET-2027-02 (Album Lịch Tết Bốn Mùa 2027 & Thơ Lục Bát AI Ngọc Tuyến – Tuyến Hoa)' },
+      { label: 'Thông điệp thương hiệu', value: 'Ngọc Tuyến: Sáng Tạo – Đổi Mới – Phát Triển · Cùng Công Nghệ AI Kiến Tạo Tương Lai' },
+      { label: 'Biểu tượng độc quyền', value: 'Xe bán tải Chăn Ga Gối Đệm AI Ngọc Tuyến lăn bánh qua 4 mùa Xuân – Hạ – Thu – Đông' },
+      { label: 'Chuỗi 12 mùa trong năm', value: 'Xuân An Khang · Tết Sum Vầy · Hoa Ban · Hạ Rực Rỡ · Mùa Sen · Thác Nước · Mùa Vàng · Biển Gọi · Lúa Chín · Cúc Họa Mi · Lá Đỏ · Đông Ấm' },
+      { label: 'Hotline / Zalo 4 mùa', value: '0344.727.528 – Chăn Ga Gối Đệm Mành Rèm Ngọc Tuyến – Tuyến Hoa (Chợ Cháy, Ứng Hòa)' },
+    ],
+    articleParagraphs: [
+      'Không chỉ gìn giữ uy tín hơn 20 năm may đo rèm cửa, phân phối chăn ga gối đệm chính hãng và ủ tương truyền thống tại quê hương Chợ Cháy – Ứng Hòa, thương hiệu Ngọc Tuyến – Tuyến Hoa bước vào năm mới Đinh Mùi 2027 với tinh thần "Sáng Tạo – Đổi Mới – Phát Triển · Cùng Công Nghệ AI Kiến Tạo Tương Lai". Hai ấn phẩm Album Lịch Tết Bốn Mùa 2027 đã được khắc họa thành khúc thơ Lục Bát dạt dào cảm xúc:\n\n' +
+        '🚗 “Bốn mùa bánh lăn dặm trường,\n' +
+        'Xe hồng Ngọc Tuyến chở thương về nhà.\n' +
+        'Mùa Xuân đào thắm nở hoa,\n' +
+        'Áo dài chúc Tết, chăn là gấm nhung.\n' +
+        'Mùa Hạ biển biếc nắng hồng,\n' +
+        'Lụa mềm Tencel mát lòng đêm thanh.\n' +
+        'Mùa Thu lá đổ vàng cành,\n' +
+        'Rèm buông êm ả, mộng lành bình yên.\n' +
+        'Mùa Đông tuyết phủ ngoài hiên,\n' +
+        'Đệm êm chăn ấm nối liền yêu thương.\n' +
+        'Công nghệ chắp cánh muôn phương,\n' +
+        'Sáng tạo đổi mới mở đường tương lai.\n' +
+        'Tuyến Hoa – Ngọc Tuyến sánh vai,\n' +
+        'Chúc năm Đinh Mùi phát tài vạn niên!” 🚗',
+      'Mỗi khung hình trên bộ lịch Bốn Mùa là một lời cam kết sống động: Mùa Xuân chở sắc đỏ may mắn cho phòng cưới và tổ ấm tân trang đón Tết; Mùa Hạ chở lụa Tencel, chiếu mây điều hòa và rèm cản nắng giải nhiệt; Mùa Thu chở sắc vàng dịu êm cho giấc ngủ thư thái; và Mùa Đông chở những tấm đệm dày, chăn bông ấm áp xua tan giá lạnh. Trên mỗi tờ lịch từ Tháng 1 đến Tháng 12 đều in rõ số điện thoại quen thuộc 0344.727.528 để bất cứ khi nào bà con cần, chuyến xe Ngọc Tuyến – Tuyến Hoa đều sẵn sàng lên đường phục vụ tận nơi.'
+    ],
+    facebookPostCopy:
+      '🚗🌸 [THƠ LỤC BÁT BỐN MÙA XUÂN – HẠ – THU – ĐÔNG 2027 | ALBUM LỊCH TẾT CHĂN GA GỐI ĐỆM AI NGỌC TUYẾN – TUYẾN HOA] 🎊🤖\n' +
+      '--------------------------------------------\n' +
+      '📜 KHÚC LỤC BÁT "BỐN MÙA XE CHỞ YÊU THƯƠNG":\n' +
+      '   "Bốn mùa bánh lăn dặm trường,\n' +
+      '   Xe hồng Ngọc Tuyến chở thương về nhà.\n' +
+      '   Mùa Xuân đào thắm nở hoa,\n' +
+      '   Áo dài chúc Tết, chăn là gấm nhung.\n' +
+      '   Mùa Hạ biển biếc nắng hồng,\n' +
+      '   Lụa mềm Tencel mát lòng đêm thanh.\n' +
+      '   Mùa Thu lá đổ vàng cành,\n' +
+      '   Rèm buông êm ả, mộng lành bình yên.\n' +
+      '   Mùa Đông tuyết phủ ngoài hiên,\n' +
+      '   Đệm êm chăn ấm nối liền yêu thương.\n' +
+      '   Công nghệ chắp cánh muôn phương,\n' +
+      '   Sáng tạo đổi mới mở đường tương lai.\n' +
+      '   Tuyến Hoa – Ngọc Tuyến sánh vai,\n' +
+      '   Chúc năm Đinh Mùi phát tài vạn niên!"\n' +
+      '--------------------------------------------\n' +
+      '🖼️ GHI CHÚ CHI TIẾT 02 ẤN PHẨM LỊCH TẾT BỐN MÙA & CÔNG NGHỆ AI:\n' +
+      '1️⃣ Album Lịch Tết 2027 "Kính Chúc An Khang Thịnh Vượng – Chăn Ga Gối Đệm AI Ngọc Tuyến": Hình ảnh chiếc xe bán tải đỏ Ford Ranger biển số "AI NGỌC TUYẾN" chở đầy ắp chăn ga gối đệm lăn bánh qua 4 mùa: Mùa Xuân phố cổ áo dài hoa đào mai · Mùa Hạ đường biển nắng vàng hoa phượng đỏ · Mùa Thu đại lộ lá phong vàng lãng mạn · Mùa Đông bản làng tuyết trắng ấm tình người.\n' +
+      '2️⃣ Lịch Tết "Bốn Mùa Xuân Hạ Thu Đông – Ngọc Tuyến Sáng Tạo, Đổi Mới, Phát Triển Cùng Công Nghệ AI": Kết hợp vẻ đẹp 12 mùa hoa trái Việt Nam (Xuân An Khang · Tết Sum Vầy · Mùa Hoa Ban · Mùa Hạ Rực Rỡ · Mùa Sen Thanh Khiết · Mùa Thác Nước · Mùa Vàng Bội Thu · Mùa Biển Gọi · Mùa Lúa Chín · Mùa Cúc Họa Mi · Mùa Lá Đỏ · Đông Ấm Yêu Thương) cùng dấu ấn thương hiệu Chăn Ga Gối Đệm Mành Rèm Tuyến Hoa – 📞 0344727528.\n' +
+      '--------------------------------------------\n' +
+      '📍 Tổ hợp Nhà Máy & Showroom Ngọc Tuyến – Tuyến Hoa: Chợ Cháy, Ứng Hòa, Hà Nội\n' +
+      `🔗 Ứng dụng Nội Thất Thông Minh Tuyến Hoa: ${LINKED_AISTUDIO_APP_URL}\n` +
+      '📞 Gọi/Zalo đặt lịch xe bán tải giao chăn đệm & lắp rèm tận nhà: 0344.727.528!',
+  },
   // ===========================================================================
   // 00-SMART-INTERIOR-TUYEN-HOA-2026. CHUYÊN ĐỀ NỘI THẤT THÔNG MINH TUYẾN HOA (02 VIDEO & 06 ẢNH THỰC TẾ):
   //   1. MH-TH-01: NỘI THẤT THÔNG MINH TUYẾN HOA – MÀN HỘP THÔNG MINH VÂN GỖ THU GỌN ĐẦU GIƯỜNG 3 GIÂY (IMG_9295 & IMG_9296)

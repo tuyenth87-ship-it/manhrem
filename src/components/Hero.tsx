@@ -34,8 +34,20 @@ interface HeroSlide {
 
 const HERO_SLIDES: HeroSlide[] = [
   {
-    id: 'nha-may-showroom-ngoc-tuyen',
+    id: 'lich-tet-2027-tho-luc-bat-ngoc-tuyen-tuyen-hoa',
     chapter: '01',
+    image: '/assets/aistudio/Gemini_Generated_Image_q0bdc6q0bdc6q0bd_65f67820.webp',
+    kicker: 'Chúc Mừng Năm Mới Xuân Đinh Mùi 2027 · Thơ Lục Bát & Album Lịch Tết Bốn Mùa',
+    headline: 'Tuyến Hoa Dệt Những Yêu Thương',
+    italicAccent: 'Chăn Êm Nệm Ấm · Rèm Vương Nắng Hồng',
+    subtitle:
+      '“Xuân sang én liệng lưng trời, Đinh Mùi gõ cửa rạng ngời sắc hương — Bốn mùa bánh lăn dặm trường, Xe hồng Ngọc Tuyến chở thương về nhà.”',
+    ctaLabel: 'Đọc Thơ Lục Bát & Xem Lịch 2027',
+    targetTab: 'catalog',
+  },
+  {
+    id: 'nha-may-showroom-ngoc-tuyen',
+    chapter: '02',
     image: '/assets/aistudio/Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.webp',
     kicker: 'Tổ Hợp Nhà Máy & Showroom 3 Tầng · Chợ Cháy, Ứng Hòa',
     headline: 'Nghệ Thuật Rèm Cửa &',
@@ -47,7 +59,7 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'showroom-3-tang-panorama',
-    chapter: '02',
+    chapter: '03',
     image: '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.webp',
     kicker: 'Kiến Trúc Trưng Bày 3 Tầng Kính Panorama',
     headline: 'Không Gian Trải Nghiệm',
@@ -59,7 +71,7 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'sanh-cuoi-hoang-gia',
-    chapter: '03',
+    chapter: '04',
     image: '/assets/aistudio/S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.webp',
     kicker: 'Phông Rèm Khánh Tiết & Phòng Tân Hôn',
     headline: 'Tuyệt Tác Phông Rèm',
@@ -72,7 +84,7 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'chan-lua-tencel-jacquard',
-    chapter: '04',
+    chapter: '05',
     image: '/assets/aistudio/IMG_9507_1503f7a8.webp',
     kicker: 'Bộ Sưu Tập Lụa Tencel 60s · 22 Sắc Màu',
     headline: 'Chạm Vào Sự Êm Ái Của',
@@ -85,7 +97,7 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'xuong-tuong-truyen-thong',
-    chapter: '05',
+    chapter: '06',
     image: '/assets/aistudio/X__ng_t__ng_Ng_c_Tuy_n_truy_n_th_ng_196aaa5d.webp',
     kicker: 'Di Sản Ẩm Thực Gia Truyền Ngọc Tuyến',
     headline: 'Tương Cổ Truyền Ủ Chum Sành',
