@@ -213,13 +213,13 @@ export const DEDUPLICATION_SUMMARY = {
     },
     {
       id: 'dup-lo-17-anh-kho-dem-cao-su-non-american-kim-cuong-good-luck-2026',
-      groupTitle: 'Lô 17 Ảnh Kho Xưởng Đệm: Tổng Kho Đệm Cao Su Non American & King Sleep (9 Ảnh) + Đệm Kim Cương Mặt Trần Good Luck, Kim Cương Plaza Airy, Chần Múi Lông Vũ & Gấm Đỏ (8 Ảnh)',
+      groupTitle: 'Lô 17 Ảnh Kho Xưởng Đệm: Tổng Kho Đệm Cao Su Non American & King Sleep (9 Ảnh) + Đệm Kim Cương Mặt Chần Good Luck, Kim Cương Plaza Airy, Chần Múi Lông Vũ & Gấm Đỏ (8 Ảnh)',
       keptImage: 'KXD_AM_01_cao_su_non_american_hd.jpg',
       removedCount: 2,
       removedExamples: [
-        'Lọc bỏ 01 ảnh nháp bị vẽ vệt bút đỏ hình chữ V đè lên mặt đệm (1792918003065...jpg trùng 100% góc chụp với bản sạch 1792918003040...jpg xếp 4 tấm đệm mặt trần xám than bậc thang)',
+        'Lọc bỏ 01 ảnh nháp bị vẽ vệt bút đỏ hình chữ V đè lên mặt đệm (1792918003065...jpg trùng 100% góc chụp với bản sạch 1792918003040...jpg xếp 4 tấm đệm mặt chần xám than bậc thang)',
         'Lọc bỏ 01 ảnh chụp trùng góc lồng thang nâng hàng inox chứa 15 tấm đệm Cao Su Non American tại xưởng (1792915509224...jpg trùng góc với 1792915509174...jpg)',
-        'Đóng khung Typography HD Be Vietnam Pro sắc nét cho 04 bài đăng Đệm đầu trang: KXD-TH-01 (Tổng Kho Đệm Cao Su Non American & King Sleep), DKC-TH-01 (Đệm Kim Cương Mặt Trần Good Luck & Plaza Airy), DLV-TH-01 (Đệm Chần Múi Lông Vũ Dày 18–20cm) và DGD-TH-01 (Đệm Gấm Đỏ Phòng Cưới & Gấm Xám Lá Phong)',
+        'Đóng khung Typography HD Be Vietnam Pro sắc nét cho 04 bài đăng Đệm đầu trang: KXD-TH-01 (Tổng Kho Đệm Cao Su Non American & King Sleep), DKC-TH-01 (Đệm Kim Cương Mặt Chần Good Luck & Plaza Airy), DLV-TH-01 (Đệm Chần Múi Lông Vũ Dày 18–20cm) và DGD-TH-01 (Đệm Gấm Đỏ Phòng Cưới & Gấm Xám Lá Phong)',
       ],
       reason: 'Lọc bỏ 01 ảnh dính nét vẽ bút đỏ và 01 góc chụp trùng lồng thang nâng hàng, giữ lại 15 góc chụp sắc nét nhất.',
     },
@@ -320,11 +320,11 @@ export const DEDUPLICATION_SUMMARY = {
     },
     {
       id: 'dup-lo-dem-moi-16-anh',
-      groupTitle: 'Lô 16 Ảnh Thực Tế Đệm Kim Cương Mặt Trần, TH VICUNA & Đệm Gấp 2 Chần Múi Dày 18–20cm',
+      groupTitle: 'Lô 16 Ảnh Thực Tế Đệm Kim Cương Mặt Chần, TH VICUNA & Đệm Gấp 2 Chần Múi Dày 18–20cm',
       keptImage: '1792918016482_4373635352308930219_4373635352308930219_4312b35fb8fb2294dae9814c0fd63b76_efca6d23.jpg',
       removedCount: 0,
       removedExamples: [
-        'Phân nhóm thông minh 16 ảnh thành 06 bài đăng chuyên sâu theo từng dòng đệm (Chần Múi Lông Vũ, Kim Cương Mặt Trần, TH VICUNA 5 Sao, Chần Múi Kẻ Caro, Gấm Đỏ Phòng Cưới & Phôi Đệm Cao Su Tổng Hợp Tại Xưởng)',
+        'Phân nhóm thông minh 16 ảnh thành 06 bài đăng chuyên sâu theo từng dòng đệm (Chần Múi Lông Vũ, Kim Cương Mặt Chần, TH VICUNA 5 Sao, Chần Múi Kẻ Caro, Gấm Đỏ Phòng Cưới & Phôi Đệm Cao Su Tổng Hợp Tại Xưởng)',
         'Gộp các góc chụp nghiêng, chụp cận bản lề và chụp chồng kiện tại kho vào mục "Góc chụp thực tế khác" của từng bài để trang web gọn gàng, không bị lặp bài đăng',
       ],
       reason: 'Giữ trọn 16 góc chụp thực tế sắc nét nhưng quy hoạch gọn thành 6 bài đăng chuẩn báo giá, giúp khách xem dễ so sánh từng dòng đệm.',
@@ -565,7 +565,7 @@ export const MARKET_PRICE_SUMMARY_TABLE: MarketPriceSummaryRow[] = [
   },
   {
     id: 'mp-dem-kim-cuong-vicuna',
-    productGroup: '2. Đệm Kim Cương Mặt Trần & TH VICUNA Luxury 5 Sao',
+    productGroup: '2. Đệm Kim Cương Mặt Chần & TH VICUNA Luxury 5 Sao',
     specification: 'Bông tinh khiết kháng khuẩn & Luxury Sleep (1m6 / 1m8 / 2m2)',
     marketPrice: '2,45Tr – 3,35Tr',
     storePrice: '1,85Tr – 2,35Tr',
@@ -1135,7 +1135,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
       },
       '/assets/aistudio/IMG_9294_917bb5f1.webp': {
         badge: 'Ảnh 2/2 (IMG_9294) · Tổng Kho Hàng Trăm Bộ Màn Hộp Thông Minh Vân Gỗ & Trắng Sứ Sẵn Sàng Xuất Xưởng',
-        caption: 'Qui mô tổng kho sản xuất với những kiện hộp màn vân gỗ bo tròn, hộp trắng sứ và thùng carton in mã QR xếp ngay ngắn, cung ứng trực tiếp cho hệ thống Nội Thất Thông Minh Tuyến Hoa.',
+        caption: 'Quy mô tổng kho sản xuất với những kiện hộp màn vân gỗ bo tròn, hộp trắng sứ và thùng carton in mã QR xếp ngay ngắn, cung ứng trực tiếp cho hệ thống Nội Thất Thông Minh Tuyến Hoa.',
       },
     },
     highlightTag: 'Video Xưởng Khắc Laser · Tổng Kho Nội Thất Thông Minh',
@@ -3898,14 +3898,14 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     code: 'DKC-TH-01',
     category: 'man-khung-1tr',
     categoryName: 'Đệm · Chiếu · Màn Khung',
-    title: 'Đệm Bông Tinh Khiết Mặt Trần Kim Cương (Mẫu Hoa Mai "GOOD LUCK" · Lá Trúc · Tổ Ong) & Kim Cương Plaza Hoàng Gia Airy Polyester (Bảo Hành 5 Năm)',
-    shortTitle: 'Đệm Kim Cương Mặt Trần Good Luck & Plaza Airy',
+    title: 'Đệm Bông Tinh Khiết Mặt Chần Kim Cương (Mẫu Hoa Mai "GOOD LUCK" · Lá Trúc · Tổ Ong) & Kim Cương Plaza Hoàng Gia Airy Polyester (Bảo Hành 5 Năm)',
+    shortTitle: 'Đệm Kim Cương Mặt Chần Good Luck & Plaza Airy',
     priceDisplay: '1.850.000đ / tấm',
     marketPriceRange: 'Giá thị trường: 2.450.000đ – 3.100.000đ / tấm',
-    marketPriceNote: 'Trọn bộ Đệm Bông Tinh Khiết Mặt Trần thương hiệu Kim Cương (mẫu chần hoa 5 cánh chữ "GOOD LUCK", Lá Trúc, Tổ Ong góc bọc da đen-kem) & Kim Cương Plaza Hoàng Gia (Đệm Cao Su Non – Tổng Hợp – Bông Tinh Khiết Mặt Trần Airy Polyester Mattress) nguyên tem bảo hành 5 năm.',
+    marketPriceNote: 'Trọn bộ Đệm Bông Tinh Khiết Mặt Chần thương hiệu Kim Cương (mẫu chần hoa 5 cánh chữ "GOOD LUCK", Lá Trúc, Tổ Ong góc bọc da đen-kem) & Kim Cương Plaza Hoàng Gia (Đệm Cao Su Non – Tổng Hợp – Bông Tinh Khiết Mặt Chần Airy Polyester Mattress) nguyên tem bảo hành 5 năm.',
     marketPriceTiers: [
       {
-        sizeOrOption: '1. Giường 1,6m × 2,0m (Đệm Kim Cương Mặt Trần Mẫu Good Luck / Lá Trúc / Tổ Ong)',
+        sizeOrOption: '1. Giường 1,6m × 2,0m (Đệm Kim Cương Mặt Chần Mẫu Good Luck / Lá Trúc / Tổ Ong)',
         marketPrice: '2.450.000đ / tấm',
         storePrice: '1.850.000đ / tấm',
         note: 'Góc bọc da đen-kem sang trọng, chần bông nổi êm lưng',
@@ -3914,17 +3914,17 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
         sizeOrOption: '2. Giường đôi 1,8m × 2,0m (Đệm Kim Cương Plaza Hoàng Gia Airy Polyester Mattress)',
         marketPrice: '2.750.000đ / tấm',
         storePrice: '2.050.000đ / tấm',
-        note: 'Kết hợp Cao Su Non Tổng Hợp & Bông Tinh Khiết Mặt Trần',
+        note: 'Kết hợp Cao Su Non Tổng Hợp & Bông Tinh Khiết Mặt Chần',
       },
       {
-        sizeOrOption: '3. Giường đại 2,0m × 2,2m (Bản Hoàng Gia Mặt Trần Cao Cấp Dày 14–18cm)',
+        sizeOrOption: '3. Giường đại 2,0m × 2,2m (Bản Hoàng Gia Mặt Chần Cao Cấp Dày 14–18cm)',
         marketPrice: '3.100.000đ / tấm',
         storePrice: '2.350.000đ / tấm',
         note: 'Bảo hành chính hãng 5 năm – Kèm bảng giá niêm yết nhà máy',
       },
     ],
     numericPrice: 1850000,
-    unitLabel: '1 tấm Đệm Kim Cương Mặt Trần chính hãng (BH 5 năm)',
+    unitLabel: '1 tấm Đệm Kim Cương Mặt Chần chính hãng (Bảo hành 5 năm)',
     standardDimensions: 'Đủ kích thước: 1,5m×1,9m | 1,6m×2,0m | 1,8m×2,0m | 2,0m×2,2m (Độ dày 9cm / 14cm / 18cm)',
     mediaType: 'image',
     imageUrl: '/assets/aistudio/DKC_TH_01_kim_cuong_mat_tran_hd.webp',
@@ -3935,16 +3935,16 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     ],
     imageCaptions: {
       '/assets/aistudio/DKC_TH_01_kim_cuong_mat_tran_hd.webp': {
-        badge: 'Ảnh 1/4 · Banner HD Đệm Kim Cương Mặt Trần Good Luck & Kim Cương Plaza',
-        caption: 'Tổng hợp sắc nét dòng Đệm Bông Tinh Khiết Mặt Trần Kim Cương & Kim Cương Plaza Hoàng Gia Airy Polyester Mattress bảo hành 5 năm.',
+        badge: 'Ảnh 1/4 · Banner HD Đệm Kim Cương Mặt Chần Good Luck & Kim Cương Plaza',
+        caption: 'Tổng hợp sắc nét dòng Đệm Bông Tinh Khiết Mặt Chần Kim Cương & Kim Cương Plaza Hoàng Gia Airy Polyester Mattress bảo hành 5 năm.',
       },
       '/assets/aistudio/1792918003089_4373635352308930219_4373635352308930219_a5ccc3d45dfc907903e18cbbbb8e9365_bf882307.webp': {
-        badge: 'Ảnh 2/4 · Bộ 4 Tấm Đệm Mặt Trần Xám Ghi Xếp Chéo Kèm 4 Bộ Tem Nhãn Vàng Xanh',
-        caption: 'So sánh trực tiếp 4 họa tiết chần mặt trần (Lá Trúc, Hoa Mai Good Luck, Kẻ Caro, Tổ Ong) kèm 4 bộ tem nhãn vàng xanh Kim Cương & bảng giá nhà máy.',
+        badge: 'Ảnh 2/4 · Bộ 4 Tấm Đệm Mặt Chần Xám Ghi Xếp Chéo Kèm 4 Bộ Tem Nhãn Vàng Xanh',
+        caption: 'So sánh trực tiếp 4 họa tiết mặt chần bông (Lá Trúc, Hoa Mai Good Luck, Kẻ Caro, Tổ Ong) kèm 4 bộ tem nhãn vàng xanh Kim Cương & bảng giá nhà máy.',
       },
       '/assets/aistudio/1792918003163_4373635352308930219_4373635352308930219_3f68d7dd8f736b30aab8ab95a3d71907_285e6b75.webp': {
         badge: 'Ảnh 3/4 · Đệm Kim Cương Plaza Hoàng Gia Airy Polyester Chần Lông Vũ Trắng',
-        caption: '2 tấm đệm mặt trần xám ghi chần lông vũ trắng, tem xanh dương "Kim Cương Plaza – Đệm Cao Su Non Tổng Hợp & Bông Tinh Khiết Mặt Trần – Bảo hành 5 năm".',
+        caption: '2 tấm đệm mặt chần xám ghi thêu lông vũ trắng, tem xanh dương "Kim Cương Plaza – Đệm Cao Su Non Tổng Hợp & Bông Tinh Khiết Mặt Chần – Bảo hành 5 năm".',
       },
       '/assets/aistudio/1792918016556_4373635352308930219_4373635352308930219_e5e9f00e0ae5608b681c11af93f12660_7e65653b.webp': {
         badge: 'Ảnh 4/4 · Cận Cảnh Góc Bọc Da Đen-Kem, Tem Kim Cương & Bảng Giá Niêm Yết',
@@ -3953,7 +3953,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     },
     highlightTag: 'Mới Đăng · Kim Cương Good Luck & Plaza Airy',
     summary:
-      'Bộ sưu tập Đệm Bông Tinh Khiết Mặt Trần Kim Cương & Kim Cương Plaza Hoàng Gia chính hãng tại kho Tuyến Hoa: Nổi bật với mẫu chần hoa 5 cánh chữ "GOOD LUCK", mẫu Lá Trúc, Tổ Ong và Lông Vũ Trắng trên nền gấm xám chì sạch sang, góc bọc da đen-kem và nguyên tem bảo hành 5 năm.',
+      'Bộ sưu tập Đệm Bông Tinh Khiết Mặt Chần Kim Cương & Kim Cương Plaza Hoàng Gia chính hãng tại kho Tuyến Hoa: Nổi bật với mẫu chần hoa 5 cánh chữ "GOOD LUCK", mẫu Lá Trúc, Tổ Ong và Lông Vũ Trắng trên nền gấm xám chì sạch sang, góc bọc da đen-kem và nguyên tem bảo hành 5 năm.',
     visualAnnotations: [
       {
         label: 'Họa tiết chần bông hoa 5 cánh "GOOD LUCK", Lá Trúc & Tổ Ong trên nền xám chì',
@@ -3963,7 +3963,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
       {
         label: 'Tem xanh dương "Kim Cương Plaza – Kim Cương Hoàng Gia – Airy Polyester Mattress"',
         detail:
-          'Phiên bản kết hợp Đệm Cao Su Non – Tổng Hợp & Đệm Bông Tinh Khiết Mặt Trần thêu lông vũ trắng, bảo hành chính hãng 5 năm.',
+          'Phiên bản kết hợp Đệm Cao Su Non – Tổng Hợp & Đệm Bông Tinh Khiết Mặt Chần thêu lông vũ trắng, bảo hành chính hãng 5 năm.',
       },
       {
         label: '4 góc bọc da Đen – Kem sang trọng kèm bộ tem vàng xanh & bảng giá nhà máy',
@@ -3972,22 +3972,22 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
       },
     ],
     specs: [
-      { label: 'Mã sản phẩm', value: 'DKC-TH-01 (Đệm Kim Cương Mặt Trần Good Luck & Kim Cương Plaza Airy)' },
+      { label: 'Mã sản phẩm', value: 'DKC-TH-01 (Đệm Kim Cương Mặt Chần Good Luck & Kim Cương Plaza Airy)' },
       { label: 'Thương hiệu', value: 'Đệm Kim Cương & Kim Cương Plaza Hoàng Gia Chính Hãng' },
-      { label: 'Họa tiết mặt trần', value: 'Hoa Mai "GOOD LUCK" · Lá Trúc · Tổ Ong · Lông Vũ Trắng (Màu Xám Chì / Xám Ghi)' },
+      { label: 'Họa tiết mặt chần', value: 'Hoa Mai "GOOD LUCK" · Lá Trúc · Tổ Ong · Lông Vũ Trắng (Màu Xám Chì / Xám Ghi)' },
       { label: 'Giá tại Tuyến Hoa', value: '1.850.000đ (1m6×2m) | 2.050.000đ (1m8×2m) | 2.350.000đ (2m×2m2)' },
       { label: 'Chế độ bảo hành', value: 'Bảo hành chính hãng 5 năm – Đổi mới nếu lỗi nhà sản xuất' },
     ],
     articleParagraphs: [
-      'Dòng Đệm Bông Tinh Khiết Mặt Trần Kim Cương & Kim Cương Plaza Hoàng Gia (Mã DKC-TH-01) vừa cập bến kho Tuyến Hoa với đầy đủ 4 họa tiết chần nổi được ưa chuộng nhất: mẫu hoa mai 5 cánh dập chữ "GOOD LUCK" may mắn, mẫu Lá Trúc thanh lịch, mẫu Tổ Ong hiện đại và mẫu thêu Lông Vũ Trắng.',
+      'Dòng Đệm Bông Tinh Khiết Mặt Chần Kim Cương & Kim Cương Plaza Hoàng Gia (Mã DKC-TH-01) vừa cập bến kho Tuyến Hoa với đầy đủ 4 họa tiết chần nổi được ưa chuộng nhất: mẫu hoa mai 5 cánh dập chữ "GOOD LUCK" may mắn, mẫu Lá Trúc thanh lịch, mẫu Tổ Ong hiện đại và mẫu thêu Lông Vũ Trắng.',
       'Toàn bộ các tấm đệm đều được bọc góc da đen-kem chắc chắn, đính kèm bộ tem nhãn vàng xanh "KIM CƯƠNG – ĐỆM BÔNG TINH KHIẾT" hoặc tem xanh dương "Kim Cương Plaza – Airy Polyester Mattress" cùng bảng giá niêm yết và phiếu bảo hành 5 năm.'
     ],
     facebookPostCopy:
-      '💎 ĐỆM BÔNG TINH KHIẾT MẶT TRẦN KIM CƯƠNG "GOOD LUCK" & KIM CƯƠNG PLAZA HOÀNG GIA – BẢO HÀNH 5 NĂM! 💎\n' +
+      '💎 ĐỆM BÔNG TINH KHIẾT MẶT CHẦN KIM CƯƠNG "GOOD LUCK" & KIM CƯƠNG PLAZA HOÀNG GIA – BẢO HÀNH 5 NĂM! 💎\n' +
       '--------------------------------------------\n' +
       '📸 Ảnh chụp thực tế tại kho Tuyến Hoa: Đủ các mẫu chần nổi Hoa Mai "GOOD LUCK", Lá Trúc, Tổ Ong & Lông Vũ Trắng trên nền vải gấm xám chì siêu sạch và sang trọng!\n' +
       '✅ Góc đệm bọc da Đen – Kem lịch lãm, nguyên bộ tem nhãn vàng xanh Kim Cương & bảng giá nhà máy.\n' +
-      '✅ Phiên bản Kim Cương Plaza Hoàng Gia (Airy Polyester Mattress): Kết hợp Cao Su Non Tổng Hợp & Bông Tinh Khiết Mặt Trần êm lưng, thoáng khí 4 mùa.\n' +
+      '✅ Phiên bản Kim Cương Plaza Hoàng Gia (Airy Polyester Mattress): Kết hợp Cao Su Non Tổng Hợp & Bông Tinh Khiết Mặt Chần êm lưng, thoáng khí 4 mùa.\n' +
       '💰 GIÁ ƯU ĐÃI TẠI SHOWROOM TUYẾN HOA:\n' +
       '   • Cỡ 1,6m × 2,0m: 1.850.000đ / tấm (Giá TT: 2.450.000đ)\n' +
       '   • Cỡ 1,8m × 2,0m: 2.050.000đ / tấm (Giá TT: 2.750.000đ)\n' +
@@ -4112,7 +4112,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     shortTitle: 'Đệm Gấm Đỏ Phòng Cưới & Gấm Xám Lá Phong',
     priceDisplay: '1.450.000đ / tấm',
     marketPriceRange: 'Giá thị trường: 1.850.000đ – 2.450.000đ / tấm',
-    marketPriceNote: 'Đệm bông ép gấp 3 & mặt trần vỏ Gấm Đỏ Hoàng Gia (chuyên dùng cho phòng cưới may mắn) và Gấm Xám Lá Phong / Xám Hoa Văn Cổ Điển sạch đẹp, đóng túi khóa kéo góc đen logo Kim Cương vàng chính hãng.',
+    marketPriceNote: 'Đệm bông ép gấp 3 & mặt chần vỏ Gấm Đỏ Hoàng Gia (chuyên dùng cho phòng cưới may mắn) và Gấm Xám Lá Phong / Xám Hoa Văn Cổ Điển sạch đẹp, đóng túi khóa kéo góc đen logo Kim Cương vàng chính hãng.',
     marketPriceTiers: [
       {
         sizeOrOption: 'Giường 1,6m × 2,0m × 9cm (Vỏ Gấm Đỏ Hoàng Gia / Gấm Xám Lá Phong)',
@@ -4124,10 +4124,10 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
         sizeOrOption: 'Giường đôi 1,8m × 2,0m × 9cm (Chuẩn giường cưới truyền thống)',
         marketPrice: '2.150.000đ / tấm',
         storePrice: '1.650.000đ / tấm',
-        note: 'Mua kèm Màn khung 1Tr được giảm thêm 50.000đ',
+        note: 'Mua kèm Màn khung 1.000.000đ được giảm thêm 50.000đ',
       },
       {
-        sizeOrOption: 'Bản dày 14cm – 18cm (Cỡ 1,8m × 2,0m hoặc 2,0m × 2,2m Mặt Trần)',
+        sizeOrOption: 'Bản dày 14cm – 18cm (Cỡ 1,8m × 2,0m hoặc 2,0m × 2,2m Mặt Chần)',
         marketPrice: '2.450.000đ / tấm',
         storePrice: '1.950.000đ / tấm',
         note: 'Bông ép cứng cáp phẳng lưng – Bảo hành 5 năm',
@@ -4148,7 +4148,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
         caption: 'Bố cục Typography HD Be Vietnam Pro sắc nét: Bộ sưu tập Đệm Gấm Đỏ Phòng Cưới và Gấm Xám Lá Phong đóng túi Kim Cương vàng.',
       },
       '/assets/aistudio/1792918003114_4373635352308930219_4373635352308930219_183a5322d1c3677c81ea3c6eed04d596_c7602f66.webp': {
-        badge: 'Ảnh 2/3 · Bộ 3 Tấm Đệm Mặt Trần Dựng Đứng (2 Gấm Đỏ Hoàng Gia & 1 Gấm Xám Lá Phong)',
+        badge: 'Ảnh 2/3 · Bộ 3 Tấm Đệm Mặt Chần Dựng Đứng (2 Gấm Đỏ Hoàng Gia & 1 Gấm Xám Lá Phong)',
         caption: 'Hai tấm Đệm Gấm Đỏ Hoàng Gia chần bông rực rỡ đặt hai bên tấm Đệm Gấm Xám Lá Phong ở giữa, bọc góc đen-vàng sang trọng.',
       },
       '/assets/aistudio/1792918003138_4373635352308930219_4373635352308930219_8dab47a7f373f06a9c0f8a93b6f426a3_9e0a77a6.webp': {
@@ -4158,10 +4158,10 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     },
     highlightTag: 'Mới Đăng · Gấm Đỏ Phòng Cưới & Lá Phong',
     summary:
-      'Trọn bộ hình ảnh thực tế lô Đệm Bông Ép Gấp 3 & Mặt Trần đóng túi Kim Cương tại kho Tuyến Hoa: Nổi bật với 2 tấm Gấm Đỏ Hoàng Gia dựng đứng hai bên tấm Gấm Xám Lá Phong cùng chồng 6 kiện đệm gấp 3 bọc túi khóa kéo góc đen in logo Kim Cương vàng.',
+      'Trọn bộ hình ảnh thực tế lô Đệm Bông Ép Gấp 3 & Mặt Chần đóng túi Kim Cương tại kho Tuyến Hoa: Nổi bật với 2 tấm Gấm Đỏ Hoàng Gia dựng đứng hai bên tấm Gấm Xám Lá Phong cùng chồng 6 kiện đệm gấp 3 bọc túi khóa kéo góc đen in logo Kim Cương vàng.',
     visualAnnotations: [
       {
-        label: 'Bộ 3 tấm Đệm Mặt Trần dựng đứng: 2 Gấm Đỏ Hoàng Gia & 1 Gấm Xám Lá Phong (Ảnh 2)',
+        label: 'Bộ 3 tấm Đệm Mặt Chần dựng đứng: 2 Gấm Đỏ Hoàng Gia & 1 Gấm Xám Lá Phong (Ảnh 2)',
         detail:
           'Vải gấm đỏ dệt hoa văn nổi chần bông rực rỡ cho phòng tân hôn, đặt cạnh mẫu gấm xám dệt hình lá phong thanh lịch.',
       },
@@ -8878,7 +8878,7 @@ export function generateFullCatalogFacebookPost(category: NewProductCategory = '
     '   • Đệm Chống Khuẩn Hanvico Nano Silver & Nano Eros: Cỡ 1m6 & 1m8 từ 2.850.000đ – 4.850.000đ.\n' +
     '   • Màn Hộp Thông Minh Thu Gọn Đầu Giường (Khung Inox 304 & 201, khắc Laser): Bản Hộp Trắng Sứ 1.250.000đ/bộ | Bản Hộp Vân Gỗ 1.350.000đ/bộ | Cỡ 2m×2m2 giá 1.550.000đ/bộ.\n' +
     '   • Màn khung Inox ròng rọc giường đôi Rộng 1,8m × Dài 2,0m: 1.000.000đ / 1 bộ (Giá thị trường: 1.250.000đ – 1.450.000đ).\n' +
-    '   • Đệm Gấp 2 Chần Múi Lông Vũ, Kim Cương Mặt Trần & TH VICUNA 5 Sao (Dày 18–20cm): Từ 1.750.000đ – 2.350.000đ.\n' +
+    '   • Đệm Gấp 2 Chần Múi Lông Vũ, Kim Cương Mặt Chần & TH VICUNA 5 Sao (Dày 18–20cm): Từ 1.750.000đ – 2.350.000đ.\n' +
     '   • Đệm Lò Xo Túi Độc Lập Everhome: Cỡ 1m6×2m giá 2.850.000đ | Cỡ 1m8×2m giá 3.250.000đ | Nệm Cao Su Everhome 10cm giá 4.850.000đ.\n' +
     '   • Chiếu mây điều hòa lót lưới 3D & ngải cứu (tặng 2 vỏ gối + túi xách): Cỡ 1m6×2m giá 450.000đ/bộ | Cỡ 1m8×2m giá 490.000đ/bộ | Cỡ 2m×2m2 giá 550.000đ/bộ.\n\n' +
     '2️⃣ GIẤY DÁN TƯỜNG HÀN QUỐC, TRANH LỤA 3D, CÓT TRE ĐAN, MÀNH TRÚC BIỆT THỰ & BẠT TỰ CUỐN:\n' +

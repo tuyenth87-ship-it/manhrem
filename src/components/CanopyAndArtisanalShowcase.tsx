@@ -250,15 +250,15 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
     fontScale === 'xlarge'
       ? 'text-base sm:text-lg'
       : fontScale === 'large'
-      ? 'text-sm sm:text-base'
-      : 'text-xs sm:text-sm';
+      ? 'text-[15px] sm:text-base'
+      : 'text-[13.5px] sm:text-[15px]';
 
   const cardTitleClass =
     fontScale === 'xlarge'
       ? 'text-xl sm:text-2xl'
       : fontScale === 'large'
       ? 'text-lg sm:text-xl'
-      : 'text-base sm:text-[17.5px]';
+      : 'text-[17px] sm:text-[18.5px]';
 
   const handleCopyPost = (post: AnnotatedProductPost) => {
     const fullCopyText = post.facebookPostCopy.includes(OFFICIAL_WEBSITE_URL)
@@ -997,88 +997,100 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
           <div className="p-5 sm:p-7 space-y-6">
             {/* Two Soaring Lục Bát Poems */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-              <div className="p-5 rounded-lg bg-[#FAF7F2] border border-[#E6DFD2] space-y-3">
-                <div className="flex items-center justify-between gap-2 border-b border-[#EAE2D3] pb-2.5">
-                  <span className="text-xs font-semibold text-[#842029] tracking-[0.04em]">
+              <div className="p-5 sm:p-6 rounded-xl bg-[#FAF7F2] border border-[#E2D9C8] space-y-3.5">
+                <div className="flex items-center justify-between gap-2 border-b border-[#E6DEC9] pb-3">
+                  <span className="text-[13px] sm:text-sm font-display font-bold text-[#842029]">
                     01. Khúc Lục Bát Chúc Xuân Đinh Mùi 2027 · Tuyến Hoa Dệt Mộng Bình Yên
                   </span>
-                  <span className="text-[11px] font-mono text-[#8F6824]">Mã: TET-2027-01</span>
+                  <span className="text-xs font-mono font-semibold text-[#8F6824] shrink-0">
+                    Mã: TET-2027-01
+                  </span>
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5 text-[13.5px] sm:text-[14.5px] text-[#11382B] leading-relaxed italic font-medium">
-                  <div>
-                    <p>Xuân sang én liệng lưng trời,</p>
-                    <p className="pl-3 text-stone-700 not-italic">
-                      Đinh Mùi gõ cửa, rạng ngời sắc hương.
-                    </p>
-                    <p className="mt-1.5">Non sông gấm vóc muôn phương,</p>
-                    <p className="pl-3 text-stone-700 not-italic">
-                      Mười hai tháng lịch mở đường phúc vinh.
-                    </p>
-                    <p className="mt-1.5">Đào hồng kết nụ bình minh,</p>
-                    <p className="pl-3 text-stone-700 not-italic">
-                      Mai vàng trước ngõ đượm tình quê hương.
-                    </p>
-                    <p className="mt-1.5">Tuyến Hoa dệt những yêu thương,</p>
-                    <p className="pl-3 text-[#842029] font-semibold not-italic">
-                      Chăn êm nệm ấm, rèm vương nắng hồng.
-                    </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-[14.5px] sm:text-[15.5px] text-[#11382B] leading-[1.82]">
+                  <div className="space-y-2">
+                    <div>
+                      <p className="font-semibold text-[#11382B]">Xuân sang én liệng lưng trời,</p>
+                      <p className="pl-3.5 text-[#2C4239]">Đinh Mùi gõ cửa, rạng ngời sắc hương.</p>
+                    </div>
+                    <div>
+                      <p className="font-semibold text-[#11382B]">Non sông gấm vóc muôn phương,</p>
+                      <p className="pl-3.5 text-[#2C4239]">Mười hai tháng lịch mở đường phúc vinh.</p>
+                    </div>
+                    <div>
+                      <p className="font-semibold text-[#11382B]">Đào hồng kết nụ bình minh,</p>
+                      <p className="pl-3.5 text-[#2C4239]">Mai vàng trước ngõ đượm tình quê hương.</p>
+                    </div>
+                    <div>
+                      <p className="font-semibold text-[#11382B]">Tuyến Hoa dệt những yêu thương,</p>
+                      <p className="pl-3.5 text-[#842029] font-semibold">
+                        Chăn êm nệm ấm, rèm vương nắng hồng.
+                      </p>
+                    </div>
                   </div>
-                  <div>
-                    <p>Giấc ngon trọn vẹn đêm đông,</p>
-                    <p className="pl-3 text-stone-700 not-italic">
-                      Bốn mùa sum họp, tơ hồng bền duyên.
-                    </p>
-                    <p className="mt-1.5">Chúc cho trăm họ bình yên,</p>
-                    <p className="pl-3 text-stone-700 not-italic">
-                      An khang thịnh vượng, phúc điền nở hoa.
-                    </p>
-                    <p className="mt-1.5">Tài lộc đầy ắp mọi nhà,</p>
-                    <p className="pl-3 text-[#842029] font-semibold not-italic">
-                      Vạn sự như ý, xuân ca ngập tràn!
-                    </p>
+                  <div className="space-y-2">
+                    <div>
+                      <p className="font-semibold text-[#11382B]">Giấc ngon trọn vẹn đêm đông,</p>
+                      <p className="pl-3.5 text-[#2C4239]">Bốn mùa sum họp, tơ hồng bền duyên.</p>
+                    </div>
+                    <div>
+                      <p className="font-semibold text-[#11382B]">Chúc cho trăm họ bình yên,</p>
+                      <p className="pl-3.5 text-[#2C4239]">An khang thịnh vượng, phúc điền nở hoa.</p>
+                    </div>
+                    <div>
+                      <p className="font-semibold text-[#11382B]">Tài lộc đầy ắp mọi nhà,</p>
+                      <p className="pl-3.5 text-[#842029] font-semibold">
+                        Vạn sự như ý, xuân ca ngập tràn!
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
 
-              <div className="p-5 rounded-lg bg-[#FAF7F2] border border-[#E6DFD2] space-y-3">
-                <div className="flex items-center justify-between gap-2 border-b border-[#EAE2D3] pb-2.5">
-                  <span className="text-xs font-semibold text-[#842029] tracking-[0.04em]">
+              <div className="p-5 sm:p-6 rounded-xl bg-[#FAF7F2] border border-[#E2D9C8] space-y-3.5">
+                <div className="flex items-center justify-between gap-2 border-b border-[#E6DEC9] pb-3">
+                  <span className="text-[13px] sm:text-sm font-display font-bold text-[#842029]">
                     02. Khúc Lục Bát Bốn Mùa Xe Chở Yêu Thương · AI Ngọc Tuyến 2027
                   </span>
-                  <span className="text-[11px] font-mono text-[#8F6824]">Mã: TET-2027-02</span>
+                  <span className="text-xs font-mono font-semibold text-[#8F6824] shrink-0">
+                    Mã: TET-2027-02
+                  </span>
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5 text-[13.5px] sm:text-[14.5px] text-[#11382B] leading-relaxed italic font-medium">
-                  <div>
-                    <p>Bốn mùa bánh lăn dặm trường,</p>
-                    <p className="pl-3 text-[#842029] font-semibold not-italic">
-                      Xe hồng Ngọc Tuyến chở thương về nhà.
-                    </p>
-                    <p className="mt-1.5">Mùa Xuân đào thắm nở hoa,</p>
-                    <p className="pl-3 text-stone-700 not-italic">
-                      Áo dài chúc Tết, chăn là gấm nhung.
-                    </p>
-                    <p className="mt-1.5">Mùa Hạ biển biếc nắng hồng,</p>
-                    <p className="pl-3 text-stone-700 not-italic">
-                      Lụa mềm Tencel mát lòng đêm thanh.
-                    </p>
-                    <p className="mt-1.5">Mùa Thu lá đổ vàng cành,</p>
-                    <p className="pl-3 text-stone-700 not-italic">
-                      Rèm buông êm ả, mộng lành bình yên.
-                    </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-[14.5px] sm:text-[15.5px] text-[#11382B] leading-[1.82]">
+                  <div className="space-y-2">
+                    <div>
+                      <p className="font-semibold text-[#11382B]">Bốn mùa bánh lăn dặm trường,</p>
+                      <p className="pl-3.5 text-[#842029] font-semibold">
+                        Xe hồng Ngọc Tuyến chở thương về nhà.
+                      </p>
+                    </div>
+                    <div>
+                      <p className="font-semibold text-[#11382B]">Mùa Xuân đào thắm nở hoa,</p>
+                      <p className="pl-3.5 text-[#2C4239]">Áo dài chúc Tết, chăn là gấm nhung.</p>
+                    </div>
+                    <div>
+                      <p className="font-semibold text-[#11382B]">Mùa Hạ biển biếc nắng hồng,</p>
+                      <p className="pl-3.5 text-[#2C4239]">Lụa mềm Tencel mát lòng đêm thanh.</p>
+                    </div>
+                    <div>
+                      <p className="font-semibold text-[#11382B]">Mùa Thu lá đổ vàng cành,</p>
+                      <p className="pl-3.5 text-[#2C4239]">Rèm buông êm ả, mộng lành bình yên.</p>
+                    </div>
                   </div>
-                  <div>
-                    <p>Mùa Đông tuyết phủ ngoài hiên,</p>
-                    <p className="pl-3 text-stone-700 not-italic">
-                      Đệm êm chăn ấm nối liền yêu thương.
-                    </p>
-                    <p className="mt-1.5">Công nghệ chắp cánh muôn phương,</p>
-                    <p className="pl-3 text-stone-700 not-italic">
-                      Sáng tạo đổi mới mở đường tương lai.
-                    </p>
-                    <p className="mt-1.5">Tuyến Hoa – Ngọc Tuyến sánh vai,</p>
-                    <p className="pl-3 text-[#842029] font-semibold not-italic">
-                      Chúc năm Đinh Mùi phát tài vạn niên!
-                    </p>
+                  <div className="space-y-2">
+                    <div>
+                      <p className="font-semibold text-[#11382B]">Mùa Đông tuyết phủ ngoài hiên,</p>
+                      <p className="pl-3.5 text-[#2C4239]">Đệm êm chăn ấm nối liền yêu thương.</p>
+                    </div>
+                    <div>
+                      <p className="font-semibold text-[#11382B]">Công nghệ chắp cánh muôn phương,</p>
+                      <p className="pl-3.5 text-[#2C4239]">Sáng tạo đổi mới mở đường tương lai.</p>
+                    </div>
+                    <div>
+                      <p className="font-semibold text-[#11382B]">Tuyến Hoa – Ngọc Tuyến sánh vai,</p>
+                      <p className="pl-3.5 text-[#842029] font-semibold">
+                        Chúc năm Đinh Mùi phát tài vạn niên!
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1092,7 +1104,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                   imgUrl: '/assets/aistudio/L_ch_T_t_2027_Tuy_n_Hoa_R_c_R__bac55063.webp',
                   kicker: 'Ghi Chú Ấn Phẩm 01 · Lịch Tết Đinh Mùi',
                   title: 'Chăn Ga Gối Đệm Tuyến Hoa – 12 Tháng 12 Lời Chúc Vàng',
-                  note: 'Qui tụ 12 bức tranh danh thắng cùng 12 lời chúc phúc lộc (An Khang Thịnh Vượng, Vạn Sự Như Ý, Tài Lộc Dồi Dào, Phát Tài Phát Lộc...) và thông điệp "Giấc ngủ ngon – Cuộc sống đẹp hơn".',
+                  note: 'Quy tụ 12 bức tranh danh thắng cùng 12 lời chúc phúc lộc (An Khang Thịnh Vượng, Vạn Sự Như Ý, Tài Lộc Dồi Dào, Phát Tài Phát Lộc...) và thông điệp "Giấc ngủ ngon – Cuộc sống đẹp hơn".',
                 },
                 {
                   postCode: 'TET-2027-01',
@@ -1140,17 +1152,17 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         />
                       </div>
-                      <div className="p-3.5 space-y-1.5">
-                        <div className="text-[11px] font-semibold text-[#8F6824]">
+                      <div className="p-4 space-y-1.5">
+                        <div className="text-xs font-semibold text-[#8F6824]">
                           {item.kicker}
                         </div>
-                        <h4 className="text-[13.5px] font-display font-semibold text-[#11382B] group-hover:text-[#842029] transition-colors leading-snug">
+                        <h4 className="text-[15px] font-display font-semibold text-[#11382B] group-hover:text-[#842029] transition-colors leading-snug">
                           {item.title}
                         </h4>
-                        <p className="text-xs text-stone-600 leading-relaxed">{item.note}</p>
+                        <p className="text-[13px] text-[#34473F] leading-relaxed">{item.note}</p>
                       </div>
                     </div>
-                    <div className="px-3.5 pb-3 pt-1 flex items-center justify-between text-[11.5px] font-semibold text-[#842029]">
+                    <div className="px-4 pb-3.5 pt-1 flex items-center justify-between text-xs font-semibold text-[#842029]">
                       <span>Xem ảnh lớn &amp; ghi chú</span>
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
                     </div>
@@ -1314,8 +1326,8 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                     </div>
 
                     {/* Streamlined Card Body (Zero Clutter) */}
-                    <div className="p-5 sm:p-6 space-y-2">
-                      <div className="text-[11.5px] font-semibold text-[#8F6824] truncate">
+                    <div className="p-5 sm:p-6 space-y-2.5">
+                      <div className="text-xs font-semibold text-[#8F6824] truncate">
                         {post.highlightTag}
                       </div>
 
@@ -1325,14 +1337,14 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                           setActiveGalleryImg(currentCardImg);
                           setShowModalFbCopy(false);
                         }}
-                        className={`font-display font-semibold text-[#11382B] leading-snug line-clamp-2 cursor-pointer group-hover/card:text-[#842029] transition-colors duration-250 ${cardTitleClass}`}
+                        className={`font-display font-semibold text-[#11382B] leading-[1.36] line-clamp-2 cursor-pointer group-hover/card:text-[#842029] transition-colors duration-250 ${cardTitleClass}`}
                       >
                         {post.shortTitle}
                       </h3>
 
                       <p
                         data-testid={`image-caption-box-${post.code}`}
-                        className="text-[13px] text-stone-500 leading-snug line-clamp-1 min-h-[1.3rem]"
+                        className="text-[13.5px] text-[#3B4E46] leading-snug line-clamp-1 min-h-[1.35rem]"
                       >
                         {activeCaption ? activeCaption.badge : post.standardDimensions}
                       </p>
