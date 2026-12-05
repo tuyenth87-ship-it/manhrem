@@ -4,6 +4,7 @@ import {
   ANNOTATED_PRODUCT_POSTS,
   CANOPY_STANDARD_PRICE,
   DEDUPLICATION_SUMMARY,
+  LINKED_AISTUDIO_APP_URL,
   MARKET_PRICE_SUMMARY_TABLE,
   calculateCanopyOrderTotal,
   filterAnnotatedProducts,
@@ -294,30 +295,37 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.equal(demHanvicoNano?.imageUrl, '/assets/aistudio/dem_hanvico_nano_khang_khuan_1.webp');
   assert.equal(demHanvicoNano?.secondaryImages?.length, 1);
 
-  // Verify the upgraded MT-TH-01 post with 21 bamboo blind designs & 10 HD images
+  // Verify the upgraded MT-TH-01 post with 21 bamboo blind designs & 8 HD images (IMG_9290 & IMG_9291 moved to VID-BT-01)
   const manhTrucBietThu = getCanopyProductById('MT-TH-01');
   assert.ok(manhTrucBietThu);
   assert.equal(manhTrucBietThu?.numericPrice, 260000);
   assert.equal(manhTrucBietThu?.imageUrl, '/assets/aistudio/MT_PT_01_manh_truc_phong_tho_hd.webp');
-  assert.equal(manhTrucBietThu?.secondaryImages?.length, 9);
-  assert.equal(Object.keys(manhTrucBietThu?.imageCaptions || {}).length, 10);
+  assert.equal(manhTrucBietThu?.secondaryImages?.length, 7);
+  assert.equal(Object.keys(manhTrucBietThu?.imageCaptions || {}).length, 8);
 
   const videoBietThu = getCanopyProductById('VID-BT-01');
   assert.ok(videoBietThu);
   assert.equal(videoBietThu?.mediaType, 'video');
   assert.equal(videoBietThu?.videoUrl, '/assets/aistudio/2026-10-27-120102922_bd1f1539.mp4');
+  assert.equal(videoBietThu?.secondaryImages?.length, 2);
+  assert.equal(Object.keys(videoBietThu?.imageCaptions || {}).length, 3);
+  assert.ok(videoBietThu?.facebookPostCopy.includes(LINKED_AISTUDIO_APP_URL));
 
   const manHopVanGo = getCanopyProductById('MH-TH-01');
   assert.ok(manHopVanGo);
   assert.equal(manHopVanGo?.numericPrice, 1350000);
   assert.equal(manHopVanGo?.imageUrl, '/assets/aistudio/IMG_9295_0a9c81ad.webp');
   assert.equal(manHopVanGo?.secondaryImages?.length, 1);
+  assert.equal(Object.keys(manHopVanGo?.imageCaptions || {}).length, 2);
+  assert.ok(manHopVanGo?.facebookPostCopy.includes(LINKED_AISTUDIO_APP_URL));
 
   const videoXuongManHop = getCanopyProductById('XMH-TH-01');
   assert.ok(videoXuongManHop);
   assert.equal(videoXuongManHop?.mediaType, 'video');
   assert.equal(videoXuongManHop?.videoUrl, '/assets/aistudio/efac290438e544afea301caf4816b714_2cb14457.mp4');
   assert.equal(videoXuongManHop?.secondaryImages?.length, 1);
+  assert.equal(Object.keys(videoXuongManHop?.imageCaptions || {}).length, 2);
+  assert.ok(videoXuongManHop?.facebookPostCopy.includes(LINKED_AISTUDIO_APP_URL));
 
   // Verify the 4 posts from the 24 uploaded photos (deduplicated)
   const remCauVongNgocTuyen = getCanopyProductById('RCV-NT-01');
@@ -363,10 +371,13 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.equal(videoVongXep?.mediaType, 'video');
   assert.equal(videoVongXep?.numericPrice, 550000);
 
-  // Verify the newly added Factory-Showroom + Soy Sauce Workshop + Wedding Hall + Flagship Showroom + Jacquard Tencel posts are at the very top
+  // Verify the 3 Smart Interior Tuyến Hoa posts (MH-TH-01, XMH-TH-01, VID-BT-01) followed by Factory-Showroom + Soy Sauce Workshop + Wedding Hall + Flagship Showroom + Jacquard Tencel posts are at the very top
   assert.deepEqual(
-    ANNOTATED_PRODUCT_POSTS.slice(0, 17).map((p) => p.code),
+    ANNOTATED_PRODUCT_POSTS.slice(0, 20).map((p) => p.code),
     [
+      'MH-TH-01',
+      'XMH-TH-01',
+      'VID-BT-01',
       'NM-NT-01',
       'TNT-XUONG-01',
       'SK-NT-01',

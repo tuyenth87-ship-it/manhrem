@@ -70,6 +70,18 @@ export const DEDUPLICATION_SUMMARY = {
   totalUniquePublished: 410,
   groups: [
     {
+      id: 'dup-lo-manh-truc-man-hop-thong-minh-2026',
+      groupTitle: 'Chuyên Đề Mới Nhất Vừa Lên Bài Đầu Trang: Nội Thất Thông Minh Tuyến Hoa (02 Video & 06 Ảnh Thực Tế Màn Hộp Thông Minh Vân Gỗ Khắc Laser CNC, Xưởng Lắp Ráp Inox 304 & Biệt Thự 3 Tầng Mành Trúc – Rèm Âm Trần – Rèm Sáo Gỗ – Điện Mặt Trời)',
+      keptImage: 'IMG_9295_0a9c81ad.JPG',
+      removedCount: 0,
+      removedExamples: [
+        'Quy hoạch Bài Đăng Số 1 Đầu Trang (Mã MH-TH-01 – 02 Ảnh Thực Tế IMG_9295 & IMG_9296): Nội Thất Thông Minh Tuyến Hoa – Màn Hộp Thông Minh Vân Gỗ Thu Gọn 100% Trên Đầu Giường Chỉ Trong 3 Giây (Khung tay đòn Inox 304 & 201, khắc Laser CNC chống hàng giả, đóng thùng xốp chống sốc nguyên kiện).',
+        'Quy hoạch Bài Đăng Số 2 Đầu Trang (Mã XMH-TH-01 – 01 Video Xưởng efac2904... + 02 Ảnh Thực Tế IMG_9297 & IMG_9294): Video Dây Chuyền Khắc Laser CNC Aiko, Kiểm Định Tay Đòn Bản Lề Inox 304 & Tổng Kho Màn Hộp Thông Minh Vân Gỗ – Trắng Sứ Tuyến Hoa (Đầy đủ tem QR quy cách 200×175×1700mm).',
+        'Quy hoạch Bài Đăng Số 3 Đầu Trang (Mã VID-BT-01 – 01 Video Toàn Cảnh Biệt Thự 2026-10-27... + 02 Ảnh Thực Tế IMG_9290 & IMG_9291): Giải Pháp Nội Thất Thông Minh Biệt Thự 3 Tầng Tuyến Hoa – Phối hợp Mành Trúc Tranh Hạc Cuộn Kéo Ròng Rọc Sảnh Chính, Hệ Rèm Vải 2 Lớp Âm Trần Phòng Khách, Rèm Sáo Gỗ Tự Nhiên Xoay Lật 180° Phòng Thờ & Hệ Điện Mặt Trời Áp Mái.',
+      ],
+      reason: 'Biên tập trọn bộ 02 Video & 06 Ảnh thực tế theo đúng định hướng "Nội Thất Thông Minh Tuyến Hoa" (tối ưu diện tích, vận hành thông minh 3 giây, cản nhiệt – điều sáng linh hoạt và xuất xưởng chính hãng có khắc Laser & mã QR), đưa cả 03 bài viết lên vị trí Số 1, Số 2, Số 3 ngay đầu trang chủ.',
+    },
+    {
       id: 'dup-lo-3-anh-nha-may-showroom-xuong-tuong-ngoc-tuyen-2026',
       groupTitle: 'Lô 03 Ảnh Mới Nhất Vừa Tải Lên: Tổ Hợp Nhà Máy Sản Xuất & Showroom May Rèm – Chăn Ga Gối Đệm Ngọc Tuyến Giữa Đồng Xanh (NM-NT-01) & Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến – Tinh Hoa Ẩm Thực Việt (TNT-XUONG-01)',
       keptImage: 'Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.png',
@@ -267,18 +279,6 @@ export const DEDUPLICATION_SUMMARY = {
         'Quy hoạch thành 05 bài đăng quảng cáo chuyên sâu (DSH-BE-01, DKC-HG-01, DEV-AT-01, DLA-LD-01, DHV-NN-01) với 05 ảnh đại diện chính và 04 ảnh góc chụp mặt cắt cấu tạo bên trong',
       ],
       reason: 'Cập nhật đầy đủ thông số kỹ thuật, giá hãng đối chiếu giá ưu đãi tại Tổng Kho Tuyến Hoa (chiết khấu 25%–40%) và bài viết quảng cáo Facebook/Zalo sẵn sàng đăng ngay.',
-    },
-    {
-      id: 'dup-lo-manh-truc-man-hop-thong-minh-2026',
-      groupTitle: 'Lô 02 Video & 06 Ảnh Mới Tải Lên: Mành Trúc Biệt Thự 3 Tầng, Rèm Gỗ Phòng Thờ & Xưởng Màn Hộp Thông Minh Vân Gỗ',
-      keptImage: 'IMG_9290_f6c3666b.JPG',
-      removedCount: 0,
-      removedExamples: [
-        'Quy hoạch 02 ảnh Mành Trúc Tranh Đồng Quê Biệt Thự 3 Tầng (IMG_9290 thả kín 2 tầng & IMG_9291 kéo lửng sảnh chính) vào bài đăng MT-TH-01 kèm Video toàn cảnh nội thất biệt thự (VID-BT-01)',
-        'Quy hoạch 02 ảnh cận cảnh Hộp Màn Thông Minh Vân Gỗ khắc Laser trong thùng xốp chống sốc (IMG_9295 & IMG_9296) vào bài đăng sản phẩm MH-TH-01',
-        'Quy hoạch Video Xưởng Khắc Laser CNC & Tổng Kho (efac2904...) cùng 02 ảnh dây chuyền lắp bản lề Inox (IMG_9297) và kho hộp màn vân gỗ – trắng sứ (IMG_9294) vào bài đăng XMH-TH-01',
-      ],
-      reason: 'Giữ trọn vẹn 100% 02 video và 06 hình ảnh thực tế vừa tải lên, đồng thời gộp các góc chụp cận cảnh cùng 1 sản phẩm vào bộ sưu tập ảnh chi tiết để trang web sang trọng, không bị lặp ô hiển thị.',
     },
     {
       id: 'dup-lo-24-anh-rem-cau-vong-ngoc-tuyen',
@@ -724,8 +724,304 @@ export function calculateCanopyOrderTotal(input: CanopyPricingInput): CanopyPric
 }
 
 export const OFFICIAL_WEBSITE_URL = 'https://tuyenhoa-weld.vercel.app/';
+export const LINKED_AISTUDIO_APP_URL =
+  'https://aistudio.google.com/apps/82df7f01-224f-40b4-a83c-01f40a7ff41b?showPreview=true&showAssistant=true';
 
 export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
+  // ===========================================================================
+  // 00-SMART-INTERIOR-TUYEN-HOA-2026. CHUYÊN ĐỀ NỘI THẤT THÔNG MINH TUYẾN HOA (02 VIDEO & 06 ẢNH THỰC TẾ):
+  //   1. MH-TH-01: NỘI THẤT THÔNG MINH TUYẾN HOA – MÀN HỘP THÔNG MINH VÂN GỖ THU GỌN ĐẦU GIƯỜNG 3 GIÂY (IMG_9295 & IMG_9296)
+  //   2. XMH-TH-01: [VIDEO XƯỞNG NỘI THẤT THÔNG MINH TUYẾN HOA] DÂY CHUYỀN KHẮC LASER CNC, LẮP RÁP BẢN LỀ INOX 304 & TỔNG KHO MÀN HỘP (VIDEO efac2904... + IMG_9297 & IMG_9294)
+  //   3. VID-BT-01: [VIDEO & ẢNH BIỆT THỰ 3 TẦNG] GIẢI PHÁP NỘI THẤT THÔNG MINH TUYẾN HOA: MÀNH TRÚC TRANH HẠC RÒNG RỌC, RÈM VẢI 2 LỚP ÂM TRẦN & RÈM SÁO GỖ PHÒNG THỜ (VIDEO 2026-10-27... + IMG_9290 & IMG_9291)
+  // ===========================================================================
+  {
+    id: 'man-hop-thong-minh-van-go-thu-gon-dau-giuong-mh01',
+    code: 'MH-TH-01',
+    category: 'man-khung-1tr',
+    categoryName: 'Nội Thất Thông Minh · Màn Hộp & Đệm',
+    title: 'Nội Thất Thông Minh Tuyến Hoa: Màn Hộp Thông Minh Vân Gỗ Thu Gọn Đầu Giường 3 Giây (Khung Tay Đòn Inox 304 & 201 · Hộp Vân Gỗ Khắc Laser CNC Chính Hãng) – Giải Phóng 100% Không Gian Phòng Ngủ',
+    shortTitle: 'Nội Thất Thông Minh Tuyến Hoa: Màn Hộp Vân Gỗ Thu Gọn 3 Giây',
+    priceDisplay: '1.350.000đ / bộ',
+    marketPriceRange: 'Giá thị trường: 1.850.000đ – 2.200.000đ / bộ',
+    marketPriceNote: 'Xu hướng Nội Thất Thông Minh Tuyến Hoa thế hệ mới nhất (đóng kiện xốp chống sốc nguyên hộp – IMG_9295 & IMG_9296): Thay thế hoàn toàn các bộ khung màn cố định cồng kềnh. Ban ngày xếp gọn 100% khung Inox và vải màn vào chiếc hộp vân gỗ sang trọng gắn trên đầu giường; ban đêm kéo nhẹ 3 giây là bung màn kín giường.',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. Màn Hộp Thông Minh Tuyến Hoa – Bản Hộp Trắng Sứ Hiện Đại (Giường 1,6m × 2,0m & 1,8m × 2,0m)',
+        marketPrice: '1.750.000đ / bộ',
+        storePrice: '1.250.000đ / bộ',
+        note: 'Hộp nhựa PVC/ABS trắng sứ tối giản đồng bộ tường sơn sáng màu, khung căng tay đòn Inox 304 & 201 (Bao lắp tận giường)',
+      },
+      {
+        sizeOrOption: '2. Màn Hộp Thông Minh Tuyến Hoa – Bản Hộp Vân Gỗ Khắc Laser CNC Cao Cấp (Giường 1,6m × 2,0m & 1,8m × 2,0m)',
+        marketPrice: '1.950.000đ / bộ',
+        storePrice: '1.350.000đ / bộ',
+        note: 'Vỏ hộp vân gỗ hương / óc chó bo tròn sang trọng, khắc Laser CNC chống hàng giả, đồng màu giường tủ gỗ tự nhiên (Bao lắp)',
+      },
+      {
+        sizeOrOption: '3. Màn Hộp Thông Minh Vân Gỗ Khổ Đại (Giường 2,0m × 2,2m) & Ưu Đãi Combo Lắp Từ 02 Phòng Ngủ',
+        marketPrice: '2.200.000đ / bộ',
+        storePrice: '1.550.000đ / bộ (Giảm 100k khi lắp 2 bộ)',
+        note: 'Khung tay đòn trợ lực Inox 304 siêu khỏe, vải màn Polyester nguyên sinh mắt nhỏ chống muỗi 100%',
+      },
+    ],
+    numericPrice: 1350000,
+    unitLabel: '1 bộ hoàn thiện cả hộp vân gỗ khắc Laser, khung Inox 304 & công lắp đặt',
+    standardDimensions: 'Hộp thu gọn 20cm × 17,5cm × 170cm (Bung màn chuẩn giường 1m6×2m, 1m8×2m & 2m×2m2)',
+    mediaType: 'image',
+    imageUrl: '/assets/aistudio/IMG_9295_0a9c81ad.webp',
+    secondaryImages: [
+      '/assets/aistudio/IMG_9296_1c66df97.webp',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/IMG_9295_0a9c81ad.webp': {
+        badge: 'Ảnh 1/2 (IMG_9295) · Mở Thùng Thực Tế Màn Hộp Thông Minh Vân Gỗ Nguyên Kiện Xốp Chống Sốc',
+        caption: 'Hộp màn vân gỗ bo tròn sang trọng được bọc trong khay xốp trắng định hình dày dặn, nổi bật với khuyên kéo tròn Inox 304 sáng bóng và nắp hộp khắc Laser CNC tinh xảo.',
+      },
+      '/assets/aistudio/IMG_9296_1c66df97.webp': {
+        badge: 'Ảnh 2/2 (IMG_9296) · Cận Cảnh Đầu Hộp Vân Gỗ Khắc Laser CNC Chống Hàng Giả & Khuyên Mở Inox 304',
+        caption: 'Góc chụp cận cảnh độ hoàn thiện sắc nét của bề mặt vân gỗ óc chó / gỗ hương, biểu tượng tổ ấm và 5 chú ong khắc Laser chìm vĩnh viễn cùng khuyên tay nắm Inox đúc nguyên khối.',
+      },
+    },
+    highlightTag: 'Nội Thất Thông Minh Tuyến Hoa · Thu Gọn 3 Giây',
+    summary:
+      'Điểm nhấn mở đầu trong chuỗi giải pháp Nội Thất Thông Minh Tuyến Hoa dành cho phòng ngủ hiện đại: Toàn bộ phần vải màn tuyn Polyester nguyên sinh và hệ khung tay đòn Inox 304 & 201 được thu gọn hoàn toàn vào bên trong chiếc Hộp Vân Gỗ bo tròn sang trọng gắn phía trên đầu giường. Ban ngày trả lại không gian phòng ngủ thoáng rộng 100%, ban đêm kéo nhẹ 3 giây là bung màn vững chãi.',
+    visualAnnotations: [
+      {
+        label: 'Thiết kế Nội Thất Thông Minh "2 trong 1": Hộp trang trí vân gỗ ban ngày – Màn khung vững chãi ban đêm',
+        detail:
+          'Khi thu gọn, toàn bộ màn và khung xếp kín 100% vào hộp gỗ kích thước chỉ 20cm × 17,5cm × 170cm gắn gọn trên đầu giường như một chi tiết nội thất gỗ cao cấp, không che khuất tầm nhìn hay vướng lối đi.',
+      },
+      {
+        label: 'Khuyên tròn Inox 304 mở nắp hộp & cơ cấu tay đòn trợ lực kéo bung chỉ trong 3 giây (Ảnh IMG_9295)',
+        detail:
+          'Chỉ cần móc nhẹ ngón tay vào khuyên tròn Inox để mở nắp hộp và kéo nhẹ về phía cuối giường, hệ khung căng liên kết Inox 304 & 201 sẽ tự động vươn ra êm ái, người già và trẻ nhỏ đều thao tác dễ dàng.',
+      },
+      {
+        label: 'Logo thương hiệu khắc Laser CNC chìm trực tiếp trên đầu hộp gỗ (Ảnh cận cảnh IMG_9296)',
+        detail:
+          'Khắc Laser chìm sắc nét biểu tượng mái ấm gia đình và 5 chú ong chăm chỉ, đóng gói trong khay xốp trắng định hình chống va đập tuyệt đối từ nhà máy về tới Showroom Tuyến Hoa.',
+      },
+    ],
+    specs: [
+      { label: 'Mã sản phẩm', value: 'MH-TH-01 (Nội Thất Thông Minh Tuyến Hoa – Màn Hộp Vân Gỗ Thu Gọn Đầu Giường)' },
+      { label: 'Giá niêm yết tại Tuyến Hoa', value: '1.350.000đ / bộ Vân Gỗ | 1.250.000đ / bộ Trắng Sứ (Thị trường: 1,85Tr – 2,2Tr)' },
+      { label: 'Quy cách hộp thu gọn', value: '200 × 175 × 1700 mm (Phù hợp giường 1,6m×2,0m, 1,8m×2,0m & 2,0m×2,2m)' },
+      { label: 'Chất liệu khung & vải màn', value: 'Khung căng tay đòn Inox 304 & 201 không gỉ + Vải màn Polyester nguyên sinh trắng/xanh' },
+      { label: 'Bảo hành & Lắp đặt', value: 'Bảo hành 5 năm hệ khung cơ khí & hộp màn – Miễn phí giao lắp tận giường tại Tuyến Hoa' },
+    ],
+    articleParagraphs: [
+      'Trong xu hướng thiết kế Nội Thất Thông Minh Tuyến Hoa, mỗi sản phẩm trong ngôi nhà không chỉ cần bền đẹp mà còn phải tối ưu diện tích và giải phóng không gian sống. Nhiều gia đình muốn bảo vệ giấc ngủ khỏi muỗi và côn trùng nhưng lại e ngại các bộ khung màn cố định làm phòng ngủ trở nên chật chội. Màn Hộp Thông Minh Vân Gỗ (Mã MH-TH-01) chính là lời giải hoàn hảo: Ban ngày thu gọn 100% vào chiếc hộp vân gỗ nhỏ gọn trên đầu giường; ban đêm kéo nhẹ 3 giây là bung thành chiếc màn khung sang trọng, kín khít.',
+      'Qua 02 bức ảnh chụp cận cảnh mở thùng thực tế (IMG_9295 và IMG_9296), quý khách có thể kiểm chứng trực tiếp độ hoàn thiện tinh xảo của bề mặt vân gỗ bóng mịn, khuyên tròn Inox 304 sáng bóng, đường khắc Laser CNC sắc sảo chống hàng nhái và lớp xốp định hình dày dặn bảo vệ sản phẩm nguyên vẹn từ nhà máy đến tận phòng ngủ gia đình.'
+    ],
+    facebookPostCopy:
+      '✨🛌 [NỘI THẤT THÔNG MINH TUYẾN HOA] MÀN HỘP THÔNG MINH VÂN GỖ THU GỌN ĐẦU GIƯỜNG – KÉO 3 GIÂY LÀ BUNG, XẾP GỌN 100% VÀO HỘP GỖ! 👑🏡\n' +
+      '--------------------------------------------\n' +
+      '💡 Giải pháp phòng ngủ thông minh thế hệ mới tại Showroom Tuyến Hoa: Không còn khung màn vướng víu ban ngày! Toàn bộ khung Inox và vải màn được giấu kín 100% trong chiếc Hộp Vân Gỗ sang trọng ngay trên đầu giường.\n' +
+      '💰 GIÁ THỊ TRƯỜNG: 1.850.000đ – 2.200.000đ / bộ\n' +
+      '🔥 GIÁ ƯU ĐÃI TẠI TỔNG KHO NỘI THẤT THÔNG MINH TUYẾN HOA (BAO LẮP TẬN GIƯỜNG):\n' +
+      '   👉 Bản Hộp Trắng Sứ Hiện Đại (Giường 1m6 & 1m8): Chỉ 1.250.000đ / 1 bộ\n' +
+      '   👉 Bản Hộp Vân Gỗ Khắc Laser CNC Cao Cấp (Giường 1m6 & 1m8): Chỉ 1.350.000đ / 1 bộ\n' +
+      '   👉 Bản Hộp Vân Gỗ Khổ Đại (Giường 2m0 × 2m2): Chỉ 1.550.000đ / 1 bộ\n' +
+      '   👉 Ưu đãi lắp Combo từ 02 bộ trở lên: Giảm ngay 100.000đ/đơn!\n' +
+      '--------------------------------------------\n' +
+      '✅ Ban ngày xếp gọn 100% vào hộp vân gỗ (20×17,5×170cm) đồng điệu với giường tủ gỗ tự nhiên.\n' +
+      '✅ Cơ cấu tay đòn trợ lực & bản lề Inox 304 & 201 siêu bền, kéo nhẹ 3 giây là bung màn kín giường.\n' +
+      '✅ Hàng chính hãng khắc Laser CNC chống hàng giả, đóng thùng xốp nguyên kiện, bảo hành 5 năm!\n' +
+      '📍 Showroom Nội Thất Thông Minh Ngọc Tuyến – Tuyến Hoa: Chợ Cháy, Ứng Hòa, Hà Nội\n' +
+      `🔗 Ứng dụng Nội Thất Thông Minh Tuyến Hoa: ${LINKED_AISTUDIO_APP_URL}\n` +
+      '📞 Gọi/Zalo Anh Tuyến mang mẫu lắp tận nhà: 0344.727.528!',
+  },
+  {
+    id: 'video-xuong-san-xuat-man-hop-thong-minh-khac-laser-xmh01',
+    code: 'XMH-TH-01',
+    category: 'man-khung-1tr',
+    categoryName: 'Nội Thất Thông Minh · Xưởng & Tổng Kho',
+    title: '[Video Xưởng Nội Thất Thông Minh Tuyến Hoa] Cận Cảnh Máy Khắc Laser CNC, Lắp Ráp Bản Lề Tay Đòn Inox 304 & Tổng Kho Màn Hộp Thông Minh Vân Gỗ – Trắng Sứ Chính Hãng',
+    shortTitle: 'Video Xưởng Khắc Laser CNC & Kho Nội Thất Thông Minh Tuyến Hoa',
+    priceDisplay: '1.250.000đ – 1.350.000đ',
+    marketPriceRange: 'Giá xuất xưởng trực tiếp – Tiết kiệm 500.000đ – 650.000đ/bộ',
+    marketPriceNote: 'Video 1 phút 05 giây quay trực tiếp tại Xưởng Sản Xuất kèm 02 ảnh thực tế (IMG_9297 kỹ thuật viên lắp bản lề Inox 304 & IMG_9294 tổng kho hàng trăm hộp màn vân gỗ, trắng sứ): Minh chứng năng lực cung ứng dòng sản phẩm Nội Thất Thông Minh chính hãng đã cấp văn bằng sáng chế, xuất thẳng từ nhà máy về Showroom Tuyến Hoa.',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. Màn Hộp Thông Minh Vỏ Nhựa PVC/ABS Trắng Sứ Xuất Xưởng (Khung Inox 304 & 201)',
+        marketPrice: '1.750.000đ / bộ',
+        storePrice: '1.250.000đ / bộ',
+        note: 'Sẵn hàng số lượng lớn tại tổng kho, phù hợp phòng ngủ hiện đại sơn tường trắng/kem',
+      },
+      {
+        sizeOrOption: '2. Màn Hộp Thông Minh Vỏ Giả Gỗ / Vân Gỗ Khắc Laser CNC (1m6×2m & 1m8×2m)',
+        marketPrice: '1.950.000đ / bộ',
+        storePrice: '1.350.000đ / bộ',
+        note: 'Khắc Laser CNC chống hàng giả trực tiếp trên nắp hộp, bản lề & tay đòn Inox 304 sáng bóng',
+      },
+      {
+        sizeOrOption: '3. Chiết Khấu Sỉ Đại Lý / Lắp Trọn Gói Phòng Ngủ Thông Minh Cho Nhà Mới Xây',
+        marketPrice: '3.900.000đ / 2 bộ',
+        storePrice: 'Giảm ngay 100.000đ/đơn',
+        note: 'Miễn phí xe tải Tuyến Hoa chở tận nhà và công thợ khoan lắp chuẩn mực, bảo hành 5 năm',
+      },
+    ],
+    numericPrice: 1350000,
+    unitLabel: '1 bộ chính hãng xuất xưởng (Đầy đủ khắc Laser CNC, tem QR & phiếu bảo hành)',
+    standardDimensions: 'Đóng thùng nguyên kiện 200 × 175 × 1700 mm (Vỏ giả gỗ MDF · Khung Inox 304 & 201)',
+    mediaType: 'video',
+    imageUrl: '/assets/aistudio/IMG_9297_395de9ac.webp',
+    videoUrl: '/assets/aistudio/efac290438e544afea301caf4816b714_2cb14457.mp4',
+    secondaryImages: [
+      '/assets/aistudio/IMG_9294_917bb5f1.webp',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/IMG_9297_395de9ac.webp': {
+        badge: 'Video Xưởng & Ảnh 1/2 (IMG_9297) · Dây Chuyền Lắp Ráp Bản Lề Inox 304 & Kiểm Định Vỏ Hộp Vân Gỗ',
+        caption: 'Kỹ thuật viên tại xưởng trực tiếp lắp đặt bản lề Inox 304, kiểm tra cơ cấu tay đòn trợ lực và lau bóng hoàn thiện từng chiếc hộp màn vân gỗ trên giá chuyên dụng.',
+      },
+      '/assets/aistudio/IMG_9294_917bb5f1.webp': {
+        badge: 'Ảnh 2/2 (IMG_9294) · Tổng Kho Hàng Trăm Bộ Màn Hộp Thông Minh Vân Gỗ & Trắng Sứ Sẵn Sàng Xuất Xưởng',
+        caption: 'Qui mô tổng kho sản xuất với những kiện hộp màn vân gỗ bo tròn, hộp trắng sứ và thùng carton in mã QR xếp ngay ngắn, cung ứng trực tiếp cho hệ thống Nội Thất Thông Minh Tuyến Hoa.',
+      },
+    },
+    highlightTag: 'Video Xưởng Khắc Laser · Tổng Kho Nội Thất Thông Minh',
+    summary:
+      'Video thực tế 1 phút 05 giây ghi hình trực tiếp tại nhà máy sản xuất Màn Hộp Thông Minh cung ứng cho Showroom Tuyến Hoa: Từ công đoạn tia Laser đỏ trên máy CNC Aiko khắc chìm logo thương hiệu lên đầu hộp vân gỗ, kiểm tra hệ thống tay đòn thủy lực – lò xo Inox 304 bên trong hộp, đến khu vực đóng thùng carton dán tem mã QR truy xuất nguồn gốc rõ ràng.',
+    visualAnnotations: [
+      {
+        label: 'Phút 0:00 – 0:14: Máy khắc Laser CNC Aiko khắc logo chìm chống hàng giả lên đầu hộp vân gỗ',
+        detail:
+          'Tia laser công nghệ cao khắc trực tiếp biểu tượng ngôi nhà gia đình, 5 chú ong và thông số chính hãng lên nắp hộp vân gỗ với độ chính xác tuyệt đối, không bao giờ phai mờ.',
+      },
+      {
+        label: 'Phút 0:14 – 0:27 & Ảnh IMG_9297: Kiểm định cơ cấu tay đòn trợ lực & bản lề Inox 304 bên trong hộp',
+        detail:
+          'Mở nắp hộp vân gỗ kiểm tra thanh pit-tông trợ lực, hệ khung căng Inox 304 & 201 và bản lề Inox sáng bóng giúp thao tác đóng mở màn nhẹ nhàng chỉ bằng một tay.',
+      },
+      {
+        label: 'Phút 0:28 – 1:05 & Ảnh IMG_9294: Tổng kho hàng trăm hộp màn vân gỗ – trắng sứ & tem mã QR quy cách chuẩn',
+        detail:
+          'Mỗi thùng carton xuất xưởng đều dán tem mã QR chính hãng ghi rõ: Quy cách 200×175×1700mm, Vỏ hộp nhựa giả gỗ MDF, Khung căng Inox 304 & 201, Vải màn Polyester nguyên sinh trắng – xanh.',
+      },
+    ],
+    specs: [
+      { label: 'Mã tư liệu xưởng', value: 'XMH-TH-01 (Video Dây Chuyền Sản Xuất & Tổng Kho Nội Thất Thông Minh Tuyến Hoa)' },
+      { label: 'Công nghệ nhận diện', value: 'Khắc Laser CNC trực tiếp trên đầu hộp + Tem mã QR chống hàng nhái' },
+      { label: 'Vật liệu khung cơ khí', value: 'Khung căng Inox 304 & 201 kết hợp pit-tông & tay đòn trợ lực đóng mở 3 giây' },
+      { label: 'Màu sắc hộp màn', value: 'Màu Vân Gỗ Tự Nhiên (1.350.000đ/bộ) & Màu Trắng Sứ Hiện Đại (1.250.000đ/bộ)' },
+      { label: 'Phân phối & Lắp đặt', value: 'Showroom Nội Thất Thông Minh Tuyến Hoa – Chợ Cháy, Ứng Hòa (0344.727.528)' },
+    ],
+    articleParagraphs: [
+      'Để quý khách hàng hoàn toàn yên tâm về chất lượng cơ khí và nguồn gốc xuất xứ khi lựa chọn các sản phẩm Nội Thất Thông Minh Tuyến Hoa, chúng tôi công khai trọn vẹn video quay trực tiếp tại nhà máy sản xuất cùng hình ảnh kỹ thuật viên lắp ráp bản lề Inox (IMG_9297) và tổng kho hàng trăm bộ hộp màn vân gỗ – trắng sứ (IMG_9294).',
+      'Mỗi bộ Màn Hộp Thông Minh trước khi đưa về Showroom Tuyến Hoa đều trải qua quy trình kiểm định 3 bước nghiêm ngặt: Khắc Laser CNC chống hàng giả trên đầu hộp, căn chỉnh tay đòn Inox 304 & 201 đóng mở mượt mà, lót xốp định hình chống sốc 2 đầu và dán tem QR đầy đủ thông số kỹ thuật (200×175×1700mm) trước khi bàn giao tới tận phòng ngủ của khách hàng.'
+    ],
+    facebookPostCopy:
+      '🏭🔬 [VIDEO TẠI XƯỞNG] CẬN CẢNH DÂY CHUYỀN KHẮC LASER CNC & TỔNG KHO NỘI THẤT THÔNG MINH TUYẾN HOA! ✨\n' +
+      '--------------------------------------------\n' +
+      '🎥 Mời bà con xem trực tiếp quy trình sản xuất & kiểm định một bộ Màn Hộp Thông Minh Vân Gỗ chính hãng:\n' +
+      '1️⃣ Máy khắc Laser CNC Aiko khắc chìm biểu tượng chính hãng lên đầu hộp vân gỗ, chống hàng giả 100%.\n' +
+      '2️⃣ Hệ tay đòn trợ lực & bản lề Inox 304 & 201 sáng bóng (Ảnh IMG_9297) giúp kéo bung màn hoặc thu gọn vào hộp chỉ trong 3 giây.\n' +
+      '3️⃣ Tổng kho hàng trăm hộp màn vân gỗ & trắng sứ (Ảnh IMG_9294) đóng thùng carton nguyên kiện, lót xốp chống sốc kèm tem mã QR ghi rõ quy cách 200×175×1700mm.\n' +
+      '--------------------------------------------\n' +
+      '💰 GIÁ GỐC TẠI KHO TUYẾN HOA (BAO LẮP ĐẶT TẬN NHÀ):\n' +
+      '   👉 Hộp Trắng Sứ Hiện Đại: 1.250.000đ / bộ | Hộp Vân Gỗ Khắc Laser: 1.350.000đ / bộ\n' +
+      `🔗 Ứng dụng Nội Thất Thông Minh Tuyến Hoa: ${LINKED_AISTUDIO_APP_URL}\n` +
+      '📞 Gọi/Zalo đặt hàng chính hãng: 0344.727.528 (Nội Thất Thông Minh Tuyến Hoa)!',
+  },
+  {
+    id: 'video-biet-thu-3-tang-manh-truc-rem-vai-2-lop-rem-go-vidbt01',
+    code: 'VID-BT-01',
+    category: 'cong-trinh-video',
+    categoryName: 'Nội Thất Thông Minh · Công Trình Biệt Thự',
+    title: '[Video & Ảnh Thực Tế] Giải Pháp Nội Thất Thông Minh Tuyến Hoa Cho Biệt Thự 3 Tầng: Mành Trúc Tranh Hạc Cuộn Kéo Ròng Rọc, Rèm Vải 2 Lớp Âm Trần, Rèm Sáo Gỗ Xoay Lật 180° & Điện Mặt Trời Áp Mái',
+    shortTitle: 'Nội Thất Thông Minh Biệt Thự 3 Tầng: Mành Trúc, Rèm Âm Trần & Rèm Gỗ',
+    priceDisplay: '260.000đ – 850.000đ',
+    marketPriceRange: 'Trọn gói Nội Thất Thông Minh Biệt Thự: Rẻ hơn thị trường 25% – 35%',
+    marketPriceNote: 'Video thuyết minh toàn cảnh kết hợp 02 bức ảnh chụp thực tế mặt tiền (IMG_9290 khi thả kín 2 tầng mành trúc tranh đồng quê & IMG_9291 khi kéo lửng thông minh mở lối vào đại sảnh): Minh chứng trọn bộ giải pháp Nội Thất Thông Minh Tuyến Hoa kết hợp hài hòa giữa che nắng ngoại thất, điều sáng nội thất phòng khách – phòng thờ và năng lượng xanh trên mái.',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. Hệ Mành Trúc Nghệ Thuật Tranh Đồng Quê Đôi Hạc & Mục Đồng Lắp Sảnh Biệt Thự (Cơ cấu ròng rọc kéo lửng thông minh)',
+        marketPrice: '380.000đ – 420.000đ / m²',
+        storePrice: '260.000đ – 280.000đ / m²',
+        note: 'Che nắng mưa hướng chính diện, bảo vệ cửa gỗ lim đại sảnh; kéo lửng linh hoạt đón gió (Xem ảnh IMG_9290 & IMG_9291)',
+      },
+      {
+        sizeOrOption: '2. Hệ Rèm Vải 2 Lớp Âm Trần Phòng Khách Biệt Thự (Vải Gấm Nâu Kem Cản Sáng 98% + Voan Lụa Trắng)',
+        marketPrice: '1.150.000đ / m ngang',
+        storePrice: '850.000đ / m ngang',
+        note: 'Ray âm trần thạch cao giấu hộp rèm thông minh, sóng vải suôn thẳng tắp đồng bộ sofa da hiện đại',
+      },
+      {
+        sizeOrOption: '3. Rèm Sáo Gỗ Tự Nhiên Bản Lá 5cm Xoay Lật 180° (Lắp cửa sổ vách Tivi Phòng Khách & Gian Thờ Tầng 2)',
+        marketPrice: '850.000đ / m²',
+        storePrice: '680.000đ / m²',
+        note: 'Gỗ tự nhiên sấy khô chống cong vênh, điều chỉnh ánh sáng thông minh 180 độ, tôn nghiêm không gian thờ tự',
+      },
+    ],
+    numericPrice: 680000,
+    unitLabel: '1 m² rèm sáo gỗ (680k) | Mành trúc (260k/m²) | Rèm 2 lớp âm trần (850k/m)',
+    standardDimensions: 'Thi công đồng bộ Ngoại Thất – Phòng Khách – Phòng Thờ Biệt Thự 3 Tầng',
+    mediaType: 'video',
+    imageUrl: '/assets/aistudio/poster_biet_thu_manh_truc_rem_go.webp',
+    videoUrl: '/assets/aistudio/2026-10-27-120102922_bd1f1539.mp4',
+    secondaryImages: [
+      '/assets/aistudio/IMG_9290_f6c3666b.webp',
+      '/assets/aistudio/IMG_9291_36ef56a4.webp',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/poster_biet_thu_manh_truc_rem_go.webp': {
+        badge: 'Video Toàn Cảnh (0:09s) · Hành Trình Khám Phá Biệt Thự 3 Tầng Nội Thất Thông Minh Tuyến Hoa',
+        caption: 'Video dẫn lối từ bức Mành Trúc Tranh Hạc cuộn mở tự nhiên ở đại sảnh gỗ lim, tiến vào Phòng Khách lắp Rèm Vải 2 Lớp Âm Trần & Rèm Sáo Gỗ, lên Phòng Thờ Tầng 2 và hệ Điện Mặt Trời Áp Mái.',
+      },
+      '/assets/aistudio/IMG_9290_f6c3666b.webp': {
+        badge: 'Ảnh Thực Tế 1/2 (IMG_9290) · Mặt Tiền Biệt Thự 3 Tầng Khi Thả Kín 2 Tầng Mành Trúc Tranh Đồng Quê',
+        caption: 'Khi nắng chiều chiếu trực diện, cả 2 bức mành trúc (Tầng 1: Đôi Hạc Lúa Vàng; Tầng 2: Mục Đồng Chăn Trâu) được thả kín sát bậc tam cấp để cản nhiệt 95% và bảo vệ bộ cửa gỗ lim.',
+      },
+      '/assets/aistudio/IMG_9291_36ef56a4.webp': {
+        badge: 'Ảnh Thực Tế 2/2 (IMG_9291) · Cơ Cấu Ròng Rọc Kéo Lửng Thông Minh Mở Lối Vào Đại Sảnh Biệt Thự',
+        caption: 'Nhờ hệ dây kéo con lăn ròng rọc trợ lực, gia chủ kéo gọn bức mành tầng 2 và kéo lửng bức mành tầng 1 chỉ trong vài giây để mở lối đi thông thoáng mà vẫn che mát phần hiên trên.',
+      },
+    },
+    highlightTag: 'Video + 2 Ảnh Biệt Thự · Nội Thất Thông Minh',
+    summary:
+      'Tổ hợp giải pháp Nội Thất Thông Minh Tuyến Hoa thực tế tại căn Biệt Thự 3 Tầng hiện đại: Ngoại thất mặt tiền trang bị bộ đôi Mành Trúc vẽ tranh Đôi Hạc & Đồng Quê có ròng rọc kéo lửng thông minh (IMG_9290 & IMG_9291); Phòng khách lắp Hệ Rèm Vải 2 Lớp Âm Trần phối cùng Rèm Sáo Gỗ xoay lật 180 độ; Tầng 2 là không gian Phòng Thờ gỗ truyền thống trang nghiêm và trên mái là hệ thống điện năng lượng mặt trời.',
+    visualAnnotations: [
+      {
+        label: 'Phút 0:00 – 0:02 & Bộ ảnh IMG_9290 – IMG_9291: Mành trúc tranh Đôi Hạc ròng rọc kéo lửng thông minh tại sảnh gỗ lim',
+        detail:
+          'Che nắng mưa bảo vệ cửa gỗ lim đại sảnh khi thả kín (IMG_9290), và dễ dàng cuộn lửng hoặc cuộn gọn lên cao (IMG_9291 & đầu video) để mở tầm nhìn xuyên suốt vào phòng khách.',
+      },
+      {
+        label: 'Phút 0:02 – 0:04: Phòng khách hiện đại phối Rèm Vải 2 Lớp Âm Trần & Rèm Sáo Gỗ xoay lật 180 độ',
+        detail:
+          'Hệ ray âm trần giấu kín phần đầu rèm trong hốc thạch cao, kết hợp Rèm Vải 2 Lớp màu nâu kem đồng điệu với sofa da và Rèm Sáo Gỗ tự nhiên bản 5cm điều tiết ánh sáng linh hoạt.',
+      },
+      {
+        label: 'Phút 0:04 – 0:09: Không gian Phòng Thờ Tầng 2 trang nghiêm & Hệ Điện Mặt Trời Áp Mái thông minh',
+        detail:
+          'Tầng 2 bố trí gian thờ tự hoành phi câu đối kết hợp Rèm Sáo Gỗ nâu trầm cản nắng hắt bát hương; trên mái biệt thự lắp đặt hệ thống pin năng lượng mặt trời xanh sạch, tiết kiệm điện năng.',
+      },
+    ],
+    specs: [
+      { label: 'Mã công trình', value: 'VID-BT-01 (Giải Pháp Nội Thất Thông Minh Biệt Thự 3 Tầng Tuyến Hoa)' },
+      { label: 'Giá mành trúc tranh đồng quê', value: '260.000đ – 280.000đ / m² cả bộ ròng rọc & công lắp (Thị trường: 380k–420k/m²)' },
+      { label: 'Giá rèm vải 2 lớp âm trần', value: '850.000đ / m ngang hoàn thiện (Thị trường: 1.150.000đ/m ngang)' },
+      { label: 'Giá rèm sáo gỗ tự nhiên', value: '680.000đ / m² bản lá 5cm xoay lật 180° (Thị trường: 850.000đ/m²)' },
+      { label: 'Đơn vị thiết kế & thi công', value: 'Showroom Nội Thất Thông Minh Tuyến Hoa (Hotline/Zalo: 0344.727.528)' },
+    ],
+    articleParagraphs: [
+      'Công trình Biệt Thự 3 Tầng trong video và bộ ảnh thực tế (IMG_9290, IMG_9291) là hình mẫu tiêu biểu cho triết lý Nội Thất Thông Minh Tuyến Hoa: Mỗi vị trí cửa trong ngôi nhà đều được đo đạc và thiết kế hệ rèm – mành thông minh tối ưu công năng. Ở mặt tiền hướng nắng, bộ đôi Mành Trúc vẽ tranh Đôi Hạc Lúa Vàng và Mục Đồng Chăn Trâu sử dụng hệ ròng rọc trợ lực giúp gia chủ tùy chỉnh thả kín khi nắng gắt (IMG_9290) hoặc kéo lửng đón gió mát (IMG_9291) mà vẫn bảo vệ tuyệt đối bộ cửa gỗ lim.',
+      'Bước qua cánh cửa đại sảnh vào bên trong, không gian Phòng Khách hiện đại bừng sáng với hệ Rèm Vải 2 Lớp Âm Trần giấu ray tinh tế trong khe thạch cao, phối hợp ăn ý cùng các bộ Rèm Sáo Gỗ tự nhiên bản lá 5cm có thể xoay lật 180 độ để lấy sáng tự nhiên mà không bị chói mắt. Lên tới Phòng Thờ Tầng 2, chất liệu Rèm Sáo Gỗ màu nâu cánh gián tiếp tục phát huy vẻ đẹp trang nghiêm, đồng điệu với hoành phi câu đối và nội thất gỗ truyền thống.'
+    ],
+    facebookPostCopy:
+      '🎬🏡 [NỘI THẤT THÔNG MINH TUYẾN HOA] THAM QUAN BIỆT THỰ 3 TẦNG HOÀN THIỆN TRỌN GÓI: MÀNH TRÚC RÒNG RỌC, RÈM 2 LỚP ÂM TRẦN & RÈM SÁO GỖ PHÒNG THỜ! ✨\n' +
+      '--------------------------------------------\n' +
+      '💡 Một ngôi nhà thông minh và sang trọng là nơi ánh sáng, gió trời và nhiệt độ ở từng tầng đều được điều tiết linh hoạt:\n' +
+      '1️⃣ Mặt tiền & Sảnh chính cửa gỗ lim (Ảnh IMG_9290 & IMG_9291): Lắp bộ đôi Mành Trúc vẽ tranh Đôi Hạc & Đồng Quê có ròng rọc kéo lửng thông minh, cản nắng mưa 95% – Giá gốc tại xưởng chỉ 260.000đ / m²!\n' +
+      '2️⃣ Phòng khách sofa hiện đại: Lắp Hệ Rèm Vải 2 Lớp Âm Trần giấu ray thông minh màu nâu kem sang trọng – Giá chỉ 850.000đ / m ngang!\n' +
+      '3️⃣ Cửa sổ vách Tivi & Không gian Phòng Thờ Tầng 2: Lắp Rèm Sáo Gỗ Tự Nhiên bản lá 5cm xoay lật 180 độ đồng màu đồ thờ gỗ – Giá chỉ 680.000đ / m²!\n' +
+      '--------------------------------------------\n' +
+      '🚛 Anh Tuyến trực tiếp mang mẫu khảo sát tận nhà, tư vấn giải pháp Nội Thất Thông Minh đồng bộ cho từng phòng và bảo hành 3–5 năm.\n' +
+      '📍 Showroom Ngọc Tuyến – Tuyến Hoa: Chợ Cháy, Ứng Hòa, Hà Nội\n' +
+      `🔗 Ứng dụng Nội Thất Thông Minh Tuyến Hoa: ${LINKED_AISTUDIO_APP_URL}\n` +
+      '📞 Gọi/Zalo tư vấn & báo giá trọn gói: 0344.727.528!',
+  },
   // ===========================================================================
   // 00-FACTORY-AND-TRADITIONAL-SOY-SAUCE-WORKSHOP-2026. TỔ HỢP NHÀ MÁY – SHOWROOM MAY RÈM CHĂN GA GỐI ĐỆM NGỌC TUYẾN & XƯỞNG SẢN XUẤT TƯƠNG TRUYỀN THỐNG NGỌC TUYẾN (NM-NT-01 & TNT-XUONG-01)
   // ===========================================================================
@@ -3157,49 +3453,39 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
       '/assets/aistudio/MT_TH_01_lien_hoa_cuu_ngu_hd.webp',
       '/assets/aistudio/MT_TH_01_son_thuy_tung_hac_binh_an_hd.webp',
       '/assets/aistudio/MT_TH_01_hoa_mau_don_den_long_hd.webp',
-      '/assets/aistudio/IMG_9290_f6c3666b.webp',
-      '/assets/aistudio/IMG_9291_36ef56a4.webp',
     ],
     imageCaptions: {
       '/assets/aistudio/MT_PT_01_manh_truc_phong_tho_hd.webp': {
-        badge: 'Ảnh 1/10 · Tổng Hợp Mành Tre Trúc Phòng Thờ Gia Tiên (Đã Xóa Sạch Watermark)',
-        caption: 'Bố cục Typography HD Be Vietnam Pro sắc nét: Quy tụ 07 mẫu Mành Tre Trúc Phòng Thờ (Lưỡng Long Chầu Thọ, Vạn Cổ Anh Linh – Âm Siêu Dương Thái, Tổ Tiên Công Đức & Hoa Sen Chữ Hiếu).',
+        badge: 'Ảnh 1/8 · Tổng Hợp Mành Tre Trúc Phòng Thờ Gia Tiên (Đã Xóa Sạch Watermark)',
+        caption: 'Bố cục Typography HD sắc nét: Quy tụ 07 mẫu Mành Tre Trúc Phòng Thờ (Lưỡng Long Chầu Thọ, Vạn Cổ Anh Linh – Âm Siêu Dương Thái, Tổ Tiên Công Đức & Hoa Sen Chữ Hiếu).',
       },
       '/assets/aistudio/MT_TH_01_manh_truc_nghe_thuat_hd.webp': {
-        badge: 'Ảnh 2/10 · Tổng Hợp 14 Mẫu Mành Trúc Nghệ Thuật Phòng Trà & Phòng Khách',
+        badge: 'Ảnh 2/8 · Tổng Hợp 14 Mẫu Mành Trúc Nghệ Thuật Phòng Trà & Phòng Khách',
         caption: 'Bố cục Typography HD sắc nét: Các mẫu Liên Hoa Cửu Ngư (Hoa Sen & Cá Chép Koi), Sơn Thủy Tùng Hạc Bình An, Hoa Mẫu Đơn Phú Quý & Đèn Lồng Hoa Đào.',
       },
       '/assets/aistudio/MT_PT_01_luong_long_chau_tho_hd.webp': {
-        badge: 'Ảnh 3/10 · Mành Trúc Nâu Đỏ Phòng Thờ Vẽ Nhũ Vàng "Lưỡng Long Chầu Chữ Thọ"',
+        badge: 'Ảnh 3/8 · Mành Trúc Nâu Đỏ Phòng Thờ Vẽ Nhũ Vàng "Lưỡng Long Chầu Chữ Thọ"',
         caption: 'Đôi rồng vàng chầu chữ Thọ tròn và hoa sen vàng nổi bật trên nền trúc nâu đỏ, che phía trên án gian thờ gia tiên cực kỳ uy nghiêm, ấm cúng.',
       },
       '/assets/aistudio/MT_PT_01_van_co_anh_linh_sen_trang_hd.webp': {
-        badge: 'Ảnh 4/10 · Bộ 3 Tấm Mành Trúc Vách Ngăn Gian Thờ "Vạn Cổ Anh Linh – Tổ Tiên Công Đức"',
+        badge: 'Ảnh 4/8 · Bộ 3 Tấm Mành Trúc Vách Ngăn Gian Thờ "Vạn Cổ Anh Linh – Tổ Tiên Công Đức"',
         caption: 'Thiết kế ghép 3 tấm mành trúc liền mạch vẽ Bạch Liên Hoa – Hồng Liên Hoa và thư pháp chữ Hán – Việt trang trọng, ánh nến xuyên qua khe trúc lung linh.',
       },
       '/assets/aistudio/MT_PT_01_chu_hieu_sen_vang_hd.webp': {
-        badge: 'Ảnh 5/10 · Mành Trúc Nâu Cánh Gián Vẽ Hoa Sen Vàng Kim & Thư Pháp Chữ "HIẾU"',
+        badge: 'Ảnh 5/8 · Mành Trúc Nâu Cánh Gián Vẽ Hoa Sen Vàng Kim & Thư Pháp Chữ "HIẾU"',
         caption: 'Mẫu mành trúc nâu trầm vẽ Hoa Sen Vàng Kim và bài thơ thư pháp chữ "Hiếu", đồng điệu hoàn hảo với bàn thờ gỗ gụ, gỗ hương và hoành phi câu đối.',
       },
       '/assets/aistudio/MT_TH_01_lien_hoa_cuu_ngu_hd.webp': {
-        badge: 'Ảnh 6/10 · Mành Trúc Phòng Trà "Liên Hoa Cửu Ngư" (Đầm Sen, Chim Bói Cá & Cá Chép Koi)',
+        badge: 'Ảnh 6/8 · Mành Trúc Phòng Trà "Liên Hoa Cửu Ngư" (Đầm Sen, Chim Bói Cá & Cá Chép Koi)',
         caption: 'Bức tranh đầm sen hồng nở rộ cùng đôi chim bói cá và đàn cá chép Koi bơi lội sống động, lọc nắng dịu nhẹ cho không gian thưởng trà, tiếp khách.',
       },
       '/assets/aistudio/MT_TH_01_son_thuy_tung_hac_binh_an_hd.webp': {
-        badge: 'Ảnh 7/10 · Mành Trúc Thủy Mặc "Sơn Thủy Hữu Tình – Tùng Hạc Diên Niên & Hoa Mai Đỏ"',
+        badge: 'Ảnh 7/8 · Mành Trúc Thủy Mặc "Sơn Thủy Hữu Tình – Tùng Hạc Diên Niên & Hoa Mai Đỏ"',
         caption: 'Sự kết hợp tinh tế giữa núi non mây phủ, cây tùng cổ thụ, đôi hạc trắng và cành mai đỏ mùa xuân bên bức thư pháp "Bình An".',
       },
       '/assets/aistudio/MT_TH_01_hoa_mau_don_den_long_hd.webp': {
-        badge: 'Ảnh 8/10 · Mành Trúc "Hoa Mẫu Đơn Phú Quý & Đèn Lồng Đỏ Hoa Đào Cổ Phong"',
+        badge: 'Ảnh 8/8 · Mành Trúc "Hoa Mẫu Đơn Phú Quý & Đèn Lồng Đỏ Hoa Đào Cổ Phong"',
         caption: 'Mẫu mành trúc đôi lắp khung cửa kính lớn phòng khách hiện đại: Bông mẫu đơn hồng rực rỡ kết hợp đèn lồng đỏ hoa đào mang vượng khí tài lộc.',
-      },
-      '/assets/aistudio/IMG_9290_f6c3666b.webp': {
-        badge: 'Ảnh 9/10 · Công Trình Thực Tế Biệt Thự 3 Tầng: Mành Trúc Tranh Đồng Quê Khi Thả Kín',
-        caption: 'Hình ảnh lắp đặt thực tế tại Biệt Thự 3 Tầng: Tầng 1 vẽ tranh Đôi Hạc Lúa Vàng bảo vệ cửa gỗ lim đại sảnh, Tầng 2 vẽ tranh Mục Đồng Chăn Trâu.',
-      },
-      '/assets/aistudio/IMG_9291_36ef56a4.webp': {
-        badge: 'Ảnh 10/10 · Công Trình Thực Tế Biệt Thự 3 Tầng: Kéo Lửng Mành Trúc Mở Lối Đi Đón Gió',
-        caption: 'Hệ ròng rọc trợ lực giúp gia chủ kéo lửng bức mành trúc sảnh chính nhẹ nhàng để mở lối đi thông thoáng mà vẫn che mát phần hiên trên.',
       },
     },
     highlightTag: 'Mới Đăng · Đủ 21 Mẫu Mành Trúc Phòng Thờ & Phòng Trà',
@@ -6347,253 +6633,6 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
   },
 
   // ===========================================================================
-  // 00. BỘ 04 BÀI ĐĂNG MỚI NHẤT TỪ 02 VIDEO & 06 ẢNH VỪA TẢI LÊN:
-  //     MÀNH TRÚC BIỆT THỰ 3 TẦNG, RÈM GỖ PHÒNG THỜ & MÀN HỘP THÔNG MINH VÂN GỖ
-  // ===========================================================================
-  {
-    id: 'video-biet-thu-3-tang-manh-truc-rem-vai-2-lop-rem-go-vidbt01',
-    code: 'VID-BT-01',
-    category: 'cong-trinh-video',
-    categoryName: 'Rèm · Bạt · Showroom & Video',
-    title: '[Video Thực Tế] Biệt Thự 3 Tầng Hoàn Thiện Trọn Gói: Mành Trúc Tranh Hạc Sảnh Chính, Rèm Vải 2 Lớp Âm Trần Phòng Khách & Rèm Sáo Gỗ Phòng Thờ',
-    shortTitle: 'Video Biệt Thự 3 Tầng: Mành Trúc, Rèm 2 Lớp & Rèm Gỗ',
-    priceDisplay: '680.000đ / m²',
-    marketPriceRange: 'Giá thị trường: Rèm gỗ 850k/m² | Rèm vải 2 lớp 1.150k/m ngang',
-    marketPriceNote: 'Video quay thực tế toàn cảnh từ ngoài vào trong căn Biệt Thự 3 Tầng hiện đại: Phối hợp hoàn hảo giữa Mành Trúc Tranh Hạc ngoài hiên, Rèm Vải 2 Lớp Âm Trần + Rèm Sáo Gỗ Tự Nhiên tại phòng khách – phòng thờ và Hệ Pin Năng Lượng Mặt Trời trên mái.',
-    marketPriceTiers: [
-      {
-        sizeOrOption: '1. Rèm Sáo Gỗ Tự Nhiên Bản Ла 5cm (Lắp cửa sổ phòng khách & không gian phòng thờ)',
-        marketPrice: '850.000đ / m²',
-        storePrice: '680.000đ / m²',
-        note: 'Gỗ Sồi / Gỗ Tùng tự nhiên sấy khô chống cong vênh, xoay lật lá gỗ 180 độ',
-      },
-      {
-        sizeOrOption: '2. Hệ Rèm Vải 2 Lớp Âm Trần Phòng Khách Biệt Thự (Vải Gấm Nâu Kem + Voan Trắng Lụa)',
-        marketPrice: '1.150.000đ / m ngang',
-        storePrice: '850.000đ / m ngang',
-        note: 'May định hình sóng suôn thẳng từ hốc thạch cao âm trần xuống sát sàn',
-      },
-      {
-        sizeOrOption: '3. Mành Trúc Tranh Hạc Trắng Sảnh Chính Cửa Gỗ Lim (Cơ cấu cuộn kéo êm ái)',
-        marketPrice: '380.000đ / m²',
-        storePrice: '260.000đ / m²',
-        note: 'Che nắng hướng chính diện, giữ mát đại sảnh biệt thự',
-      },
-    ],
-    numericPrice: 680000,
-    unitLabel: '1 m² rèm sáo gỗ tự nhiên | 850.000đ / m ngang rèm vải 2 lớp',
-    standardDimensions: 'Thi công trọn gói đồng bộ ngoại thất & nội thất biệt thự 3 tầng',
-    mediaType: 'video',
-    imageUrl: '/assets/aistudio/poster_biet_thu_manh_truc_rem_go.webp',
-    videoUrl: '/assets/aistudio/2026-10-27-120102922_bd1f1539.mp4',
-    highlightTag: 'Video Toàn Cảnh Biệt Thự · Rèm Gỗ & Rèm 2 Lớp',
-    summary:
-      'Video thuyết minh toàn cảnh công trình Biệt Thự 3 Tầng hiện đại: Mở đầu là bộ Mành Trúc Tranh Hạc cuộn mở tại sảnh gỗ lim, tiến vào Phòng Khách sang trọng với bộ Rèm Vải 2 Lớp Âm Trần màu nâu kem phối hợp Rèm Sáo Gỗ tự nhiên, Tầng 2 là không gian Phòng Thờ gỗ truyền thống trang nghiêm và trên mái là hệ điện mặt trời.',
-    visualAnnotations: [
-      {
-        label: 'Phút 0:00 – 0:02: Mành trúc tranh Đôi Hạc & Bụi Tre cuộn mở đón khách tại sảnh gỗ lim',
-        detail:
-          'Che nắng mặt tiền biệt thự nhưng khi cuộn lên lại mở ra tầm nhìn xuyên suốt vào không gian phòng khách hiện đại bên trong.',
-      },
-      {
-        label: 'Phút 0:02 – 0:04: Phòng khách hiện đại phối Rèm Vải 2 Lớp Âm Trần & Rèm Sáo Gỗ cửa sổ',
-        detail:
-          'Các ô cửa kính lớn dùng Rèm Vải 2 Lớp màu nâu kem đồng điệu với bộ sofa da, trong khi các ô cửa sổ cạnh vách tivi lắp Rèm Sáo Gỗ tự nhiên sang trọng.',
-      },
-      {
-        label: 'Phút 0:04 – 0:09: Không gian Phòng Thờ Tầng 2 trang nghiêm & Mái Pin Năng Lượng Mặt Trời',
-        detail:
-          'Tầng 2 bố trí gian thờ tự hoành phi câu đối kết hợp Rèm Sáo Gỗ nâu trầm chuẩn phong thủy; trên tầng thượng lắp kín hệ thống pin năng lượng mặt trời xanh sạch.',
-      },
-    ],
-    specs: [
-      { label: 'Mã video công trình', value: 'VID-BT-01 (Video Hoàn Thiện Trọn Gói Rèm & Mành Biệt Thự 3 Tầng)' },
-      { label: 'Giá rèm sáo gỗ tự nhiên', value: '680.000đ / m² cả lắp (Giá thị trường: 850.000đ/m²)' },
-      { label: 'Giá rèm vải 2 lớp âm trần', value: '850.000đ / m ngang cả lắp (Giá thị trường: 1.150.000đ/m)' },
-      { label: 'Giá mành trúc tranh hạc', value: '260.000đ / m² cả lắp (Giá thị trường: 380.000đ/m²)' },
-      { label: 'Đơn vị thiết kế & thi công', value: 'Showroom & Xưởng Rèm Tuyến Hoa (Hotline/Zalo: 0344.727.528)' },
-    ],
-    articleParagraphs: [
-      'Video thực tế ghi lại hành trình bước vào ngôi biệt thự 3 tầng hoàn chỉnh – nơi mỗi không gian chức năng đều được Xưởng Rèm Tuyến Hoa tư vấn chất liệu rèm và mành phù hợp nhất: Sảnh hiên ngoài trời dùng Mành Trúc vẽ tranh Đôi Hạc chịu mưa nắng; Phòng khách dùng Rèm Vải 2 Lớp âm trần kết hợp Rèm Sáo Gỗ bản 5cm đồng màu vách gỗ nội thất.',
-      'Đặc biệt tại khu vực Phòng Thờ tầng 2 với hệ cột gỗ, cửa võng và hoành phi câu đối truyền thống, giải pháp lắp đặt Rèm Sáo Gỗ tự nhiên màu nâu cánh gián giúp không gian thờ tự thêm phần cổ kính, trang nghiêm, thông thoáng mà vẫn chắn nắng tuyệt đối.'
-    ],
-    facebookPostCopy:
-      '🎬🏡 [VIDEO THỰC TẾ] THAM QUAN BIỆT THỰ 3 TẦNG HOÀN THIỆN TRỌN GÓI MÀNH TRÚC, RÈM VẢI 2 LỚP & RÈM GỖ PHÒNG THỜ! ✨\n' +
-      '--------------------------------------------\n' +
-      '1️⃣ Sảnh chính cửa gỗ lim: Lắp Mành Trúc vẽ tranh Đôi Hạc & Rặng Tre Vàng cản nắng mưa 95% – Giá chỉ 260.000đ / m²!\n' +
-      '2️⃣ Phòng khách sofa hiện đại: Lắp Hệ Rèm Vải 2 Lớp Âm Trần màu nâu kem sang trọng – Giá chỉ 850.000đ / m ngang!\n' +
-      '3️⃣ Cửa sổ vách Tivi & Không gian Phòng Thờ Tầng 2: Lắp Rèm Sáo Gỗ Tự Nhiên xoay lật 180 độ đồng màu đồ thờ gỗ – Giá chỉ 680.000đ / m²!\n' +
-      '--------------------------------------------\n' +
-      '🚛 Anh Tuyến trực tiếp khảo sát, phối màu theo nội thất từng phòng và bảo hành tận nhà 3–5 năm.\n' +
-      '📞 Gọi/Zalo tư vấn & báo giá trọn gói: 0344.727.528 (Showroom Tuyến Hoa)!',
-  },
-  {
-    id: 'man-hop-thong-minh-van-go-thu-gon-dau-giuong-mh01',
-    code: 'MH-TH-01',
-    category: 'man-khung-1tr',
-    categoryName: 'Đệm · Chiếu · Màn Khung',
-    title: 'Màn Hộp Thông Minh Vân Gỗ Cao Cấp Thu Gọn Đầu Giường (Khung Inox 304 & 201, Hộp Vân Gỗ Khắc Laser Chính Hãng) – Sang Trọng & Gọn Gàng Tuyệt Đối',
-    shortTitle: 'Màn Hộp Thông Minh Vân Gỗ Thu Gọn Đầu Giường',
-    priceDisplay: '1.350.000đ / bộ',
-    marketPriceRange: 'Giá thị trường: 1.850.000đ – 2.200.000đ / bộ',
-    marketPriceNote: 'Dòng Màn Hộp Thông Minh thế hệ mới nhất (đóng kiện xốp chống sốc nguyên hộp – IMG_9295 & IMG_9296): Ban ngày xếp gọn 100% khung và vải màn vào chiếc hộp vân gỗ sang trọng gắn trên đầu giường, ban đêm kéo nhẹ 3 giây là bung màn kín giường.',
-    marketPriceTiers: [
-      {
-        sizeOrOption: '1. Màn Hộp Thông Minh Hộp Trắng Sứ Cao Cấp (Giường 1,6m × 2,0m & 1,8m × 2,0m)',
-        marketPrice: '1.750.000đ / bộ',
-        storePrice: '1.250.000đ / bộ',
-        note: 'Hộp nhựa पीवीसी/ABS trắng sứ hiện đại, khung căng Inox 304 & 201',
-      },
-      {
-        sizeOrOption: '2. Màn Hộp Thông Minh Hộp Vân Gỗ Khắc Laser Chính Hãng (Giường 1,6m × 2,0m & 1,8m × 2,0m)',
-        marketPrice: '1.950.000đ / bộ',
-        storePrice: '1.350.000đ / bộ',
-        note: 'Vỏ hộp vân gỗ hương / óc chó bo tròn sang trọng, đồng màu giường gỗ (Bao lắp)',
-      },
-      {
-        sizeOrOption: '3. Màn Hộp Thông Minh Vân Gỗ Khổ Đại (Giường 2,0m × 2,2m)',
-        marketPrice: '2.200.000đ / bộ',
-        storePrice: '1.550.000đ / bộ',
-        note: 'Khung tay đòn trợ lực Inox 304 siêu khỏe, vải màn Polyester trắng/xanh nguyên sinh',
-      },
-    ],
-    numericPrice: 1350000,
-    unitLabel: '1 bộ hoàn thiện cả hộp vân gỗ, khung Inox 304 & công lắp đặt',
-    standardDimensions: 'Hộp thu gọn 20cm × 17,5cm × 170cm (Bung màn chuẩn giường 1m6×2m & 1m8×2m)',
-    mediaType: 'image',
-    imageUrl: '/assets/aistudio/IMG_9295_0a9c81ad.webp',
-    secondaryImages: [
-      '/assets/aistudio/IMG_9296_1c66df97.webp',
-    ],
-    highlightTag: 'Màn Hộp Vân Gỗ · Thu Gọn 100% Vào Hộp',
-    summary:
-      'Giải pháp thay thế màn khung truyền thống dành cho phòng ngủ hiện đại: Toàn bộ phần vải màn tuyn Polyester và hệ khung tay đòn Inox 304 & 201 được thu gọn hoàn toàn vào bên trong chiếc Hộp Vân Gỗ bo tròn sang trọng gắn phía trên đầu giường. Trên đầu hộp được khắc Laser CNC biểu tượng gia đình & đàn ong chống hàng giả sắc nét.',
-    visualAnnotations: [
-      {
-        label: 'Vỏ hộp vân gỗ bo tròn sang trọng đồng điệu với giường tủ gỗ tự nhiên',
-        detail:
-          'Khi không sử dụng, toàn bộ màn và khung xếp gọn 100% vào hộp gỗ kích thước chỉ 20cm × 17,5cm gắn trên tường đầu giường, trả lại không gian phòng ngủ thoáng rộng tuyệt đối.',
-      },
-      {
-        label: 'Khuyên tròn Inox 304 mở nắp hộp & cơ cấu tay đòn trợ lực 3 giây',
-        detail:
-          'Chỉ cần móc nhẹ ngón tay vào khuyên tròn Inox để mở nắp hộp và kéo nhẹ về phía cuối giường, hệ khung căng Inox 304 & 201 sẽ tự động vươn ra êm ái.',
-      },
-      {
-        label: 'Logo thương hiệu khắc Laser CNC chìm trực tiếp trên đầu hộp gỗ (Xem ảnh số 2 – IMG_9296)',
-        detail:
-          'Khắc Laser chìm sắc nét biểu tượng tổ ấm và 5 chú ong chăm chỉ, đóng gói trong khay xốp trắng định hình chống va đập tuyệt đối khi vận chuyển.',
-      },
-    ],
-    specs: [
-      { label: 'Mã sản phẩm', value: 'MH-TH-01 (Màn Hộp Thông Minh Vân Gỗ Thu Gọn Đầu Giường)' },
-      { label: 'Giá niêm yết tại Tuyến Hoa', value: '1.350.000đ / bộ Vân Gỗ | 1.250.000đ / bộ Trắng Sứ (Thị trường: 1,85Tr – 2,2Tr)' },
-      { label: 'Quy cách hộp thu gọn', value: '200 × 175 × 1700 mm (Phù hợp giường 1,6m×2,0m, 1,8m×2,0m & 2,0m×2,2m)' },
-      { label: 'Chất liệu khung & vải màn', value: 'Khung căng Inox 304 & 201 không gỉ + Vải màn Polyester trắng/xanh dai bền' },
-      { label: 'Bảo hành chính hãng', value: '5 Năm cho hệ khung cơ khí & hộp màn – Miễn phí giao lắp tại Tuyến Hoa' },
-    ],
-    articleParagraphs: [
-      'Nhiều gia đình yêu thích sự an toàn tuyệt đối của màn ngủ chống muỗi nhưng lại ngại các bộ khung màn cố định làm vướng tầm nhìn trong phòng ngủ hiện đại. Dòng sản phẩm Màn Hộp Thông Minh Vân Gỗ (Mã MH-TH-01) chính là bước đột phá: Ban ngày thu gọn 100% vào chiếc hộp vân gỗ nhỏ gọn như một món đồ trang trí nội thất trên đầu giường; ban đêm kéo nhẹ 3 giây là bung thành chiếc màn khung vững chãi.',
-      'Qua 02 bức ảnh chụp cận cảnh mở thùng thực tế (IMG_9295 và IMG_9296), khách hàng có thể thấy rõ độ hoàn thiện tinh xảo của bề mặt vân gỗ bóng mịn, khuyên tròn Inox 304 sáng bóng, đường khắc Laser CNC sắc sảo và lớp xốp định hình dày dặn bảo vệ sản phẩm nguyên vẹn từ nhà máy đến tận phòng ngủ.'
-    ],
-    facebookPostCopy:
-      '👑🛌 [SIÊU PHẨM MỚI] MÀN HỘP THÔNG MINH VÂN GỖ THU GỌN ĐẦU GIƯỜNG – KÉO 3 GIÂY LÀ BUNG, XẾP GỌN 100% VÀO HỘP GỖ! ✨\n' +
-      '💰 GIÁ THỊ TRƯỜNG: 1.850.000đ – 2.200.000đ / bộ\n' +
-      '🔥 GIÁ TẠI TỔNG KHO TUYẾN HOA (BAO LẮP ĐẶT TẬN GIƯỜNG):\n' +
-      '   👉 Bản Hộp Trắng Sứ Hiện Đại (1m6 & 1m8): Chỉ 1.250.000đ / 1 bộ\n' +
-      '   👉 Bản Hộp Vân Gỗ Khắc Laser Cao Cấp (1m6 & 1m8): Chỉ 1.350.000đ / 1 bộ\n' +
-      '   👉 Bản Hộp Vân Gỗ Khổ Đại (2m0 × 2m2): Chỉ 1.550.000đ / 1 bộ\n' +
-      '   👉 (Màn khung Inox truyền thống ròng rọc 1m8×2m vẫn giữ giá ưu đãi: 1.000.000đ / bộ)\n' +
-      '--------------------------------------------\n' +
-      '✅ Ban ngày xếp gọn 100% vải màn và khung vào chiếc hộp vân gỗ (20×17,5cm) trên đầu giường cực kỳ gọn đẹp!\n' +
-      '✅ Khung căng tay đòn Inox 304 & 201 siêu bền, vải màn Polyester mắt nhỏ chống muỗi tuyệt đối.\n' +
-      '✅ Hàng chính hãng khắc Laser CNC chống hàng giả, đóng thùng xốp nguyên kiện, bảo hành 5 năm!\n' +
-      '📞 Gọi/Zalo Anh Tuyến lắp tận nhà: 0344.727.528!',
-  },
-  {
-    id: 'video-xuong-san-xuat-man-hop-thong-minh-khac-laser-xmh01',
-    code: 'XMH-TH-01',
-    category: 'man-khung-1tr',
-    categoryName: 'Đệm · Chiếu · Màn Khung',
-    title: '[Video Xưởng Sản Xuất] Cận Cảnh Máy Khắc Laser CNC, Lắp Ráp Bản Lề Tay Đòn Inox 304 & Tổng Kho Màn Hộp Thông Minh Vân Gỗ – Trắng Sứ',
-    shortTitle: 'Video Xưởng Khắc Laser & Kho Màn Hộp Thông Minh',
-    priceDisplay: '1.250.000đ – 1.350.000đ',
-    marketPriceRange: 'Giá xuất xưởng trực tiếp – Tiết kiệm 500.000đ – 650.000đ/bộ',
-    marketPriceNote: 'Video 1 phút 05 giây quay trực tiếp tại Xưởng Sản Xuất kèm 02 ảnh thực tế (IMG_9297 thợ lắp bản lề Inox & IMG_9294 tổng kho hàng trăm hộp màn vân gỗ, trắng sứ): Minh chứng nguồn gốc hàng chính hãng cấp văn bằng sáng chế, xuất thẳng từ nhà máy về Showroom Tuyến Hoa.',
-    marketPriceTiers: [
-      {
-        sizeOrOption: '1. Màn Hộp Thông Minh Vỏ Nhựa PVC/ABS Trắng Sứ (Khung Inox 304 & 201)',
-        marketPrice: '1.750.000đ / bộ',
-        storePrice: '1.250.000đ / bộ',
-        note: 'Sẵn hàng số lượng lớn tại kho, phù hợp phòng ngủ sơn tường trắng/kem',
-      },
-      {
-        sizeOrOption: '2. Màn Hộp Thông Minh Vỏ Giả Gỗ / Vân Gỗ Khắc Laser CNC (1m6×2m & 1m8×2m)',
-        marketPrice: '1.950.000đ / bộ',
-        storePrice: '1.350.000đ / bộ',
-        note: 'Khắc Laser CNC chống hàng giả, bản lề & tay đòn Inox sáng bóng',
-      },
-      {
-        sizeOrOption: '3. Chiết Khấu Sỉ / Lắp Combo Từ 02 Bộ Màn Hộp Thông Minh Cho Gia Đình Mới Xây',
-        marketPrice: '3.900.000đ / 2 bộ',
-        storePrice: 'Giảm ngay 100.000đ/đơn',
-        note: 'Miễn phí xe tải chở tận nhà và công thợ khoan lắp chuẩn mực',
-      },
-    ],
-    numericPrice: 1350000,
-    unitLabel: '1 bộ chính hãng xuất xưởng (Đầy đủ tem QR & phiếu bảo hành)',
-    standardDimensions: 'Đóng thùng nguyên kiện 200 × 175 × 1700 mm (Nặng ~7,5kg – 8,5kg/hộp)',
-    mediaType: 'video',
-    imageUrl: '/assets/aistudio/IMG_9297_395de9ac.webp',
-    videoUrl: '/assets/aistudio/efac290438e544afea301caf4816b714_2cb14457.mp4',
-    secondaryImages: [
-      '/assets/aistudio/IMG_9294_917bb5f1.webp',
-    ],
-    highlightTag: 'Video Xưởng Sản Xuất · Khắc Laser Chính Hãng',
-    summary:
-      'Video thực tế tại nhà máy sản xuất Màn Hộp Thông Minh: Từ công đoạn tia Laser đỏ khắc logo thương hiệu lên đầu hộp vân gỗ, kiểm tra hệ thống tay đòn thủy lực – lò xo Inox 304 bên trong hộp, đến khu vực đóng thùng carton dán tem mã QR truy xuất nguồn gốc rõ ràng.',
-    visualAnnotations: [
-      {
-        label: 'Phút 0:00 – 0:27: Máy khắc Laser CNC Aiko khắc logo chìm chống hàng giả',
-        detail:
-          'Tia laser công nghệ cao khắc trực tiếp biểu tượng ngôi nhà gia đình và thông số chính hãng lên nắp hộp vân gỗ, không bao giờ bong tróc.',
-      },
-      {
-        label: 'Phút 0:14 – 0:27 & Ảnh IMG_9297: Kiểm định cơ cấu tay đòn & bản lề Inox 304 bên trong hộp',
-        detail:
-          'Mở nắp hộp vân gỗ để kiểm tra thanh pit-tông trợ lực, bản lề Inox 304 sáng bóng và lau bóng từng đường vân gỗ trước khi xuất xưởng.',
-      },
-      {
-        label: 'Phút 0:28 – 1:05 & Ảnh IMG_9294: Tổng kho hàng trăm hộp màn vân gỗ & thùng carton dán mã QR',
-        detail:
-          'Trên mỗi thùng hàng đều in rõ thông số kỹ thuật: Quy cách 200×175×1700mm, Vỏ hộp nhựa PVC giả gỗ, Khung căng Inox 304 & 201, Vải màn Polyester trắng/xanh.',
-      },
-    ],
-    specs: [
-      { label: 'Mã tư liệu xưởng', value: 'XMH-TH-01 (Video Dây Chuyền Sản Xuất & Tổng Kho Màn Hộp Thông Minh)' },
-      { label: 'Công nghệ nhận diện', value: 'Khắc Laser CNC trực tiếp trên đầu hộp + Tem mã QR chống hàng nhái' },
-      { label: 'Vật liệu khung cơ khí', value: 'Inox 304 & 201 kết hợp pit-tông trợ lực đóng mở nhẹ tay' },
-      { label: 'Màu sắc hộp màn', value: 'Màu Vân Gỗ Tự Nhiên (1.350.000đ) & Màu Trắng Sứ Hiện Đại (1.250.000đ)' },
-      { label: 'Phân phối & Lắp đặt', value: 'Showroom Tuyến Hoa – Chợ Cháy, Ứng Hòa (Hotline/Zalo: 0344.727.528)' },
-    ],
-    articleParagraphs: [
-      'Để bà con hoàn toàn yên tâm về chất lượng và nguồn gốc xuất xứ khi chọn mua Màn Hộp Thông Minh tại Showroom Tuyến Hoa, chúng tôi công khai trọn vẹn video quay trực tiếp tại xưởng sản xuất cùng hình ảnh thợ kỹ thuật lắp ráp bản lề Inox (IMG_9297) và tổng kho hàng trăm bộ hộp màn vân gỗ – trắng sứ (IMG_9294).',
-      'Mỗi bộ Màn Hộp Thông Minh đều trải qua quy trình kiểm định nghiêm ngặt: Khắc Laser CNC chống hàng giả trên đầu hộp, căn chỉnh tay đòn Inox 304 & 201 đóng mở mượt mà, lót xốp định hình 2 đầu và dán tem QR đầy đủ thông số trước khi giao đến tận giường khách hàng.'
-    ],
-    facebookPostCopy:
-      '🏭🔬 [VIDEO TẠI XƯỞNG SẢN XUẤT] CẬN CẢNH MÁY KHẮC LASER CNC & TỔNG KHO MÀN HỘP THÔNG MINH VÂN GỖ CHÍNH HÃNG! ✨\n' +
-      '--------------------------------------------\n' +
-      '🎥 Xem trực tiếp quy trình xuất xưởng một bộ Màn Hộp Thông Minh cao cấp:\n' +
-      '1️⃣ Máy khắc Laser CNC khắc chìm biểu tượng chính hãng lên đầu hộp vân gỗ, chống hàng giả 100%.\n' +
-      '2️⃣ Hệ tay đòn trợ lực & bản lề Inox 304 & 201 sáng bóng giúp kéo bung màn hoặc thu gọn vào hộp chỉ trong 3 giây.\n' +
-      '3️⃣ Đóng thùng carton nguyên kiện có lót xốp chống sốc và tem mã QR ghi rõ quy cách (200×175×1700mm).\n' +
-      '--------------------------------------------\n' +
-      '💰 GIÁ TẠI KHO TUYẾN HOA (BAO LẮP ĐẶT TẬN NHÀ):\n' +
-      '   👉 Hộp Trắng Sứ: 1.250.000đ / bộ | Hộp Vân Gỗ Khắc Laser: 1.350.000đ / bộ\n' +
-      '📞 Gọi/Zalo đặt hàng chính hãng: 0344.727.528 (Tuyến Hoa)!',
-  },
-
-  // ===========================================================================
   // 00A. BỘ 04 BÀI ĐĂNG MỚI TỪ LÔ 24 ẢNH VỪA TẢI LÊN (ĐÃ LỌC BỎ 20 FILE "- COPY" TRÙNG LẶP)
   // ===========================================================================
   {
@@ -8566,6 +8605,7 @@ export function generateFullCatalogFacebookPost(category: NewProductCategory = '
     '📍 Địa chỉ: Khu vực Chợ Cháy – Chợ Ngăm, Huyện Ứng Hòa, Hà Nội\n' +
     '📞 Hotline / Zalo đặt hàng & lắp đặt tận nhà: 0344.727.528\n' +
     `🌐 Website chính thức (Xem đủ ${ANNOTATED_PRODUCT_POSTS.length} mẫu & bảng giá): ${OFFICIAL_WEBSITE_URL}\n` +
+    `🔗 Ứng dụng Nội Thất Thông Minh Tuyến Hoa: ${LINKED_AISTUDIO_APP_URL}\n` +
     '==================================================\n' +
     '📋 BẢNG GIÁ NIÊM YẾT RÕ RÀNG (RẺ HƠN GIÁ THỊ TRƯỜNG 15% – 40%):\n' +
     '1️⃣ BỘ CHĂN GA GỐI LỤA TENCEL ALYDA® LT 28 (7 MÓN), SKY SILK (17 MÃ MÀU) & CÁC MẪU ĐỆM ELAN MỚI NHẤT:\n' +
@@ -8614,6 +8654,7 @@ export function generateFullCatalogFacebookPost(category: NewProductCategory = '
     '\n\n==================================================\n' +
     '🚛 CAM KẾT: Miễn phí 100% xe bán tải Ngọc Tuyến – Tuyến Hoa giao hàng & thợ lắp đặt tận nhà – Nghiệm thu ưng ý mới thanh toán!\n' +
     `🌐 XEM BẢNG GIÁ & ẢNH THỰC TẾ TẠI WEBSITE: ${OFFICIAL_WEBSITE_URL}\n` +
+    `🔗 ỨNG DỤNG NỘI THẤT THÔNG MINH TUYẾN HOA: ${LINKED_AISTUDIO_APP_URL}\n` +
     '📞 GỌI / KẾT BẠN ZALO NGAY: 0344.727.528 (Showroom Tuyến Hoa)';
 
   return header + itemsText + footer;

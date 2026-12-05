@@ -239,6 +239,28 @@ export const MobileMenuDrawer: React.FC<MobileMenuDrawerProps> = ({
             </button>
           )}
 
+          {/* Direct Link to Linked AI Studio App */}
+          <a
+            href={STORE_INFO.linkedAppUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-testid="mobile-drawer-linked-app"
+            className="w-full p-3 bg-white hover:bg-[#FAF7F2] text-[#11382B] rounded-xl text-left flex items-center justify-between border border-[#C59643]/50 transition-colors cursor-pointer"
+          >
+            <div className="flex items-center gap-2.5 min-w-0">
+              <Smartphone className="w-4 h-4 text-[#842029] shrink-0" />
+              <div className="min-w-0">
+                <div className="text-xs font-semibold truncate">
+                  Ứng Dụng Nội Thất Thông Minh Tuyến Hoa
+                </div>
+                <div className="text-[11px] text-stone-500 truncate">
+                  Mở ứng dụng trực tuyến &amp; trợ lý thông minh
+                </div>
+              </div>
+            </div>
+            <ChevronRight className="w-4 h-4 text-[#842029] shrink-0" />
+          </a>
+
           {/* Store Info + Google Maps */}
           <div className="p-3.5 bg-white rounded-xl border border-[#E3DDD2] space-y-2.5 text-xs text-stone-600">
             <a

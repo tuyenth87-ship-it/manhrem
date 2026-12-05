@@ -14,6 +14,44 @@ export interface RealProjectItem {
 
 export const REAL_PROJECTS: RealProjectItem[] = [
   {
+    id: 'proj-noi-that-thong-minh-man-hop-van-go-tuyen-hoa',
+    title: 'Nội Thất Thông Minh Tuyến Hoa: Màn Hộp Thông Minh Vân Gỗ Thu Gọn Đầu Giường 3 Giây (1.350.000đ/Bộ)',
+    tag: 'Nội Thất Thông Minh · Màn Hộp Vân Gỗ',
+    category: 'story',
+    location: 'Showroom Nội Thất Thông Minh Tuyến Hoa, Chợ Cháy, Ứng Hòa, Hà Nội',
+    image: '/assets/aistudio/IMG_9295_0a9c81ad.webp',
+    aspect: 'landscape',
+    description:
+      'Giải pháp Nội Thất Thông Minh thế hệ mới cho phòng ngủ hiện đại: Toàn bộ khung tay đòn Inox 304 & 201 và vải màn Polyester nguyên sinh được xếp gọn 100% vào chiếc hộp vân gỗ bo tròn khắc Laser CNC gắn trên đầu giường. Ban ngày thoáng rộng, ban đêm kéo nhẹ 3 giây là bung màn kín giường.',
+    specs: [
+      'Bản Hộp Trắng Sứ Hiện Đại (Giường 1m6 & 1m8): 1.250.000đ / 1 bộ cả lắp',
+      'Bản Hộp Vân Gỗ Khắc Laser CNC (Giường 1m6 & 1m8): 1.350.000đ / 1 bộ cả lắp',
+      'Bản Hộp Vân Gỗ Khổ Đại (Giường 2,0m × 2,2m): 1.550.000đ / 1 bộ (Lắp 2 bộ giảm 100k)',
+      'Đóng kiện xốp chống sốc nguyên hộp (200×175×1700mm), bảo hành khung cơ khí 5 năm',
+    ],
+    date: 'Nội Thất Thông Minh 2026',
+    featured: true,
+  },
+  {
+    id: 'proj-biet-thu-3-tang-noi-that-thong-minh-tuyen-hoa',
+    title: 'Biệt Thự 3 Tầng Nội Thất Thông Minh Tuyến Hoa: Mành Trúc Ròng Rọc, Rèm 2 Lớp Âm Trần & Rèm Sáo Gỗ Xoay 180°',
+    tag: 'Công Trình Biệt Thự 3 Tầng Thông Minh',
+    category: 'full-house',
+    location: 'Biệt thự 3 tầng hiện đại tại Ứng Hòa – Hà Nội',
+    image: '/assets/aistudio/IMG_9290_f6c3666b.webp',
+    aspect: 'portrait',
+    description:
+      'Thi công trọn gói hệ sinh thái Nội Thất Thông Minh Tuyến Hoa cho Biệt Thự 3 Tầng: Mặt tiền lắp bộ đôi Mành Trúc tranh Đôi Hạc Lúa Vàng & Mục Đồng Chăn Trâu có ròng rọc kéo lửng thông minh bảo vệ cửa gỗ lim; Phòng khách lắp Rèm Vải 2 Lớp Âm Trần phối Rèm Sáo Gỗ tự nhiên bản 5cm xoay lật 180°; Tầng 2 lắp Rèm Sáo Gỗ Phòng Thờ kết hợp hệ Điện Mặt Trời Áp Mái.',
+    specs: [
+      'Mành trúc nghệ thuật tranh đồng quê kèm ròng rọc kéo lửng: 260.000đ / 1 m² cả lắp',
+      'Hệ rèm vải 2 lớp âm trần phòng khách biệt thự cản sáng 98%: 850.000đ / m ngang',
+      'Rèm sáo gỗ tự nhiên bản 5cm xoay lật 180° phòng khách & phòng thờ: 680.000đ / 1 m²',
+      'Khảo sát đo đạc và thiết kế giải pháp điều sáng – cản nhiệt đồng bộ từng tầng miễn phí',
+    ],
+    date: 'Mới bàn giao',
+    featured: true,
+  },
+  {
     id: 'proj-dem-lo-xo-everhome-tuyen-hoa',
     title: 'Đại Lý Đệm Everhome Chính Hãng: Đệm Lò Xo Túi Độc Lập & Lò Xo Gold 3 Viền Hoàng Gia (Từ 3.650.000đ)',
     tag: 'Đệm Lò Xo Everhome Chính Hãng',

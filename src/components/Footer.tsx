@@ -66,8 +66,8 @@ export const Footer: React.FC<FooterProps> = ({
               </div>
             </div>
 
-            {/* Direct Google Maps Navigation Button */}
-            <div className="pt-1">
+            {/* Direct Google Maps & Smart App Navigation Buttons */}
+            <div className="pt-1 flex flex-wrap items-center gap-2.5">
               <a
                 href={STORE_INFO.googleMapsUrl}
                 target="_blank"
@@ -78,6 +78,17 @@ export const Footer: React.FC<FooterProps> = ({
                 <Navigation className="w-3.5 h-3.5 shrink-0" />
                 <span>Chỉ Đường Google Maps</span>
                 <ExternalLink className="w-3 h-3 opacity-80 shrink-0" />
+              </a>
+
+              <a
+                href={STORE_INFO.linkedAppUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="footer-linked-app-btn"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-3 sm:py-2.5 rounded-md text-xs font-semibold tracking-[0.03em] min-h-[44px] bg-[#113428] hover:bg-[#184737] text-[#FAF7F2] border border-[#C59643]/50 hover:border-[#DFB96E] transition-colors"
+              >
+                <span>Ứng Dụng Nội Thất Thông Minh</span>
+                <ExternalLink className="w-3.5 h-3.5 text-[#DFB96E] shrink-0" />
               </a>
             </div>
           </div>
@@ -220,6 +231,18 @@ export const Footer: React.FC<FooterProps> = ({
             &copy; {new Date().getFullYear()} Ngọc Tuyến – Tuyến Hoa · Chợ Cháy, Ứng Hòa, Hà Nội.
           </div>
           <div className="flex flex-wrap items-center justify-center gap-3.5 text-[#D2E2DC] font-medium">
+            <a
+              href={STORE_INFO.linkedAppUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="footer-bottom-linked-app"
+              className="hover:text-[#DFB96E] transition-colors underline underline-offset-4"
+            >
+              Ứng Dụng Nội Thất Thông Minh Tuyến Hoa
+            </a>
+            <span aria-hidden="true" className="text-[#2B5A49]">
+              ·
+            </span>
             <a
               href={STORE_INFO.googleMapsUrl}
               target="_blank"

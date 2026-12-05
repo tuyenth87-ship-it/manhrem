@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import {
   AnnotatedProductPost,
   DEDUPLICATION_SUMMARY,
+  LINKED_AISTUDIO_APP_URL,
   MARKET_PRICE_SUMMARY_TABLE,
   NewProductCategory,
   OFFICIAL_WEBSITE_URL,
@@ -22,6 +23,7 @@ import {
   ChevronUp,
   Copy,
   Download,
+  ExternalLink,
   FileText,
   Filter,
   ImagePlus,
@@ -495,6 +497,18 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
               </button>
             )}
 
+            <a
+              href={LINKED_AISTUDIO_APP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="showcase-linked-app-link"
+              className="px-3.5 py-2 min-h-[38px] rounded-md text-xs font-medium bg-white hover:bg-[#FAF7F2] hover:border-[#C59643] text-[#11382B] border border-[#DDD5C7] flex items-center gap-1.5 transition-all duration-300 cursor-pointer whitespace-nowrap shrink-0"
+              title="Mở Ứng Dụng Nội Thất Thông Minh Tuyến Hoa"
+            >
+              <span>Ứng Dụng Tuyến Hoa</span>
+              <ExternalLink className="w-3.5 h-3.5 text-[#842029]" />
+            </a>
+
             {/* Polite Font Size Toggle for Older Customers */}
             <div
               className="flex items-center bg-white p-0.5 rounded-md border border-[#DDD5C7] min-h-[38px] shrink-0"
@@ -684,6 +698,18 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                       </>
                     )}
                   </button>
+
+                  <a
+                    href={LINKED_AISTUDIO_APP_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-testid="owner-linked-app-link"
+                    className="px-3 py-1.5 rounded-md bg-white hover:bg-[#FAF6EE] text-[#11382B] border border-[#DFD6C3] font-medium text-xs flex items-center gap-1.5 transition-colors cursor-pointer"
+                    title={LINKED_AISTUDIO_APP_URL}
+                  >
+                    <ExternalLink className="w-3.5 h-3.5 text-[#842029]" />
+                    <span>Ứng Dụng AI Studio Tuyến Hoa</span>
+                  </a>
 
                   <button
                     type="button"
@@ -1030,11 +1056,26 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                       )}
 
                       {post.mediaType === 'video' ? (
-                        <div className="absolute top-3 right-3 pointer-events-none z-10">
-                          <span className="px-2.5 py-1 rounded-md bg-[#0E2E23]/88 text-[#FAF7F2] text-[10.5px] font-semibold tracking-[0.08em]">
-                            Video
-                          </span>
-                        </div>
+                        <>
+                          <div className="absolute top-3 right-3 pointer-events-none z-10">
+                            <span className="px-2.5 py-1 rounded-md bg-[#0E2E23]/88 text-[#FAF7F2] text-[10.5px] font-semibold tracking-[0.08em]">
+                              Video
+                            </span>
+                          </div>
+                          {allCardImages.length > 1 && (
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setActiveArticleModal(post);
+                                setActiveGalleryImg(currentCardImg);
+                                setShowModalFbCopy(false);
+                              }}
+                              className="absolute bottom-11 right-3 z-10 px-2.5 py-1 rounded-md bg-[#0E2E23]/82 backdrop-blur-xs text-[#FAF7F2] text-[11px] font-medium hover:bg-[#11382B] transition-colors cursor-pointer"
+                            >
+                              Video + {allCardImages.length} ảnh
+                            </button>
+                          )}
+                        </>
                       ) : (
                         allCardImages.length > 1 && (
                           <button
@@ -1526,7 +1567,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
               <div className="rounded-md overflow-hidden bg-[#FAF7F2] border border-[#E3DDD2] aspect-16/10 max-h-[380px] flex items-center justify-center relative">
                 {activeArticleModal.mediaType === 'video' &&
                 activeArticleModal.videoUrl &&
-                (!activeGalleryImg || activeGalleryImg === activeArticleModal.imageUrl) ? (
+                (!activeGalleryImg || activeGalleryImg === '__VIDEO__') ? (
                   <video
                     src={activeArticleModal.videoUrl}
                     poster={activeArticleModal.imageUrl}
@@ -1537,8 +1578,16 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                   />
                 ) : (
                   <img
-                    key={activeGalleryImg || activeArticleModal.imageUrl}
-                    src={activeGalleryImg || activeArticleModal.imageUrl}
+                    key={
+                      activeGalleryImg && activeGalleryImg !== '__VIDEO__'
+                        ? activeGalleryImg
+                        : activeArticleModal.imageUrl
+                    }
+                    src={
+                      activeGalleryImg && activeGalleryImg !== '__VIDEO__'
+                        ? activeGalleryImg
+                        : activeArticleModal.imageUrl
+                    }
                     alt={activeArticleModal.title}
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-contain"
@@ -1547,7 +1596,9 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
               </div>
 
               {activeArticleModal.imageCaptions?.[
-                activeGalleryImg || activeArticleModal.imageUrl
+                activeGalleryImg && activeGalleryImg !== '__VIDEO__'
+                  ? activeGalleryImg
+                  : activeArticleModal.imageUrl
               ] && (
                 <div className="p-4 rounded-md bg-[#FAF7F2] border border-[#E3DDD2] space-y-1">
                   <div className="text-sm font-semibold text-[#842029] flex items-center gap-2">
@@ -1555,7 +1606,9 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                     <span>
                       {
                         activeArticleModal.imageCaptions[
-                          activeGalleryImg || activeArticleModal.imageUrl
+                          activeGalleryImg && activeGalleryImg !== '__VIDEO__'
+                            ? activeGalleryImg
+                            : activeArticleModal.imageUrl
                         ].badge
                       }
                     </span>
@@ -1563,50 +1616,80 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                   <p className="text-sm text-stone-700 leading-relaxed">
                     {
                       activeArticleModal.imageCaptions[
-                        activeGalleryImg || activeArticleModal.imageUrl
+                        activeGalleryImg && activeGalleryImg !== '__VIDEO__'
+                          ? activeGalleryImg
+                          : activeArticleModal.imageUrl
                       ].caption
                     }
                   </p>
                 </div>
               )}
 
-              {activeArticleModal.secondaryImages &&
-                activeArticleModal.secondaryImages.length > 0 && (
-                  <div className="space-y-2">
-                    <div className="text-[11px] font-semibold text-stone-500 uppercase tracking-[0.14em]">
-                      Góc chụp thực tế ({activeArticleModal.secondaryImages.length + 1} tư liệu)
-                    </div>
-                    <div className="flex items-center gap-2 overflow-x-auto pb-1">
-                      {[activeArticleModal.imageUrl, ...activeArticleModal.secondaryImages].map(
-                        (imgUrl, idx) => (
-                          <button
-                            key={imgUrl}
-                            type="button"
-                            onClick={() => setActiveGalleryImg(imgUrl)}
-                            className={`w-20 h-15 rounded overflow-hidden border shrink-0 cursor-pointer transition-all relative ${
-                              (activeGalleryImg || activeArticleModal.imageUrl) === imgUrl
-                                ? 'border-[#11382B] ring-2 ring-[#C59643]/50'
-                                : 'border-[#E3DDD2] opacity-75 hover:opacity-100'
-                            }`}
-                          >
-                            <img
-                              src={imgUrl}
-                              alt={`${activeArticleModal.shortTitle} - Góc ${idx + 1}`}
-                              loading="lazy"
-                              decoding="async"
-                              className="w-full h-full object-cover"
-                            />
-                            {idx === 0 && activeArticleModal.mediaType === 'video' && (
-                              <span className="absolute bottom-0.5 inset-x-0.5 bg-[#11382B]/88 text-[#FAF7F2] text-[10px] font-semibold rounded px-1 text-center">
-                                VIDEO
-                              </span>
-                            )}
-                          </button>
-                        )
-                      )}
-                    </div>
+              {(activeArticleModal.mediaType === 'video' ||
+                (activeArticleModal.secondaryImages &&
+                  activeArticleModal.secondaryImages.length > 0)) && (
+                <div className="space-y-2">
+                  <div className="text-[11px] font-semibold text-stone-500 uppercase tracking-[0.14em]">
+                    Góc chụp &amp; Video thực tế (
+                    {(activeArticleModal.secondaryImages?.length || 0) +
+                      1 +
+                      (activeArticleModal.mediaType === 'video' ? 1 : 0)}{' '}
+                    tư liệu)
                   </div>
-                )}
+                  <div className="flex items-center gap-2 overflow-x-auto pb-1">
+                    {activeArticleModal.mediaType === 'video' && activeArticleModal.videoUrl && (
+                      <button
+                        type="button"
+                        onClick={() => setActiveGalleryImg('__VIDEO__')}
+                        className={`w-20 h-15 rounded overflow-hidden border shrink-0 cursor-pointer transition-all relative ${
+                          !activeGalleryImg || activeGalleryImg === '__VIDEO__'
+                            ? 'border-[#11382B] ring-2 ring-[#C59643]/50'
+                            : 'border-[#E3DDD2] opacity-75 hover:opacity-100'
+                        }`}
+                      >
+                        <img
+                          src={activeArticleModal.imageUrl}
+                          alt={`${activeArticleModal.shortTitle} - Video`}
+                          loading="lazy"
+                          decoding="async"
+                          className="w-full h-full object-cover"
+                        />
+                        <span className="absolute bottom-0.5 inset-x-0.5 bg-[#11382B]/90 text-[#FAF7F2] text-[10px] font-semibold rounded px-1 text-center">
+                          VIDEO
+                        </span>
+                      </button>
+                    )}
+                    {[
+                      activeArticleModal.imageUrl,
+                      ...(activeArticleModal.secondaryImages || []),
+                    ].map((imgUrl, idx) => (
+                      <button
+                        key={imgUrl}
+                        type="button"
+                        onClick={() => setActiveGalleryImg(imgUrl)}
+                        className={`w-20 h-15 rounded overflow-hidden border shrink-0 cursor-pointer transition-all relative ${
+                          (activeArticleModal.mediaType === 'video'
+                            ? activeGalleryImg === imgUrl
+                            : (activeGalleryImg || activeArticleModal.imageUrl) === imgUrl)
+                            ? 'border-[#11382B] ring-2 ring-[#C59643]/50'
+                            : 'border-[#E3DDD2] opacity-75 hover:opacity-100'
+                        }`}
+                      >
+                        <img
+                          src={imgUrl}
+                          alt={`${activeArticleModal.shortTitle} - Ảnh ${idx + 1}`}
+                          loading="lazy"
+                          decoding="async"
+                          className="w-full h-full object-cover"
+                        />
+                        <span className="absolute bottom-0.5 right-0.5 bg-black/65 text-white text-[9.5px] font-mono rounded px-1">
+                          Ảnh {idx + 1}
+                        </span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
 
               {/* Primary Customer Action Row */}
               <div className="flex flex-wrap items-center justify-between gap-3 bg-[#FAF7F2] p-4 rounded-md border border-[#E3DDD2]">
@@ -1715,6 +1798,15 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                         <span>Tải Ảnh Đang Xem</span>
                       </button>
                     )}
+                    <a
+                      href={LINKED_AISTUDIO_APP_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-luxury-outline px-3.5 py-2 rounded-md text-xs font-medium flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <ExternalLink className="w-3.5 h-3.5 text-[#842029]" />
+                      <span>Mở Ứng Dụng Tuyến Hoa</span>
+                    </a>
                     <button
                       type="button"
                       onClick={() => handleCopyPost(activeArticleModal)}

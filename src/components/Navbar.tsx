@@ -1,13 +1,15 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { ShoppingBag, Menu, ChevronDown, ArrowRight, ArrowUp } from 'lucide-react';
+import { ShoppingBag, Menu, ChevronDown, ArrowRight, ArrowUp, ExternalLink } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
+import { STORE_INFO } from '../data/storeInfo';
 
 interface DropdownLink {
   label: string;
   description: string;
   targetTab: string;
   showcaseCategory?: 'all' | 'man-khung-1tr' | 'cong-trinh-video' | 'tuong-ngoc-tuyen';
+  externalUrl?: string;
 }
 
 interface NavMenuItem {
@@ -69,6 +71,12 @@ const MENU_ITEMS: NavMenuItem[] = [
           description: 'Xưởng tương truyền thống ủ chum sành 100% tự nhiên',
           targetTab: 'catalog',
           showcaseCategory: 'tuong-ngoc-tuyen',
+        },
+        {
+          label: 'Ứng Dụng Nội Thất Thông Minh Tuyến Hoa',
+          description: 'Truy cập cổng ứng dụng & trợ lý thông minh Tuyến Hoa trực tuyến',
+          targetTab: 'catalog',
+          externalUrl: STORE_INFO.linkedAppUrl,
         },
       ],
     },
@@ -388,24 +396,46 @@ export const Navbar: React.FC<NavbarProps> = ({
                             {item.dropdown.kicker}
                           </div>
                           <div className="divide-y divide-[#F2ECE2]">
-                            {item.dropdown.links.map((sub) => (
-                              <button
-                                key={sub.label}
-                                type="button"
-                                onClick={() => handleDropdownSelect(sub)}
-                                className="w-full px-5 py-3.5 text-left hover:bg-[#FAF7F2] transition-colors flex items-start justify-between gap-3 group/sub cursor-pointer"
-                              >
-                                <div className="space-y-0.5">
-                                  <div className="text-[13.5px] font-semibold text-[#11382B] group-hover/sub:text-[#842029] transition-colors">
-                                    {sub.label}
+                            {item.dropdown.links.map((sub) =>
+                              sub.externalUrl ? (
+                                <a
+                                  key={sub.label}
+                                  href={sub.externalUrl}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  onClick={() => setOpenDropdownId(null)}
+                                  className="w-full px-5 py-3.5 text-left hover:bg-[#FAF7F2] transition-colors flex items-start justify-between gap-3 group/sub cursor-pointer"
+                                >
+                                  <div className="space-y-0.5">
+                                    <div className="text-[13.5px] font-semibold text-[#11382B] group-hover/sub:text-[#842029] transition-colors flex items-center gap-1.5">
+                                      <span>{sub.label}</span>
+                                      <ExternalLink className="w-3 h-3 text-[#842029] shrink-0" />
+                                    </div>
+                                    <div className="text-[11.5px] text-stone-500 leading-snug">
+                                      {sub.description}
+                                    </div>
                                   </div>
-                                  <div className="text-[11.5px] text-stone-500 leading-snug">
-                                    {sub.description}
+                                  <ArrowRight className="w-3.5 h-3.5 text-[#842029] opacity-0 -translate-x-1 group-hover/sub:opacity-100 group-hover/sub:translate-x-0 transition-all shrink-0 mt-1" />
+                                </a>
+                              ) : (
+                                <button
+                                  key={sub.label}
+                                  type="button"
+                                  onClick={() => handleDropdownSelect(sub)}
+                                  className="w-full px-5 py-3.5 text-left hover:bg-[#FAF7F2] transition-colors flex items-start justify-between gap-3 group/sub cursor-pointer"
+                                >
+                                  <div className="space-y-0.5">
+                                    <div className="text-[13.5px] font-semibold text-[#11382B] group-hover/sub:text-[#842029] transition-colors">
+                                      {sub.label}
+                                    </div>
+                                    <div className="text-[11.5px] text-stone-500 leading-snug">
+                                      {sub.description}
+                                    </div>
                                   </div>
-                                </div>
-                                <ArrowRight className="w-3.5 h-3.5 text-[#842029] opacity-0 -translate-x-1 group-hover/sub:opacity-100 group-hover/sub:translate-x-0 transition-all shrink-0 mt-1" />
-                              </button>
-                            ))}
+                                  <ArrowRight className="w-3.5 h-3.5 text-[#842029] opacity-0 -translate-x-1 group-hover/sub:opacity-100 group-hover/sub:translate-x-0 transition-all shrink-0 mt-1" />
+                                </button>
+                              )
+                            )}
                           </div>
                         </div>
                       </motion.div>
@@ -522,16 +552,30 @@ export const Navbar: React.FC<NavbarProps> = ({
                   )}
                 </div>
 
-                {/* Quick Back to Top Button */}
-                <button
-                  type="button"
-                  onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-                  className="hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[11.5px] font-medium text-[#842029] hover:bg-white border border-transparent hover:border-[#DFD6C7] transition-colors shrink-0 cursor-pointer"
-                  title="Lên đầu trang"
-                >
-                  <ArrowUp className="w-3 h-3" />
-                  <span>Đầu trang</span>
-                </button>
+                {/* Quick External App Link & Back to Top Button */}
+                <div className="flex items-center gap-1.5 shrink-0">
+                  <a
+                    href={STORE_INFO.linkedAppUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-testid="navbar-sticky-linked-app"
+                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[11.5px] font-semibold text-[#11382B] bg-white hover:bg-[#11382B] hover:text-[#FAF7F2] border border-[#DFD6C7] transition-colors whitespace-nowrap shrink-0"
+                    title="Mở Ứng Dụng Nội Thất Thông Minh Tuyến Hoa"
+                  >
+                    <span>Ứng Dụng Tuyến Hoa</span>
+                    <ExternalLink className="w-3 h-3 text-[#842029] group-hover:text-[#DFB96E]" />
+                  </a>
+
+                  <button
+                    type="button"
+                    onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+                    className="hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[11.5px] font-medium text-[#842029] hover:bg-white border border-transparent hover:border-[#DFD6C7] transition-colors shrink-0 cursor-pointer"
+                    title="Lên đầu trang"
+                  >
+                    <ArrowUp className="w-3 h-3" />
+                    <span>Đầu trang</span>
+                  </button>
+                </div>
               </div>
             </div>
           </motion.div>

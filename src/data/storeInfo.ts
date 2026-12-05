@@ -8,6 +8,8 @@ export const STORE_INFO = {
   openingHours: '06:30 - 21:00 (Mở cửa tất cả các ngày trong tuần)',
   zaloUrl: 'https://zalo.me/0344727528',
   googleMapsUrl: 'https://maps.app.goo.gl/QtFuAFM7zyahUMbu8',
+  linkedAppUrl:
+    'https://aistudio.google.com/apps/82df7f01-224f-40b4-a83c-01f40a7ff41b?showPreview=true&showAssistant=true',
   mapQuery: 'Chợ Cháy Ứng Hòa Hà Nội',
   bankInfo: {
     bankName: 'Ngân hàng Quân Đội (MB Bank)',

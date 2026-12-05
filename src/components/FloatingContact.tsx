@@ -61,6 +61,20 @@ export const FloatingContact: React.FC<FloatingContactProps> = ({
             </div>
           </a>
 
+          <a
+            href={STORE_INFO.linkedAppUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-testid="floating-contact-linked-app"
+            className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-md hover:bg-[#FAF7F2] text-[#11382B] hover:text-[#842029] transition-colors text-xs sm:text-sm font-medium border-t border-[#EFE9DC]"
+          >
+            <Headphones className="w-4 h-4 text-[#842029] shrink-0" />
+            <div>
+              <div className="text-[11px] text-stone-500">Cổng trực tuyến</div>
+              <div className="font-medium">Ứng Dụng Tuyến Hoa</div>
+            </div>
+          </a>
+
           {onOpenChat && (
             <button
               type="button"
