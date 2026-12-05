@@ -319,11 +319,21 @@ export default function App() {
 
   const totalCartCount = cartItems.reduce((sum, item) => sum + item.quantity, 0);
 
-  const scrollToContent = () => {
-    const el = document.getElementById('main-workspace');
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth' });
-    }
+  const scrollToContent = (offsetAdjustment: number = 96) => {
+    window.requestAnimationFrame(() => {
+      window.setTimeout(() => {
+        const el = document.getElementById('main-workspace');
+        if (el) {
+          const targetTop = Math.max(
+            0,
+            el.getBoundingClientRect().top + window.scrollY - offsetAdjustment
+          );
+          window.scrollTo({ top: targetTop, behavior: 'smooth' });
+        } else {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }, 35);
+    });
   };
 
   const handleOpenCall = () => {
@@ -351,19 +361,31 @@ export default function App() {
   };
 
   const isHomeFlagship = activeMainTab === 'catalog' && catalogSubTab === 'showcase';
+  const currentActiveSubTab =
+    activeMainTab === 'catalog'
+      ? catalogSubTab === 'products'
+        ? 'products-grid'
+        : showcaseCategory
+      : activeMainTab === 'curtains-shades'
+      ? curtainSubTab
+      : activeMainTab === 'artisanal-bamboo'
+      ? bambooSubTab
+      : activeMainTab === 'bespoke-services'
+      ? serviceSubTab
+      : activeMainTab;
 
   return (
     <div
-      className={`w-full max-w-full overflow-x-hidden min-h-screen flex flex-col font-sans selection:bg-[#E7D8BE] selection:text-[#11382B] pb-[78px] md:pb-0 ${
+      className={`w-full max-w-full overflow-x-clip min-h-screen flex flex-col font-sans selection:bg-[#E7D8BE] selection:text-[#11382B] pb-[78px] md:pb-0 ${
         isMobileFrameMode
           ? 'bg-stone-200 md:py-6 md:px-4 items-center'
-          : 'bg-[#FAF7F2]'
+          : 'bg-[#F2EDE4]'
       }`}
     >
       <div
-        className={`w-full flex flex-col min-h-screen bg-[#FAF7F2] ${
+        className={`w-full flex flex-col min-h-screen bg-[#F2EDE4] ${
           isMobileFrameMode
-            ? 'max-w-[430px] rounded-2xl shadow-2xl border border-[#C59643] overflow-x-hidden pb-20 relative'
+            ? 'max-w-[430px] rounded-2xl shadow-2xl border border-[#C59643] overflow-x-clip pb-20 relative'
             : 'max-w-full'
         }`}
       >
@@ -413,7 +435,7 @@ export default function App() {
           </div>
         </div>
 
-        {/* Single Unified Architectural Header & Mega-Menu */}
+        {/* Single Unified Architectural Sticky Header, Mega-Menu & Scrolled Quick-Tab Ribbon */}
         <Navbar
           cartCount={totalCartCount}
           onOpenCart={() => setIsCartOpen(true)}
@@ -428,6 +450,7 @@ export default function App() {
           }}
           onSelectShowcaseCategory={handleSelectShowcaseCategory}
           activeTab={activeMainTab}
+          activeSubTab={currentActiveSubTab}
           activeCategory={activeCategory}
           isMobileFrameMode={isMobileFrameMode}
           onToggleMobileFrameMode={() => setIsMobileFrameMode((prev) => !prev)}
@@ -490,7 +513,7 @@ export default function App() {
         {/* Main Workspace */}
         <main
           id="main-workspace"
-          className="w-full min-w-0 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-14 lg:py-16"
+          className="scroll-mt-28 sm:scroll-mt-32 w-full min-w-0 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-14 lg:py-16"
         >
           <AnimatePresence mode="wait">
             {/* 1. BỘ SƯU TẬP */}
@@ -504,6 +527,10 @@ export default function App() {
                       onShowToast={showToast}
                       externalCategory={showcaseCategory}
                       onCategoryChange={setShowcaseCategory}
+                      onNavigateSection={(sectionId) => {
+                        navigateToSection(sectionId);
+                        scrollToContent();
+                      }}
                       onOpenWarehouse={() => {
                         setCatalogSubTab('products');
                         scrollToContent();
@@ -528,8 +555,8 @@ export default function App() {
             {/* 2. RÈM CỬA & BẠT CHE */}
             {activeMainTab === 'curtains-shades' && (
               <motion.div key="scene-curtains" {...SCENE_TRANSITION} className="space-y-8">
-                <div className="border-b border-[#E3DDD2] pb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-                  <div className="space-y-1">
+                <div className="border-b border-[#DCD3C2] pb-5 flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+                  <div className="space-y-1.5">
                     <div className="flex items-center gap-1.5 text-xs text-stone-500">
                       <button
                         type="button"
@@ -539,30 +566,29 @@ export default function App() {
                         Trang Chủ
                       </button>
                       <ChevronRight className="w-3.5 h-3.5 text-stone-400" />
-                      <span className="text-[#842029] font-medium">Rèm &amp; Mành</span>
+                      <span className="text-[#842029] font-semibold">Rèm &amp; Mành</span>
                     </div>
-                    <h1 className="text-3xl font-editorial font-semibold text-[#11382B]">
+                    <h1 className="text-2xl sm:text-3xl font-display font-bold text-[#11382B]">
                       Nghệ Thuật May Đo Rèm Cửa &amp; Bạt Xếp
                     </h1>
                   </div>
 
-                  <div className="flex items-center gap-5 overflow-x-auto scrollbar-none">
+                  <div className="luxury-tab-rail flex items-center gap-1 overflow-x-auto scrollbar-none self-start lg:self-auto max-w-full">
                     {[
-                      { id: 'fabric-600k' as CurtainSubTab, label: 'Rèm Vải 600.000đ/m' },
+                      { id: 'fabric-600k' as CurtainSubTab, label: 'Rèm Vải 600k/m' },
                       { id: 'motorized-curtains' as CurtainSubTab, label: 'Rèm Tự Động' },
-                      { id: 'awning-350k' as CurtainSubTab, label: 'Bạt Xếp 350.000đ/m²' },
+                      { id: 'awning-350k' as CurtainSubTab, label: 'Bạt Xếp 350k/m²' },
                     ].map((sub) => {
                       const active = curtainSubTab === sub.id;
                       return (
                         <button
                           key={sub.id}
                           type="button"
-                          data-active={active ? 'true' : undefined}
                           onClick={() => setCurtainSubTab(sub.id)}
-                          className={`luxury-underline pb-2 text-sm font-medium whitespace-nowrap transition-colors cursor-pointer ${
+                          className={`px-3.5 py-2 rounded-lg text-xs sm:text-[13px] font-semibold whitespace-nowrap shrink-0 transition-all cursor-pointer ${
                             active
-                              ? 'text-[#11382B] font-semibold'
-                              : 'text-stone-500 hover:text-[#11382B]'
+                              ? 'bg-white text-[#11382B] shadow-xs'
+                              : 'text-[#4A5E56] hover:text-[#11382B]'
                           }`}
                         >
                           {sub.label}
@@ -572,9 +598,9 @@ export default function App() {
                     <button
                       type="button"
                       onClick={() => navigateToSection('bamboo-artworks')}
-                      className="pb-2 text-sm font-medium whitespace-nowrap text-stone-500 hover:text-[#842029] transition-colors cursor-pointer"
+                      className="px-3 py-2 rounded-lg text-xs sm:text-[13px] font-medium whitespace-nowrap shrink-0 text-[#842029] hover:bg-white/60 transition-colors cursor-pointer"
                     >
-                      Mành Tre &amp; Hạt Gỗ →
+                      Mành Tre →
                     </button>
                   </div>
                 </div>
@@ -608,8 +634,8 @@ export default function App() {
             {/* 3. MÀNH TRÚC & HẠT GỖ */}
             {activeMainTab === 'artisanal-bamboo' && (
               <motion.div key="scene-bamboo-hub" {...SCENE_TRANSITION} className="space-y-8">
-                <div className="border-b border-[#E3DDD2] pb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-                  <div className="space-y-1">
+                <div className="border-b border-[#DCD3C2] pb-5 flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+                  <div className="space-y-1.5">
                     <div className="flex items-center gap-1.5 text-xs text-stone-500">
                       <button
                         type="button"
@@ -619,14 +645,14 @@ export default function App() {
                         Trang Chủ
                       </button>
                       <ChevronRight className="w-3.5 h-3.5 text-stone-400" />
-                      <span className="text-[#842029] font-medium">Mành Trúc &amp; Hạt Gỗ</span>
+                      <span className="text-[#842029] font-semibold">Mành Trúc &amp; Hạt Gỗ</span>
                     </div>
-                    <h1 className="text-3xl font-editorial font-semibold text-[#11382B]">
+                    <h1 className="text-2xl sm:text-3xl font-display font-bold text-[#11382B]">
                       Mành Tre Nghệ Thuật &amp; Mành Hạt Phong Thủy
                     </h1>
                   </div>
 
-                  <div className="flex items-center gap-5 overflow-x-auto scrollbar-none">
+                  <div className="luxury-tab-rail flex items-center gap-1 overflow-x-auto scrollbar-none self-start lg:self-auto max-w-full">
                     {[
                       { id: 'bamboo-artworks' as BambooSubTab, label: 'Mành Tre Vẽ Tranh' },
                       { id: 'bead-curtains' as BambooSubTab, label: 'Mành Hạt Gỗ & Nhựa' },
@@ -636,12 +662,11 @@ export default function App() {
                         <button
                           key={sub.id}
                           type="button"
-                          data-active={active ? 'true' : undefined}
                           onClick={() => setBambooSubTab(sub.id)}
-                          className={`luxury-underline pb-2 text-sm font-medium whitespace-nowrap transition-colors cursor-pointer ${
+                          className={`px-3.5 py-2 rounded-lg text-xs sm:text-[13px] font-semibold whitespace-nowrap shrink-0 transition-all cursor-pointer ${
                             active
-                              ? 'text-[#11382B] font-semibold'
-                              : 'text-stone-500 hover:text-[#11382B]'
+                              ? 'bg-white text-[#11382B] shadow-xs'
+                              : 'text-[#4A5E56] hover:text-[#11382B]'
                           }`}
                         >
                           {sub.label}
@@ -651,9 +676,9 @@ export default function App() {
                     <button
                       type="button"
                       onClick={() => navigateToSection('fabric-600k')}
-                      className="pb-2 text-sm font-medium whitespace-nowrap text-stone-500 hover:text-[#842029] transition-colors cursor-pointer"
+                      className="px-3 py-2 rounded-lg text-xs sm:text-[13px] font-medium whitespace-nowrap shrink-0 text-[#842029] hover:bg-white/60 transition-colors cursor-pointer"
                     >
-                      Rèm Vải &amp; Tự Động →
+                      Rèm Vải →
                     </button>
                   </div>
                 </div>
@@ -698,8 +723,8 @@ export default function App() {
             {/* 4. TƯ VẤN & DỰ TOÁN */}
             {activeMainTab === 'bespoke-services' && (
               <motion.div key="scene-services" {...SCENE_TRANSITION} className="space-y-8">
-                <div className="border-b border-[#E3DDD2] pb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-                  <div className="space-y-1">
+                <div className="border-b border-[#DCD3C2] pb-5 flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+                  <div className="space-y-1.5">
                     <div className="flex items-center gap-1.5 text-xs text-stone-500">
                       <button
                         type="button"
@@ -709,14 +734,14 @@ export default function App() {
                         Trang Chủ
                       </button>
                       <ChevronRight className="w-3.5 h-3.5 text-stone-400" />
-                      <span className="text-[#842029] font-medium">Tư Vấn &amp; Dự Toán</span>
+                      <span className="text-[#842029] font-semibold">Tư Vấn &amp; Dự Toán</span>
                     </div>
-                    <h1 className="text-3xl font-editorial font-semibold text-[#11382B]">
+                    <h1 className="text-2xl sm:text-3xl font-display font-bold text-[#11382B]">
                       Dịch Vụ Tư Vấn &amp; Dự Toán Tại Gia
                     </h1>
                   </div>
 
-                  <div className="flex items-center gap-5 overflow-x-auto scrollbar-none">
+                  <div className="luxury-tab-rail flex items-center gap-1 overflow-x-auto scrollbar-none self-start lg:self-auto max-w-full">
                     {[
                       { id: 'curtain-calculator' as ServiceSubTab, label: 'Dự Toán Giá Rèm' },
                       { id: 'room-visualizer' as ServiceSubTab, label: 'Thử Phối Rèm' },
@@ -728,12 +753,11 @@ export default function App() {
                         <button
                           key={sub.id}
                           type="button"
-                          data-active={active ? 'true' : undefined}
                           onClick={() => setServiceSubTab(sub.id)}
-                          className={`luxury-underline pb-2 text-sm font-medium whitespace-nowrap transition-colors cursor-pointer ${
+                          className={`px-3.5 py-2 rounded-lg text-xs sm:text-[13px] font-semibold whitespace-nowrap shrink-0 transition-all cursor-pointer ${
                             active
-                              ? 'text-[#11382B] font-semibold'
-                              : 'text-stone-500 hover:text-[#11382B]'
+                              ? 'bg-white text-[#11382B] shadow-xs'
+                              : 'text-[#4A5E56] hover:text-[#11382B]'
                           }`}
                         >
                           {sub.label}

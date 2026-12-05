@@ -13,7 +13,9 @@ import {
 } from '../data/canopyAndArtisanalData';
 import { CartItem } from '../types/store';
 import {
+  ArrowRight,
   ArrowUpRight,
+  BookOpen,
   CalendarCheck,
   CheckCircle2,
   ChevronDown,
@@ -40,13 +42,13 @@ interface CanopyAndArtisanalShowcaseProps {
   externalCategory?: NewProductCategory;
   onCategoryChange?: (cat: NewProductCategory) => void;
   onOpenWarehouse?: () => void;
+  onNavigateSection?: (sectionId: string) => void;
 }
 
 type FontScaleMode = 'normal' | 'large' | 'xlarge';
 
 const INITIAL_VISIBLE_COUNT = 9;
 const PAGE_INCREMENT = 9;
-const MAX_CARD_THUMBS = 5;
 
 // Non-retail institutional, showroom, factory & custom event showcases -> polite consultation CTA
 const CONSULTATION_ONLY_CODES = new Set([
@@ -133,6 +135,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
   externalCategory,
   onCategoryChange,
   onOpenWarehouse,
+  onNavigateSection,
 }) => {
   const [selectedCategory, setSelectedCategory] = useState<NewProductCategory>(
     externalCategory || 'all'
@@ -320,7 +323,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
         ctx.fillRect(0, 78, 1200, 4);
 
         ctx.fillStyle = '#11382B';
-        ctx.font = '700 28px "Lora", Georgia, serif';
+        ctx.font = '700 28px "Plus Jakarta Sans", sans-serif';
         ctx.fillText(topBrandText, 28, 52);
 
         ctx.fillStyle = '#11382B';
@@ -328,7 +331,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
         ctx.roundRect(880, 16, 292, 50, 8);
         ctx.fill();
         ctx.fillStyle = '#DFB96E';
-        ctx.font = '700 22px "Be Vietnam Pro", sans-serif';
+        ctx.font = '700 22px "Manrope", sans-serif';
         ctx.fillText('ĐT/Zalo: 0344.727.528', 902, 48);
 
         ctx.fillStyle = 'rgba(250, 247, 242, 0.96)';
@@ -337,15 +340,15 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
         ctx.fillRect(0, 730, 1200, 4);
 
         ctx.fillStyle = '#11382B';
-        ctx.font = '700 32px "Lora", Georgia, serif';
+        ctx.font = '700 32px "Plus Jakarta Sans", sans-serif';
         ctx.fillText(productTitleText.slice(0, 56), 36, 782);
 
         ctx.fillStyle = '#842029';
-        ctx.font = '700 25px "Be Vietnam Pro", sans-serif';
+        ctx.font = '700 25px "Manrope", sans-serif';
         ctx.fillText(priceAndSpecText.slice(0, 68), 36, 828);
 
         ctx.fillStyle = '#4B6359';
-        ctx.font = '500 20px "Be Vietnam Pro", sans-serif';
+        ctx.font = '500 20px "Manrope", sans-serif';
         ctx.fillText(
           'Showroom Ngọc Tuyến – Tuyến Hoa · Chợ Cháy, Ứng Hòa, Hà Nội',
           36,
@@ -441,25 +444,25 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
       aria-label="Bộ Sưu Tập & Bảng Giá Niêm Yết Ngọc Tuyến – Tuyến Hoa"
       className="space-y-9 sm:space-y-12"
     >
-      {/* 1. EDITORIAL MAISON SECTION HEADER (UNBOXED, SERENE, AIRY) */}
-      <div className="space-y-4 sm:space-y-6">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 sm:gap-6 pb-5 sm:pb-6 border-b border-[#E3DDD2]">
-          <div className="space-y-2 sm:space-y-2.5 max-w-2xl">
-            <div className="flex items-center gap-2.5 sm:gap-3 text-[10.5px] sm:text-[11px] uppercase tracking-[0.15em] sm:tracking-[0.2em] font-semibold text-[#842029]">
-              <span className="w-6 sm:w-8 h-[1px] bg-[#C59643] shrink-0" aria-hidden="true" />
-              <span>BỘ SƯU TẬP TUYỂN CHỌN · {DEDUPLICATED_POSTS.length} MẪU THỰC TẾ</span>
+      {/* 1. CLEAN ARCHITECTURAL SECTION HEADER */}
+      <div className="space-y-5">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 sm:gap-6 pb-5 border-b border-[#DCD3C2]">
+          <div className="space-y-2 max-w-2xl">
+            <div className="flex items-center gap-2.5 text-xs font-semibold text-[#842029]">
+              <span className="w-6 h-[1.5px] bg-[#C59643] shrink-0" aria-hidden="true" />
+              <span>Bộ Sưu Tập Tuyển Chọn · {DEDUPLICATED_POSTS.length} Mẫu Thực Tế</span>
             </div>
-            <h2 className="text-2xl sm:text-4xl font-editorial font-semibold text-[#11382B] tracking-[-0.015em]">
+            <h2 className="text-2xl sm:text-[32px] font-display font-bold text-[#11382B] tracking-[-0.018em]">
               Nghệ Thuật Phòng Ngủ &amp; Không Gian Sống
             </h2>
-            <p className="text-[13px] sm:text-[15px] text-stone-600 leading-relaxed">
+            <p className="text-[13.5px] sm:text-[15px] text-stone-600 leading-relaxed">
               Khám phá các dòng đệm chính hãng, chăn ga lụa Tencel, phông rèm may đo trực tiếp từ
               nhà máy và đặc sản tương cổ truyền Ngọc Tuyến.
             </p>
           </div>
 
-          {/* Discreet Architectural Utility Controls (Smooth Horizontal Rail on Mobile) */}
-          <div className="flex items-center gap-2 overflow-x-auto scrollbar-none pb-1 -mx-4 px-4 sm:mx-0 sm:px-0 sm:pb-0 sm:flex-wrap shrink-0">
+          {/* Discreet Architectural Utility Controls (Clean Wrap on Mobile) */}
+          <div className="flex flex-wrap items-center gap-2 shrink-0">
             <button
               type="button"
               onClick={() => setShowPriceLedger((prev) => !prev)}
@@ -912,9 +915,9 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
           )}
         </AnimatePresence>
 
-        {/* 2. HAIRLINE EDITORIAL CATEGORY TABS & MINIMAL SEARCH */}
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3.5 sm:gap-4 border-b border-[#E3DDD2] pb-3.5">
-          <div className="flex items-center gap-5 sm:gap-8 overflow-x-auto pb-1 lg:pb-0 -mx-4 px-4 sm:mx-0 sm:px-0 scrollbar-none">
+        {/* 2. TACTILE SEGMENTED CATEGORY TABS & SEARCH */}
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3.5 sm:gap-4">
+          <div className="luxury-tab-rail flex items-center gap-1 overflow-x-auto scrollbar-none max-w-full">
             {CATEGORY_TABS.map((tab) => {
               const isActive = selectedCategory === tab.id;
               return (
@@ -923,10 +926,10 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                   type="button"
                   data-active={isActive ? 'true' : undefined}
                   onClick={() => handleSelectCategory(tab.id)}
-                  className={`luxury-underline pb-2.5 text-[13.5px] sm:text-sm tracking-[0.01em] transition-colors whitespace-nowrap shrink-0 cursor-pointer flex items-baseline gap-1.5 ${
+                  className={`px-3.5 sm:px-4 py-2 rounded-lg text-xs sm:text-[13px] font-semibold transition-all whitespace-nowrap shrink-0 cursor-pointer flex items-baseline gap-1.5 ${
                     isActive
-                      ? 'text-[#11382B] font-semibold'
-                      : 'text-stone-500 font-medium hover:text-[#11382B]'
+                      ? 'bg-white text-[#11382B] shadow-xs'
+                      : 'text-[#4A5E56] hover:text-[#11382B]'
                   }`}
                 >
                   <span>{tab.label}</span>
@@ -935,7 +938,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                       isActive ? 'text-[#842029]' : 'text-stone-400'
                     }`}
                   >
-                    ({tab.count})
+                    {tab.count}
                   </span>
                 </button>
               );
@@ -950,7 +953,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Tìm đệm, chăn lụa, rèm, tương..."
               aria-label="Tìm kiếm bộ sưu tập"
-              className="w-full pl-10 pr-9 py-2.5 sm:py-2 text-base sm:text-[13px] font-normal bg-white border border-[#DDD5C7] rounded-md text-[#11382B] placeholder:text-stone-400 focus:outline-hidden focus:border-[#11382B] transition-colors min-h-[42px] sm:min-h-0"
+              className="w-full pl-10 pr-9 py-2.5 sm:py-2 text-base sm:text-[13px] font-normal bg-white border border-[#DCD3C2] rounded-xl text-[#11382B] placeholder:text-stone-400 focus:outline-hidden focus:border-[#11382B] transition-colors min-h-[42px] sm:min-h-[40px] shadow-2xs"
             />
             {searchQuery && (
               <button
@@ -966,10 +969,10 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
         </div>
       </div>
 
-      {/* 3. ARCHITECTURAL LOOKBOOK GALLERY CARDS (PAGINATED) */}
+      {/* 3. STREAMLINED ELEVATED PRODUCT GALLERY CARDS */}
       {visiblePosts.length === 0 ? (
-        <div className="bg-white rounded-lg border border-[#E6DFD2] p-14 text-center space-y-4">
-          <p className="text-stone-600 text-base font-editorial">
+        <div className="bg-white rounded-xl border border-[#DFD6C7] shadow-sm p-14 text-center space-y-4">
+          <p className="text-stone-600 text-base font-display">
             Chưa tìm thấy bộ sưu tập phù hợp với từ khóa của Quý khách.
           </p>
           <button
@@ -978,18 +981,16 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
               handleSelectCategory('all');
               setSearchQuery('');
             }}
-            className="btn-luxury-primary px-6 py-2.5 rounded-md text-xs sm:text-sm font-medium cursor-pointer"
+            className="btn-luxury-primary px-6 py-2.5 rounded-lg text-xs sm:text-sm font-semibold cursor-pointer"
           >
             Xem toàn bộ bộ sưu tập
           </button>
         </div>
       ) : (
         <div className="space-y-8 sm:space-y-10">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-7 lg:gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-7">
             {visiblePosts.map((post) => {
               const allCardImages = [post.imageUrl, ...(post.secondaryImages || [])];
-              const displayedThumbs = allCardImages.slice(0, MAX_CARD_THUMBS);
-              const extraThumbCount = Math.max(0, allCardImages.length - MAX_CARD_THUMBS);
               const currentCardImg = cardPreviewImages[post.id] || post.imageUrl;
               const isConsultOnly = CONSULTATION_ONLY_CODES.has(post.code);
               const activeCaption = post.imageCaptions?.[currentCardImg];
@@ -1001,8 +1002,8 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                   className="luxury-card group/card overflow-hidden flex flex-col justify-between"
                 >
                   <div>
-                    {/* Architectural 4:3 Media Frame with Slow Smooth Hover Zoom */}
-                    <div className="relative aspect-4/3 bg-[#F2EDE4] overflow-hidden border-b border-[#EFE9DC]">
+                    {/* Clean 4:3 Media Frame */}
+                    <div className="relative aspect-4/3 bg-[#EFE9DE] overflow-hidden border-b border-[#EFE9DC]">
                       {post.mediaType === 'video' && post.videoUrl ? (
                         <video
                           src={post.videoUrl}
@@ -1028,51 +1029,14 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                         />
                       )}
 
-                      {post.mediaType === 'video' && (
+                      {post.mediaType === 'video' ? (
                         <div className="absolute top-3 right-3 pointer-events-none z-10">
-                          <span className="px-2.5 py-0.5 rounded bg-[#11382B]/88 text-[#FAF7F2] text-[10px] font-semibold tracking-[0.14em]">
-                            VIDEO
+                          <span className="px-2.5 py-1 rounded-md bg-[#0E2E23]/88 text-[#FAF7F2] text-[10.5px] font-semibold tracking-[0.08em]">
+                            Video
                           </span>
                         </div>
-                      )}
-                    </div>
-
-                    {/* Compact Thumbnail Swatches (Max 5 + "+N" trigger) */}
-                    {allCardImages.length > 1 && (
-                      <div className="px-4 sm:px-5 pt-3 sm:pt-3.5 flex items-center gap-1.5 overflow-x-auto scrollbar-none">
-                        {displayedThumbs.map((imgUrl, idx) => {
-                          const isSelected = currentCardImg === imgUrl;
-                          return (
-                            <button
-                              key={imgUrl}
-                              type="button"
-                              onClick={() =>
-                                setCardPreviewImages((prev) => ({
-                                  ...prev,
-                                  [post.id]: imgUrl,
-                                }))
-                              }
-                              className={`relative w-11 h-8 sm:w-10 sm:h-7 rounded overflow-hidden border transition-all duration-200 shrink-0 cursor-pointer ${
-                                isSelected
-                                  ? 'border-[#11382B] ring-1 ring-[#C59643]/70 opacity-100'
-                                  : 'border-[#E3DDD2] opacity-65 hover:opacity-100 hover:border-[#C59643]'
-                              }`}
-                              title={
-                                post.imageCaptions?.[imgUrl]?.badge || `Xem góc ảnh số ${idx + 1}`
-                              }
-                            >
-                              <img
-                                src={imgUrl}
-                                alt={`${post.code} - ảnh ${idx + 1}`}
-                                loading="lazy"
-                                decoding="async"
-                                referrerPolicy="no-referrer"
-                                className="w-full h-full object-cover"
-                              />
-                            </button>
-                          );
-                        })}
-                        {extraThumbCount > 0 && (
+                      ) : (
+                        allCardImages.length > 1 && (
                           <button
                             type="button"
                             onClick={() => {
@@ -1080,83 +1044,66 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                               setActiveGalleryImg(currentCardImg);
                               setShowModalFbCopy(false);
                             }}
-                            className="h-8 sm:h-7 px-2.5 sm:px-2 rounded bg-[#FAF7F2] hover:bg-[#11382B] hover:text-[#FAF7F2] hover:border-[#11382B] border border-[#E3DDD2] text-[11px] font-mono font-medium text-[#842029] cursor-pointer shrink-0 transition-colors"
-                            title={`Xem tất cả ${allCardImages.length} ảnh thực tế`}
+                            className="absolute bottom-3 right-3 z-10 px-2.5 py-1 rounded-md bg-[#0E2E23]/78 backdrop-blur-xs text-[#FAF7F2] text-[11px] font-medium hover:bg-[#11382B] transition-colors cursor-pointer"
                           >
-                            +{extraThumbCount}
+                            {allCardImages.length} ảnh
                           </button>
-                        )}
-                      </div>
-                    )}
+                        )
+                      )}
+                    </div>
 
-                    {/* Airy Editorial Card Body */}
-                    <div className="p-4 sm:p-6 space-y-2.5 sm:space-y-3">
-                      {/* Unboxed Metadata */}
-                      <div className="flex items-center gap-1.5 text-[10.5px] uppercase tracking-[0.12em] font-semibold text-[#8F6824] truncate">
-                        <span>{post.code}</span>
-                        <span aria-hidden="true" className="text-[#D4C5AA]">
-                          ·
-                        </span>
-                        <span>{allCardImages.length} tư liệu</span>
-                        <span aria-hidden="true" className="text-[#D4C5AA]">
-                          ·
-                        </span>
-                        <span className="text-stone-500 font-medium truncate">
-                          {post.highlightTag}
-                        </span>
+                    {/* Streamlined Card Body (Zero Clutter) */}
+                    <div className="p-5 sm:p-6 space-y-2">
+                      <div className="text-[11.5px] font-semibold text-[#8F6824] truncate">
+                        {post.highlightTag}
                       </div>
 
-                      {/* Serif Title with Imperial Burgundy Hover Transition */}
                       <h3
                         onClick={() => {
                           setActiveArticleModal(post);
                           setActiveGalleryImg(currentCardImg);
                           setShowModalFbCopy(false);
                         }}
-                        className={`font-editorial font-semibold text-[#11382B] leading-snug line-clamp-2 cursor-pointer group-hover/card:text-[#842029] transition-colors duration-300 ${cardTitleClass}`}
+                        className={`font-display font-semibold text-[#11382B] leading-snug line-clamp-2 cursor-pointer group-hover/card:text-[#842029] transition-colors duration-250 ${cardTitleClass}`}
                       >
                         {post.shortTitle}
                       </h3>
 
-                      {/* Concise Subtitle / Active Photo Note */}
                       <p
                         data-testid={`image-caption-box-${post.code}`}
-                        className="text-xs text-stone-500 leading-relaxed line-clamp-2 min-h-[2.45rem]"
+                        className="text-[13px] text-stone-500 leading-snug line-clamp-1 min-h-[1.3rem]"
                       >
-                        {activeCaption
-                          ? `${activeCaption.badge} — ${activeCaption.caption}`
-                          : post.standardDimensions}
+                        {activeCaption ? activeCaption.badge : post.standardDimensions}
                       </p>
-
-                      {/* Refined Single Price Ledger Row */}
-                      <div className="pt-3 border-t border-[#EFE9DC] flex items-baseline justify-between gap-2">
-                        <div
-                          className={`font-semibold text-[#842029] font-mono tabular-nums ${
-                            post.priceDisplay.length > 26
-                              ? 'text-xs sm:text-[13px] leading-snug'
-                              : 'text-base sm:text-[17px] truncate'
-                          }`}
-                        >
-                          {post.priceDisplay}
-                        </div>
-                        {!isConsultOnly &&
-                          post.priceDisplay.length <= 26 &&
-                          post.marketPriceTiers[0]?.marketPrice && (
-                            <span className="text-[11px] text-stone-400 line-through font-mono tabular-nums shrink-0">
-                              {post.marketPriceTiers[0].marketPrice.split('–')[0].trim()}
-                            </span>
-                          )}
-                      </div>
                     </div>
                   </div>
 
-                  {/* Clean Customer Action Bar (Liquid Sweep Buttons) + Opt-In Owner Bar */}
-                  <div className="px-4 sm:px-6 pb-4 sm:pb-6 pt-0 space-y-2.5">
-                    <div className="grid grid-cols-2 gap-2.5">
+                  {/* Clean Price & Single-Primary Action Footer */}
+                  <div className="px-5 sm:px-6 pb-5 sm:pb-6 pt-0 space-y-3.5">
+                    <div className="pt-3 border-t border-[#EFE9DC] flex items-baseline justify-between gap-2">
+                      <div
+                        className={`font-bold text-[#842029] font-mono tabular-nums ${
+                          post.priceDisplay.length > 26
+                            ? 'text-xs sm:text-[13px] leading-snug'
+                            : 'text-[17px] sm:text-lg truncate'
+                        }`}
+                      >
+                        {post.priceDisplay}
+                      </div>
+                      {!isConsultOnly &&
+                        post.priceDisplay.length <= 26 &&
+                        post.marketPriceTiers[0]?.marketPrice && (
+                          <span className="text-xs text-stone-400 line-through font-mono tabular-nums shrink-0">
+                            {post.marketPriceTiers[0].marketPrice.split('–')[0].trim()}
+                          </span>
+                        )}
+                    </div>
+
+                    <div className="flex items-center gap-2.5">
                       <button
                         type="button"
                         onClick={() => handlePrimaryPostAction(post)}
-                        className="btn-luxury-primary min-h-[42px] py-2.5 px-3 rounded-md font-medium text-xs sm:text-[13px] flex items-center justify-center gap-1.5 whitespace-nowrap cursor-pointer"
+                        className="btn-luxury-primary flex-1 min-h-[42px] py-2.5 px-3.5 rounded-lg font-semibold text-xs sm:text-[13px] flex items-center justify-center gap-1.5 whitespace-nowrap cursor-pointer"
                       >
                         {isConsultOnly ? (
                           <>
@@ -1178,7 +1125,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                           setActiveGalleryImg(currentCardImg);
                           setShowModalFbCopy(false);
                         }}
-                        className="btn-luxury-outline min-h-[42px] py-2.5 px-3 rounded-md font-medium text-xs sm:text-[13px] flex items-center justify-center gap-1.5 whitespace-nowrap cursor-pointer"
+                        className="min-h-[42px] px-3.5 py-2.5 rounded-lg bg-[#FAF7F2] hover:bg-[#EFE7DA] border border-[#DCD3C2] hover:border-[#11382B] text-[#11382B] font-semibold text-xs sm:text-[13px] flex items-center justify-center gap-1 whitespace-nowrap cursor-pointer transition-colors"
                       >
                         <FileText className="w-3.5 h-3.5 shrink-0" />
                         <span>Chi Tiết</span>
@@ -1187,11 +1134,11 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
 
                     {/* Owner-Only Quick Copy & Download Strip */}
                     {isOwnerMode && (
-                      <div className="grid grid-cols-2 gap-2 pt-2 border-t border-dashed border-[#E3DDD2]">
+                      <div className="grid grid-cols-2 gap-2 pt-2 border-t border-dashed border-[#DCD3C2]">
                         <button
                           type="button"
                           onClick={() => handleCopyPost(post)}
-                          className="py-1.5 px-2 rounded bg-[#FAF7F2] hover:bg-[#F2ECE2] text-[#11382B] font-medium text-xs flex items-center justify-center gap-1 whitespace-nowrap cursor-pointer border border-[#E3DDD2] transition-colors"
+                          className="py-1.5 px-2 rounded-lg bg-[#FAF7F2] hover:bg-[#F2ECE2] text-[#11382B] font-medium text-xs flex items-center justify-center gap-1 whitespace-nowrap cursor-pointer border border-[#E3DDD2] transition-colors"
                         >
                           {copiedId === post.id ? (
                             <>
@@ -1210,13 +1157,13 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                           <button
                             type="button"
                             onClick={() => handleDownloadPostBrandedImage(post, currentCardImg)}
-                            className="py-1.5 px-2 rounded bg-[#FAF7F2] hover:bg-[#F2ECE2] text-[#11382B] font-medium text-xs flex items-center justify-center gap-1 whitespace-nowrap cursor-pointer border border-[#E3DDD2] transition-colors"
+                            className="py-1.5 px-2 rounded-lg bg-[#FAF7F2] hover:bg-[#F2ECE2] text-[#11382B] font-medium text-xs flex items-center justify-center gap-1 whitespace-nowrap cursor-pointer border border-[#E3DDD2] transition-colors"
                           >
                             <Download className="w-3.5 h-3.5 text-[#842029] shrink-0" />
                             <span>Tải Ảnh</span>
                           </button>
                         ) : (
-                          <div className="py-1.5 px-2 rounded bg-[#FAF7F2] text-stone-400 text-xs text-center">
+                          <div className="py-1.5 px-2 rounded-lg bg-[#FAF7F2] text-stone-400 text-xs text-center">
                             Tư liệu Video
                           </div>
                         )}
@@ -1230,16 +1177,16 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
 
           {/* Refined Pagination Bar */}
           {remainingCount > 0 && (
-            <div className="flex flex-col items-center justify-center gap-4 pt-4">
-              <p className="text-xs text-stone-500 font-mono tabular-nums tracking-[0.04em]">
-                ĐANG HIỂN THỊ {visiblePosts.length} / {filteredPosts.length} BỘ SƯU TẬP
+            <div className="flex flex-col items-center justify-center gap-3 pt-2">
+              <p className="text-xs text-stone-500 font-mono tabular-nums">
+                Đang hiển thị {visiblePosts.length} / {filteredPosts.length} bộ sưu tập
               </p>
-              <div className="flex flex-wrap items-center justify-center gap-4">
+              <div className="flex flex-wrap items-center justify-center gap-3.5">
                 <button
                   type="button"
                   data-testid="load-more-collections-btn"
                   onClick={() => setVisibleCount((prev) => prev + PAGE_INCREMENT)}
-                  className="btn-luxury-outline px-7 py-3 rounded-md text-xs sm:text-sm font-medium flex items-center gap-2 cursor-pointer"
+                  className="btn-luxury-outline px-7 py-3 rounded-lg text-xs sm:text-sm font-semibold flex items-center gap-2 cursor-pointer shadow-2xs"
                 >
                   <span>Xem thêm bộ sưu tập (còn {remainingCount} mẫu)</span>
                   <ChevronDown className="w-4 h-4" />
@@ -1247,7 +1194,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                 <button
                   type="button"
                   onClick={() => setVisibleCount(filteredPosts.length)}
-                  className="luxury-underline py-2 text-xs sm:text-sm font-medium text-[#842029] hover:text-[#11382B] transition-colors cursor-pointer"
+                  className="luxury-underline py-2 text-xs sm:text-sm font-semibold text-[#842029] hover:text-[#11382B] transition-colors cursor-pointer"
                 >
                   Hiển thị tất cả
                 </button>
@@ -1257,10 +1204,106 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
         </div>
       )}
 
+      {/* 3B. CURATED EDITORIAL GUIDES & SPACE INSPIRATION SPOTLIGHT */}
+      {onNavigateSection && (
+        <div className="space-y-5 pt-2">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-[#DCD3C2] pb-4">
+            <div className="space-y-1">
+              <div className="flex items-center gap-2 text-xs font-semibold text-[#842029]">
+                <BookOpen className="w-3.5 h-3.5 text-[#C59643]" />
+                <span>Cẩm Nang &amp; Hồ Sơ Thi Công Thực Tế</span>
+              </div>
+              <h3 className="text-xl sm:text-2xl font-display font-bold text-[#11382B]">
+                Tư Vấn Chọn Mẫu, Công Thức May Đo &amp; Công Trình Tiêu Biểu
+              </h3>
+            </div>
+            <button
+              type="button"
+              onClick={() => onNavigateSection('curtain-articles')}
+              className="text-xs sm:text-[13px] font-semibold text-[#842029] hover:text-[#11382B] flex items-center gap-1 cursor-pointer self-start sm:self-auto shrink-0"
+            >
+              <span>Xem toàn bộ cẩm nang</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </button>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+            {[
+              {
+                id: 'guide-rem-600k',
+                kicker: 'Cẩm Nang May Đo',
+                title: 'Bí Quyết Chọn Rèm Vải 2 Lớp 600.000đ/m Cản Sáng 98%',
+                summary:
+                  'Cách đo kích thước cửa chuẩn, tỷ lệ độ nhún 2,5 lần và phối voan trắng tinh tế cho phòng khách & phòng ngủ.',
+                image: '/assets/aistudio/GDT_NT_phong_khach_han_quoc.webp',
+                target: 'curtain-articles',
+                cta: 'Đọc cẩm nang rèm',
+              },
+              {
+                id: 'guide-real-projects',
+                kicker: 'Công Trình Thực Tế',
+                title: 'Hình Ảnh Thi Công Tận Nhà Khách Hàng Tại Ứng Hòa',
+                summary:
+                  'Tham khảo rèm vải 2 lớp, rèm cầu vồng và toàn cảnh nhà phố được đội thợ Tuyến Hoa trực tiếp lắp đặt.',
+                image: '/assets/aistudio/GDT_NT_phong_ngu_tan_co_dien.webp',
+                target: 'real-projects',
+                cta: 'Xem công trình thật',
+              },
+              {
+                id: 'guide-mattress-compare',
+                kicker: 'Chuyên Mục Chăn Ga Đệm',
+                title: 'So Sánh Đệm ELAN, Vikosan, Sông Hồng & Everhome',
+                summary:
+                  'Đối chiếu độ cứng, chất liệu bông tinh khiết – cao su – lò xo túi và chế độ bảo hành 5–15 năm chính hãng.',
+                image: '/assets/aistudio/IMG_9328_elan_vip_iii_phong_ngu_hd.webp',
+                target: 'mattress-comparison',
+                cta: 'So sánh các dòng đệm',
+              },
+            ].map((story) => (
+              <article
+                key={story.id}
+                onClick={() => onNavigateSection(story.target)}
+                className="luxury-card group/story overflow-hidden flex flex-col justify-between cursor-pointer"
+              >
+                <div>
+                  <div className="relative aspect-16/10 bg-[#EFE9DE] overflow-hidden border-b border-[#EFE9DC]">
+                    <img
+                      src={story.image}
+                      alt={story.title}
+                      loading="lazy"
+                      decoding="async"
+                      referrerPolicy="no-referrer"
+                      className="w-full h-full object-cover group-hover/story:scale-105 transition-transform duration-700 ease-out"
+                    />
+                  </div>
+                  <div className="p-5 space-y-2">
+                    <div className="text-[11.5px] font-semibold text-[#8F6824]">
+                      {story.kicker}
+                    </div>
+                    <h4 className="text-[16px] font-display font-semibold text-[#11382B] group-hover/story:text-[#842029] transition-colors leading-snug line-clamp-2">
+                      {story.title}
+                    </h4>
+                    <p className="text-[13px] text-stone-600 leading-relaxed line-clamp-2">
+                      {story.summary}
+                    </p>
+                  </div>
+                </div>
+                <div className="px-5 pb-5 pt-1">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#11382B] group-hover/story:text-[#842029] transition-colors">
+                    <span>{story.cta}</span>
+                    <ArrowRight className="w-3.5 h-3.5 group-hover/story:translate-x-0.5 transition-transform" />
+                  </span>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      )}
+
       {/* 4. ARCHITECTURAL ESTIMATOR: DỰ TOÁN MÀN KHUNG & COMBO (PORCELAIN + DEEP EMERALD CONTRAST) */}
       <div
         id="bo-tinh-gia-man-khung"
-        className="bg-white rounded-lg border border-[#E3DDD2] overflow-hidden shadow-[0_18px_42px_-26px_rgba(17,56,43,0.14)]"
+        className="bg-white rounded-xl border border-[#DFD6C7] overflow-hidden shadow-[0_14px_34px_-18px_rgba(17,56,43,0.14)]"
       >
         <div className="grid grid-cols-1 lg:grid-cols-12">
           {/* Left Configuration Surface */}
@@ -1598,8 +1641,8 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
               </div>
 
               {/* Specifications & Annotations */}
-              <div className="bg-[#FAF7F2] rounded-md p-4 sm:p-5 border border-[#E3DDD2] space-y-2.5">
-                <div className="text-xs font-semibold text-[#11382B] uppercase tracking-[0.14em]">
+              <div className="pt-4 border-t border-[#E6DFD2] space-y-3">
+                <div className="text-xs font-semibold text-[#842029]">
                   Thông Tin Chi Tiết ({activeArticleModal.code})
                 </div>
                 <ul className="space-y-2 text-sm text-stone-700">
@@ -1616,28 +1659,28 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
               </div>
 
               {/* Editorial Description */}
-              <div className="space-y-2.5 bg-white p-4 sm:p-5 rounded-md border border-[#E3DDD2]">
-                <div className="text-xs font-semibold text-[#11382B] uppercase tracking-[0.14em]">
+              <div className="pt-4 border-t border-[#E6DFD2] space-y-3">
+                <div className="text-xs font-semibold text-[#842029]">
                   Giới Thiệu Sản Phẩm
                 </div>
                 {activeArticleModal.articleParagraphs.map((para, idx) => (
-                  <p key={idx} className="text-sm sm:text-base text-stone-700 leading-relaxed">
+                  <p key={idx} className="text-[14.5px] sm:text-[15.5px] text-stone-700 leading-[1.72]">
                     {para}
                   </p>
                 ))}
               </div>
 
               {/* Full Price Tier Ledger */}
-              <div className="bg-[#FAF7F2] rounded-md p-4 sm:p-5 border border-[#E3DDD2] space-y-2.5">
+              <div className="pt-4 border-t border-[#E6DFD2] space-y-2.5">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-semibold text-[#11382B] uppercase tracking-[0.14em]">
+                  <span className="text-xs font-semibold text-[#842029]">
                     Bảng Giá Theo Kích Thước &amp; Hạng Mục
                   </span>
-                  <span className="text-lg font-semibold text-[#842029] font-mono">
+                  <span className="text-base sm:text-lg font-bold text-[#842029] font-mono">
                     {activeArticleModal.priceDisplay}
                   </span>
                 </div>
-                <div className="divide-y divide-[#E6DFD2] text-sm">
+                <div className="divide-y divide-[#EDE6DA] text-sm">
                   {activeArticleModal.marketPriceTiers.map((tier, idx) => (
                     <div key={idx} className="py-2.5 flex items-center justify-between gap-2">
                       <span className="font-medium text-[#11382B]">{tier.sizeOrOption}</span>

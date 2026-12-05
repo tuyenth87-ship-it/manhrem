@@ -77,7 +77,7 @@ export const ProductWarehouseView: React.FC<ProductWarehouseViewProps> = ({
   return (
     <div className="space-y-8">
       {/* Editorial Breadcrumb Header */}
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#E3DDD2] pb-5">
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#DCD3C2] pb-5">
         <div className="space-y-1.5">
           <div className="flex items-center gap-1.5 text-xs text-stone-500">
             <button
@@ -88,9 +88,9 @@ export const ProductWarehouseView: React.FC<ProductWarehouseViewProps> = ({
               Trang Chủ
             </button>
             <ChevronRight className="w-3.5 h-3.5 text-stone-400" />
-            <span className="text-[#842029] font-medium">Kho Sản Phẩm Niêm Yết</span>
+            <span className="text-[#842029] font-semibold">Kho Sản Phẩm Niêm Yết</span>
           </div>
-          <h1 className="text-3xl sm:text-4xl font-editorial font-semibold text-[#11382B]">
+          <h1 className="text-2xl sm:text-3xl font-display font-bold text-[#11382B]">
             Kho Đệm &amp; Nội Thất Chính Hãng
           </h1>
         </div>
@@ -98,32 +98,39 @@ export const ProductWarehouseView: React.FC<ProductWarehouseViewProps> = ({
         <button
           type="button"
           onClick={onBackToShowcase}
-          className="luxury-underline text-xs font-medium tracking-[0.04em] uppercase text-[#842029] hover:text-[#11382B] transition-colors cursor-pointer self-start sm:self-auto pb-0.5"
+          className="px-4 py-2 rounded-lg bg-white border border-[#DFD6C7] text-xs font-semibold text-[#11382B] hover:border-[#C59643] hover:text-[#842029] transition-colors cursor-pointer self-start sm:self-auto shadow-2xs"
         >
           ← Quay lại 80 Bộ Sưu Tập Thực Tế
         </button>
       </div>
 
-      {/* Minimal Hairline Filter Bar */}
-      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-[#E3DDD2] pb-4">
-        <div className="flex items-center gap-5 overflow-x-auto scrollbar-none pb-1 lg:pb-0">
+      {/* Tactile Segmented Tabs & Search/Brand Filters */}
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div className="luxury-tab-rail flex items-center gap-1 overflow-x-auto scrollbar-none max-w-full">
           {CATEGORIES.map((cat) => {
             const active = activeCategory === cat.id;
             return (
               <button
                 key={cat.id}
                 type="button"
-                data-active={active ? 'true' : undefined}
                 onClick={() => {
                   onSelectCategory(cat.id);
                   onSelectBrand('all');
                 }}
-                className={`luxury-underline pb-2 text-sm font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                  active ? 'text-[#11382B] font-semibold' : 'text-stone-500 hover:text-[#11382B]'
+                className={`px-3.5 py-2 rounded-lg text-xs sm:text-[13px] font-semibold transition-all whitespace-nowrap shrink-0 cursor-pointer flex items-center gap-1.5 ${
+                  active
+                    ? 'bg-white text-[#11382B] shadow-xs'
+                    : 'text-[#4A5E56] hover:text-[#11382B]'
                 }`}
               >
-                {cat.label}{' '}
-                <span className="font-mono text-xs text-stone-400">({cat.count})</span>
+                <span>{cat.label}</span>
+                <span
+                  className={`font-mono text-[11px] tabular-nums ${
+                    active ? 'text-[#842029]' : 'text-stone-400'
+                  }`}
+                >
+                  {cat.count}
+                </span>
               </button>
             );
           })}

@@ -163,20 +163,20 @@ export const Hero: React.FC<HeroProps> = ({
         </AnimatePresence>
 
         {/* Foreground Editorial Typography & Controls */}
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex flex-col justify-between py-5 sm:py-14 lg:py-16">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex flex-col justify-between py-5 sm:py-12 lg:py-16">
           {/* Top Subtle Architectural Chapter Counter */}
-          <div className="flex items-center justify-between gap-3 text-[10px] sm:text-[11px] uppercase tracking-[0.12em] sm:tracking-[0.22em] text-[#DFB96E]">
+          <div className="flex items-center justify-between gap-3 text-[11px] sm:text-xs tracking-[0.06em] text-[#DFB96E]">
             <div className="flex items-center gap-2 sm:gap-3 min-w-0">
               <span className="w-5 sm:w-8 h-[1px] bg-[#DFB96E]/80 shrink-0" aria-hidden="true" />
-              <span className="font-medium truncate">Ngọc Tuyến – Tuyến Hoa Maison</span>
+              <span className="font-medium truncate">Showroom &amp; Nhà Máy Ngọc Tuyến – Tuyến Hoa</span>
             </div>
-            <span className="font-mono tabular-nums text-[#FAF7F2]/85 shrink-0">
+            <span className="font-mono tabular-nums text-[#FAF7F2]/85 shrink-0 font-medium">
               {currentSlide.chapter} / 0{HERO_SLIDES.length}
             </span>
           </div>
 
           {/* Center-Left Commanding Editorial Headline */}
-          <div className="max-w-2xl space-y-3.5 sm:space-y-6 my-auto">
+          <div className="max-w-2xl space-y-3.5 sm:space-y-5 my-auto">
             <AnimatePresence mode="wait">
               <motion.div
                 key={`copy-${currentSlide.id}`}
@@ -184,20 +184,20 @@ export const Hero: React.FC<HeroProps> = ({
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -10 }}
                 transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-                className="space-y-2.5 sm:space-y-4"
+                className="space-y-2.5 sm:space-y-3.5"
               >
-                <div className="text-[10.5px] sm:text-xs font-medium uppercase tracking-[0.14em] sm:tracking-[0.18em] text-[#DFB96E] line-clamp-1">
+                <div className="text-[11px] sm:text-xs font-semibold tracking-[0.04em] text-[#DFB96E] line-clamp-1">
                   {currentSlide.kicker}
                 </div>
 
-                <h1 className="text-[1.68rem] sm:text-[2.85rem] lg:text-[3.5rem] font-editorial font-semibold text-[#FAF7F2] leading-[1.18] tracking-[-0.012em]">
+                <h1 className="text-[1.65rem] sm:text-[2.7rem] lg:text-[3.25rem] font-display font-bold text-[#FAF7F2] leading-[1.18] tracking-[-0.02em]">
                   {currentSlide.headline}{' '}
-                  <span className="block italic font-medium text-[#EAD098] mt-0.5 sm:mt-1">
+                  <span className="block font-semibold text-[#EAD098] mt-0.5 sm:mt-1">
                     {currentSlide.italicAccent}
                   </span>
                 </h1>
 
-                <p className="text-[13px] sm:text-base text-[#E2ECE7]/92 leading-relaxed max-w-xl font-light line-clamp-3 sm:line-clamp-none">
+                <p className="text-[13px] sm:text-[15.5px] text-[#E6EFEA] leading-relaxed max-w-xl font-normal line-clamp-3 sm:line-clamp-none">
                   {currentSlide.subtitle}
                 </p>
               </motion.div>
@@ -208,7 +208,7 @@ export const Hero: React.FC<HeroProps> = ({
               <button
                 type="button"
                 onClick={() => handleSlideCta(currentSlide)}
-                className="btn-luxury-champagne px-5 sm:px-7 py-3 sm:py-3.5 rounded-md text-xs sm:text-sm font-semibold tracking-[0.04em] uppercase flex items-center justify-center gap-2.5 cursor-pointer"
+                className="btn-luxury-champagne px-5 sm:px-7 py-3 sm:py-3.5 rounded-lg text-xs sm:text-sm font-semibold tracking-[0.02em] flex items-center justify-center gap-2.5 cursor-pointer"
               >
                 <span>{currentSlide.ctaLabel}</span>
                 <ArrowRight className="w-4 h-4 shrink-0" />
@@ -219,7 +219,7 @@ export const Hero: React.FC<HeroProps> = ({
                 onClick={() =>
                   onRequestConsultation ? onRequestConsultation() : onExploreProducts()
                 }
-                className="btn-luxury-glass px-4 sm:px-6 py-2.5 sm:py-3.5 rounded-md text-xs sm:text-sm font-medium tracking-[0.03em] flex items-center justify-center gap-2 cursor-pointer"
+                className="btn-luxury-glass px-4 sm:px-6 py-2.5 sm:py-3.5 rounded-lg text-xs sm:text-sm font-medium tracking-[0.01em] flex items-center justify-center gap-2 cursor-pointer"
               >
                 <CalendarCheck className="w-4 h-4 text-[#DFB96E] shrink-0" />
                 <span>Đặt Lịch Khảo Sát Tận Nhà</span>
@@ -228,7 +228,7 @@ export const Hero: React.FC<HeroProps> = ({
           </div>
 
           {/* Bottom Hairline Slide Progress Indicators & Prev/Next Controls */}
-          <div className="flex items-end justify-between gap-6 pt-4">
+          <div className="flex items-end justify-between gap-6 pt-3 sm:pb-3">
             <div className="flex items-center gap-2.5 sm:gap-4 flex-1 max-w-xl">
               {HERO_SLIDES.map((slide, idx) => {
                 const isActive = idx === activeSlideIndex;
@@ -242,10 +242,10 @@ export const Hero: React.FC<HeroProps> = ({
                   >
                     <div className="flex items-center justify-between mb-1.5">
                       <span
-                        className={`text-[10px] font-mono tabular-nums transition-colors ${
+                        className={`text-[10.5px] font-mono tabular-nums transition-colors ${
                           isActive
                             ? 'text-[#DFB96E] font-semibold'
-                            : 'text-white/50 group-hover:text-white/85'
+                            : 'text-white/55 group-hover:text-white/90'
                         }`}
                       >
                         {slide.chapter}
@@ -294,23 +294,23 @@ export const Hero: React.FC<HeroProps> = ({
         </div>
       </div>
 
-      {/* SEAMLESS 4-COLUMN ARCHITECTURAL PILLARS STRIP (2x2 Bento on Mobile) */}
-      <div className="bg-white border-b border-[#E3DDD2]">
-        <div className="max-w-7xl mx-auto px-0 sm:px-6 lg:px-8">
+      {/* ELEVATED 4-COLUMN CATEGORY PILLARS DOCK (Crisply Separated on Warm Linen Canvas) */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 -mt-5 sm:-mt-8">
+        <div className="bg-white rounded-xl border border-[#DFD6C7] shadow-[0_14px_34px_-14px_rgba(17,56,43,0.14)] overflow-hidden">
           <div className="grid grid-cols-2 lg:grid-cols-4">
             {[
               {
                 index: '01',
                 title: 'Rèm Vải & Mành Cửa May Đo',
                 price: 'Từ 600.000đ/m',
-                detail: 'Rèm vải 2 lớp · Cầu vồng · Tự động · Bạt xếp 350.000đ/m²',
+                detail: 'Rèm vải 2 lớp · Cầu vồng · Tự động · Bạt xếp',
                 onClick: () => onSelectMainTab && onSelectMainTab('fabric-600k'),
               },
               {
                 index: '02',
                 title: 'Chăn Ga Lụa Tencel & Đệm',
                 price: '1.250k – 1.450k',
-                detail: 'Bộ 5 món gấm Jacquard 22 màu · Đệm hãng giảm tới 40%',
+                detail: 'Bộ 5 món gấm Jacquard · Đệm hãng giảm tới 40%',
                 onClick: () =>
                   onSelectShowcaseCategory
                     ? onSelectShowcaseCategory('man-khung-1tr')
@@ -320,7 +320,7 @@ export const Hero: React.FC<HeroProps> = ({
                 index: '03',
                 title: 'Phông Rèm Cưới & Tân Hôn',
                 price: 'Từ 380.000đ/m²',
-                detail: 'Sảnh tiệc hoàng gia · Combo phòng cưới từ 3.950.000đ',
+                detail: 'Sảnh tiệc hoàng gia · Combo phòng cưới trọn bộ',
                 onClick: () =>
                   onSelectShowcaseCategory
                     ? onSelectShowcaseCategory('cong-trinh-video')
@@ -330,7 +330,7 @@ export const Hero: React.FC<HeroProps> = ({
                 index: '04',
                 title: 'Tương Truyền Thống Ủ Chum',
                 price: '65.000đ – 120.000đ',
-                detail: 'Chai 500ml & bình biếu 750ml · 100% đỗ tương tự nhiên',
+                detail: 'Chai 500ml & bình biếu 750ml · 100% đỗ tương',
                 onClick: () =>
                   onSelectShowcaseCategory
                     ? onSelectShowcaseCategory('tuong-ngoc-tuyen')
@@ -341,28 +341,27 @@ export const Hero: React.FC<HeroProps> = ({
                 key={pillar.index}
                 type="button"
                 onClick={pillar.onClick}
-                className={`group relative p-3.5 sm:py-6 sm:px-6 first:sm:pl-0 last:lg:pr-0 text-left hover:bg-[#FAF7F2] active:bg-[#F5EFE5] transition-colors duration-300 cursor-pointer border-[#EAE3D7] ${
+                className={`group relative p-4 sm:py-5 sm:px-6 text-left hover:bg-[#FAF7F2] active:bg-[#F3ECE0] transition-colors duration-250 cursor-pointer border-[#EAE3D7] ${
                   idx % 2 === 0 ? 'border-r lg:border-r' : 'lg:border-r lg:last:border-r-0'
                 } ${idx < 2 ? 'border-b lg:border-b-0' : ''}`}
               >
-                {/* Animated Top Imperial Burgundy-Gold Hairline Accent on Hover */}
                 <span
                   aria-hidden="true"
-                  className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#842029] to-[#C59643] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300"
+                  className="absolute top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r from-[#842029] to-[#C59643] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300"
                 />
-                <div className="flex items-center justify-between gap-1.5 mb-1 sm:mb-1.5">
-                  <span className="text-[10px] sm:text-[11px] font-mono font-medium text-[#8F6824] tracking-[0.14em]">
+                <div className="flex items-center justify-between gap-1.5 mb-1">
+                  <span className="text-[11px] font-mono font-semibold text-[#8F6824]">
                     {pillar.index}
                   </span>
-                  <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-stone-300 group-hover:text-[#842029] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
+                  <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-stone-300 group-hover:text-[#842029] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-250" />
                 </div>
-                <div className="text-[13px] sm:text-[15px] font-editorial font-semibold text-[#11382B] group-hover:text-[#842029] transition-colors leading-snug line-clamp-2">
+                <div className="text-[13.5px] sm:text-[15px] font-display font-semibold text-[#11382B] group-hover:text-[#842029] transition-colors leading-snug line-clamp-1">
                   {pillar.title}
                 </div>
-                <div className="text-xs sm:text-sm font-mono font-semibold text-[#842029] tabular-nums mt-1">
+                <div className="text-xs sm:text-sm font-mono font-bold text-[#842029] tabular-nums mt-1">
                   {pillar.price}
                 </div>
-                <p className="text-[11px] sm:text-xs text-stone-500 mt-1 sm:mt-1.5 leading-relaxed line-clamp-2">
+                <p className="text-[11.5px] text-stone-500 mt-1 leading-snug line-clamp-1">
                   {pillar.detail}
                 </p>
               </button>

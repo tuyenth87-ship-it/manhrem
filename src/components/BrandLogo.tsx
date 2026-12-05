@@ -110,10 +110,10 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
       <div className={`flex items-center gap-2.5 ${className}`}>
         <NgocTuyenCrest className="w-9 h-9 shrink-0" tone={tone || 'dark-on-light'} />
         <div className="leading-none min-w-0">
-          <span className="block text-[15px] font-editorial font-semibold tracking-[0.12em] uppercase text-[#11382B] whitespace-nowrap">
+          <span className="block text-[15px] font-display font-bold tracking-[0.04em] text-[#11382B] whitespace-nowrap">
             Ngọc Tuyến
           </span>
-          <span className="block text-[10.5px] font-editorial italic text-[#842029] tracking-[0.05em] mt-0.5 whitespace-nowrap">
+          <span className="block text-[11px] font-semibold text-[#842029] tracking-[0.02em] mt-0.5 whitespace-nowrap">
             Tuyến Hoa
           </span>
         </div>
@@ -132,7 +132,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
         />
         <div className="flex items-baseline gap-2 whitespace-nowrap">
           <span
-            className={`text-[18.5px] font-editorial font-semibold tracking-[0.13em] uppercase ${
+            className={`text-[18px] font-display font-bold tracking-[0.04em] ${
               isLightText ? 'text-[#FAF7F2]' : 'text-[#11382B]'
             }`}
           >
@@ -145,7 +145,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
             aria-hidden="true"
           />
           <span
-            className={`text-[16.5px] font-editorial italic font-medium tracking-[0.03em] ${
+            className={`text-[15.5px] font-display font-semibold tracking-[0.01em] ${
               isLightText ? 'text-[#DFB96E]' : 'text-[#842029]'
             }`}
           >
@@ -161,11 +161,11 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
       <div className={`flex items-center gap-3 ${className}`}>
         <NgocTuyenCrest className="w-11 h-11 shrink-0" tone={tone || 'dark-on-light'} />
         <div>
-          <div className="text-base font-editorial font-semibold tracking-[0.12em] uppercase text-[#11382B] leading-tight">
+          <div className="text-base font-display font-bold tracking-[0.03em] text-[#11382B] leading-tight">
             Ngọc Tuyến
           </div>
-          <div className="text-sm font-editorial italic text-[#842029] leading-tight">
-            Tuyến Hoa · Maison
+          <div className="text-xs font-semibold text-[#842029] leading-tight mt-0.5">
+            Tuyến Hoa · Showroom 3 Tầng
           </div>
           {showSubtitle && (
             <p className="text-[11px] text-stone-500 mt-0.5">Chợ Cháy, Ứng Hòa, Hà Nội</p>
@@ -183,14 +183,14 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
         <NgocTuyenCrest className="w-12 h-12 shrink-0" tone={resolvedTone} />
         <div>
           <h3
-            className={`text-xl font-editorial font-semibold tracking-[0.12em] uppercase leading-tight ${
+            className={`text-lg font-display font-bold tracking-[0.03em] leading-tight ${
               isDarkSurface ? 'text-[#FAF7F2]' : 'text-[#11382B]'
             }`}
           >
             Ngọc Tuyến
           </h3>
           <p
-            className={`text-sm font-editorial italic tracking-[0.04em] mt-0.5 ${
+            className={`text-sm font-medium tracking-[0.01em] mt-0.5 ${
               isDarkSurface ? 'text-[#DFB96E]' : 'text-[#842029]'
             }`}
           >
@@ -205,13 +205,13 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
     <div className={`flex flex-col items-center text-center ${className}`}>
       <NgocTuyenCrest className="w-24 h-24 sm:w-28 sm:h-28" tone={tone || 'gold-on-dark'} />
       <div className="mt-4">
-        <h2 className="text-2xl sm:text-3xl font-editorial font-semibold tracking-[0.15em] uppercase text-[#FAF7F2]">
+        <h2 className="text-2xl sm:text-3xl font-display font-bold tracking-[0.05em] text-[#FAF7F2]">
           Ngọc Tuyến
         </h2>
-        <p className="text-lg font-editorial italic text-[#DFB96E] tracking-[0.06em] mt-0.5">
+        <p className="text-lg font-display font-semibold text-[#DFB96E] tracking-[0.02em] mt-0.5">
           Tuyến Hoa
         </p>
-        <p className="text-[11px] tracking-[0.18em] uppercase text-[#B8CEC4] mt-2">
+        <p className="text-xs tracking-[0.06em] text-[#B8CEC4] mt-2">
           Rèm Cửa · Chăn Ga Gối Đệm · Đặc Sản Truyền Thống
         </p>
       </div>

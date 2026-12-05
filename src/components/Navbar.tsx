@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { ShoppingBag, Menu, ChevronDown, ArrowRight } from 'lucide-react';
+import { ShoppingBag, Menu, ChevronDown, ArrowRight, ArrowUp } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 
 interface DropdownLink {
@@ -33,6 +33,7 @@ interface NavbarProps {
     cat: 'all' | 'man-khung-1tr' | 'cong-trinh-video' | 'tuong-ngoc-tuyen'
   ) => void;
   activeTab?: string;
+  activeSubTab?: string;
   activeCategory: string;
   isMobileFrameMode?: boolean;
   onToggleMobileFrameMode?: () => void;
@@ -149,6 +150,55 @@ const MENU_ITEMS: NavMenuItem[] = [
   },
 ];
 
+interface StickySubItem {
+  id: string;
+  label: string;
+  targetTab: string;
+  showcaseCategory?: 'all' | 'man-khung-1tr' | 'cong-trinh-video' | 'tuong-ngoc-tuyen';
+}
+
+const CONTEXTUAL_SUB_TABS: Record<string, StickySubItem[]> = {
+  catalog: [
+    { id: 'all', label: 'Tất Cả Bộ Sưu Tập', targetTab: 'catalog', showcaseCategory: 'all' },
+    {
+      id: 'man-khung-1tr',
+      label: 'Đệm · Chăn Ga · Màn Khung',
+      targetTab: 'catalog',
+      showcaseCategory: 'man-khung-1tr',
+    },
+    {
+      id: 'cong-trinh-video',
+      label: 'Rèm · Bạt · Showroom',
+      targetTab: 'catalog',
+      showcaseCategory: 'cong-trinh-video',
+    },
+    {
+      id: 'tuong-ngoc-tuyen',
+      label: 'Tương Ngọc Tuyến',
+      targetTab: 'catalog',
+      showcaseCategory: 'tuong-ngoc-tuyen',
+    },
+    { id: 'products-grid', label: 'Kho Đệm & Hãng', targetTab: 'products-grid' },
+  ],
+  'curtains-shades': [
+    { id: 'fabric-600k', label: 'Rèm Vải 600k/m', targetTab: 'fabric-600k' },
+    { id: 'motorized-curtains', label: 'Rèm Tự Động', targetTab: 'motorized-curtains' },
+    { id: 'awning-350k', label: 'Bạt Xếp 350k/m²', targetTab: 'awning-350k' },
+    { id: 'bamboo-artworks', label: 'Mành Tre Vẽ Tranh', targetTab: 'bamboo-artworks' },
+  ],
+  'artisanal-bamboo': [
+    { id: 'bamboo-artworks', label: 'Mành Tre Vẽ Tranh', targetTab: 'bamboo-artworks' },
+    { id: 'bead-curtains', label: 'Mành Hạt Gỗ & Nhựa', targetTab: 'bead-curtains' },
+    { id: 'fabric-600k', label: 'Rèm Vải 600k/m', targetTab: 'fabric-600k' },
+  ],
+  'bespoke-services': [
+    { id: 'curtain-calculator', label: 'Dự Toán Giá Rèm', targetTab: 'curtain-calculator' },
+    { id: 'room-visualizer', label: 'Thử Phối Rèm', targetTab: 'room-visualizer' },
+    { id: 'mattress-comparison', label: 'So Sánh Đệm', targetTab: 'mattress-comparison' },
+    { id: 'curtain-articles', label: 'Cẩm Nang Chọn Mẫu', targetTab: 'curtain-articles' },
+  ],
+};
+
 export const Navbar: React.FC<NavbarProps> = ({
   cartCount,
   onOpenCart,
@@ -158,10 +208,24 @@ export const Navbar: React.FC<NavbarProps> = ({
   onSelectTab,
   onSelectShowcaseCategory,
   activeTab = 'catalog',
+  activeSubTab = 'all',
 }) => {
   const [openDropdownId, setOpenDropdownId] = useState<string | null>(null);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [showStickySubBar, setShowStickySubBar] = useState(false);
   const closeTimeoutRef = useRef<number | null>(null);
   const navRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const y = window.scrollY;
+      setIsScrolled(y > 24);
+      setShowStickySubBar(y > 320);
+    };
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
@@ -198,6 +262,16 @@ export const Navbar: React.FC<NavbarProps> = ({
     }
   };
 
+  const handleStickySubClick = (item: StickySubItem) => {
+    if (item.showcaseCategory && onSelectShowcaseCategory) {
+      onSelectShowcaseCategory(item.showcaseCategory);
+      return;
+    }
+    if (onSelectTab) {
+      onSelectTab(item.targetTab);
+    }
+  };
+
   const isNavItemActive = (item: NavMenuItem) => {
     if (item.id === 'curtains-shades') {
       return activeTab === 'curtains-shades' || activeTab === 'artisanal-bamboo';
@@ -205,13 +279,23 @@ export const Navbar: React.FC<NavbarProps> = ({
     return activeTab === item.id;
   };
 
+  const activeSubList = CONTEXTUAL_SUB_TABS[activeTab] || [];
+
   return (
     <header
       ref={navRef}
-      className="sticky top-0 z-40 bg-white/96 backdrop-blur-xl border-b border-[#E3DDD2] transition-colors"
+      className={`sticky top-0 z-40 transition-all duration-300 ${
+        isScrolled
+          ? 'bg-white/98 backdrop-blur-xl border-b border-[#D8CEBE] shadow-[0_12px_30px_-14px_rgba(17,56,43,0.16)]'
+          : 'bg-white/96 backdrop-blur-xl border-b border-[#E3DDD2]'
+      }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between gap-2.5 md:gap-8 h-[60px] sm:h-20">
+        <div
+          className={`flex items-center justify-between gap-2.5 md:gap-8 transition-[height] duration-300 ${
+            isScrolled ? 'h-[58px] sm:h-[68px]' : 'h-[60px] sm:h-20'
+          }`}
+        >
           {/* Mobile Left: Hamburger + Bespoke Brand Crest */}
           <div className="flex items-center gap-2.5 sm:gap-3 md:hidden min-w-0">
             <button
@@ -351,6 +435,108 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
         </div>
       </div>
+
+      {/* Contextual Sticky Sub-Tab & Section Switcher Ribbon (Appears smoothly on scroll) */}
+      <AnimatePresence>
+        {showStickySubBar && (
+          <motion.div
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: 'auto' }}
+            exit={{ opacity: 0, height: 0 }}
+            transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
+            className="border-t border-[#EAE2D4] bg-[#FAF7F2]/96 backdrop-blur-md overflow-hidden"
+          >
+            <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+              <div className="flex items-center justify-between gap-3 py-1.5">
+                {/* Mobile: Quick main tabs + active sub-tabs; Desktop: Active section sub-tabs or quick sections */}
+                <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-none min-w-0">
+                  {/* Mobile Main Sections Strip so Công Trình / Showroom are always 1 tap away */}
+                  <div className="flex md:hidden items-center gap-1 pr-2 mr-1 border-r border-[#DFD6C7] shrink-0">
+                    {MENU_ITEMS.map((item) => {
+                      const active = isNavItemActive(item);
+                      return (
+                        <button
+                          key={`sticky-m-${item.id}`}
+                          type="button"
+                          onClick={() => {
+                            if (item.id === 'catalog') {
+                              onSelectCategory('all');
+                            } else if (onSelectTab) {
+                              onSelectTab(item.targetTab);
+                            }
+                          }}
+                          className={`px-2.5 py-1 rounded-md text-[11.5px] font-semibold whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
+                            active
+                              ? 'bg-[#11382B] text-[#FAF7F2]'
+                              : 'text-[#4A5E56] hover:bg-white hover:text-[#11382B]'
+                          }`}
+                        >
+                          {item.label}
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  {/* Active Section Sub-Tabs (Desktop & Mobile) */}
+                  {activeSubList.length > 0 ? (
+                    activeSubList.map((sub) => {
+                      const isSubActive = activeSubTab === sub.id;
+                      return (
+                        <button
+                          key={`sticky-sub-${sub.id}`}
+                          type="button"
+                          onClick={() => handleStickySubClick(sub)}
+                          className={`px-3 py-1 rounded-md text-[11.5px] sm:text-xs font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
+                            isSubActive
+                              ? 'bg-white text-[#11382B] font-semibold border border-[#DFD6C7] shadow-2xs'
+                              : 'text-[#4A5E56] hover:text-[#11382B] hover:bg-white/70'
+                          }`}
+                        >
+                          {sub.label}
+                        </button>
+                      );
+                    })
+                  ) : (
+                    <div className="hidden md:flex items-center gap-1.5">
+                      {MENU_ITEMS.map((item) => {
+                        const active = isNavItemActive(item);
+                        return (
+                          <button
+                            key={`sticky-d-${item.id}`}
+                            type="button"
+                            onClick={() => {
+                              if (item.id === 'catalog') onSelectCategory('all');
+                              else if (onSelectTab) onSelectTab(item.targetTab);
+                            }}
+                            className={`px-3 py-1 rounded-md text-xs font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
+                              active
+                                ? 'bg-white text-[#11382B] font-semibold border border-[#DFD6C7] shadow-2xs'
+                                : 'text-[#4A5E56] hover:text-[#11382B] hover:bg-white/70'
+                            }`}
+                          >
+                            {item.label}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
+                </div>
+
+                {/* Quick Back to Top Button */}
+                <button
+                  type="button"
+                  onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+                  className="hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[11.5px] font-medium text-[#842029] hover:bg-white border border-transparent hover:border-[#DFD6C7] transition-colors shrink-0 cursor-pointer"
+                  title="Lên đầu trang"
+                >
+                  <ArrowUp className="w-3 h-3" />
+                  <span>Đầu trang</span>
+                </button>
+              </div>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </header>
   );
 };

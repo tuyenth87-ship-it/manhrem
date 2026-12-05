@@ -45,22 +45,21 @@ export const ProductCard: React.FC<ProductCardProps> = ({
   };
 
   return (
-    <div
+    <article
       onClick={() => onOpenDetails(product)}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
-      className="luxury-card group cursor-pointer bg-white flex flex-col justify-between overflow-hidden active:scale-[0.995]"
+      className="luxury-card group cursor-pointer flex flex-col justify-between overflow-hidden"
     >
-      {/* Photo Frame */}
-      <div className="luxury-sheen-hover relative overflow-hidden bg-[#F6F3EC] border-b border-[#EFE9DC]">
+      {/* Clean 4:3 Media Frame */}
+      <div className="relative overflow-hidden bg-[#EFE9DE] border-b border-[#EFE9DC]">
         <ProductIllustration
           product={product}
           size="md"
           showSecondary={isHovered && !!product.secondaryImage}
-          className="h-56 sm:h-64"
+          className="h-56 sm:h-60"
         />
 
-        {/* Quick View Eye Button on Hover */}
         <div className="absolute top-3 right-3 hidden sm:block opacity-0 group-hover:opacity-100 transition-opacity duration-200">
           <button
             type="button"
@@ -68,7 +67,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
               e.stopPropagation();
               onOpenDetails(product);
             }}
-            className="w-8 h-8 rounded-full bg-white/95 backdrop-blur-xs text-[#181615] hover:bg-[#FAF5EB] border border-[#DFD2BA] shadow-xs flex items-center justify-center transition-all"
+            className="w-8 h-8 rounded-lg bg-white/95 text-[#11382B] hover:text-[#842029] border border-[#DFD6C7] shadow-xs flex items-center justify-center transition-colors cursor-pointer"
             title="Xem chi tiết"
           >
             <Eye className="w-3.5 h-3.5" />
@@ -76,62 +75,52 @@ export const ProductCard: React.FC<ProductCardProps> = ({
         </div>
       </div>
 
-      {/* Tailored Card Body with Clean Unboxed Metadata */}
-      <div className="p-5 flex-1 flex flex-col justify-between space-y-3.5">
-        <div>
-          <div className="flex items-center justify-between gap-2 text-xs text-stone-500">
-            <div className="flex items-center gap-1.5 min-w-0 truncate">
-              <span className="uppercase tracking-[0.08em] font-medium text-[#8C6224] truncate">
-                {product.brand}
-              </span>
-              {product.badge && (
-                <>
-                  <span aria-hidden="true">·</span>
-                  <span className="text-stone-500 truncate">{product.badge}</span>
-                </>
-              )}
-            </div>
-            <span className="flex items-center gap-1 text-[#8C6224] shrink-0">
-              <Star className="w-3.5 h-3.5 fill-[#C5A059] text-[#C5A059]" />
-              <span className="font-mono font-semibold text-[#181615] tabular-nums text-xs">
-                {product.rating}
-              </span>
+      {/* Streamlined Card Body */}
+      <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
+        <div className="space-y-1.5">
+          <div className="flex items-center justify-between gap-2 text-[11.5px] text-stone-500">
+            <span className="font-semibold text-[#8F6824] truncate">{product.brand}</span>
+            <span className="flex items-center gap-1 shrink-0 text-[#11382B] font-semibold tabular-nums">
+              <Star className="w-3.5 h-3.5 fill-[#C59643] text-[#C59643]" />
+              {product.rating}
             </span>
           </div>
 
-          <h3 className="text-base font-semibold text-[#181615] mt-1.5 line-clamp-2 leading-snug group-hover:text-[#8C6224] transition-colors font-display">
+          <h3 className="text-[16px] font-display font-semibold text-[#11382B] line-clamp-2 leading-snug group-hover:text-[#842029] transition-colors">
             {product.name}
           </h3>
+
+          {product.badge && (
+            <p className="text-xs text-stone-500 line-clamp-1">{product.badge}</p>
+          )}
         </div>
 
-        {/* Size / Variant Picker */}
-        {product.variants.length > 1 && (
-          <div onClick={(e) => e.stopPropagation()}>
-            <select
-              value={selectedVariantIndex}
-              onChange={(e) => setSelectedVariantIndex(Number(e.target.value))}
-              aria-label={`Chọn kích thước cho ${product.name}`}
-              className="w-full text-xs bg-[#FAF8F5] hover:bg-[#F4EFE6] border border-[#E5DEC9] rounded-xl px-3 py-2 text-[#181615] font-medium focus:outline-hidden focus:border-[#9A7232] transition-colors cursor-pointer truncate"
-            >
-              {product.variants.map((v, i) => (
-                <option key={v.id} value={i}>
-                  {v.name}
-                </option>
-              ))}
-            </select>
-          </div>
-        )}
+        {/* Variant Picker & Price + Primary Action */}
+        <div className="space-y-3 pt-2 border-t border-[#F0EAE0]">
+          {product.variants.length > 1 && (
+            <div onClick={(e) => e.stopPropagation()}>
+              <select
+                value={selectedVariantIndex}
+                onChange={(e) => setSelectedVariantIndex(Number(e.target.value))}
+                aria-label={`Chọn kích thước cho ${product.name}`}
+                className="w-full text-xs bg-[#FAF7F2] hover:bg-[#F3EDE3] border border-[#DDD4C4] rounded-lg px-3 py-2 text-[#11382B] font-medium focus:outline-hidden focus:border-[#11382B] transition-colors cursor-pointer truncate"
+              >
+                {product.variants.map((v, i) => (
+                  <option key={v.id} value={i}>
+                    {v.name}
+                  </option>
+                ))}
+              </select>
+            </div>
+          )}
 
-        {/* Price & Action Buttons */}
-        <div className="pt-3 border-t border-[#F0EAE0] flex flex-col gap-3">
           <div className="flex items-baseline justify-between gap-2">
-            <div className="text-lg font-semibold text-[#181615] font-mono tabular-nums leading-none">
-              {activeVariant.price.toLocaleString('vi-VN')}{' '}
-              <span className="text-xs font-sans font-medium text-[#8C6224]">đ</span>
+            <div className="text-[17px] font-bold text-[#842029] font-mono tabular-nums leading-none">
+              {activeVariant.price.toLocaleString('vi-VN')}đ
             </div>
             {activeVariant.originalPrice && (
               <div className="text-xs text-stone-400 line-through font-mono tabular-nums">
-                {activeVariant.originalPrice.toLocaleString('vi-VN')} đ
+                {activeVariant.originalPrice.toLocaleString('vi-VN')}đ
               </div>
             )}
           </div>
@@ -140,26 +129,26 @@ export const ProductCard: React.FC<ProductCardProps> = ({
             <button
               type="button"
               onClick={handleAddToCart}
-              className={`min-h-[40px] w-10 rounded-xl border text-xs font-medium transition-colors flex items-center justify-center shrink-0 cursor-pointer ${
+              className={`min-h-[42px] w-11 rounded-lg border text-xs font-medium transition-colors flex items-center justify-center shrink-0 cursor-pointer ${
                 isAdded
-                  ? 'bg-emerald-700 border-emerald-700 text-white'
-                  : 'bg-[#FAF8F5] border-[#E4DAC7] hover:border-[#9A7232] text-[#181615] hover:bg-[#F3EDE2]'
+                  ? 'bg-[#11382B] border-[#11382B] text-white'
+                  : 'bg-[#FAF7F2] border-[#DCD3C2] hover:border-[#11382B] text-[#11382B]'
               }`}
               title="Thêm vào giỏ hàng"
             >
-              {isAdded ? <Check className="w-4 h-4 text-white" /> : <ShoppingBag className="w-4 h-4 text-[#8C6224]" />}
+              {isAdded ? <Check className="w-4 h-4 text-[#DFB96E]" /> : <ShoppingBag className="w-4 h-4 text-[#842029]" />}
             </button>
 
             <button
               type="button"
               onClick={handleQuickBuy}
-              className="btn-luxury-primary flex-1 min-h-[40px] px-3 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap text-center flex items-center justify-center gap-1.5 cursor-pointer"
+              className="btn-luxury-primary flex-1 min-h-[42px] px-4 py-2 rounded-lg text-xs sm:text-[13px] font-semibold whitespace-nowrap text-center flex items-center justify-center cursor-pointer"
             >
-              <span>Đặt Mua Ngay</span>
+              Đặt Mua Ngay
             </button>
           </div>
         </div>
       </div>
-    </div>
+    </article>
   );
 };

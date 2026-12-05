@@ -54,14 +54,14 @@ export const LogoModal: React.FC<LogoModalProps> = ({ isOpen, onClose }) => {
       ctx.drawImage(img, 370, 170, 460, 460);
       URL.revokeObjectURL(url);
 
-      // Editorial Serif Brand Wordmark (Lora)
+      // Geometric Display Brand Wordmark (Plus Jakarta Sans)
       ctx.textAlign = 'center';
       ctx.fillStyle = isEmerald ? '#FAF7F2' : '#11382B';
-      ctx.font = '600 84px "Lora", Georgia, serif';
+      ctx.font = '700 80px "Plus Jakarta Sans", sans-serif';
       ctx.fillText('NGỌC TUYẾN', 600, 745);
 
       ctx.fillStyle = isEmerald ? '#DFB96E' : '#842029';
-      ctx.font = 'italic 500 54px "Lora", Georgia, serif';
+      ctx.font = '600 50px "Plus Jakarta Sans", sans-serif';
       ctx.fillText('Tuyến Hoa', 600, 818);
 
       // Hairline Divider
@@ -72,13 +72,13 @@ export const LogoModal: React.FC<LogoModalProps> = ({ isOpen, onClose }) => {
       ctx.lineTo(780, 868);
       ctx.stroke();
 
-      // Tagline & Location (Be Vietnam Pro)
+      // Tagline & Location (Manrope)
       ctx.fillStyle = isEmerald ? '#CFE0D8' : '#3E574D';
-      ctx.font = '500 23px "Be Vietnam Pro", sans-serif';
+      ctx.font = '500 22px "Manrope", sans-serif';
       ctx.fillText('NHÀ MÁY MAY RÈM · CHĂN GA GỐI ĐỆM · SHOWROOM 3 TẦNG', 600, 926);
 
       ctx.fillStyle = isEmerald ? '#9BB8AC' : '#63786F';
-      ctx.font = '500 21px "Be Vietnam Pro", sans-serif';
+      ctx.font = '500 20px "Manrope", sans-serif';
       ctx.fillText(
         `CHỢ CHÁY · ỨNG HÒA · HÀ NỘI   |   ${STORE_INFO.hotlineDisplay}`,
         600,
@@ -138,29 +138,29 @@ export const LogoModal: React.FC<LogoModalProps> = ({ isOpen, onClose }) => {
               <div className="bg-[#0E2E23] border border-[#225543] rounded-xl p-5 sm:p-7 flex flex-col items-center justify-center text-center space-y-2.5 sm:space-y-3">
                 <NgocTuyenCrest className="w-20 h-20 sm:w-24 sm:h-24" tone="gold-on-dark" />
                 <div>
-                  <div className="text-lg sm:text-xl font-editorial font-semibold tracking-[0.14em] uppercase text-[#FAF7F2]">
+                  <div className="text-lg sm:text-xl font-display font-bold tracking-[0.04em] text-[#FAF7F2]">
                     Ngọc Tuyến
                   </div>
-                  <div className="text-sm font-editorial italic text-[#DFB96E] tracking-[0.05em]">
+                  <div className="text-sm font-semibold text-[#DFB96E] tracking-[0.02em]">
                     Tuyến Hoa
                   </div>
                 </div>
-                <span className="text-[10px] uppercase tracking-[0.16em] text-[#B2C9BE]">
+                <span className="text-[11px] font-medium text-[#B2C9BE]">
                   Bản Xanh Ngọc Lục Bảo · Vàng Kim
                 </span>
               </div>
 
-              <div className="bg-white border border-[#E3DDD2] rounded-xl p-5 sm:p-7 flex flex-col items-center justify-center text-center space-y-2.5 sm:space-y-3">
+              <div className="bg-white border border-[#DFD6C7] rounded-xl p-5 sm:p-7 flex flex-col items-center justify-center text-center space-y-2.5 sm:space-y-3 shadow-xs">
                 <NgocTuyenCrest className="w-20 h-20 sm:w-24 sm:h-24" tone="dark-on-light" />
                 <div>
-                  <div className="text-lg sm:text-xl font-editorial font-semibold tracking-[0.14em] uppercase text-[#11382B]">
+                  <div className="text-lg sm:text-xl font-display font-bold tracking-[0.04em] text-[#11382B]">
                     Ngọc Tuyến
                   </div>
-                  <div className="text-sm font-editorial italic text-[#842029] tracking-[0.05em]">
+                  <div className="text-sm font-semibold text-[#842029] tracking-[0.02em]">
                     Tuyến Hoa
                   </div>
                 </div>
-                <span className="text-[10px] uppercase tracking-[0.16em] text-stone-500">
+                <span className="text-[11px] font-medium text-stone-500">
                   Bản Ngà Lụa · Đỏ Sơn Mài
                 </span>
               </div>
