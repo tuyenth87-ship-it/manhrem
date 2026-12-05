@@ -1,6 +1,6 @@
 import React from 'react';
 
-export const OWNER_PHOTO = '/assets/aistudio/20261017_162136_c08f9065.jpg';
+export const OWNER_PHOTO = '/assets/aistudio/20261017_162136_c08f9065.webp';
 
 interface CrestSvgProps {
   className?: string;

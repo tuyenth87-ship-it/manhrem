@@ -211,9 +211,9 @@ export const Navbar: React.FC<NavbarProps> = ({
       className="sticky top-0 z-40 bg-white/96 backdrop-blur-xl border-b border-[#E3DDD2] transition-colors"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between gap-8 h-16 sm:h-20">
+        <div className="flex items-center justify-between gap-2.5 md:gap-8 h-[60px] sm:h-20">
           {/* Mobile Left: Hamburger + Bespoke Brand Crest */}
-          <div className="flex items-center gap-3 md:hidden min-w-0">
+          <div className="flex items-center gap-2.5 sm:gap-3 md:hidden min-w-0">
             <button
               type="button"
               onClick={onOpenMobileMenu}
@@ -226,7 +226,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button
               type="button"
               onClick={onOpenLogoModal ? onOpenLogoModal : undefined}
-              className="hover:opacity-90 transition-opacity text-left cursor-pointer shrink-0"
+              className="hover:opacity-90 transition-opacity text-left cursor-pointer min-w-0"
               title="Xem & tải biểu trưng thương hiệu Ngọc Tuyến – Tuyến Hoa"
             >
               <BrandLogo variant="nav-mobile" />
@@ -337,7 +337,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button
               type="button"
               onClick={onOpenCart}
-              className="btn-luxury-primary relative flex items-center justify-center gap-2 min-h-[40px] px-4 sm:px-5 py-2 text-xs sm:text-[13px] font-medium tracking-[0.02em] rounded-md active:scale-98 whitespace-nowrap shrink-0 cursor-pointer"
+              className="btn-luxury-primary relative flex items-center justify-center gap-1.5 sm:gap-2 min-h-[40px] px-3 sm:px-5 py-2 text-xs sm:text-[13px] font-medium tracking-[0.02em] rounded-md active:scale-98 whitespace-nowrap shrink-0 cursor-pointer"
               aria-label="Xem giỏ hàng"
             >
               <ShoppingBag className="w-4 h-4 text-[#DFB96E]" />

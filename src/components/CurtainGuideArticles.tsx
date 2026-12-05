@@ -504,7 +504,7 @@ export const CurtainGuideArticles: React.FC<CurtainGuideArticlesProps> = ({
                 <div className="flex items-center gap-3 mb-3">
                   <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-400 shrink-0">
                     <img
-                      src="/assets/aistudio/1792658171075_1293093313519991016_1293093313519991016_0f9d66d4bfaa9005e2909eb62a753963_bebb2fef.jpg"
+                      src="/assets/aistudio/1792658171075_1293093313519991016_1293093313519991016_0f9d66d4bfaa9005e2909eb62a753963_bebb2fef.webp"
                       alt="Anh Tuyến"
                       className="w-full h-full object-cover object-top"
                     />

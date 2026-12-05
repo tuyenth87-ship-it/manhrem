@@ -52,26 +52,27 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-stone-900/60 backdrop-blur-xs flex items-end md:items-center justify-center p-0 md:p-6 animate-in fade-in duration-200">
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#0B261D]/65 backdrop-blur-xs flex items-end md:items-center justify-center p-0 md:p-6 animate-in fade-in duration-200">
       <div
-        className="relative bg-white w-full max-w-4xl rounded-t-3xl md:rounded-3xl shadow-2xl border border-stone-200 overflow-hidden flex flex-col max-h-[92vh] md:max-h-[90vh]"
+        className="relative bg-white w-full max-w-4xl rounded-t-2xl md:rounded-2xl shadow-2xl border border-[#DDD5C7] overflow-hidden flex flex-col max-h-[92dvh] md:max-h-[90vh]"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Mobile Drag Handle */}
-        <div className="w-12 h-1.5 bg-stone-300 rounded-full mx-auto my-2 md:hidden" />
+        <div className="w-12 h-1 bg-stone-300 rounded-full mx-auto my-2 md:hidden" />
 
         {/* Modal Top Bar */}
-        <div className="flex items-center justify-between px-4 sm:px-6 py-3 border-b border-stone-200 bg-stone-50/90">
+        <div className="flex items-center justify-between px-4 sm:px-6 py-3 border-b border-[#E3DDD2] bg-[#FAF7F2]">
           <div className="flex items-center gap-1.5 sm:gap-2 text-xs text-stone-600 font-medium truncate">
-            <span className="uppercase tracking-wider font-bold text-amber-950 shrink-0">{product.brand}</span>
+            <span className="uppercase tracking-wider font-bold text-[#842029] shrink-0">{product.brand}</span>
             <span aria-hidden="true">·</span>
-            <span className="truncate">{product.subCategory}</span>
+            <span className="truncate text-[#11382B]">{product.subCategory}</span>
           </div>
 
           <button
             type="button"
             onClick={onClose}
-            className="w-8 h-8 rounded-full bg-stone-200/80 hover:bg-stone-300 text-stone-700 flex items-center justify-center transition-colors shrink-0"
+            aria-label="Đóng chi tiết sản phẩm"
+            className="min-w-[38px] min-h-[38px] rounded-full bg-white border border-[#E3DDD2] hover:bg-[#11382B] hover:text-[#FAF7F2] text-[#11382B] flex items-center justify-center transition-colors shrink-0 cursor-pointer"
           >
             <X className="w-4 h-4" />
           </button>
@@ -173,10 +174,10 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                 </div>
 
                 {/* Price Box */}
-                <div className="p-3.5 sm:p-4 bg-stone-50 rounded-2xl border border-stone-200 flex items-baseline justify-between">
+                <div className="p-3.5 sm:p-4 bg-[#FAF7F2] rounded-xl border border-[#E3DDD2] flex items-baseline justify-between">
                   <div>
                     <div className="text-[11px] text-stone-500">Giá niêm yết công khai:</div>
-                    <div className="text-2xl sm:text-3xl font-bold text-amber-950 font-mono tabular-nums">
+                    <div className="text-2xl sm:text-3xl font-bold text-[#842029] font-mono tabular-nums">
                       {activeVariant.price.toLocaleString('vi-VN')}{' '}
                       <span className="text-sm font-sans font-normal text-stone-500">đ</span>
                     </div>
@@ -193,7 +194,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
 
                 {/* Variant Options Selector */}
                 <div>
-                  <label className="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-2">
+                  <label className="block text-xs font-bold uppercase tracking-wider text-[#11382B] mb-2">
                     Chọn kích thước &amp; quy cách:
                   </label>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -202,14 +203,14 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                         key={v.id}
                         type="button"
                         onClick={() => setSelectedVariantIndex(idx)}
-                        className={`p-2.5 sm:p-3 text-left rounded-xl border text-xs font-medium transition-all min-h-[44px] ${
+                        className={`p-2.5 sm:p-3 text-left rounded-lg border text-xs font-medium transition-all min-h-[44px] cursor-pointer ${
                           selectedVariantIndex === idx
-                            ? 'border-amber-800 bg-amber-50/80 text-amber-950 font-bold shadow-xs'
-                            : 'border-stone-200 hover:border-stone-300 text-stone-700 bg-white'
+                            ? 'border-[#11382B] bg-[#FAF7F2] text-[#11382B] font-bold shadow-xs ring-1 ring-[#C59643]/50'
+                            : 'border-[#E3DDD2] hover:border-[#C59643] text-stone-700 bg-white'
                         }`}
                       >
-                        <div className="font-semibold text-stone-900">{v.name}</div>
-                        <div className="text-amber-900 font-mono tabular-nums mt-0.5">
+                        <div className="font-semibold text-[#11382B]">{v.name}</div>
+                        <div className="text-[#842029] font-mono tabular-nums mt-0.5">
                           {v.price.toLocaleString('vi-VN')} đ
                         </div>
                       </button>
@@ -285,21 +286,21 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
         </div>
 
         {/* Sticky Mobile Bottom Buy Bar (Natural Thumb Reach) */}
-        <div className="fixed md:static bottom-0 left-0 right-0 z-30 p-3 sm:p-4 bg-white/95 backdrop-blur-md border-t border-stone-200 shadow-xl flex items-center gap-2">
+        <div className="fixed md:static bottom-0 left-0 right-0 z-30 p-3 sm:p-4 bg-[#FAF7F2]/96 backdrop-blur-md border-t border-[#E3DDD2] shadow-xl flex items-center gap-2 pb-safe">
           {/* Direct call button on mobile */}
           <a
             href={`tel:${STORE_INFO.hotline}`}
-            className="md:hidden min-w-[48px] min-h-[48px] rounded-2xl bg-amber-100 text-amber-900 flex items-center justify-center shrink-0 border border-amber-300"
+            className="md:hidden min-w-[48px] min-h-[48px] rounded-xl bg-white text-[#842029] flex items-center justify-center shrink-0 border border-[#DFD6C3]"
             title="Gọi tư vấn"
           >
-            <PhoneCall className="w-5 h-5 text-amber-800" />
+            <PhoneCall className="w-5 h-5 text-[#842029]" />
           </a>
 
           {/* Add to Cart button */}
           <button
             type="button"
             onClick={handleAddToCart}
-            className="flex-1 min-h-[48px] py-2.5 px-3 border border-stone-800 text-stone-900 hover:bg-stone-100 rounded-2xl text-xs sm:text-sm font-semibold transition-colors flex items-center justify-center gap-1.5"
+            className="btn-luxury-outline flex-1 min-h-[48px] py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold flex items-center justify-center gap-1.5 cursor-pointer"
           >
             {isAdded ? <Check className="w-4 h-4 text-emerald-600" /> : null}
             <span>{isAdded ? 'Đã thêm!' : 'Thêm Vào Giỏ'}</span>
@@ -309,7 +310,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
           <button
             type="button"
             onClick={handleBuyNow}
-            className="flex-1 min-h-[48px] py-2.5 px-3 bg-stone-900 hover:bg-stone-800 active:bg-stone-950 text-white rounded-2xl text-xs sm:text-sm font-semibold transition-colors shadow-md flex items-center justify-center gap-1.5"
+            className="btn-luxury-primary flex-1 min-h-[48px] py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold shadow-md flex items-center justify-center gap-1.5 cursor-pointer"
           >
             <span>Mua Ngay</span>
           </button>

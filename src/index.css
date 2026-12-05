@@ -188,6 +188,11 @@
   transform-origin: left center;
 }
 
+/* Safe area bottom padding for notched iOS/Android mobile screens */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
 /* Architectural Gallery Card with Subtle Lift & Emerald-Gold Hairline Shift */
 .luxury-card {
   background-color: #FFFFFF;
@@ -199,11 +204,13 @@
               background-color 0.32s var(--ease-luxury);
 }
 
-.luxury-card:hover {
-  transform: translateY(-4px);
-  border-color: #C59643;
-  box-shadow: 0 24px 48px -22px rgba(17, 56, 43, 0.16),
-              0 4px 14px -4px rgba(197, 150, 67, 0.12);
+@media (hover: hover) {
+  .luxury-card:hover {
+    transform: translateY(-4px);
+    border-color: #C59643;
+    box-shadow: 0 24px 48px -22px rgba(17, 56, 43, 0.16),
+                0 4px 14px -4px rgba(197, 150, 67, 0.12);
+  }
 }
 
 /* Primary Imperial Emerald Button with Silky Imperial Burgundy Liquid Sweep on Hover */

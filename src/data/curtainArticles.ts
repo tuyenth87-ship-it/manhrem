@@ -53,51 +53,51 @@ export const CURTAIN_ARTICLES: CurtainArticle[] = [
     badgeColor: 'bg-sky-700 text-white',
     title: 'Màn Khung Cao Cấp Tuyến Hoa Đồng Giá 1.000.000đ / 1 Bộ (Rộng 1,8m × Dài 2,0m) & Đặc Sản Tương Ngọc Tuyến Thủ Công',
     subtitle: 'Trọn bộ 4 mẫu màn khung inox ròng rọc / gấp gọn thêu hoa cao cấp kích thước chuẩn Rộng 1,8m × Dài 2,0m giá đúng 1.000.000đ/bộ cả công lắp đặt, cùng Đặc sản Tương Ngọc Tuyến truyền thống đóng chai thủy tinh 500ml.',
-    primaryImage: '/assets/aistudio/IMG_4550_18a407c3.JPG',
+    primaryImage: '/assets/aistudio/IMG_4550_18a407c3.webp',
     primaryImageCaption: 'Mã MK-TH-01: Màn khung ròng rọc cao cấp màu xanh dương thêu hoa mai trắng & chân diềm ren vàng đồng hoàng gia – Giá đúng 1.000.000đ / 1 bộ (Rộng 1,8m × Dài 2,0m).',
     galleryImages: [
       {
-        src: '/assets/aistudio/IMG_4551_a163b8cb.JPG',
+        src: '/assets/aistudio/IMG_4551_a163b8cb.webp',
         caption: 'Mã MK-TH-02: Màn khung màu tím Huế lãng mạn thêu hoa hồng kem phối ren trắng – 1.000.000đ/bộ (Rộng 1,8m × Dài 2,0m).',
       },
       {
-        src: '/assets/aistudio/IMG_4552_1e188f79.JPG',
+        src: '/assets/aistudio/IMG_4552_1e188f79.webp',
         caption: 'Mã MK-TH-03: Combo Màn khung xanh lam phối ren trắng (1.000.000đ/bộ 1,8m×2m) & Rèm vải cửa sổ màu ghi xám cản nắng (600.000đ/m).',
       },
       {
-        src: '/assets/aistudio/IMG_4553_3bdc7af1.JPG',
+        src: '/assets/aistudio/IMG_4553_3bdc7af1.webp',
         caption: 'Mã MK-TH-04: Combo 3 món phòng ngủ: Màn khung xanh cốm viền vàng (1.000.000đ/bộ 1,8m×2m) + Đệm bông ép gấp 3 + Rèm cửa sổ.',
       },
       {
-        src: '/assets/aistudio/Bao_b__t__ng_Ng_c_Tuy_n_th__c_ng_b04e6f94.png',
+        src: '/assets/aistudio/Bao_b__t__ng_Ng_c_Tuy_n_th__c_ng_b04e6f94.webp',
         caption: 'Mã TNT-500ML: Chai Tương Ngọc Tuyến thủ công truyền thống 500ml nắp kín niêm phong an toàn thực phẩm (65.000đ/chai).',
       },
       {
-        src: '/assets/aistudio/B_ng_Qu_ng_C_o_T__ng_Ng_c_Tuy_n__m__p_86dbb55c.png',
+        src: '/assets/aistudio/B_ng_Qu_ng_C_o_T__ng_Ng_c_Tuy_n__m__p_86dbb55c.webp',
         caption: 'Mã TNT-STORY-01: Bảng quy trình 9 bước ủ chượp Tương đậu nành & cơm nếp mốc tự nhiên trong chum sành truyền thống Ngọc Tuyến.',
       },
       {
-        src: '/assets/aistudio/_nh_ChatGPT_14_17_01_23_thg_10__2026_0ef46668.png',
+        src: '/assets/aistudio/_nh_ChatGPT_14_17_01_23_thg_10__2026_0ef46668.webp',
         caption: 'Mã TNT-STORY-02: Bảng quảng cáo Tương & Nước chấm cổ truyền Ngọc Tuyến – Đậm đà bữa cơm gia đình Việt (0344.727.528).',
       },
       {
-        src: '/assets/aistudio/Gemini_Generated_Image_a02k7ha02k7ha02k_8ab38dbe.png',
+        src: '/assets/aistudio/Gemini_Generated_Image_a02k7ha02k7ha02k_8ab38dbe.webp',
         caption: 'Mã TNT-GIFT-750: Bình Tương Ngọc Tuyến Gia Truyền dáng lục giác chạm chữ Thọ bọc giấy Kraft thủ công (120.000đ/bình 750ml).',
       },
       {
-        src: '/assets/aistudio/Gemini_Generated_Image_ft96peft96peft96_a2a207a7.png',
+        src: '/assets/aistudio/Gemini_Generated_Image_ft96peft96peft96_a2a207a7.webp',
         caption: 'Mã CT-BT-01: Công trình biệt thự tân cổ điển 3 tầng hồ cá Koi lắp trọn gói Rèm vải hoàng gia (600k/m) & Màn khung phòng ngủ (1Tr/bộ).',
       },
       {
-        src: '/assets/aistudio/20261023_112522_44728187.jpg',
+        src: '/assets/aistudio/20261023_112522_44728187.webp',
         caption: 'Mã CT-BT-02: Khảo sát đo đạc thực tế biệt thự tân cổ điển trắng đang hoàn thiện tại Chợ Ngăm, Đại Cường, Ứng Hòa.',
       },
       {
-        src: '/assets/aistudio/20261023_112551_27542eea.jpg',
+        src: '/assets/aistudio/20261023_112551_27542eea.webp',
         caption: 'Mã CT-BT-03: Hình ảnh thực tế cửa hàng Chăn Ga Gối Đệm & tòa biệt thự tân cổ điển trắng tại khu vực Chợ Ngăm – Ứng Hòa.',
       },
       {
-        src: '/assets/aistudio/Gemini_Generated_Image_uzr9k0uzr9k0uzr9_704694ed.png',
+        src: '/assets/aistudio/Gemini_Generated_Image_uzr9k0uzr9k0uzr9_704694ed.webp',
         caption: 'Mã DV-NT-01: Đội xe bán tải Ngọc Tuyến chuyên chở và giao lắp miễn phí Màn khung 1Tr, Đệm bông ép & Rèm cửa tận nhà.',
       },
     ],
@@ -165,51 +165,51 @@ export const CURTAIN_ARTICLES: CurtainArticle[] = [
     badgeColor: 'bg-amber-600 text-white',
     title: 'Rèm Vải Chống Nắng Cao Cấp Tuyến Hoa – Đồng Giá 600.000đ / Mét Ngang (Cả Công Thi Công Lắp Đặt)',
     subtitle: 'Trọn gói vải gấm dệt 3 lớp cản sáng 100%, thanh suốt hợp kim mạ vàng / ray âm trần tĩnh âm, độ nhún 2.5m vải và miễn phí 100% công thợ lắp đặt tận nhà.',
-    primaryImage: '/assets/aistudio/IMG_5314_ae0205c4.PNG',
+    primaryImage: '/assets/aistudio/IMG_5314_ae0205c4.webp',
     primaryImageCaption: 'Anh Tuyến – Chủ cửa hàng Chăn Ga Gối Đệm & Mành Rèm Tuyến Hoa trực tiếp nghiệm thu bàn giao bộ rèm vải chống nắng màu ghi xám trọn gói 600.000đ/m ngang cả công lắp đặt.',
     galleryImages: [
       {
-        src: '/assets/aistudio/IMG_5312_c3f3e101.PNG',
+        src: '/assets/aistudio/IMG_5312_c3f3e101.webp',
         caption: 'Rèm Tuyến Hoa - Đẳng cấp được khẳng định: Bộ rèm vải ghi trầm lắp trang nghiêm cạnh ban thờ gia tiên và sập gụ chiếu cói.',
       },
       {
-        src: '/assets/aistudio/IMG_5310_8f861c11.JPG',
+        src: '/assets/aistudio/IMG_5310_8f861c11.webp',
         caption: 'Không gian biệt thự hiện đại lắp hệ rèm vải 2 lớp màu kem sữa (Cream Beige) full tường kịch trần sang trọng.',
       },
       {
-        src: '/assets/aistudio/IMG_5293_ff6844ca.JPG',
+        src: '/assets/aistudio/IMG_5293_ff6844ca.webp',
         caption: 'Phòng khách bàn ghế gỗ gụ truyền thống kết hợp rèm vải cản nắng xanh ghi và lớp voan trắng thêu hoa nghệ thuật.',
       },
       {
-        src: '/assets/aistudio/IMG_5304_60468f41.JPG',
+        src: '/assets/aistudio/IMG_5304_60468f41.webp',
         caption: 'Rèm vải gấm nâu đồng phối viền thổ cẩm cổ điển lắp hộc âm trần thạch cao có đèn LED hắt ấm cúng.',
       },
       {
-        src: '/assets/aistudio/IMG_5306_e08d9303.JPG',
+        src: '/assets/aistudio/IMG_5306_e08d9303.webp',
         caption: 'Rèm cửa sổ 2 cánh màu ghi phối cổ vàng đồng hoàng gia và thanh suốt hợp kim mạ vàng (trọn gói 600k/m ngang).',
       },
       {
-        src: '/assets/aistudio/IMG_5282_af0ccdef.JPG',
+        src: '/assets/aistudio/IMG_5282_af0ccdef.webp',
         caption: 'Rèm vải 2 lớp (vải bố ghi xám + voan lụa trắng) lắp âm trần phòng ngủ master hiện đại.',
       },
       {
-        src: '/assets/aistudio/IMG_5290_021aafcc.JPG',
+        src: '/assets/aistudio/IMG_5290_021aafcc.webp',
         caption: 'Hệ rèm vải phối 2 tông màu xanh cổ vịt và ghi sáng lắp cho Spa dưỡng sinh & thẩm mỹ viện.',
       },
       {
-        src: '/assets/aistudio/IMG_5280_3a33f457.JPG',
+        src: '/assets/aistudio/IMG_5280_3a33f457.webp',
         caption: 'Rèm vải cản sáng tuyệt đối 100% lắp âm trần phòng ngủ khi kéo kín toàn bộ cửa.',
       },
       {
-        src: '/assets/aistudio/IMG_5281_6e8b018d.JPG',
+        src: '/assets/aistudio/IMG_5281_6e8b018d.webp',
         caption: 'Cận cảnh từng múi sóng rèm định hình suôn thẳng đều tăm tắp từ trần xuống sàn.',
       },
       {
-        src: '/assets/aistudio/IMG_5305_f2f0bb33.JPG',
+        src: '/assets/aistudio/IMG_5305_f2f0bb33.webp',
         caption: 'Cận cảnh góc nhìn từ dưới lên sóng rèm gấm nâu đồng phối viền kim tuyến sắc sảo.',
       },
       {
-        src: '/assets/aistudio/IMG_5291_d4e47963.JPG',
+        src: '/assets/aistudio/IMG_5291_d4e47963.webp',
         caption: 'Rèm vải 1 lớp màu ghi đậm lắp hộc âm trần cho cửa sổ khung nhôm kính lớn.',
       },
     ],
@@ -291,15 +291,15 @@ export const CURTAIN_ARTICLES: CurtainArticle[] = [
     badgeColor: 'bg-indigo-600 text-white',
     title: 'Rèm Cầu Vồng Hàn Quốc Modero: Giải Pháp Hoàn Hảo Cho Cửa Sổ Phòng Ngủ, Phòng Trẻ & Phòng Làm Việc',
     subtitle: 'Thiết kế thông minh 2 lớp so le lấy sáng 0% - 100%, lọt lòng khung bao cửa gọn gàng, không vướng nan inox bảo vệ.',
-    primaryImage: '/assets/aistudio/1792619301615_1293093313519991016_1293093313519991016_001b83f41e2f124f06dffb5c9042fba8_3768728a.jpg',
+    primaryImage: '/assets/aistudio/1792619301615_1293093313519991016_1293093313519991016_001b83f41e2f124f06dffb5c9042fba8_3768728a.webp',
     primaryImageCaption: 'Công trình thực tế: Bộ rèm cầu vồng Modero màu ghi bạc lắp đặt chuẩn xác bên trong khung cửa sổ inox tại Trầm Lộng, Ứng Hòa. Kéo êm ru, cản sáng 95%.',
     galleryImages: [
       {
-        src: '/assets/aistudio/1792619301743_1293093313519991016_1293093313519991016_c3b884b0135e24592fd618ad629e07fd_9004b446.jpg',
+        src: '/assets/aistudio/1792619301743_1293093313519991016_1293093313519991016_c3b884b0135e24592fd618ad629e07fd_9004b446.webp',
         caption: 'Hệ thống rèm cầu vồng lắp dọc hành lang cầu thang và giếng trời tầng 2.',
       },
       {
-        src: '/assets/aistudio/1792658171296_1293093313519991016_1293093313519991016_f85acd8d91ec951798f3b410a5744ecc_-_Copy_-_Copy_78dd3953.jpg',
+        src: '/assets/aistudio/1792658171296_1293093313519991016_1293093313519991016_f85acd8d91ec951798f3b410a5744ecc_-_Copy_-_Copy_78dd3953.webp',
         caption: 'Kiểm tra độ khít của hộp máng rèm cầu vồng với nan bảo vệ cửa sổ.',
       },
     ],
@@ -375,15 +375,15 @@ export const CURTAIN_ARTICLES: CurtainArticle[] = [
     badgeColor: 'bg-emerald-700 text-white',
     title: 'Vách Ngăn & Rèm Tổ Ong Cản Nhiệt Điều Hòa: Tiết Kiệm Đến 40% Tiền Điện, Ngăn Phòng Thông Minh',
     subtitle: 'Cấu trúc nếp gấp tổ ong tráng bạc kép cách nhiệt, ngăn hơi lạnh điều hòa thoát ra cầu thang, kéo mở nhẹ nhàng, xếp gọn sát tường.',
-    primaryImage: '/assets/aistudio/1792658171075_1293093313519991016_1293093313519991016_0f9d66d4bfaa9005e2909eb62a753963_bebb2fef.jpg',
+    primaryImage: '/assets/aistudio/1792658171075_1293093313519991016_1293093313519991016_0f9d66d4bfaa9005e2909eb62a753963_bebb2fef.webp',
     primaryImageCaption: 'Anh Tuyến nghiệm thu thực tế vách rèm tổ ong màu ghi than chì cản nhiệt điều hòa ngăn phòng khách và cầu thang tại nhà khách hàng huyện Ứng Hòa.',
     galleryImages: [
       {
-        src: '/assets/aistudio/1792658171183_1293093313519991016_1293093313519991016_10108ab564c8fb6ade925f6a8e609889_1971346a.jpg',
+        src: '/assets/aistudio/1792658171183_1293093313519991016_1293093313519991016_10108ab564c8fb6ade925f6a8e609889_1971346a.webp',
         caption: 'Tư vấn giải pháp rèm tổ ong kết hợp lưới chống muỗi 2 trong 1 qua điện thoại.',
       },
       {
-        src: '/assets/aistudio/1792619301814_1293093313519991016_1293093313519991016_7660cb9abb659911e5fe3cd71a7f60bb_2e6c2394.jpg',
+        src: '/assets/aistudio/1792619301814_1293093313519991016_1293093313519991016_7660cb9abb659911e5fe3cd71a7f60bb_2e6c2394.webp',
         caption: 'Không gian sống thoáng đãng khi rèm tổ ong được xếp gọn lại sát mép tường.',
       },
     ],
@@ -459,15 +459,15 @@ export const CURTAIN_ARTICLES: CurtainArticle[] = [
     badgeColor: 'bg-teal-700 text-white',
     title: 'Cửa Lưới Chống Muỗi Xếp Ly: Ngăn 100% Muỗi & Côn Trùng, Đón Gió Mát Lành Tự Nhiên',
     subtitle: 'Lưới sợi thủy tinh phủ nhựa PP dẻo dai chống tia UV, ngăn muỗi dĩn và kiến ba khoang tuyệt đối mà nhà cửa luôn thông thoáng.',
-    primaryImage: '/assets/aistudio/1792658171183_1293093313519991016_1293093313519991016_10108ab564c8fb6ade925f6a8e609889_1971346a.jpg',
+    primaryImage: '/assets/aistudio/1792658171183_1293093313519991016_1293093313519991016_10108ab564c8fb6ade925f6a8e609889_1971346a.webp',
     primaryImageCaption: 'Anh Tuyến trực tiếp tiếp nhận cuộc gọi tư vấn khảo sát cửa lưới chống muỗi xếp ly bên khung cửa sổ tại nhà khách hàng Ứng Hòa.',
     galleryImages: [
       {
-        src: '/assets/aistudio/1792658171075_1293093313519991016_1293093313519991016_0f9d66d4bfaa9005e2909eb62a753963_bebb2fef.jpg',
+        src: '/assets/aistudio/1792658171075_1293093313519991016_1293093313519991016_0f9d66d4bfaa9005e2909eb62a753963_bebb2fef.webp',
         caption: 'Hệ cửa lưới có thể tích hợp cùng rèm tổ ong 2 trong 1 cực kỳ hiện đại.',
       },
       {
-        src: '/assets/aistudio/1792658171296_1293093313519991016_1293093313519991016_f85acd8d91ec951798f3b410a5744ecc_-_Copy_-_Copy_78dd3953.jpg',
+        src: '/assets/aistudio/1792658171296_1293093313519991016_1293093313519991016_f85acd8d91ec951798f3b410a5744ecc_-_Copy_-_Copy_78dd3953.webp',
         caption: 'Đo lọt lòng khuôn cửa nhôm để cửa lưới thẩm mỹ nhất.',
       },
     ],
@@ -543,15 +543,15 @@ export const CURTAIN_ARTICLES: CurtainArticle[] = [
     badgeColor: 'bg-purple-700 text-white',
     title: 'Rèm Tự Động Thông Minh Điều Khiển Remote & Smartphone: 1 Chạm Nâng Tầm Không Gian Sống',
     subtitle: 'Tích hợp động cơ điện êm ái dưới 30dB, điều khiển từ xa qua remote hoặc ứng dụng điện thoại, tự động đóng mở theo kịch bản thông minh.',
-    primaryImage: '/assets/aistudio/1792619301814_1293093313519991016_1293093313519991016_7660cb9abb659911e5fe3cd71a7f60bb_2e6c2394.jpg',
+    primaryImage: '/assets/aistudio/1792619301814_1293093313519991016_1293093313519991016_7660cb9abb659911e5fe3cd71a7f60bb_2e6c2394.webp',
     primaryImageCaption: 'Hệ thống rèm vải tự động thông minh được anh Tuyến lắp đặt và cài đặt đồng bộ remote điều khiển 1 chạm tại phòng khách thông tầng biệt thự Ứng Hòa.',
     galleryImages: [
       {
-        src: '/assets/aistudio/1792619301680_1293093313519991016_1293093313519991016_e1e1340b0c22b60107b156d2a1eeaa43_4fe9d601.jpg',
+        src: '/assets/aistudio/1792619301680_1293093313519991016_1293093313519991016_e1e1340b0c22b60107b156d2a1eeaa43_4fe9d601.webp',
         caption: 'Thanh ray điện thông minh truyền động dây curoa lõi thép kéo rèm vải 2 lớp mượt mà.',
       },
       {
-        src: '/assets/aistudio/1792658171296_1293093313519991016_1293093313519991016_f85acd8d91ec951798f3b410a5744ecc_-_Copy_-_Copy_78dd3953.jpg',
+        src: '/assets/aistudio/1792658171296_1293093313519991016_1293093313519991016_f85acd8d91ec951798f3b410a5744ecc_-_Copy_-_Copy_78dd3953.webp',
         caption: 'Khảo sát nguồn điện và vị trí giấu động cơ âm trần thẩm mỹ.',
       },
     ],

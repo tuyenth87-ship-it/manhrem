@@ -69,18 +69,18 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-stone-900/60 backdrop-blur-xs flex items-end md:items-center justify-center p-0 md:p-6 animate-in fade-in duration-200">
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#0B261D]/65 backdrop-blur-xs flex items-end md:items-center justify-center p-0 md:p-6 animate-in fade-in duration-200">
       <div
-        className="relative bg-white w-full max-w-2xl rounded-t-3xl md:rounded-3xl shadow-2xl border border-stone-200 overflow-hidden flex flex-col max-h-[94vh] md:max-h-[92vh]"
+        className="relative bg-white w-full max-w-2xl rounded-t-2xl md:rounded-2xl shadow-2xl border border-[#DDD5C7] overflow-hidden flex flex-col max-h-[94dvh] md:max-h-[92vh]"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Mobile Drag Indicator */}
-        <div className="w-12 h-1.5 bg-stone-300 rounded-full mx-auto my-2 md:hidden" />
+        <div className="w-12 h-1 bg-stone-300 rounded-full mx-auto my-2 md:hidden" />
 
         {/* Modal Header */}
-        <div className="flex items-center justify-between px-4 sm:px-6 py-3.5 border-b border-stone-200 bg-stone-50/90">
+        <div className="flex items-center justify-between px-4 sm:px-6 py-3.5 border-b border-[#E3DDD2] bg-[#FAF7F2]">
           <div>
-            <h2 className="text-base sm:text-lg font-bold text-stone-900">
+            <h2 className="text-base sm:text-lg font-editorial font-semibold text-[#11382B]">
               {placedOrder ? 'Xác Nhận Đơn Hàng' : 'Đặt Hàng & Giao Tận Nhà'}
             </h2>
             <p className="text-[11px] sm:text-xs text-stone-500">
@@ -90,7 +90,8 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            className="w-8 h-8 rounded-full bg-stone-200/80 hover:bg-stone-300 text-stone-700 flex items-center justify-center transition-colors shrink-0"
+            aria-label="Đóng cửa sổ đặt hàng"
+            className="min-w-[38px] min-h-[38px] rounded-full bg-white border border-[#E3DDD2] hover:bg-[#11382B] hover:text-[#FAF7F2] text-[#11382B] flex items-center justify-center transition-colors shrink-0 cursor-pointer"
           >
             <X className="w-4 h-4" />
           </button>
@@ -191,59 +192,59 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
               {/* Inputs */}
               <div className="space-y-3.5">
                 <div>
-                  <label className="block text-xs font-semibold text-stone-700 mb-1">
-                    Họ và tên của bạn <span className="text-rose-500">*</span>
+                  <label className="block text-xs font-semibold text-[#11382B] mb-1">
+                    Họ và tên của bạn <span className="text-[#842029]">*</span>
                   </label>
                   <div className="relative">
-                    <User className="w-4 h-4 text-stone-400 absolute left-3 top-3" />
+                    <User className="w-4 h-4 text-[#842029] absolute left-3 top-3.5" />
                     <input
                       type="text"
                       value={customer.fullName}
                       onChange={(e) => setCustomer({ ...customer, fullName: e.target.value })}
                       placeholder="Nguyễn Văn Tuấn"
-                      className="w-full pl-9 pr-3 py-2.5 text-xs sm:text-sm bg-white rounded-xl border border-stone-300 min-h-[44px] focus:outline-hidden focus:border-amber-800"
+                      className="w-full pl-9 pr-3 py-2.5 text-base sm:text-sm bg-white rounded-xl border border-[#DDD5C7] min-h-[44px] focus:outline-hidden focus:border-[#11382B]"
                     />
                   </div>
                   {errors.fullName && <p className="text-xs text-rose-600 mt-1">{errors.fullName}</p>}
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-stone-700 mb-1">
-                    Số điện thoại nhận hàng <span className="text-rose-500">*</span>
+                  <label className="block text-xs font-semibold text-[#11382B] mb-1">
+                    Số điện thoại nhận hàng <span className="text-[#842029]">*</span>
                   </label>
                   <div className="relative">
-                    <Phone className="w-4 h-4 text-stone-400 absolute left-3 top-3" />
+                    <Phone className="w-4 h-4 text-[#842029] absolute left-3 top-3.5" />
                     <input
                       type="tel"
                       inputMode="tel"
                       value={customer.phone}
                       onChange={(e) => setCustomer({ ...customer, phone: e.target.value })}
                       placeholder="0988xxxxxx"
-                      className="w-full pl-9 pr-3 py-2.5 text-xs sm:text-sm bg-white rounded-xl border border-stone-300 font-mono min-h-[44px] focus:outline-hidden focus:border-amber-800"
+                      className="w-full pl-9 pr-3 py-2.5 text-base sm:text-sm bg-white rounded-xl border border-[#DDD5C7] font-mono min-h-[44px] focus:outline-hidden focus:border-[#11382B]"
                     />
                   </div>
                   {errors.phone && <p className="text-xs text-rose-600 mt-1">{errors.phone}</p>}
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-stone-700 mb-1">
-                    Địa chỉ (Thôn / Xóm / Phố / Xã) <span className="text-rose-500">*</span>
+                  <label className="block text-xs font-semibold text-[#11382B] mb-1">
+                    Địa chỉ (Thôn / Xóm / Phố / Xã) <span className="text-[#842029]">*</span>
                   </label>
                   <div className="relative">
-                    <MapPin className="w-4 h-4 text-stone-400 absolute left-3 top-3" />
+                    <MapPin className="w-4 h-4 text-[#842029] absolute left-3 top-3.5" />
                     <input
                       type="text"
                       value={customer.address}
                       onChange={(e) => setCustomer({ ...customer, address: e.target.value })}
                       placeholder="Xóm 3, Thôn Thái Hòa, gần UBND Xã, Chợ Cháy..."
-                      className="w-full pl-9 pr-3 py-2.5 text-xs sm:text-sm bg-white rounded-xl border border-stone-300 min-h-[44px] focus:outline-hidden focus:border-amber-800"
+                      className="w-full pl-9 pr-3 py-2.5 text-base sm:text-sm bg-white rounded-xl border border-[#DDD5C7] min-h-[44px] focus:outline-hidden focus:border-[#11382B]"
                     />
                   </div>
                   {errors.address && <p className="text-xs text-rose-600 mt-1">{errors.address}</p>}
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-stone-700 mb-1">
+                  <label className="block text-xs font-semibold text-[#11382B] mb-1">
                     Ghi chú thêm:
                   </label>
                   <input
@@ -251,7 +252,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                     value={customer.notes}
                     onChange={(e) => setCustomer({ ...customer, notes: e.target.value })}
                     placeholder="Giao buổi chiều, mang thước đo thêm..."
-                    className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-white rounded-xl border border-stone-300 min-h-[44px] focus:outline-hidden focus:border-amber-800"
+                    className="w-full px-3.5 py-2.5 text-base sm:text-sm bg-white rounded-xl border border-[#DDD5C7] min-h-[44px] focus:outline-hidden focus:border-[#11382B]"
                   />
                 </div>
               </div>
@@ -329,13 +330,13 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
               </div>
 
               {/* Submit CTA */}
-              <div className="pt-2">
+              <div className="pt-2 pb-safe">
                 <button
                   type="submit"
-                  className="w-full min-h-[48px] flex items-center justify-center gap-2 py-3 px-4 bg-stone-900 hover:bg-stone-800 active:bg-stone-950 text-white rounded-2xl text-xs sm:text-sm font-semibold transition-all shadow-md"
+                  className="btn-luxury-primary w-full min-h-[48px] flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-xs sm:text-sm font-semibold shadow-md cursor-pointer"
                 >
                   <span>Hoàn Tất Đặt Hàng ({totalAmount.toLocaleString('vi-VN')} đ)</span>
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-4 h-4 text-[#DFB96E]" />
                 </button>
               </div>
             </form>

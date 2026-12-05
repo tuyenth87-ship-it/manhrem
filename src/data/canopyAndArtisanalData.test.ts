@@ -70,12 +70,12 @@ test('Deduplication removes all duplicate primary and secondary images across al
       // Verify known byte-for-byte duplicate files are excluded
       assert.ok(
         !post.secondaryImages.includes(
-          '/assets/aistudio/Gemini_Generated_Image_v2fukev2fukev2fu__1__6f3f19ae.png'
+          '/assets/aistudio/Gemini_Generated_Image_v2fukev2fukev2fu__1__6f3f19ae.webp'
         )
       );
       assert.ok(
         !post.secondaryImages.includes(
-          '/assets/aistudio/Gemini_Generated_Image_v2fukev2fukev2fu__2__6f3f19ae.png'
+          '/assets/aistudio/Gemini_Generated_Image_v2fukev2fukev2fu__2__6f3f19ae.webp'
         )
       );
     }
@@ -98,7 +98,7 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.equal(nmNt01?.numericPrice, 600000);
   assert.equal(
     nmNt01?.imageUrl,
-    '/assets/aistudio/Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.png'
+    '/assets/aistudio/Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.webp'
   );
   assert.equal(Object.keys(nmNt01?.imageCaptions || {}).length, 1);
 
@@ -107,7 +107,7 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.equal(tntXuong01?.numericPrice, 65000);
   assert.equal(
     tntXuong01?.imageUrl,
-    '/assets/aistudio/X__ng_t__ng_Ng_c_Tuy_n_truy_n_th_ng_196aaa5d.png'
+    '/assets/aistudio/X__ng_t__ng_Ng_c_Tuy_n_truy_n_th_ng_196aaa5d.webp'
   );
   assert.equal(Object.keys(tntXuong01?.imageCaptions || {}).length, 1);
 
@@ -117,7 +117,7 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.equal(skNt01?.numericPrice, 380000);
   assert.equal(
     skNt01?.imageUrl,
-    '/assets/aistudio/S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.png'
+    '/assets/aistudio/S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.webp'
   );
   assert.equal(Object.keys(skNt01?.imageCaptions || {}).length, 1);
 
@@ -126,7 +126,7 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.equal(srNt03?.numericPrice, 1000000);
   assert.equal(
     srNt03?.imageUrl,
-    '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.png'
+    '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.webp'
   );
   assert.equal(srNt03?.secondaryImages?.length, 2);
   assert.equal(Object.keys(srNt03?.imageCaptions || {}).length, 3);
@@ -135,14 +135,14 @@ test('All annotated products have market price tiers, visual annotations, specs,
   const cglJc01 = getCanopyProductById('CGL-JC-01');
   assert.ok(cglJc01);
   assert.equal(cglJc01?.numericPrice, 1250000);
-  assert.equal(cglJc01?.imageUrl, '/assets/aistudio/IMG_9507_1503f7a8.JPG');
+  assert.equal(cglJc01?.imageUrl, '/assets/aistudio/IMG_9507_1503f7a8.webp');
   assert.equal(cglJc01?.secondaryImages?.length, 11);
   assert.equal(Object.keys(cglJc01?.imageCaptions || {}).length, 12);
 
   const cglJc02 = getCanopyProductById('CGL-JC-02');
   assert.ok(cglJc02);
   assert.equal(cglJc02?.numericPrice, 1250000);
-  assert.equal(cglJc02?.imageUrl, '/assets/aistudio/IMG_9519_10ba7414.JPG');
+  assert.equal(cglJc02?.imageUrl, '/assets/aistudio/IMG_9519_10ba7414.webp');
   assert.equal(cglJc02?.secondaryImages?.length, 9);
   assert.equal(Object.keys(cglJc02?.imageCaptions || {}).length, 10);
 
@@ -150,24 +150,24 @@ test('All annotated products have market price tiers, visual annotations, specs,
   const delNt01 = getCanopyProductById('DEL-NT-01');
   assert.ok(delNt01);
   assert.equal(delNt01?.numericPrice, 3350000);
-  assert.equal(delNt01?.imageUrl, '/assets/aistudio/DEL_NT_01_dem_lo_xo_elan_vip_elannova_vimatt_hd.jpg');
+  assert.equal(delNt01?.imageUrl, '/assets/aistudio/DEL_NT_01_dem_lo_xo_elan_vip_elannova_vimatt_hd.webp');
   assert.equal(delNt01?.secondaryImages?.length, 12);
-  assert.ok(delNt01?.secondaryImages?.includes('/assets/aistudio/IMG_9328_elan_vip_iii_phong_ngu_hd.jpg'));
-  assert.ok(delNt01?.secondaryImages?.includes('/assets/aistudio/IMG_9330_elannova_lien_ket_phong_ngu_hd.jpg'));
-  assert.ok(!delNt01?.secondaryImages?.includes('/assets/aistudio/IMG_9341_94ed9ffe.JPG'));
+  assert.ok(delNt01?.secondaryImages?.includes('/assets/aistudio/IMG_9328_elan_vip_iii_phong_ngu_hd.webp'));
+  assert.ok(delNt01?.secondaryImages?.includes('/assets/aistudio/IMG_9330_elannova_lien_ket_phong_ngu_hd.webp'));
+  assert.ok(!delNt01?.secondaryImages?.includes('/assets/aistudio/IMG_9341_94ed9ffe.webp'));
   assert.equal(Object.keys(delNt01?.imageCaptions || {}).length, 13);
 
   const delNt02 = getCanopyProductById('DEL-NT-02');
   assert.ok(delNt02);
   assert.equal(delNt02?.numericPrice, 1950000);
-  assert.equal(delNt02?.imageUrl, '/assets/aistudio/DEL_NT_02_dem_nano_foam_bong_ep_see_elan_hd.jpg');
+  assert.equal(delNt02?.imageUrl, '/assets/aistudio/DEL_NT_02_dem_nano_foam_bong_ep_see_elan_hd.webp');
   assert.equal(delNt02?.secondaryImages?.length, 7);
   assert.equal(Object.keys(delNt02?.imageCaptions || {}).length, 8);
 
   const gdtNt01 = getCanopyProductById('GDT-NT-01');
   assert.ok(gdtNt01);
   assert.equal(gdtNt01?.numericPrice, 65000);
-  assert.equal(gdtNt01?.imageUrl, '/assets/aistudio/GDT_NT_01_giay_dan_tuong_ngoc_tuyen_bang_gia_hd.jpg');
+  assert.equal(gdtNt01?.imageUrl, '/assets/aistudio/GDT_NT_01_giay_dan_tuong_ngoc_tuyen_bang_gia_hd.webp');
   assert.equal(gdtNt01?.secondaryImages?.length, 5);
   assert.equal(Object.keys(gdtNt01?.imageCaptions || {}).length, 6);
 
@@ -175,14 +175,14 @@ test('All annotated products have market price tiers, visual annotations, specs,
   const mtTc05 = getCanopyProductById('MT-TC-05');
   assert.ok(mtTc05);
   assert.equal(mtTc05?.numericPrice, 300000);
-  assert.equal(mtTc05?.imageUrl, '/assets/aistudio/MT_TC_05_tam_lien_khung_trien_long_chim_hd.jpg');
+  assert.equal(mtTc05?.imageUrl, '/assets/aistudio/MT_TC_05_tam_lien_khung_trien_long_chim_hd.webp');
   assert.equal(mtTc05?.secondaryImages?.length, 6);
   assert.equal(Object.keys(mtTc05?.imageCaptions || {}).length, 7);
 
   const mtTc06 = getCanopyProductById('MT-TC-06');
   assert.ok(mtTc06);
   assert.equal(mtTc06?.numericPrice, 260000);
-  assert.equal(mtTc06?.imageUrl, '/assets/aistudio/MT_TC_06_lien_hoa_ngu_ngu_son_thuy_truc_hd.jpg');
+  assert.equal(mtTc06?.imageUrl, '/assets/aistudio/MT_TC_06_lien_hoa_ngu_ngu_son_thuy_truc_hd.webp');
   assert.equal(mtTc06?.secondaryImages?.length, 6);
   assert.equal(Object.keys(mtTc06?.imageCaptions || {}).length, 7);
 
@@ -221,7 +221,7 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.equal(Object.keys(princessLavender?.imageCaptions || {}).length, 9);
   assert.equal(
     princessLavender?.imageUrl,
-    '/assets/aistudio/CGL_CC_01_ren_cong_chua_bang_gia_hd.jpg'
+    '/assets/aistudio/CGL_CC_01_ren_cong_chua_bang_gia_hd.webp'
   );
 
   const drorTencel = getCanopyProductById('CGL-DR-01');
@@ -236,7 +236,7 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.equal(alydaLt28?.secondaryImages?.length, 2);
   assert.equal(
     alydaLt28?.imageUrl,
-    '/assets/aistudio/CGL_LT_28_alyda_7_mon_bang_gia_hd.jpg'
+    '/assets/aistudio/CGL_LT_28_alyda_7_mon_bang_gia_hd.webp'
   );
 
   const skySilkRedPink = getCanopyProductById('CGL-SK-01');
@@ -268,37 +268,37 @@ test('All annotated products have market price tiers, visual annotations, specs,
   const demSongHongBackEssential = getCanopyProductById('DSH-BE-01');
   assert.ok(demSongHongBackEssential);
   assert.equal(demSongHongBackEssential?.numericPrice, 6750000);
-  assert.equal(demSongHongBackEssential?.imageUrl, '/assets/aistudio/dem_song_hong_back_essential_1.png');
+  assert.equal(demSongHongBackEssential?.imageUrl, '/assets/aistudio/dem_song_hong_back_essential_1.webp');
   assert.equal(demSongHongBackEssential?.secondaryImages?.length, 1);
 
   const nemCaoSuKimCuong = getCanopyProductById('DKC-HG-01');
   assert.ok(nemCaoSuKimCuong);
   assert.equal(nemCaoSuKimCuong?.numericPrice, 4950000);
-  assert.equal(nemCaoSuKimCuong?.imageUrl, '/assets/aistudio/nem_cao_su_kim_cuong_happy_gold_1.jpg');
+  assert.equal(nemCaoSuKimCuong?.imageUrl, '/assets/aistudio/nem_cao_su_kim_cuong_happy_gold_1.webp');
 
   const demEveronArtemis = getCanopyProductById('DEV-AT-01');
   assert.ok(demEveronArtemis);
   assert.equal(demEveronArtemis?.numericPrice, 3850000);
-  assert.equal(demEveronArtemis?.imageUrl, '/assets/aistudio/dem_everon_artemis_1.png');
+  assert.equal(demEveronArtemis?.imageUrl, '/assets/aistudio/dem_everon_artemis_1.webp');
   assert.equal(demEveronArtemis?.secondaryImages?.length, 1);
 
   const nemCaoSuLienALaDome = getCanopyProductById('DLA-LD-01');
   assert.ok(nemCaoSuLienALaDome);
   assert.equal(nemCaoSuLienALaDome?.numericPrice, 8950000);
-  assert.equal(nemCaoSuLienALaDome?.imageUrl, '/assets/aistudio/nem_cao_su_lien_a_ladome_1.jpg');
+  assert.equal(nemCaoSuLienALaDome?.imageUrl, '/assets/aistudio/nem_cao_su_lien_a_ladome_1.webp');
   assert.equal(nemCaoSuLienALaDome?.secondaryImages?.length, 1);
 
   const demHanvicoNano = getCanopyProductById('DHV-NN-01');
   assert.ok(demHanvicoNano);
   assert.equal(demHanvicoNano?.numericPrice, 2850000);
-  assert.equal(demHanvicoNano?.imageUrl, '/assets/aistudio/dem_hanvico_nano_khang_khuan_1.png');
+  assert.equal(demHanvicoNano?.imageUrl, '/assets/aistudio/dem_hanvico_nano_khang_khuan_1.webp');
   assert.equal(demHanvicoNano?.secondaryImages?.length, 1);
 
   // Verify the upgraded MT-TH-01 post with 21 bamboo blind designs & 10 HD images
   const manhTrucBietThu = getCanopyProductById('MT-TH-01');
   assert.ok(manhTrucBietThu);
   assert.equal(manhTrucBietThu?.numericPrice, 260000);
-  assert.equal(manhTrucBietThu?.imageUrl, '/assets/aistudio/MT_PT_01_manh_truc_phong_tho_hd.jpg');
+  assert.equal(manhTrucBietThu?.imageUrl, '/assets/aistudio/MT_PT_01_manh_truc_phong_tho_hd.webp');
   assert.equal(manhTrucBietThu?.secondaryImages?.length, 9);
   assert.equal(Object.keys(manhTrucBietThu?.imageCaptions || {}).length, 10);
 
@@ -310,7 +310,7 @@ test('All annotated products have market price tiers, visual annotations, specs,
   const manHopVanGo = getCanopyProductById('MH-TH-01');
   assert.ok(manHopVanGo);
   assert.equal(manHopVanGo?.numericPrice, 1350000);
-  assert.equal(manHopVanGo?.imageUrl, '/assets/aistudio/IMG_9295_0a9c81ad.JPG');
+  assert.equal(manHopVanGo?.imageUrl, '/assets/aistudio/IMG_9295_0a9c81ad.webp');
   assert.equal(manHopVanGo?.secondaryImages?.length, 1);
 
   const videoXuongManHop = getCanopyProductById('XMH-TH-01');
@@ -325,13 +325,13 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.equal(remCauVongNgocTuyen?.numericPrice, 520000);
   assert.equal(
     remCauVongNgocTuyen?.imageUrl,
-    '/assets/aistudio/1792619301615_1293093313519991016_1293093313519991016_001b83f41e2f124f06dffb5c9042fba8_3768728a.jpg'
+    '/assets/aistudio/1792619301615_1293093313519991016_1293093313519991016_001b83f41e2f124f06dffb5c9042fba8_3768728a.webp'
   );
 
   const remCauVongThongTang = getCanopyProductById('RCV-TH-02');
   assert.ok(remCauVongThongTang);
   assert.equal(remCauVongThongTang?.numericPrice, 520000);
-  assert.equal(remCauVongThongTang?.imageUrl, '/assets/aistudio/20261017_162136_c08f9065.jpg');
+  assert.equal(remCauVongThongTang?.imageUrl, '/assets/aistudio/20261017_162136_c08f9065.webp');
 
   const remVaiPhongKhach = getCanopyProductById('RV-TH-03');
   assert.ok(remVaiPhongKhach);
@@ -346,7 +346,7 @@ test('All annotated products have market price tiers, visual annotations, specs,
   const remTuDong = getCanopyProductById('RTD-TH-01');
   assert.ok(remTuDong);
   assert.equal(remTuDong?.mediaType, 'video');
-  assert.equal(remTuDong?.imageUrl, '/assets/aistudio/IMG_5314_ae0205c4.PNG');
+  assert.equal(remTuDong?.imageUrl, '/assets/aistudio/IMG_5314_ae0205c4.webp');
 
   const videoToHop3Tang = getCanopyProductById('VID-TH-01');
   assert.ok(videoToHop3Tang);
@@ -390,14 +390,14 @@ test('All annotated products have market price tiers, visual annotations, specs,
   const demLongVu = getCanopyProductById('DLV-TH-01');
   assert.ok(demLongVu);
   assert.equal(demLongVu?.numericPrice, 1850000);
-  assert.equal(demLongVu?.imageUrl, '/assets/aistudio/DLV_TH_01_dem_long_vu_mat_tran_hd.jpg');
+  assert.equal(demLongVu?.imageUrl, '/assets/aistudio/DLV_TH_01_dem_long_vu_mat_tran_hd.webp');
   assert.equal(demLongVu?.secondaryImages?.length, 4);
   assert.equal(Object.keys(demLongVu?.imageCaptions || {}).length, 5);
 
   const demKimCuong = getCanopyProductById('DKC-TH-01');
   assert.ok(demKimCuong);
   assert.equal(demKimCuong?.numericPrice, 1850000);
-  assert.equal(demKimCuong?.imageUrl, '/assets/aistudio/DKC_TH_01_kim_cuong_mat_tran_hd.jpg');
+  assert.equal(demKimCuong?.imageUrl, '/assets/aistudio/DKC_TH_01_kim_cuong_mat_tran_hd.webp');
   assert.equal(demKimCuong?.secondaryImages?.length, 3);
   assert.equal(Object.keys(demKimCuong?.imageCaptions || {}).length, 4);
 
@@ -416,48 +416,48 @@ test('All annotated products have market price tiers, visual annotations, specs,
   const demGamDo = getCanopyProductById('DGD-TH-01');
   assert.ok(demGamDo);
   assert.equal(demGamDo?.numericPrice, 1450000);
-  assert.equal(demGamDo?.imageUrl, '/assets/aistudio/DGD_TH_01_dem_gam_do_la_phong_hd.jpg');
+  assert.equal(demGamDo?.imageUrl, '/assets/aistudio/DGD_TH_01_dem_gam_do_la_phong_hd.webp');
   assert.equal(demGamDo?.secondaryImages?.length, 2);
   assert.equal(Object.keys(demGamDo?.imageCaptions || {}).length, 3);
 
   const khoPhoiDem = getCanopyProductById('KXD-TH-01');
   assert.ok(khoPhoiDem);
   assert.equal(khoPhoiDem?.numericPrice, 1350000);
-  assert.equal(khoPhoiDem?.imageUrl, '/assets/aistudio/KXD_AM_01_cao_su_non_american_hd.jpg');
+  assert.equal(khoPhoiDem?.imageUrl, '/assets/aistudio/KXD_AM_01_cao_su_non_american_hd.webp');
   assert.equal(khoPhoiDem?.secondaryImages?.length, 2);
   assert.equal(Object.keys(khoPhoiDem?.imageCaptions || {}).length, 3);
 
   const chieuMay = getCanopyProductById('CM-TH-01');
   assert.ok(chieuMay);
   assert.equal(chieuMay?.numericPrice, 450000);
-  assert.equal(chieuMay?.imageUrl, '/assets/aistudio/chieu_may_dieu_hoa_tuyen_hoa.png');
+  assert.equal(chieuMay?.imageUrl, '/assets/aistudio/chieu_may_dieu_hoa_tuyen_hoa.webp');
   assert.equal(chieuMay?.secondaryImages?.length, 3);
   assert.equal(Object.keys(chieuMay?.imageCaptions || {}).length, 4);
 
   const batCuonLuoi = getCanopyProductById('BC-TH-01');
   assert.ok(batCuonLuoi);
   assert.equal(batCuonLuoi?.numericPrice, 220000);
-  assert.equal(batCuonLuoi?.imageUrl, '/assets/aistudio/BC_TH_01_bat_tu_cuon_hien_nha_typography_hd.jpg');
+  assert.equal(batCuonLuoi?.imageUrl, '/assets/aistudio/BC_TH_01_bat_tu_cuon_hien_nha_typography_hd.webp');
   assert.equal(batCuonLuoi?.secondaryImages?.length, 4);
   assert.equal(Object.keys(batCuonLuoi?.imageCaptions || {}).length, 5);
 
   const showroomMatTien = getCanopyProductById('SR-TH-01');
   assert.ok(showroomMatTien);
-  assert.equal(showroomMatTien?.imageUrl, '/assets/aistudio/Showroom_Ch_n_Ga_G_i___m_Tuy_n_Hoa_0311597c.png');
+  assert.equal(showroomMatTien?.imageUrl, '/assets/aistudio/Showroom_Ch_n_Ga_G_i___m_Tuy_n_Hoa_0311597c.webp');
   assert.equal(showroomMatTien?.secondaryImages?.length, 3);
   assert.equal(Object.keys(showroomMatTien?.imageCaptions || {}).length, 4);
 
   const demLoXo = getCanopyProductById('DLX-EH-01');
   assert.ok(demLoXo);
   assert.equal(demLoXo?.numericPrice, 2850000);
-  assert.equal(demLoXo?.imageUrl, '/assets/aistudio/DLX_EH_01_dem_lo_xo_everhome_typography_hd.jpg');
+  assert.equal(demLoXo?.imageUrl, '/assets/aistudio/DLX_EH_01_dem_lo_xo_everhome_typography_hd.webp');
   assert.equal(demLoXo?.secondaryImages?.length, 7);
   assert.equal(Object.keys(demLoXo?.imageCaptions || {}).length, 8);
 
   const demCaoSu = getCanopyProductById('DCS-EH-01');
   assert.ok(demCaoSu);
   assert.equal(demCaoSu?.numericPrice, 4850000);
-  assert.equal(demCaoSu?.imageUrl, '/assets/aistudio/DCS_EH_01_nem_cao_su_everhome_typography_hd.jpg');
+  assert.equal(demCaoSu?.imageUrl, '/assets/aistudio/DCS_EH_01_nem_cao_su_everhome_typography_hd.webp');
   assert.equal(demCaoSu?.secondaryImages?.length, 4);
   assert.equal(Object.keys(demCaoSu?.imageCaptions || {}).length, 5);
 
@@ -465,7 +465,7 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.ok(showroom2Tang);
   assert.equal(
     showroom2Tang?.imageUrl,
-    '/assets/aistudio/SR_NT_01_cua_hang_ngoc_tuyen_typography_hd.jpg'
+    '/assets/aistudio/SR_NT_01_cua_hang_ngoc_tuyen_typography_hd.webp'
   );
   assert.equal(showroom2Tang?.secondaryImages?.length, 4);
   assert.equal(Object.keys(showroom2Tang?.imageCaptions || {}).length, 5);
@@ -495,19 +495,19 @@ test('All annotated products have market price tiers, visual annotations, specs,
 
   const remToOngVom = getCanopyProductById('RTO-TH-01');
   assert.ok(remToOngVom);
-  assert.equal(remToOngVom?.imageUrl, '/assets/aistudio/RTO_TH_01_vach_to_ong_cua_vom_typography_hd.jpg');
+  assert.equal(remToOngVom?.imageUrl, '/assets/aistudio/RTO_TH_01_vach_to_ong_cua_vom_typography_hd.webp');
   assert.equal(remToOngVom?.secondaryImages?.length, 2);
   assert.equal(Object.keys(remToOngVom?.imageCaptions || {}).length, 3);
 
   const remCuonVP = getCanopyProductById('RC-TH-01');
   assert.ok(remCuonVP);
-  assert.equal(remCuonVP?.imageUrl, '/assets/aistudio/RC_TH_01_rem_cuon_van_phong_typography_hd.jpg');
+  assert.equal(remCuonVP?.imageUrl, '/assets/aistudio/RC_TH_01_rem_cuon_van_phong_typography_hd.webp');
   assert.equal(remCuonVP?.secondaryImages?.length, 4);
   assert.equal(Object.keys(remCuonVP?.imageCaptions || {}).length, 5);
 
   const quyTrinh7Buoc = getCanopyProductById('QT-NT-01');
   assert.ok(quyTrinh7Buoc);
-  assert.equal(quyTrinh7Buoc?.imageUrl, '/assets/aistudio/quy_trinh_7_buoc_ngoc_tuyen.png');
+  assert.equal(quyTrinh7Buoc?.imageUrl, '/assets/aistudio/quy_trinh_7_buoc_ngoc_tuyen.webp');
 });
 
 test('generateFullCatalogFacebookPost produces comprehensive market-priced post copy', () => {

@@ -14,11 +14,11 @@ test('AWNING_PHOTO_ARTICLES contains all 5 uploaded photos with tailored article
   assert.equal(AWNING_UNIT_PRICE_PER_SQM, 350000);
 
   const expectedImages = [
-    '/assets/aistudio/IMG_6787_3dc0c93a.JPG',
-    '/assets/aistudio/IMG_6788_36978811.JPG',
-    '/assets/aistudio/IMG_6789_90126eda.JPG',
-    '/assets/aistudio/IMG_6790_02a22c42.JPG',
-    '/assets/aistudio/IMG_6791_228353ec.JPG',
+    '/assets/aistudio/IMG_6787_3dc0c93a.webp',
+    '/assets/aistudio/IMG_6788_36978811.webp',
+    '/assets/aistudio/IMG_6789_90126eda.webp',
+    '/assets/aistudio/IMG_6790_02a22c42.webp',
+    '/assets/aistudio/IMG_6791_228353ec.webp',
   ];
 
   AWNING_PHOTO_ARTICLES.forEach((article, idx) => {

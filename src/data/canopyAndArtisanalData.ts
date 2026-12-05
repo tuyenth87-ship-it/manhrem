@@ -769,9 +769,9 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'sản phẩm may đo & xuất xưởng trực tiếp từ Nhà Máy – Showroom Ngọc Tuyến',
     standardDimensions: 'Tổ hợp Nhà Máy & Showroom Ngọc Tuyến – Khu vực Chợ Cháy, Huyện Ứng Hòa, TP. Hà Nội (Có sân đỗ ô tô & xe tải rộng rãi)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.png',
+    imageUrl: '/assets/aistudio/Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.webp',
     imageCaptions: {
-      '/assets/aistudio/Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.png': {
+      '/assets/aistudio/Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.webp': {
         badge: 'Toàn Cảnh Flycam · Nhà Máy – Showroom Ngọc Tuyến May Rèm & Chăn Ga Gối Đệm Giữa Đồng Xanh',
         caption: 'Tổ hợp Nhà Máy – Showroom Ngọc Tuyến quy mô lớn với mái điện mặt trời xanh bền vững: Mặt tiền kính trưng bày các không gian phòng ngủ mẫu ("Rèm đẹp • Chăn ấm • Đệm êm • Không gian sang trọng"), phân xưởng hàng chục công nhân may gia công rèm – chăn ga và xe tải thùng kín Ngọc Tuyến bốc xếp hàng ngay tại xưởng',
       },
@@ -862,9 +862,9 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'chai 500ml Tương Truyền Thống Ngọc Tuyến xuất xưởng trực tiếp từ chum sành',
     standardDimensions: 'Chai tiêu chuẩn 500ml · Bình quà biếu 750ml · Ủ chượp tự nhiên từ 6 – 12 tháng tại Xưởng Tương Ngọc Tuyến',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/X__ng_t__ng_Ng_c_Tuy_n_truy_n_th_ng_196aaa5d.png',
+    imageUrl: '/assets/aistudio/X__ng_t__ng_Ng_c_Tuy_n_truy_n_th_ng_196aaa5d.webp',
     imageCaptions: {
-      '/assets/aistudio/X__ng_t__ng_Ng_c_Tuy_n_truy_n_th_ng_196aaa5d.png': {
+      '/assets/aistudio/X__ng_t__ng_Ng_c_Tuy_n_truy_n_th_ng_196aaa5d.webp': {
         badge: 'Toàn Cảnh Xưởng Tương · "Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến – Tinh Hoa Ẩm Thực Việt"',
         caption: 'Không gian Xưởng Sản Xuất Tương Truyền Thống Ngọc Tuyến với cổng gỗ chạm câu đối "Truyền thống lâu đời – Chất lượng vượt trội • Vì sức khỏe cộng đồng – Vì bữa ăn Việt thêm đậm đà", các nghệ nhân áo bà ba nâu đội nón lá đảo tương chum sành và phơi nong đỗ tương dưới nắng vàng',
       },
@@ -963,9 +963,9 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'm² phông rèm sảnh cưới voan lụa 3D hoàn thiện (hoặc chọn Combo Phòng Cưới trọn gói)',
     standardDimensions: 'May đo theo kích thước sảnh tiệc cưới, hội trường, rạp cưới gia tiên & phòng tân hôn (1m6×2m · 1m8×2m · 2m0×2m2)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.png',
+    imageUrl: '/assets/aistudio/S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.webp',
     imageCaptions: {
-      '/assets/aistudio/S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.png': {
+      '/assets/aistudio/S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.webp': {
         badge: 'Tuyệt Tác Sảnh Cưới · Lễ Thành Hôn Ngọc Tuyến ❤ Lê Hoa – Trăm Năm Hạnh Phúc',
         caption: 'Không gian sảnh tiệc cưới hồng phấn – vàng hoàng gia lộng lẫy với phông rèm voan lụa xếp ly 3D kết hợp đèn LED ấm, vòm trái tim chữ Hỷ "Ngọc Tuyến ❤ Lê Hoa", bàn danh dự phủ voan hồng kết hoa tươi và hai dãy bàn tiệc trải gấm hoa hồng thắt nơ ghế đồng bộ',
       },
@@ -1052,21 +1052,21 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'điểm đến mua sắm trọn gói Chăn Ga Gối Đệm – Mành Rèm – Giấy Dán Tường chính hãng giá xưởng',
     standardDimensions: 'Tòa nhà Showroom 3 Tầng Lô Góc 2 Mặt Tiền – Trung tâm Chợ Cháy, Huyện Ứng Hòa, TP. Hà Nội (Mở cửa 06:30 – 21:00 tất cả các ngày)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.png',
+    imageUrl: '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.webp',
     secondaryImages: [
-      '/assets/aistudio/Gemini_Generated_Image_hul69ihul69ihul6_baf62305.png',
-      '/assets/aistudio/Gemini_Generated_Image_clbq1qclbq1qclbq_207ab3ca.png',
+      '/assets/aistudio/Gemini_Generated_Image_hul69ihul69ihul6_baf62305.webp',
+      '/assets/aistudio/Gemini_Generated_Image_clbq1qclbq1qclbq_207ab3ca.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.png': {
+      '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.webp': {
         badge: 'Phối Cảnh 01/03 · Tổ Hợp Showroom 3 Tầng Kính Panorama "Chăn Ga Gối Đệm Tuyến Hoa – Chợ Cháy – Ứng Hòa – Hà Nội"',
         caption: 'Toàn cảnh tòa nhà Showroom Flagship 3 tầng lô góc 2 mặt tiền rực rỡ ánh đèn vàng lúc hoàng hôn tại trung tâm Chợ Cháy – Ứng Hòa – Hà Nội, hệ vách kính thông tầng trưng bày hàng chục mẫu giường đệm Luxury và rèm hoàng gia',
       },
-      '/assets/aistudio/Gemini_Generated_Image_hul69ihul69ihul6_baf62305.png': {
+      '/assets/aistudio/Gemini_Generated_Image_hul69ihul69ihul6_baf62305.webp': {
         badge: 'Phối Cảnh 02/03 · Kiến Trúc Mặt Dựng Lam Gỗ & Vách Mây Đan Nghệ Thuật "Chăn Ga Gối Đệm Ngọc Tuyến Phông Rèm"',
         caption: 'Thiết kế kiến trúc đương đại 3 tầng lô góc với mặt dựng lam gỗ kết hợp vách lưới mây tre đan uốn lượn nghệ thuật, bảng hiệu chữ nổi phát sáng LED vàng ấm "CHĂN GA GỐI ĐỆM Ngọc Tuyến PHÔNG RÈM" cùng ban công xanh mát',
       },
-      '/assets/aistudio/Gemini_Generated_Image_clbq1qclbq1qclbq_207ab3ca.png': {
+      '/assets/aistudio/Gemini_Generated_Image_clbq1qclbq1qclbq_207ab3ca.webp': {
         badge: 'Phối Cảnh 03/03 · Sa Bàn Mô Hình Kiến Trúc 3D Thu Nhỏ Tòa Nhà Showroom Ngọc Tuyến',
         caption: 'Góc chụp cận cảnh sa bàn mô hình kiến trúc 3D tỷ lệ thu nhỏ đặt trên bàn bản vẽ kỹ thuật, tái hiện chi tiết từng không gian trưng bày chăn ga gối đệm và hệ thống phông rèm tại 3 tầng Showroom Ngọc Tuyến',
       },
@@ -1158,66 +1158,66 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'bộ 5 món Lụa Tencel Gấm Jacquard kèm chăn hè chần đính nút',
     standardDimensions: 'Đủ cỡ đệm 1,6m×2,0m · 1,8m×2,0m · 2,0m×2,2m (Chăn hè thu rộng 2,0m×2,3m)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/IMG_9507_1503f7a8.JPG',
+    imageUrl: '/assets/aistudio/IMG_9507_1503f7a8.webp',
     secondaryImages: [
-      '/assets/aistudio/IMG_9506_e047955f.JPG',
-      '/assets/aistudio/IMG_9512_e9aaf158.JPG',
-      '/assets/aistudio/IMG_9513_81d823f1.JPG',
-      '/assets/aistudio/IMG_9514_955b81f9.JPG',
-      '/assets/aistudio/IMG_9515_ea3f0c3c.JPG',
-      '/assets/aistudio/IMG_9516_fd63a5b2.JPG',
-      '/assets/aistudio/IMG_9517_5b38dbc3.JPG',
-      '/assets/aistudio/IMG_9508_5be2bb56.JPG',
-      '/assets/aistudio/IMG_9509_1ac6978f.JPG',
-      '/assets/aistudio/IMG_9510_240e560a.JPG',
-      '/assets/aistudio/IMG_9511_451e4a59.JPG',
+      '/assets/aistudio/IMG_9506_e047955f.webp',
+      '/assets/aistudio/IMG_9512_e9aaf158.webp',
+      '/assets/aistudio/IMG_9513_81d823f1.webp',
+      '/assets/aistudio/IMG_9514_955b81f9.webp',
+      '/assets/aistudio/IMG_9515_ea3f0c3c.webp',
+      '/assets/aistudio/IMG_9516_fd63a5b2.webp',
+      '/assets/aistudio/IMG_9517_5b38dbc3.webp',
+      '/assets/aistudio/IMG_9508_5be2bb56.webp',
+      '/assets/aistudio/IMG_9509_1ac6978f.webp',
+      '/assets/aistudio/IMG_9510_240e560a.webp',
+      '/assets/aistudio/IMG_9511_451e4a59.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/IMG_9507_1503f7a8.JPG': {
+      '/assets/aistudio/IMG_9507_1503f7a8.webp': {
         badge: 'Mẫu 01/12 · Hồng Phấn Champagne (Blush Pink) – Dệt Gấm Hoa Mẫu Đơn Nổi 3D',
         caption: 'Sắc hồng phấn Champagne ngọt ngào kiêu sa trên nền lụa Tencel 60s bóng mượt, dệt nổi những đóa hoa mẫu đơn bung nở và đính nút tròn chần bông tinh xảo (1.250.000đ/bộ)',
       },
-      '/assets/aistudio/IMG_9506_e047955f.JPG': {
+      '/assets/aistudio/IMG_9506_e047955f.webp': {
         badge: 'Mẫu 02/12 · Ghi Bạc Ánh Kim (Silver Grey) – Dệt Gấm Vân Lá Lông Vũ Lượn Sóng',
         caption: 'Tông ghi bạc ánh kim chuẩn căn hộ Penthouse hiện đại với họa tiết vân lá liễu và lông vũ uốn lượn mềm mại, tạo hiệu ứng bắt sáng 3 chiều đầy cuốn hút',
       },
-      '/assets/aistudio/IMG_9512_e9aaf158.JPG': {
+      '/assets/aistudio/IMG_9512_e9aaf158.webp': {
         badge: 'Mẫu 03/12 · Tím Lavender Phấn (Soft Lilac) – Dệt Gấm Hoa Hồng Cổ Điển',
         caption: 'Gam tím Lavender lãng mạn kết hợp hoa văn hoa hồng Pháp dệt chìm trên nền lụa mát rượi, mang lại không gian phòng ngủ thư thái chuẩn Spa 5 sao',
       },
-      '/assets/aistudio/IMG_9513_81d823f1.JPG': {
+      '/assets/aistudio/IMG_9513_81d823f1.webp': {
         badge: 'Mẫu 04/12 · Xanh Băng Ngọc Bích (Ice Celadon Blue) – Dệt Gấm Hoa Mẫu Đơn & Lá',
         caption: 'Màu xanh băng ngọc bích giúp giải nhiệt tức thì cho phòng ngủ mùa hè thu, bề mặt lụa Tencel Modal chạm vào mát lạnh như sương sớm',
       },
-      '/assets/aistudio/IMG_9514_955b81f9.JPG': {
+      '/assets/aistudio/IMG_9514_955b81f9.webp': {
         badge: 'Mẫu 05/12 · Hồng Ngọc Trai (Pearl Rose Pink) – Dệt Gấm Hoa Điệp & Cánh Bướm Mùa Xuân',
         caption: 'Phối màu hồng ngọc trai thanh khiết điểm xuyết hoa văn cành hoa mùa xuân và cánh bướm dệt nổi, cực kỳ được ưa chuộng cho phòng cưới và phòng ngủ Master',
       },
-      '/assets/aistudio/IMG_9515_ea3f0c3c.JPG': {
+      '/assets/aistudio/IMG_9515_ea3f0c3c.webp': {
         badge: 'Mẫu 06/12 · Xám Bạc Hiện Đại (Modern Platinum Grey) – Dệt Gấm Vân Sọc Sơn Thủy',
         caption: 'Tông xám bạch kim tối giản mà đẳng cấp với họa tiết vân sọc mưa rơi – sơn thủy tinh tế, sạch sang và dễ phối cùng mọi tông nội thất gỗ hoặc da',
       },
-      '/assets/aistudio/IMG_9516_fd63a5b2.JPG': {
+      '/assets/aistudio/IMG_9516_fd63a5b2.webp': {
         badge: 'Mẫu 07/12 · Vàng Kem Champagne (Champagne Cream Gold) – Dệt Gấm Vân Sóng Lụa Mềm',
         caption: 'Sắc vàng kem Champagne vương giả tỏa ánh kim dịu nhẹ dưới ánh đèn ngủ ấm áp, tôn vinh vẻ đẹp quý phái cho không gian biệt thự và nhà phố',
       },
-      '/assets/aistudio/IMG_9517_5b38dbc3.JPG': {
+      '/assets/aistudio/IMG_9517_5b38dbc3.webp': {
         badge: 'Mẫu 08/12 · Ghi Đá Khói (Smoke Grey) – Dệt Gấm Hoa Cúc & Lá Mùa Thu',
         caption: 'Gam ghi đá khói trầm tĩnh kết hợp hoa văn cúc đại đóa dệt Jacquard sắc nét, giữ độ bóng mượt và bền màu vượt trội sau hàng trăm lần giặt',
       },
-      '/assets/aistudio/IMG_9508_5be2bb56.JPG': {
+      '/assets/aistudio/IMG_9508_5be2bb56.webp': {
         badge: 'Mẫu 09/12 · Vàng Cát Hoàng Gia (Royal Sand Beige) – Dệt Gấm Thêu Logo Lá Phong',
         caption: 'Phiên bản màu vàng cát ấm áp đính kèm điểm nhấn thêu nổi hình chiếc lá phong nhỏ ở góc chăn và gối, viền khung bản rộng chuẩn khách sạn quốc tế',
       },
-      '/assets/aistudio/IMG_9509_1ac6978f.JPG': {
+      '/assets/aistudio/IMG_9509_1ac6978f.webp': {
         badge: 'Mẫu 10/12 · Kem Sữa Ngọc Trai (Ivory Cream Pearl) – Dệt Gấm Hoa Văn Chìm & Lá Phong',
         caption: 'Tông kem sữa ngọc trai tinh khôi, trang nhã, làm bừng sáng những căn phòng ngủ có đầu giường bọc da tối màu hoặc ốp gỗ óc chó',
       },
-      '/assets/aistudio/IMG_9510_240e560a.JPG': {
+      '/assets/aistudio/IMG_9510_240e560a.webp': {
         badge: 'Mẫu 11/12 · Xanh Ngọc Bạc Hà (Mint Jade Sage) – Dệt Gấm Vân Hoa Lá Chìm Mát Lạnh',
         caption: 'Gam xanh ngọc bạc hà tươi mát, dịu mắt, mang hơi thở thiên nhiên trong lành vào giấc ngủ sâu mỗi tối',
       },
-      '/assets/aistudio/IMG_9511_451e4a59.JPG': {
+      '/assets/aistudio/IMG_9511_451e4a59.webp': {
         badge: 'Mẫu 12/12 · Tím Khoai Môn Nhạt (Misty Mauve Lilac) – Dệt Gấm Hoa Văn Chìm & Lá Phong',
         caption: 'Sắc tím khoai môn pha ánh khói độc đáo, nhẹ nhàng và sang trọng, đi kèm chăn hè thu chần bông đính nút tròn êm nhẹ như mây',
       },
@@ -1314,56 +1314,56 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'bộ 5 món Lụa Tencel Gấm Jacquard Kỷ Hà & Hoa Hồng Pháp',
     standardDimensions: 'Đủ cỡ giường 1,6m×2,0m · 1,8m×2,0m · 2,0m×2,2m (Chăn hè chần bông 2,0m×2,3m)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/IMG_9519_10ba7414.JPG',
+    imageUrl: '/assets/aistudio/IMG_9519_10ba7414.webp',
     secondaryImages: [
-      '/assets/aistudio/IMG_9518_82ee7004.JPG',
-      '/assets/aistudio/IMG_9520_488e4b4f.JPG',
-      '/assets/aistudio/IMG_9521_f115ec3c.JPG',
-      '/assets/aistudio/IMG_9522_555ae32e.JPG',
-      '/assets/aistudio/IMG_9523_0b91cbf2.JPG',
-      '/assets/aistudio/IMG_9524_c2fbf7fd.JPG',
-      '/assets/aistudio/IMG_9525_f9557694.JPG',
-      '/assets/aistudio/IMG_9526_e4f36670.JPG',
-      '/assets/aistudio/IMG_9527_2e29d7ac.JPG',
+      '/assets/aistudio/IMG_9518_82ee7004.webp',
+      '/assets/aistudio/IMG_9520_488e4b4f.webp',
+      '/assets/aistudio/IMG_9521_f115ec3c.webp',
+      '/assets/aistudio/IMG_9522_555ae32e.webp',
+      '/assets/aistudio/IMG_9523_0b91cbf2.webp',
+      '/assets/aistudio/IMG_9524_c2fbf7fd.webp',
+      '/assets/aistudio/IMG_9525_f9557694.webp',
+      '/assets/aistudio/IMG_9526_e4f36670.webp',
+      '/assets/aistudio/IMG_9527_2e29d7ac.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/IMG_9519_10ba7414.JPG': {
+      '/assets/aistudio/IMG_9519_10ba7414.webp': {
         badge: 'Mẫu 01/10 · Vàng Đồng Champagne (Champagne Gold) – Dệt Gấm Khung Triện Kỷ Hà',
         caption: 'Họa tiết khung triện kỷ hà (Geometric Fretwork) dệt nổi trên nền lụa Tencel màu vàng đồng Champagne quyền quý, tôn lên vẻ đẹp vương giả cho phòng ngủ Master (1.250.000đ/bộ)',
       },
-      '/assets/aistudio/IMG_9518_82ee7004.JPG': {
+      '/assets/aistudio/IMG_9518_82ee7004.webp': {
         badge: 'Mẫu 02/10 · Xám Ghi Ánh Bạc (Silver Slate) – Dệt Gấm Cửa Sổ Triện & Hoa Bốn Cánh',
         caption: 'Sự giao thoa hoàn hảo giữa sắc xám ghi ánh bạc lịch lãm và hoa văn cửa sổ triện lồng hoa bốn cánh Monogram tinh xảo',
       },
-      '/assets/aistudio/IMG_9520_488e4b4f.JPG': {
+      '/assets/aistudio/IMG_9520_488e4b4f.webp': {
         badge: 'Mẫu 03/10 · Tím Khói Lavender (Lavender Mist) – Dệt Gấm Hoa Hồng Pháp Leo',
         caption: 'Những nhành hoa hồng Pháp leo mềm mại được dệt nổi óng ả trên nền lụa tím khói trầm ấm, dịu nhẹ với mắt nhìn',
       },
-      '/assets/aistudio/IMG_9521_f115ec3c.JPG': {
+      '/assets/aistudio/IMG_9521_f115ec3c.webp': {
         badge: 'Mẫu 04/10 · Hồng Đất Rosegold (Dusty Rose Gold) – Dệt Gấm Hoa Lá Cổ Điển Châu Âu',
         caption: 'Gam hồng đất pha ánh vàng hồng (Rosegold) thời thượng, vừa ấm áp cho mùa thu đông vừa mát lịm lưng trong những ngày hè oi ả',
       },
-      '/assets/aistudio/IMG_9522_555ae32e.JPG': {
+      '/assets/aistudio/IMG_9522_555ae32e.webp': {
         badge: 'Mẫu 05/10 · Ghi Bạc Sương Mù (Misty Silver) – Dệt Gấm Hoa Mẫu Đơn & Lá Mềm',
         caption: 'Sắc ghi bạc sương mù thanh khiết giúp không gian phòng ngủ rộng thoáng hơn, bề mặt lụa kháng khuẩn và chống bám bụi vượt trội',
       },
-      '/assets/aistudio/IMG_9523_0b91cbf2.JPG': {
+      '/assets/aistudio/IMG_9523_0b91cbf2.webp': {
         badge: 'Mẫu 06/10 · Hồng Phấn Hoa Hồng (Rose Blossom Pink) – Dệt Gấm Hoa Hồng Xoáy Nổi',
         caption: 'Thiết kế dệt nổi những đóa hoa hồng xoáy cánh lớn đầy nghệ thuật trên nền hồng phấn dịu dàng, lựa chọn số 1 cho phòng tân hôn và quà tặng kỷ niệm',
       },
-      '/assets/aistudio/IMG_9524_c2fbf7fd.JPG': {
+      '/assets/aistudio/IMG_9524_c2fbf7fd.webp': {
         badge: 'Mẫu 07/10 · Tím Pastel Vân Đan (Lilac Tweed Grid) – Dệt Gấm Vân Kẻ Đan Chéo',
         caption: 'Họa tiết vân kẻ đan chéo lấy cảm hứng từ vải Tweed cao cấp của Pháp trên nền lụa Tencel tím Pastel độc bản, trẻ trung và hiện đại',
       },
-      '/assets/aistudio/IMG_9525_f9557694.JPG': {
+      '/assets/aistudio/IMG_9525_f9557694.webp': {
         badge: 'Mẫu 08/10 · Xanh Bạc Ánh Kim (Ice Silver Blue) – Dệt Gấm Kỷ Hà Mắt Xích Hiện Đại',
         caption: 'Phối màu xanh bạc ánh kim mát lạnh kết hợp hoa văn kỷ hà mắt xích lập thể, cực kỳ hợp với nội thất hiện đại và gia chủ yêu sự tối giản sang trọng',
       },
-      '/assets/aistudio/IMG_9526_e4f36670.JPG': {
+      '/assets/aistudio/IMG_9526_e4f36670.webp': {
         badge: 'Mẫu 09/10 · Hồng Đào Ánh Đồng (Peach Rose Gold) – Dệt Gấm Hoa Bốn Cánh Monogram',
         caption: 'Gam hồng đào ánh đồng rạng rỡ điểm xuyết họa tiết hoa bốn cánh Monogram kiểu Pháp, mang lại sinh khí ấm áp và tài lộc cho phòng ngủ',
       },
-      '/assets/aistudio/IMG_9527_2e29d7ac.JPG': {
+      '/assets/aistudio/IMG_9527_2e29d7ac.webp': {
         badge: 'Mẫu 10/10 · Cận Cảnh Bạc Ngọc Trai (Pearl Silver Close-up) – Đường Chần & Nút Bọc Lụa',
         caption: 'Góc chụp cận cảnh độ rủ mềm như dòng nước của Lụa Tencel Gấm Jacquard màu bạc ngọc trai cùng đường viền chăn bản rộng và nút tròn bọc lụa đính thủ công chắc chắn',
       },
@@ -1465,71 +1465,71 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'tấm (Đủ kích thước 1m2 · 1m5 · 1m6 · 1m8 · 2m2)',
     standardDimensions: '1m2×1m9 · 1m5×1m9 · 1m6×2m0 · 1m8×2m0 · 2m0×2m2 (Nhận đặt kích thước lẻ theo lòng giường)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/DEL_NT_01_dem_lo_xo_elan_vip_elannova_vimatt_hd.jpg',
+    imageUrl: '/assets/aistudio/DEL_NT_01_dem_lo_xo_elan_vip_elannova_vimatt_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/IMG_9328_elan_vip_iii_phong_ngu_hd.jpg',
-      '/assets/aistudio/IMG_9333_35b91f1d.JPG',
-      '/assets/aistudio/IMG_9336_3e3faa81.JPG',
-      '/assets/aistudio/IMG_9337_a3577cac.JPG',
-      '/assets/aistudio/IMG_9335_fcb5d1ee.JPG',
-      '/assets/aistudio/IMG_9349_7a180d24.JPG',
-      '/assets/aistudio/IMG_9348_d3687c83.JPG',
-      '/assets/aistudio/IMG_9350_64fc72cc.JPG',
-      '/assets/aistudio/IMG_9344_849c9829.JPG',
-      '/assets/aistudio/IMG_9345_afaa35f8.JPG',
-      '/assets/aistudio/IMG_9330_elannova_lien_ket_phong_ngu_hd.jpg',
-      '/assets/aistudio/IMG_9339_ec72708c.JPG',
+      '/assets/aistudio/IMG_9328_elan_vip_iii_phong_ngu_hd.webp',
+      '/assets/aistudio/IMG_9333_35b91f1d.webp',
+      '/assets/aistudio/IMG_9336_3e3faa81.webp',
+      '/assets/aistudio/IMG_9337_a3577cac.webp',
+      '/assets/aistudio/IMG_9335_fcb5d1ee.webp',
+      '/assets/aistudio/IMG_9349_7a180d24.webp',
+      '/assets/aistudio/IMG_9348_d3687c83.webp',
+      '/assets/aistudio/IMG_9350_64fc72cc.webp',
+      '/assets/aistudio/IMG_9344_849c9829.webp',
+      '/assets/aistudio/IMG_9345_afaa35f8.webp',
+      '/assets/aistudio/IMG_9330_elannova_lien_ket_phong_ngu_hd.webp',
+      '/assets/aistudio/IMG_9339_ec72708c.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/DEL_NT_01_dem_lo_xo_elan_vip_elannova_vimatt_hd.jpg': {
+      '/assets/aistudio/DEL_NT_01_dem_lo_xo_elan_vip_elannova_vimatt_hd.webp': {
         badge: 'Poster Bảng Giá Đệm Lò Xo ELAN (DEL-NT-01)',
         caption: 'Bảng giá tổng hợp 04 dòng Đệm Lò Xo Chính Hãng ELAN (Since 1990): ELAN VIP III Pillow Top (5,25Tr–7,85Tr), Lò Xo Túi Độc Lập ELANNOVA (3,95Tr–5,85Tr), Lò Xo Túi Cuộn VIMATT 1 Mặt (3,35Tr–4,95Tr) và Lò Xo Liên Kết ELANNOVA (2,45Tr–3,95Tr)',
       },
-      '/assets/aistudio/IMG_9328_elan_vip_iii_phong_ngu_hd.jpg': {
+      '/assets/aistudio/IMG_9328_elan_vip_iii_phong_ngu_hd.webp': {
         badge: 'Ảnh 01 · Phối Cảnh Phòng Ngủ Master Đệm Lò Xo ELAN VIP III (5,25Tr–7,85Tr)',
         caption: 'Tuyệt phẩm Đệm Lò Xo Túi Độc Lập ELAN VIP III dày 30cm đặt trong không gian phòng ngủ Luxury với vách đầu giường bọc da trắng chần quả trám và hệ đèn thả pha lê ấm cúng',
       },
-      '/assets/aistudio/IMG_9333_35b91f1d.JPG': {
+      '/assets/aistudio/IMG_9333_35b91f1d.webp': {
         badge: 'Ảnh 02 · Kết Cấu Nguyên Khối Đệm Lò Xo ELAN VIP III Pillow Top 30cm',
         caption: 'Góc chụp tổng thể Đệm Lò Xo ELAN VIP III dày 28–30cm: Thiết kế Pillow Top 2 tầng sang trọng với thành đệm bọc nhung đen thêu logo vàng hoàng gia và mặt gấm xám bạc chần múi sâu',
       },
-      '/assets/aistudio/IMG_9336_3e3faa81.JPG': {
+      '/assets/aistudio/IMG_9336_3e3faa81.webp': {
         badge: 'Ảnh 03 · Cận Cảnh Vải Gấm Đan Mạch & Viền Kép ELAN VIP III',
         caption: 'Zoom cận cảnh bề mặt vải gấm dệt kim nhập khẩu hoa văn lập thể kháng khuẩn và đường may viền chỉ đôi sắc sảo trên dòng Đệm Lò Xo ELAN VIP III',
       },
-      '/assets/aistudio/IMG_9337_a3577cac.JPG': {
+      '/assets/aistudio/IMG_9337_a3577cac.webp': {
         badge: 'Ảnh 04 · Đệm Lò Xo Túi Độc Lập ELANNOVA (3,95Tr–5,85Tr)',
         caption: 'Đệm Lò Xo Túi Độc Lập ELANNOVA dày 25cm đặt thực tế trên giường bọc nỉ xám hiện đại – Các cuộn lò xo hoạt động độc lập giúp người nằm cạnh xoay trở không gây tiếng động',
       },
-      '/assets/aistudio/IMG_9335_fcb5d1ee.JPG': {
+      '/assets/aistudio/IMG_9335_fcb5d1ee.webp': {
         badge: 'Ảnh 05 · Chi Tiết Mặt Vải & Tem Thêu Đệm Lò Xo Túi ELANNOVA',
         caption: 'Đặc tả cấu trúc hoa văn vải gấm chần bông thoát ẩm và tem thêu chính hãng "CHĂN GA GỐI ĐỆM ELAN – SINCE 1990 – HÂN HOAN CHÀO NGÀY MỚI" bên thành đệm ELANNOVA',
       },
-      '/assets/aistudio/IMG_9349_7a180d24.JPG': {
+      '/assets/aistudio/IMG_9349_7a180d24.webp': {
         badge: 'Ảnh 06 · Đệm Lò Xo Túi Cuộn VIMATT 1 Mặt – ELAN (3,35Tr–4,95Tr)',
         caption: 'Phối cảnh tổng thể Đệm Lò Xo Túi Cuộn VIMATT 1 Mặt thương hiệu ELAN (Dày 22–24cm) với thiết kế Single-Top tập trung lớp mút êm ái ở mặt trên, tiện lợi không cần lật đệm',
       },
-      '/assets/aistudio/IMG_9348_d3687c83.JPG': {
+      '/assets/aistudio/IMG_9348_d3687c83.webp': {
         badge: 'Ảnh 07 · Cận Cảnh Tem Chính Hãng ELAN Trên Thành Đệm VIMATT 1 Mặt',
         caption: 'Cận cảnh thành đệm màu xám than chần ô vuông khỏe khoắn, chống bám bẩn cùng tem dệt vương miện cánh bướm ELAN Since 1990 trên dòng Lò Xo Túi Cuộn VIMATT 1 Mặt',
       },
-      '/assets/aistudio/IMG_9350_64fc72cc.JPG': {
+      '/assets/aistudio/IMG_9350_64fc72cc.webp': {
         badge: 'Ảnh 08 · Góc Bo Viền Chịu Lực & Mặt Chần Kim Cương VIMATT 1 Mặt',
         caption: 'Góc nhìn từ trên xuống cho thấy đường bo viền tròn đường kính lớn ôm sát khung giường và các rãnh chần hoa văn kim cương giúp lưu thông không khí dưới lưng người nằm',
       },
-      '/assets/aistudio/IMG_9344_849c9829.JPG': {
+      '/assets/aistudio/IMG_9344_849c9829.webp': {
         badge: 'Ảnh 09 · Bề Mặt Vải Gấm Dệt Kim Đàn Hồi VIMATT 1 Mặt',
         caption: 'Chi tiết bề mặt vải gấm dệt kim co giãn 4 chiều chần lớp mút Memory Foam dày dặn trên Đệm Lò Xo Túi Cuộn VIMATT 1 Mặt – Mát mẻ mùa hè, ấm áp mùa đông',
       },
-      '/assets/aistudio/IMG_9345_afaa35f8.JPG': {
+      '/assets/aistudio/IMG_9345_afaa35f8.webp': {
         badge: 'Ảnh 10 · Cạnh Bên & Đường Viền Thành Đệm VIMATT 1 Mặt',
         caption: 'Đường tiếp giáp phẳng phiu giữa thành đệm VIMATT 1 Mặt và đầu giường bọc vải nỉ, tôn lên vẻ đẹp tối giản chuẩn căn hộ chung cư và biệt thự hiện đại',
       },
-      '/assets/aistudio/IMG_9330_elannova_lien_ket_phong_ngu_hd.jpg': {
+      '/assets/aistudio/IMG_9330_elannova_lien_ket_phong_ngu_hd.webp': {
         badge: 'Ảnh 11 · Phối Cảnh Phòng Ngủ Đệm Lò Xo Liên Kết ELANNOVA (2,45Tr–3,95Tr)',
         caption: 'Đệm Lò Xo Liên Kết ELANNOVA dày 23cm đặt trên giường bọc nỉ xám hiện đại – Bề mặt phẳng vững chãi, thoáng khí tối đa, rất được ưa chuộng cho gia đình và khách sạn',
       },
-      '/assets/aistudio/IMG_9339_ec72708c.JPG': {
+      '/assets/aistudio/IMG_9339_ec72708c.webp': {
         badge: 'Ảnh 12 · Cận Cảnh Mặt Gấm & Thành Chần Quả Trám Lò Xo Liên Kết ELANNOVA',
         caption: 'Zoom cận cảnh vải gấm dệt kim kẻ ô thoáng khí, đường bo viền sọc trắng và tem chính hãng ELAN Since 1990 trên dòng Đệm Lò Xo Liên Kết ELANNOVA bền bỉ trên 15 năm',
       },
@@ -1628,46 +1628,46 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'tấm (Đủ kích thước 1m2 · 1m5 · 1m6 · 1m8 · 2m2)',
     standardDimensions: '1m2×1m9 · 1m5×1m9 · 1m6×2m0 · 1m8×2m0 · 2m0×2m2 (Độ dày 9cm · 12cm · 15cm · 18cm · 20cm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/DEL_NT_02_dem_nano_foam_bong_ep_see_elan_hd.jpg',
+    imageUrl: '/assets/aistudio/DEL_NT_02_dem_nano_foam_bong_ep_see_elan_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/IMG_9342_eab5c578.JPG',
-      '/assets/aistudio/IMG_9343_da454610.JPG',
-      '/assets/aistudio/IMG_9332_4bdf62c8.JPG',
-      '/assets/aistudio/IMG_9334_67a1ff08.JPG',
-      '/assets/aistudio/IMG_9346_3d36961c.JPG',
-      '/assets/aistudio/IMG_9338_7164f523.JPG',
-      '/assets/aistudio/IMG_9340_8a6dfc8b.JPG',
+      '/assets/aistudio/IMG_9342_eab5c578.webp',
+      '/assets/aistudio/IMG_9343_da454610.webp',
+      '/assets/aistudio/IMG_9332_4bdf62c8.webp',
+      '/assets/aistudio/IMG_9334_67a1ff08.webp',
+      '/assets/aistudio/IMG_9346_3d36961c.webp',
+      '/assets/aistudio/IMG_9338_7164f523.webp',
+      '/assets/aistudio/IMG_9340_8a6dfc8b.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/DEL_NT_02_dem_nano_foam_bong_ep_see_elan_hd.jpg': {
+      '/assets/aistudio/DEL_NT_02_dem_nano_foam_bong_ep_see_elan_hd.webp': {
         badge: 'Poster Bảng Giá Nano Foam & Bông Ép ELAN (DEL-NT-02)',
         caption: 'Bảng giá niêm yết tại kho Ngọc Tuyến cho 03 dòng đệm phẳng chống đau lưng chính hãng ELAN: Đệm Nano Foam Massage (2,65Tr–3,95Tr), Đệm Bông Ép Gấp 2 Vỏ Chần SEE01 / SEE05 (1,95Tr–2,85Tr) và Đệm Bông Ép Gấp 3 Vỏ Gấm ELAN (1,45Tr–2,35Tr)',
       },
-      '/assets/aistudio/IMG_9342_eab5c578.JPG': {
+      '/assets/aistudio/IMG_9342_eab5c578.webp': {
         badge: 'Ảnh 01 · Đệm Nano Foam Massage ELAN Nguyên Tấm (2,65Tr–3,95Tr)',
         caption: 'Đệm Nano Foam Massage ELAN nguyên tấm với lõi PU Foam tỷ trọng cao tích hợp hàng ngàn núm massage giải tỏa áp lực vai gáy và thắt lưng',
       },
-      '/assets/aistudio/IMG_9343_da454610.JPG': {
+      '/assets/aistudio/IMG_9343_da454610.webp': {
         badge: 'Ảnh 02 · Thực Tế Bàn Giao Đệm Nano Foam Massage Trên Giường Da Kem',
         caption: 'Hình ảnh thực tế lắp đặt Đệm Nano Foam Massage ELAN vừa khít lòng giường bọc da kem tân cổ điển của khách hàng – Phẳng phiu, sang trọng và nâng đỡ êm ái',
       },
-      '/assets/aistudio/IMG_9332_4bdf62c8.JPG': {
+      '/assets/aistudio/IMG_9332_4bdf62c8.webp': {
         badge: 'Ảnh 03 · Đệm Bông Ép Gấp 2 SEE Vỏ Chần Mã SEE05 (1,95Tr–2,85Tr)',
         caption: 'Đệm Bông Ép Gấp 2 SEE Vỏ Chần Mã SEE05 (ELAN Since 1990): Thiết kế gấp 2 tấm phẳng phiu, bề mặt chần bông múi nổi có bo viền gân chịu lực như đệm lò xo cao cấp',
       },
-      '/assets/aistudio/IMG_9334_67a1ff08.JPG': {
+      '/assets/aistudio/IMG_9334_67a1ff08.webp': {
         badge: 'Ảnh 04 · Đệm Bông Ép Gấp 2 SEE Vỏ Chần Mã SEE01 (Dệt Chìm Chữ SEE)',
         caption: 'Phiên bản Đệm Bông Ép Gấp 2 SEE Vỏ Chần Mã SEE01 với họa tiết dệt chìm chữ SEE tinh xảo trên nền vải gấm xám bạc kháng khuẩn',
       },
-      '/assets/aistudio/IMG_9346_3d36961c.JPG': {
+      '/assets/aistudio/IMG_9346_3d36961c.webp': {
         badge: 'Ảnh 05 · Cận Cảnh Thành Đệm Dệt Thổ Cẩm & Viền Bạc Cao Cấp',
         caption: 'Zoom cận cảnh khi gấp đôi đệm SEE: Thành đệm phối vải dệt hoa văn thổ cẩm sang trọng, đường bo viền bạc dày dặn giúp góc cạnh đệm không bao giờ bị xẹp méo',
       },
-      '/assets/aistudio/IMG_9338_7164f523.JPG': {
+      '/assets/aistudio/IMG_9338_7164f523.webp': {
         badge: 'Ảnh 06 · Đệm Bông Ép Gấp 3 Vỏ Gấm ELAN Màu Be Nâu (1,45Tr–2,35Tr)',
         caption: 'Đệm Bông Ép Gấp 3 Vỏ Gấm ELAN tông màu Be Nâu ấm áp – Lõi bông ép nhiệt phẳng cứng truyền thống rất tốt cho người cao tuổi và trẻ nhỏ đang phát triển xương',
       },
-      '/assets/aistudio/IMG_9340_8a6dfc8b.JPG': {
+      '/assets/aistudio/IMG_9340_8a6dfc8b.webp': {
         badge: 'Ảnh 07 · Đệm Bông Ép Gấp 3 Vỏ Gấm ELAN Màu Xám Ghi',
         caption: 'Đệm Bông Ép Gấp 3 Vỏ Gấm ELAN tông màu Xám Ghi sạch sẽ, hiện đại – Tích hợp khóa kéo chạy dọc 3 tấm giúp tháo rời vỏ gấm giặt máy dễ dàng',
       },
@@ -1774,36 +1774,36 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'm² (Trọn gói cả giấy + keo Hàn Quốc + công thợ)',
     standardDimensions: 'Cuộn Hàn Quốc chuẩn: Rộng 1,06m × Dài 15,6m (16,53m²/cuộn) · Tranh lụa 3D in theo kích thước bức tường thực tế',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/GDT_NT_01_giay_dan_tuong_ngoc_tuyen_bang_gia_hd.jpg',
+    imageUrl: '/assets/aistudio/GDT_NT_01_giay_dan_tuong_ngoc_tuyen_bang_gia_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/GDT_NT_phong_khach_han_quoc.jpg',
-      '/assets/aistudio/GDT_NT_tranh_lua_3d_son_thuy.jpg',
-      '/assets/aistudio/GDT_NT_phong_ngu_tan_co_dien.jpg',
-      '/assets/aistudio/GDT_NT_phong_tho_cot_tre.jpg',
-      '/assets/aistudio/GDT_NT_kho_mau_catalogue.jpg',
+      '/assets/aistudio/GDT_NT_phong_khach_han_quoc.webp',
+      '/assets/aistudio/GDT_NT_tranh_lua_3d_son_thuy.webp',
+      '/assets/aistudio/GDT_NT_phong_ngu_tan_co_dien.webp',
+      '/assets/aistudio/GDT_NT_phong_tho_cot_tre.webp',
+      '/assets/aistudio/GDT_NT_kho_mau_catalogue.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/GDT_NT_01_giay_dan_tuong_ngoc_tuyen_bang_gia_hd.jpg': {
+      '/assets/aistudio/GDT_NT_01_giay_dan_tuong_ngoc_tuyen_bang_gia_hd.webp': {
         badge: 'Poster Bảng Giá Niêm Yết HD (GDT-NT-01)',
         caption: 'Bảng giá tổng hợp Giấy Dán Tường Hàn Quốc (65k–95k/m² cả dán · Cuộn 16,5m²: 850k–1.250k), Tranh Lụa 3D Phong Thủy Nguyên Khổ (180k–250k/m²), Giấy Phòng Thờ Hoa Sen Vàng & Cót Tre Đan Tự Nhiên (85k–160k/m²) tại Tổng Kho Ngọc Tuyến – Tuyến Hoa',
       },
-      '/assets/aistudio/GDT_NT_phong_khach_han_quoc.jpg': {
+      '/assets/aistudio/GDT_NT_phong_khach_han_quoc.webp': {
         badge: 'Mẫu 01 · Giấy Dán Tường Hàn Quốc Phòng Khách (65k–95k/m²)',
         caption: 'Không gian phòng khách biệt thự thi công Giấy Dán Tường Hàn Quốc tông kem vàng vân lụa dệt nổi kết hợp khung phào chỉ gỗ óc chó – Tạo chiều sâu sang trọng, ấm áp và bắt sáng tự nhiên',
       },
-      '/assets/aistudio/GDT_NT_tranh_lua_3d_son_thuy.jpg': {
+      '/assets/aistudio/GDT_NT_tranh_lua_3d_son_thuy.webp': {
         badge: 'Mẫu 02 · Tranh Lụa 3D Sơn Thủy Tùng Hạc Nguyên Khổ (180k–250k/m²)',
         caption: 'Tuyệt tác Tranh Dán Tường Lụa 3D Phong Thủy "Sơn Thủy Hữu Tình – Tùng Hạc Diên Niên & Đầm Sen Hồng" in UV phủ bóng trên nền vải lụa nguyên tấm không mối nối sau sofa phòng khách',
       },
-      '/assets/aistudio/GDT_NT_phong_ngu_tan_co_dien.jpg': {
+      '/assets/aistudio/GDT_NT_phong_ngu_tan_co_dien.webp': {
         badge: 'Mẫu 03 · Giấy Dán Tường Phòng Ngủ Master Tân Cổ Điển (75k–110k/m²)',
         caption: 'Giấy Dán Tường Hàn Quốc hoa văn Damask dập nổi ánh kim nhẹ nhàng cho vách đầu giường phòng ngủ Master & phòng cưới – Kháng khuẩn, không mùi, an toàn tuyệt đối cho giấc ngủ',
       },
-      '/assets/aistudio/GDT_NT_phong_tho_cot_tre.jpg': {
+      '/assets/aistudio/GDT_NT_phong_tho_cot_tre.webp': {
         badge: 'Mẫu 04 · Giấy Phòng Thờ Hoa Sen Vàng & Cót Tre Đan (85k–160k/m²)',
         caption: 'Phối cảnh thi công Giấy Dán Tường Phòng Thờ chạm nổi Hoa Sen Vàng ở vách hậu bàn thờ gia tiên kết hợp Cót Tre Đan xương cá tự nhiên và nẹp gỗ chữ Vạn cho không gian thờ tự tôn nghiêm',
       },
-      '/assets/aistudio/GDT_NT_kho_mau_catalogue.jpg': {
+      '/assets/aistudio/GDT_NT_kho_mau_catalogue.webp': {
         badge: 'Mẫu 05 · Hơn 2.500 Mẫu Catalogue Hàn Quốc · Nhật Bản · Decal Vân Gỗ',
         caption: 'Bộ sưu tập quyển mẫu Catalogue Giấy Dán Tường Hàn Quốc, Vải dán tường Nhật Bản, Cót tre đan tự nhiên và Decal vân gỗ tại Cửa hàng Ngọc Tuyến – Hỗ trợ mang mẫu tận nhà chọn miễn phí',
       },
@@ -1900,41 +1900,41 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1m² Mành Tăm Tre Tam Liên Khung Triện & Cửa Sổ Bát Giác (Trọn gói phụ kiện)',
     standardDimensions: 'Đặt làm theo kích thước thực tế từng ô cửa (Bộ đôi 2 tấm hoặc Bộ 3 tấm Tam Liên đối xứng)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/MT_TC_05_tam_lien_khung_trien_long_chim_hd.jpg',
+    imageUrl: '/assets/aistudio/MT_TC_05_tam_lien_khung_trien_long_chim_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/500739569_122100659330890917_1694898813546800220_n_0efe9cb1.jpg',
-      '/assets/aistudio/500763669_122100650714890917_5640505122017559987_n_f0196d09.jpg',
-      '/assets/aistudio/500740951_122100654650890917_65672671287950655_n_a36680ac.jpg',
-      '/assets/aistudio/500739763_122100650882890917_3729632059607191024_n_25084717.jpg',
-      '/assets/aistudio/500739985_122100650528890917_234871176915682253_n_d0aa2bed.jpg',
-      '/assets/aistudio/500761713_122100651074890917_8609774874102564285_n_e19483f4.jpg',
+      '/assets/aistudio/500739569_122100659330890917_1694898813546800220_n_0efe9cb1.webp',
+      '/assets/aistudio/500763669_122100650714890917_5640505122017559987_n_f0196d09.webp',
+      '/assets/aistudio/500740951_122100654650890917_65672671287950655_n_a36680ac.webp',
+      '/assets/aistudio/500739763_122100650882890917_3729632059607191024_n_25084717.webp',
+      '/assets/aistudio/500739985_122100650528890917_234871176915682253_n_d0aa2bed.webp',
+      '/assets/aistudio/500761713_122100651074890917_8609774874102564285_n_e19483f4.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/MT_TC_05_tam_lien_khung_trien_long_chim_hd.jpg': {
+      '/assets/aistudio/MT_TC_05_tam_lien_khung_trien_long_chim_hd.webp': {
         badge: 'Ảnh 1/7 · Poster Bảng Giá HD: Bộ 3 Bức Đối Xứng Tam Liên Khung Triện & Cửa Sổ Bát Giác Hoa Điểu',
         caption: 'Thiết kế tổng hợp 06 mẫu Mành Tăm Tre Tam Liên Khung Triện & Cửa Sổ Bát Giác Lồng Chim kèm bảng giá niêm yết tại Xưởng Ngọc Tuyến – Tuyến Hoa (300.000đ – 340.000đ/m² · ĐT/Zalo: 0989.655.388 – 0344.727.528).',
       },
-      '/assets/aistudio/500739569_122100659330890917_1694898813546800220_n_0efe9cb1.jpg': {
+      '/assets/aistudio/500739569_122100659330890917_1694898813546800220_n_0efe9cb1.webp': {
         badge: 'Ảnh 2/7 · Bộ 3 Bức Tam Liên Khung Triện: "Chim Xanh Hoa Đào – Sơn Thủy Giang Nam – Trúc Quân Tử"',
         caption: 'Bố cục 3 tấm mành độc lập viền triện góc chữ Vạn kết hợp nút thắt cát tường đồng bộ: Tấm giữa là khung quạt tròn Chim Xanh đậu cành Đào Xuân, tấm trái là Sơn Thủy chim én và tấm phải là Trúc Quân Tử.',
       },
-      '/assets/aistudio/500763669_122100650714890917_5640505122017559987_n_f0196d09.jpg': {
+      '/assets/aistudio/500763669_122100650714890917_5640505122017559987_n_f0196d09.webp': {
         badge: 'Ảnh 3/7 · Bộ 3 Bức Đối Xứng "Thanh Tùng Nghênh Khách & Song Hạc Trường Xuân"',
         caption: 'Tấm chính giữa họa đại cảnh cây Tùng cổ thụ vươn mình trên đỉnh núi mây mù cùng đôi hạc trắng bay lượn và 4 chữ thư pháp "Thanh Tùng Nghênh Khách"; hai tấm bên là khung tròn Tùng Sơn đối xứng uy nghi.',
       },
-      '/assets/aistudio/500740951_122100654650890917_65672671287950655_n_a36680ac.jpg': {
+      '/assets/aistudio/500740951_122100654650890917_65672671287950655_n_a36680ac.webp': {
         badge: 'Ảnh 4/7 · Bộ 3 Bức Đại Cảnh Công Bút "Chim Trĩ Đỏ & Hoa Bạch Ngọc Lan Trên Ghềnh Đá"',
         caption: 'Tuyệt tác hội họa công bút cung đình: Đôi chim trường thọ đậu trên mỏm đá cổ thưởng hoa Bạch Ngọc Lan và hoa Trà Hồng, chim trĩ đỏ sải cánh giữa vòng tròn trung tâm nối liền sang hai bức phụ hai bên.',
       },
-      '/assets/aistudio/500739763_122100650882890917_3729632059607191024_n_25084717.jpg': {
+      '/assets/aistudio/500739763_122100650882890917_3729632059607191024_n_25084717.webp': {
         badge: 'Ảnh 5/7 · Bộ Đôi 2 Tấm "Khung Cửa Bát Giác Băng Mai – Hoa Mộc Lan Hồng & Lồng Chim Cổ"',
         caption: 'Hai nửa khung cửa sổ bát giác chạm hoa văn băng mai (Ice-crack lattice) đặt đối xứng ở hai mép mành, vươn ra cành hoa mộc lan hồng phấn, đôi bướm xuân và chiếc lồng chim đồng cổ điển.',
       },
-      '/assets/aistudio/500739985_122100650528890917_234871176915682253_n_d0aa2bed.jpg': {
+      '/assets/aistudio/500739985_122100650528890917_234871176915682253_n_d0aa2bed.webp': {
         badge: 'Ảnh 6/7 · Bộ Đôi 2 Tấm "Cửa Sổ Bát Giác Hoa Đào Hồng, Lồng Chim Quý Tộc & Chim Sẻ"',
         caption: 'Thiết kế 2 bức mành ghép đôi tạo ảo giác thị giác như đang mở hai ô cửa sổ bát giác gỗ lim nhìn ra vườn đào mùa xuân rực rỡ, rất hợp treo sau bàn trà hoặc bàn làm việc.',
       },
-      '/assets/aistudio/500761713_122100651074890917_8609774874102564285_n_e19483f4.jpg': {
+      '/assets/aistudio/500761713_122100651074890917_8609774874102564285_n_e19483f4.webp': {
         badge: 'Ảnh 7/7 · Mã HĐ-05: Bộ 3 Bức "Khung Bán Nguyệt Hoa Đào Xuân & Lồng Chim Quý Tộc"',
         caption: 'Bộ 3 tấm mành tăm tre ghép liên hoàn làm vách ngăn ước lệ giữa phòng khách và bàn ăn: Hai bên là nửa khung cửa tròn chạm triện, cành đào hồng vươn dài treo chiếc lồng chim thanh nhã.',
       },
@@ -2015,41 +2015,41 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1m² Mành Tăm Tre Nghệ Thuật Phòng Trà & Thư Phòng (Đầy đủ phụ kiện thanh treo & dây kéo)',
     standardDimensions: 'Nhận cắt may theo mọi kích thước cửa (Mành đơn 1 tấm, Bộ đôi 2 tấm hoặc Bộ 3 tấm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/MT_TC_06_lien_hoa_ngu_ngu_son_thuy_truc_hd.jpg',
+    imageUrl: '/assets/aistudio/MT_TC_06_lien_hoa_ngu_ngu_son_thuy_truc_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/500742419_122100651926890917_2678072256097837987_n_3e96dbc4.jpg',
-      '/assets/aistudio/500740964_122100651800890917_6445939849596325175_n_aef97f54.jpg',
-      '/assets/aistudio/500741325_122100651254890917_9134618704346618147_n_9bb8c8f2.jpg',
-      '/assets/aistudio/500742756_122100651614890917_6342530107713701372_n_1104912c.jpg',
-      '/assets/aistudio/500741571_122100652178890917_6050608616275871117_n_1679b80f.jpg',
-      '/assets/aistudio/500761507_122100650810890917_2106910062024523522_n_4df92d19.jpg',
+      '/assets/aistudio/500742419_122100651926890917_2678072256097837987_n_3e96dbc4.webp',
+      '/assets/aistudio/500740964_122100651800890917_6445939849596325175_n_aef97f54.webp',
+      '/assets/aistudio/500741325_122100651254890917_9134618704346618147_n_9bb8c8f2.webp',
+      '/assets/aistudio/500742756_122100651614890917_6342530107713701372_n_1104912c.webp',
+      '/assets/aistudio/500741571_122100652178890917_6050608616275871117_n_1679b80f.webp',
+      '/assets/aistudio/500761507_122100650810890917_2106910062024523522_n_4df92d19.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/MT_TC_06_lien_hoa_ngu_ngu_son_thuy_truc_hd.jpg': {
+      '/assets/aistudio/MT_TC_06_lien_hoa_ngu_ngu_son_thuy_truc_hd.webp': {
         badge: 'Ảnh 1/7 · Poster Bảng Giá HD: Liên Hoa Ngũ Ngư · Sơn Thủy Giang Nam · Đào Nguyên & Trúc Quân Tử',
         caption: 'Tổng hợp 06 mẫu Mành Tăm Tre Phòng Trà, Phòng Thờ & Thư Phòng kèm bảng giá niêm yết tại Xưởng Ngọc Tuyến – Tuyến Hoa (260.000đ – 320.000đ/m² · ĐT/Zalo: 0989.655.388 – 0344.727.528).',
       },
-      '/assets/aistudio/500742419_122100651926890917_2678072256097837987_n_3e96dbc4.jpg': {
+      '/assets/aistudio/500742419_122100651926890917_2678072256097837987_n_3e96dbc4.webp': {
         badge: 'Ảnh 2/7 · Bộ Đôi "Liên Hoa Ngũ Ngư – Niên Niên Hữu Dư" Viền Diềm Triện Cổ Điển',
         caption: 'Phần diềm mành phía trên chạm đường triện cổ điển trang nhã; tâm bức mành là vòng tròn 5 chú cá chép đỏ (Ngũ Ngư) quây quần bên đóa sen hồng nở rộ, mang ý nghĩa tài lộc dư dả quanh năm.',
       },
-      '/assets/aistudio/500740964_122100651800890917_6445939849596325175_n_aef97f54.jpg': {
+      '/assets/aistudio/500740964_122100651800890917_6445939849596325175_n_aef97f54.webp': {
         badge: 'Ảnh 3/7 · Mẫu "Hà Đường Nguyệt Sắc" – Đại Hồng Liên Bung Cánh & Chuồn Chuồn Đỏ Đậu Búp Sen',
         caption: 'Đóa sen hồng lớn vươn cao thanh thoát trên nền nan tăm tre mịn màng, phía dưới là lá sen thủy mặc và chú chuồn chuồn đỏ đậu khẽ trên búp sen non — tạo cảm giác bình yên tuyệt đối cho phòng ngủ & phòng thiền.',
       },
-      '/assets/aistudio/500741325_122100651254890917_9134618704346618147_n_9bb8c8f2.jpg': {
+      '/assets/aistudio/500741325_122100651254890917_9134618704346618147_n_9bb8c8f2.webp': {
         badge: 'Ảnh 4/7 · Bộ 3 Bức Thủy Mặc Đại Cảnh "Hoa Đào Xuân – Sơn Thủy Thuyền Câu – Đầm Sen Hồng"',
         caption: 'Bức họa sơn thủy hữu tình trải dài trên 3 tấm mành: Góc trên bên trái là cành đào xuân rủ xuống mặt hồ, ở giữa là đàn chim bay qua dãy núi mờ sương và thuyền câu, góc phải là khóm sen hồng thanh khiết.',
       },
-      '/assets/aistudio/500742756_122100651614890917_6342530107713701372_n_1104912c.jpg': {
+      '/assets/aistudio/500742756_122100651614890917_6342530107713701372_n_1104912c.webp': {
         badge: 'Ảnh 5/7 · Bộ 3 Bức Khung Tròn Bán Nguyệt "Bạch Ngọc Lan, Đôi Chim Sẻ & Núi Non Mờ Sương"',
         caption: 'Tông màu kem ngà nhã nhặn với hai nửa ô cửa tròn chạm song gỗ ở hai biên, cành hoa Bạch Ngọc Lan trắng tinh khôi vươn dài đón đôi chim sẻ bay lượn trên nền núi non thủy mặc.',
       },
-      '/assets/aistudio/500741571_122100652178890917_6050608616275871117_n_1679b80f.jpg': {
+      '/assets/aistudio/500741571_122100652178890917_6050608616275871117_n_1679b80f.webp': {
         badge: 'Ảnh 6/7 · Bộ Đôi "Thế Ngoại Đào Nguyên" – Đôi Nhành Đào Đỏ Thắm Phong Cách Tối Giản (Zen)',
         caption: 'Dành cho gia chủ yêu thích vẻ đẹp khoảng trắng (Minimalist Zen): Nền nan tăm tre vàng mộc tự nhiên làm chủ đạo, điểm xuyết hai nhành đào xuân vươn nhẹ từ hai cạnh mành vào bàn trà.',
       },
-      '/assets/aistudio/500761507_122100650810890917_2106910062024523522_n_4df92d19.jpg': {
+      '/assets/aistudio/500761507_122100650810890917_2106910062024523522_n_4df92d19.webp': {
         badge: 'Ảnh 7/7 · Mẫu "Thanh Trúc Quân Tử" (竹) – Ba Thân Trúc Xanh Thẳng Tắp & Thơ Thư Pháp',
         caption: 'Ba thân trúc xanh vươn thẳng mạnh mẽ từng đốt rõ ràng kèm đại tự "Trúc" (竹) và hai câu thơ thư pháp — biểu tượng cho tiết tháo ngay thẳng, kiên cường và bình an bốn mùa.',
       },
@@ -2134,36 +2134,36 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1m² Mành Tăm Tre Nghệ Thuật Liên Hoa Thủy Mặc (Đầy đủ phụ kiện thanh treo & dây kéo)',
     standardDimensions: 'Nhận đặt cắt theo mọi kích thước cửa (Rộng 0,8m – 3,6m × Cao 1,2m – 3,0m)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/MT_TC_01_manh_tam_tre_lien_hoa_cuu_ngu_hd.jpg',
+    imageUrl: '/assets/aistudio/MT_TC_01_manh_tam_tre_lien_hoa_cuu_ngu_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/501439073_122100651578890917_2395129595905034480_n_065c3a0c.jpg',
-      '/assets/aistudio/500763920_122100651068890917_3620382175483673444_n_c8f5b6f9.jpg',
-      '/assets/aistudio/501392157_122100652028890917_6115461266292499836_n_99c1b655.jpg',
-      '/assets/aistudio/502480647_122100650648890917_7349929286919644883_n_76c7f959.jpg',
-      '/assets/aistudio/500736970_122100651806890917_5635185355892112876_n_c18126cb.jpg',
+      '/assets/aistudio/501439073_122100651578890917_2395129595905034480_n_065c3a0c.webp',
+      '/assets/aistudio/500763920_122100651068890917_3620382175483673444_n_c8f5b6f9.webp',
+      '/assets/aistudio/501392157_122100652028890917_6115461266292499836_n_99c1b655.webp',
+      '/assets/aistudio/502480647_122100650648890917_7349929286919644883_n_76c7f959.webp',
+      '/assets/aistudio/500736970_122100651806890917_5635185355892112876_n_c18126cb.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/MT_TC_01_manh_tam_tre_lien_hoa_cuu_ngu_hd.jpg': {
+      '/assets/aistudio/MT_TC_01_manh_tam_tre_lien_hoa_cuu_ngu_hd.webp': {
         badge: 'Ảnh 1/6 · Poster Bảng Giá HD: Bộ Sưu Tập Mành Tăm Tre Liên Hoa Thủy Mặc & Cửu Ngư Quần Hội',
         caption: 'Thiết kế tổng hợp 6 mẫu Mành Tăm Tre Liên Hoa tiêu biểu kèm bảng giá niêm yết tại Xưởng Ngọc Tuyến – Tuyến Hoa (260.000đ – 340.000đ/m² · ĐT/Zalo: 0989.655.388 – 0344.727.528).',
       },
-      '/assets/aistudio/501439073_122100651578890917_2395129595905034480_n_065c3a0c.jpg': {
+      '/assets/aistudio/501439073_122100651578890917_2395129595905034480_n_065c3a0c.webp': {
         badge: 'Ảnh 2/6 · Mẫu "Thượng Thiện Nhược Thủy" – Hoa Sen Tam Sắc, Đôi Chim Én & Đàn Cá Dưới Nắng',
         caption: 'Bức mành tăm tre vàng ấm họa cảnh đầm sen tam sắc (Cam – Trắng – Đỏ), đôi chim én chao liệng dưới ánh mặt trời đỏ và đàn cá nhỏ tung tăng dưới làn nước tĩnh lặng.',
       },
-      '/assets/aistudio/500763920_122100651068890917_3620382175483673444_n_c8f5b6f9.jpg': {
+      '/assets/aistudio/500763920_122100651068890917_3620382175483673444_n_c8f5b6f9.webp': {
         badge: 'Ảnh 3/6 · Bộ Đôi 2 Bức "Thiền Ý Liên Hoa" – Hoa Sen Hồng Nở Rộ & Đài Sen Thủy Mặc Bàn Trà',
         caption: 'Bộ đôi mành tăm tre ghép khít sau bàn trà gỗ nguyên khối: Tấm trái là đóa hồng liên bung nở cạnh lá sen thủy mặc, tấm phải là đài sen vươn cao thanh khiết.',
       },
-      '/assets/aistudio/501392157_122100652028890917_6115461266292499836_n_99c1b655.jpg': {
+      '/assets/aistudio/501392157_122100652028890917_6115461266292499836_n_99c1b655.webp': {
         badge: 'Ảnh 4/6 · Mẫu "Hà Vận Cửu Ngư – Liên Hoa Cửu Ngư" Trong Khung Tròn Thủy Mặc',
         caption: 'Bố cục vòng tròn viên mãn ở tâm bức mành với đóa sen hồng thanh tao và đàn 9 chú cá bơi lội nhịp nhàng, mang lại tài lộc và bình an cho không gian thưởng trà.',
       },
-      '/assets/aistudio/502480647_122100650648890917_7349929286919644883_n_76c7f959.jpg': {
+      '/assets/aistudio/502480647_122100650648890917_7349929286919644883_n_76c7f959.webp': {
         badge: 'Ảnh 5/6 · Bộ 3 Bức Đại Cảnh "Tây Hồ Liên Hoa & Thơ Đường Thi" (Sen Hồng, Chuồn Chuồn & Chim Én)',
         caption: 'Bộ 3 tấm mành tăm tre màu vàng mật ong ghép thành bức tranh đầm sen Tây Hồ rực rỡ, điểm xuyết đôi chim én, chuồn chuồn đậu nụ sen và bài thơ Đường thi cổ điển.',
       },
-      '/assets/aistudio/500736970_122100651806890917_5635185355892112876_n_c18126cb.jpg': {
+      '/assets/aistudio/500736970_122100651806890917_5635185355892112876_n_c18126cb.webp': {
         badge: 'Ảnh 6/6 · Bảng Tổng Hợp 06 Mã Mành Tăm Tre Liên Hoa Thủy Mặc (Mã Y19 – Y24)',
         caption: 'Bảng chọn nhanh 6 mẫu Liên Hoa bán chạy nhất: Mã Y19 (Đài Sen), Mã Y20 (Hồng Liên), Mã Y21 (Tam Liên), Mã Y22 (Bạch Liên), Mã Y23 (Liên Diệp) và Mã Y24 (Sen Hồng).',
       },
@@ -2243,26 +2243,26 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1m² Mành Tăm Tre Khung Triện Nguyệt Môn (Trọn gói phụ kiện)',
     standardDimensions: 'Đặt làm theo kích thước thực tế (Mành đơn 1 tấm hoặc Bộ đôi 2 tấm ghép khớp)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/MT_TC_02_manh_tam_tre_khung_trien_tung_hac_hd.jpg',
+    imageUrl: '/assets/aistudio/MT_TC_02_manh_tam_tre_khung_trien_tung_hac_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/500736269_122100652184890917_8967685661222471956_n_a0751511.jpg',
-      '/assets/aistudio/500768785_122100651674890917_5413807784532523595_n_b1101dcf.jpg',
-      '/assets/aistudio/502460507_122100651380890917_8044915949983403893_n_e19a8429.jpg',
+      '/assets/aistudio/500736269_122100652184890917_8967685661222471956_n_a0751511.webp',
+      '/assets/aistudio/500768785_122100651674890917_5413807784532523595_n_b1101dcf.webp',
+      '/assets/aistudio/502460507_122100651380890917_8044915949983403893_n_e19a8429.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/MT_TC_02_manh_tam_tre_khung_trien_tung_hac_hd.jpg': {
+      '/assets/aistudio/MT_TC_02_manh_tam_tre_khung_trien_tung_hac_hd.webp': {
         badge: 'Ảnh 1/4 · Poster Bảng Giá HD: Bộ Sưu Tập Mành Tăm Tre Khung Triện Nguyệt Môn & Tùng Hạc Đối Xứng',
         caption: 'Tổng hợp các mẫu Mành Tăm Tre Khung Triện Nguyệt Môn kèm bảng giá niêm yết tại Xưởng Ngọc Tuyến – Tuyến Hoa (280.000đ – 320.000đ/m²).',
       },
-      '/assets/aistudio/500736269_122100652184890917_8967685661222471956_n_a0751511.jpg': {
+      '/assets/aistudio/500736269_122100652184890917_8967685661222471956_n_a0751511.webp': {
         badge: 'Ảnh 2/4 · Mẫu "Xuân Yến Đồ" – Đôi Chim Én Đậu Cành Đào Trong Khung Triện Cổ Điển',
         caption: 'Bức mành đơn nổi bật với đường diềm triện nâu trầm đóng khung 4 góc, trung tâm là vòng tròn đôi chim én mùa xuân đậu trên cành đào hồng rực rỡ.',
       },
-      '/assets/aistudio/500768785_122100651674890917_5413807784532523595_n_b1101dcf.jpg': {
+      '/assets/aistudio/500768785_122100651674890917_5413807784532523595_n_b1101dcf.webp': {
         badge: 'Ảnh 3/4 · Bộ Đôi 2 Tấm Ghép Khớp Khung Tròn "Mộc Lan Dưới Trăng & Đôi Chim Trường Thọ"',
         caption: 'Thiết kế 2 bức mành ghép khít tạo thành khung cửa Nguyệt Môn tròn trịa, bên trong là cành bạch ngọc lan bung nở dưới ánh trăng rằm và đôi chim thiên đường.',
       },
-      '/assets/aistudio/502460507_122100651380890917_8044915949983403893_n_e19a8429.jpg': {
+      '/assets/aistudio/502460507_122100651380890917_8044915949983403893_n_e19a8429.webp': {
         badge: 'Ảnh 4/4 · Bộ Đôi 2 Tấm "Nguyệt Môn Bạch Mai & Đường Triện Vân Mây" Phía Sau Kệ Tivi',
         caption: 'Các đường triện uốn lượn như mây lành kết nối 2 tấm mành với ô cửa tròn chạm song gỗ cổ điển và nhành mai trắng tinh khôi — cực kỳ sang trọng cho phòng khách.',
       },
@@ -2340,26 +2340,26 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1m² Mành Tăm Tre Khung Cửa Cổ Hoa Điểu & Đào Nguyên (Đầy đủ thanh treo & dây kéo)',
     standardDimensions: 'Đặt cắt may theo kích thước thực tế từng ô cửa sổ, vách trà & vách ngăn phòng',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/MT_TC_03_manh_tam_tre_hoa_dieu_dao_nguyen_hd.jpg',
+    imageUrl: '/assets/aistudio/MT_TC_03_manh_tam_tre_hoa_dieu_dao_nguyen_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/500768768_122100651728890917_8427186635337617896_n_1b19b80b.jpg',
-      '/assets/aistudio/500737834_122100659534890917_4723543457688590189_n_e3e613f8.jpg',
-      '/assets/aistudio/500738305_122100650354890917_8237058888381360314_n_18f2db2e.jpg',
+      '/assets/aistudio/500768768_122100651728890917_8427186635337617896_n_1b19b80b.webp',
+      '/assets/aistudio/500737834_122100659534890917_4723543457688590189_n_e3e613f8.webp',
+      '/assets/aistudio/500738305_122100650354890917_8237058888381360314_n_18f2db2e.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/MT_TC_03_manh_tam_tre_hoa_dieu_dao_nguyen_hd.jpg': {
+      '/assets/aistudio/MT_TC_03_manh_tam_tre_hoa_dieu_dao_nguyen_hd.webp': {
         badge: 'Ảnh 1/4 · Poster Bảng Giá HD: Mành Tăm Tre Khung Cửa Cổ Hoa Điểu · Đào Nguyên & Thủy Đình C203',
         caption: 'Thiết kế tổng hợp các mẫu Mành Tăm Tre Hoa Điểu Đào Nguyên kèm bảng giá niêm yết tại Xưởng Ngọc Tuyến – Tuyến Hoa (280.000đ – 300.000đ/m²).',
       },
-      '/assets/aistudio/500768768_122100651728890917_8427186635337617896_n_1b19b80b.jpg': {
+      '/assets/aistudio/500768768_122100651728890917_8427186635337617896_n_1b19b80b.webp': {
         badge: 'Ảnh 2/4 · Bộ Đôi "Song Hỷ Đào Hoa" – Đôi Chim Ác Là Xanh, Khung Bán Nguyệt & Núi Non Thủy Mặc',
         caption: 'Hai nửa khung cửa bán nguyệt chạm triện đối xứng hai bên, ở giữa là cành đào xuân bung nở cùng đôi chim ác là xanh báo tin vui (Song Hỷ Lâm Môn) trên nền núi non mờ sương.',
       },
-      '/assets/aistudio/500737834_122100659534890917_4723543457688590189_n_e3e613f8.jpg': {
+      '/assets/aistudio/500737834_122100659534890917_4723543457688590189_n_e3e613f8.webp': {
         badge: 'Ảnh 3/4 · Bộ Đôi "Song Yến Đào Hoa" – Khung Song Cửa Cổ & Ấn Triện Tròn Đỏ',
         caption: 'Họa tiết khung cửa gỗ nan dọc cổ điển mở ra cành đào phai dịu dàng và đôi chim én bay lượn, cực kỳ ăn nhập khi phối cùng bàn trà gỗ và chậu tùng bonsai.',
       },
-      '/assets/aistudio/500738305_122100650354890917_8237058888381360314_n_18f2db2e.jpg': {
+      '/assets/aistudio/500738305_122100650354890917_8237058888381360314_n_18f2db2e.webp': {
         badge: 'Ảnh 4/4 · Mã C203: Khung Bán Nguyệt Đào Hoa, Đôi Chim Ác Là & Thủy Đình Giang Nam',
         caption: 'Phiên bản Mã C203 tích hợp thêm cảnh thủy đình bên bờ sông và con thuyền nhỏ phía chân mành, rất được ưa chuộng làm rèm ngăn phòng khách và phòng ăn.',
       },
@@ -2437,36 +2437,36 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1m² Tranh Mành Tăm Tre Thư Pháp Cát Tường & Tĩnh Vật Bình Gốm (Đầy đủ phụ kiện)',
     standardDimensions: 'Đặt làm theo kích thước yêu cầu (Mành đơn 1 tấm hoặc Bộ 3 tấm ghép liên hoàn)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/MT_TC_04_manh_tam_tre_gia_hoa_phu_quy_hd.jpg',
+    imageUrl: '/assets/aistudio/MT_TC_04_manh_tam_tre_gia_hoa_phu_quy_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/500735211_122100651218890917_4863974148799086607_n_1e3c454f.jpg',
-      '/assets/aistudio/500770872_122100651404890917_3451250273236718655_n_ba5f9648.jpg',
-      '/assets/aistudio/500766734_122100651128890917_6452036645384295612_n_0ad0e7b1.jpg',
-      '/assets/aistudio/500767828_122100650486890917_3877120712230743096_n_a35fe60e.jpg',
-      '/assets/aistudio/500736031_122100654782890917_6223110425038700525_n_75f56c95.jpg',
+      '/assets/aistudio/500735211_122100651218890917_4863974148799086607_n_1e3c454f.webp',
+      '/assets/aistudio/500770872_122100651404890917_3451250273236718655_n_ba5f9648.webp',
+      '/assets/aistudio/500766734_122100651128890917_6452036645384295612_n_0ad0e7b1.webp',
+      '/assets/aistudio/500767828_122100650486890917_3877120712230743096_n_a35fe60e.webp',
+      '/assets/aistudio/500736031_122100654782890917_6223110425038700525_n_75f56c95.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/MT_TC_04_manh_tam_tre_gia_hoa_phu_quy_hd.jpg': {
+      '/assets/aistudio/MT_TC_04_manh_tam_tre_gia_hoa_phu_quy_hd.webp': {
         badge: 'Ảnh 1/6 · Poster Bảng Giá HD: Tranh Mành Tăm Tre Gia Hòa Vạn Sự Hưng · Phú Quý Bạch Đầu & Tử Khí Đông Lai',
         caption: 'Tổng hợp các mẫu Tranh Mành Tăm Tre Thư Pháp Cát Tường & Tĩnh Vật Bình Gốm kèm bảng giá tại Xưởng Ngọc Tuyến – Tuyến Hoa (280.000đ – 340.000đ/m²).',
       },
-      '/assets/aistudio/500735211_122100651218890917_4863974148799086607_n_1e3c454f.jpg': {
+      '/assets/aistudio/500735211_122100651218890917_4863974148799086607_n_1e3c454f.webp': {
         badge: 'Ảnh 2/6 · Mẫu "Gia Hòa Vạn Sự Hưng" (家和萬事興) – Hoa Mộc Lan Hồng & Chòi Trà Sơn Thủy',
         caption: 'Diềm mành đề 5 chữ thư pháp "Gia Hòa Vạn Sự Hưng" (Gia đình hòa thuận muôn việc đều hưng thịnh), bên dưới là cành mộc lan, mẫu đơn và chòi nghỉ bên sườn núi.',
       },
-      '/assets/aistudio/500770872_122100651404890917_3451250273236718655_n_ba5f9648.jpg': {
+      '/assets/aistudio/500770872_122100651404890917_3451250273236718655_n_ba5f9648.webp': {
         badge: 'Ảnh 3/6 · Mẫu "Tử Khí Đông Lai" (紫氣東來) – Hoa Tử Đằng Tím Rủ, Cầu Đá & Thuyền Gỗ Giang Nam',
         caption: 'Giàn hoa Tử Đằng tím biếc buông rủ từ diềm mành xuống khung cảnh cầu đá vòm cổ kính và con thuyền gỗ neo đậu mặt hồ phẳng lặng — thu hút cát khí và quý nhân.',
       },
-      '/assets/aistudio/500766734_122100651128890917_6452036645384295612_n_0ad0e7b1.jpg': {
+      '/assets/aistudio/500766734_122100651128890917_6452036645384295612_n_0ad0e7b1.webp': {
         badge: 'Ảnh 4/6 · Mẫu "Phú Quý Bạch Đầu" (富貴白頭) – Hoa Mẫu Đơn Hồng Phấn, Đôi Bướm & Chim Bạch Đầu Ông',
         caption: 'Đóa Mẫu Đơn hồng phấn (Bách Hoa Vương) nở rộ cùng đôi bướm lượn và cặp chim Bạch Đầu Ông đậu cành dưới, biểu trưng cho giàu sang phú quý và hạnh phúc bạc đầu.',
       },
-      '/assets/aistudio/500767828_122100650486890917_3877120712230743096_n_a35fe60e.jpg': {
+      '/assets/aistudio/500767828_122100650486890917_3877120712230743096_n_a35fe60e.webp': {
         badge: 'Ảnh 5/6 · Bộ 3 Bức Tĩnh Vật Bình Gốm Cổ: "Gia Hòa (Mai Vàng) – Bình An (Bạch Liên) – Phú Quý (Hoa Đào)"',
         caption: 'Bộ 3 tấm mành tăm tre tông kem sáng hiện đại họa hình 3 chiếc bình gốm cổ đặt trên kệ triện, mỗi bức mang một lời chúc cát tường: Gia Hòa – Bình An – Phú Quý.',
       },
-      '/assets/aistudio/500736031_122100654782890917_6223110425038700525_n_75f56c95.jpg': {
+      '/assets/aistudio/500736031_122100654782890917_6223110425038700525_n_75f56c95.webp': {
         badge: 'Ảnh 6/6 · Bộ 3 Bức Đại Cảnh "Trúc Lâm Chim Sẻ & Thuyền Câu Tĩnh Lặng"',
         caption: 'Nhành trúc xanh mảnh mai vươn từ hai bên vào trung tâm cùng đàn chim sẻ và chiếc thuyền câu nhỏ phía xa, tạo cảm giác thư thái tuyệt đối cho phòng trà.',
       },
@@ -2552,36 +2552,36 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1m² Mành Tre Trúc / Vách Bình Phong Trúc Cổ Truyền Ngọc Tuyến (Bao khảo sát & lắp đặt)',
     standardDimensions: 'Đo đạc & chế tác chuẩn theo từng khẩu độ gian thờ (3 gian, 5 gian) & hành lang biệt thự',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/MT_NT_01_cong_trinh_nha_tho_tu_duong_ngoc_tuyen_hd.jpg',
+    imageUrl: '/assets/aistudio/MT_NT_01_cong_trinh_nha_tho_tu_duong_ngoc_tuyen_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/Gemini_Generated_Image_n9eggn9eggn9eggn_98e44927.png',
-      '/assets/aistudio/842422492_122116310523452474_4393011875885865224_n_d64c0603.jpg',
-      '/assets/aistudio/840601115_122116310565452474_6288815935226940809_n_5ce6244b.jpg',
-      '/assets/aistudio/MT_NT_vach_truc_chu_tho_clean_hd.jpg',
-      '/assets/aistudio/854835437_122118513585452474_3885401186457056246_n_114d87d9.jpg',
+      '/assets/aistudio/Gemini_Generated_Image_n9eggn9eggn9eggn_98e44927.webp',
+      '/assets/aistudio/842422492_122116310523452474_4393011875885865224_n_d64c0603.webp',
+      '/assets/aistudio/840601115_122116310565452474_6288815935226940809_n_5ce6244b.webp',
+      '/assets/aistudio/MT_NT_vach_truc_chu_tho_clean_hd.webp',
+      '/assets/aistudio/854835437_122118513585452474_3885401186457056246_n_114d87d9.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/MT_NT_01_cong_trinh_nha_tho_tu_duong_ngoc_tuyen_hd.jpg': {
+      '/assets/aistudio/MT_NT_01_cong_trinh_nha_tho_tu_duong_ngoc_tuyen_hd.webp': {
         badge: 'Ảnh 1/6 · Bảng Giá & Tổng Hợp Công Trình Nhà Thờ Họ · Từ Đường · Biệt Thự Ngọc Tuyến',
         caption: 'Thiết kế HD sang trọng tổng hợp 4 hạng mục tiêu biểu kèm bảng giá niêm yết tại Xưởng Tre Trúc Ngọc Tuyến (ĐT/Zalo: 0989.655.388 – 0344.727.528).',
       },
-      '/assets/aistudio/Gemini_Generated_Image_n9eggn9eggn9eggn_98e44927.png': {
+      '/assets/aistudio/Gemini_Generated_Image_n9eggn9eggn9eggn_98e44927.webp': {
         badge: 'Ảnh 2/6 · Hồ Sơ 06 Đại Công Trình "Ngọc Tuyến – Mành Che Nắng" Đình Chùa & Từ Đường',
         caption: 'Toàn cảnh 6 công trình thực tế lắp đặt hệ Vách Bình Phong Cửa Bức Bàn Tre Trúc Chữ Thọ tại các ngôi Chùa cổ, Nhà Thờ Họ 5 gian và Từ Đường gia tộc.',
       },
-      '/assets/aistudio/842422492_122116310523452474_4393011875885865224_n_d64c0603.jpg': {
+      '/assets/aistudio/842422492_122116310523452474_4393011875885865224_n_d64c0603.webp': {
         badge: 'Ảnh 3/6 · Từ Đường 3 Gian Mái Ngói Đỏ: Bộ 3 Bức Tùng – Đầm Sen Chữ Phúc (福) – Trúc Hạc',
         caption: 'Bố cục đăng đối hoàn mỹ cho Nhà Thờ Họ 3 gian: Gian chính giữa rực rỡ bức Đầm Sen Hồng nâng chữ Phúc (福) vàng kim, hai gian tả hữu là Tùng Hạc & Trúc Hạc.',
       },
-      '/assets/aistudio/840601115_122116310565452474_6288815935226940809_n_5ce6244b.jpg': {
+      '/assets/aistudio/840601115_122116310565452474_6288815935226940809_n_5ce6244b.webp': {
         badge: 'Ảnh 4/6 · Vách Bình Phong Khung Cột Trúc Chạm Chữ Thọ Tròn Kết Hợp Mành Tranh Hai Bên',
         caption: 'Sự giao hòa đẳng cấp giữa bộ Vách Bình Phong cột trúc cật già chạm chữ Thọ tròn ở gian trung tâm và đôi mành trúc vẽ tranh Tùng Hạc có dây kéo ở hai gian bên.',
       },
-      '/assets/aistudio/MT_NT_vach_truc_chu_tho_clean_hd.jpg': {
+      '/assets/aistudio/MT_NT_vach_truc_chu_tho_clean_hd.webp': {
         badge: 'Ảnh 5/6 · Cận Cảnh Vách Bình Phong Tre Trúc Chạm Chữ Thọ & Hoa Văn Chữ Vạn Cổ Truyền',
         caption: 'Từng thân trúc già thẳng tắp được xử lý chống mối mọt, soi rãnh và ghép mộng thủ công tạo hình chữ Thọ tròn ở tâm điểm cùng ô thoáng chữ Vạn tinh xảo.',
       },
-      '/assets/aistudio/854835437_122118513585452474_3885401186457056246_n_114d87d9.jpg': {
+      '/assets/aistudio/854835437_122118513585452474_3885401186457056246_n_114d87d9.webp': {
         badge: 'Ảnh 6/6 · Hệ 06 Khoang Mành Trúc Đỏ Cánh Gián Che Nắng Hành Lang Biệt Thự Ven Hồ',
         caption: 'Lắp đặt đồng bộ 6 tấm mành trúc phủ sơn đỏ cánh gián dọc hành lang biệt thự ven hồ có lan can sắt mỹ thuật, vừa cản nắng gắt vừa tôn vẻ quý phái.',
       },
@@ -2669,46 +2669,46 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1m² Mành Trúc Nghệ Thuật Vẽ Tay Sơn Dầu (Hoặc 950.000đ/cặp tranh đôi)',
     standardDimensions: 'Đủ mọi kích thước cửa sổ, cửa chính, gian thờ (Rộng 1,0m – 4,0m × Cao theo yêu cầu)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/MT_NT_02_manh_truc_phuc_duc_chua_mot_cot_hd.jpg',
+    imageUrl: '/assets/aistudio/MT_NT_02_manh_truc_phuc_duc_chua_mot_cot_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/870853899_122120622951452474_5205984175702478395_n_b6c310c0.jpg',
-      '/assets/aistudio/884248146_122120622945452474_6926611193855207442_n_a0bdc48f.jpg',
-      '/assets/aistudio/850377391_122117699481452474_5565931910353882378_n_c9a41c5a.jpg',
-      '/assets/aistudio/840419467_122116368951452474_7553969230243714643_n_d263ae98.jpg',
-      '/assets/aistudio/860180872_122119307565452474_8154266768295247578_n_913eab7e.jpg',
-      '/assets/aistudio/863444160_122119307577452474_9091571183187625771_n_3adffd96.jpg',
-      '/assets/aistudio/839936573_122116369563452474_6804773238405536847_n_4f5c9990.jpg',
+      '/assets/aistudio/870853899_122120622951452474_5205984175702478395_n_b6c310c0.webp',
+      '/assets/aistudio/884248146_122120622945452474_6926611193855207442_n_a0bdc48f.webp',
+      '/assets/aistudio/850377391_122117699481452474_5565931910353882378_n_c9a41c5a.webp',
+      '/assets/aistudio/840419467_122116368951452474_7553969230243714643_n_d263ae98.webp',
+      '/assets/aistudio/860180872_122119307565452474_8154266768295247578_n_913eab7e.webp',
+      '/assets/aistudio/863444160_122119307577452474_9091571183187625771_n_3adffd96.webp',
+      '/assets/aistudio/839936573_122116369563452474_6804773238405536847_n_4f5c9990.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/MT_NT_02_manh_truc_phuc_duc_chua_mot_cot_hd.jpg': {
+      '/assets/aistudio/MT_NT_02_manh_truc_phuc_duc_chua_mot_cot_hd.webp': {
         badge: 'Ảnh 1/8 · Bảng Giá & Tổng Hợp 06 Tuyệt Tác Mành Trúc Thư Pháp Phúc – Đức · Chùa Một Cột',
         caption: 'Banner HD tổng hợp trọn bộ 6 mẫu mành trúc vẽ tay sơn dầu mới nhất kèm bảng giá niêm yết tại Xưởng Ngọc Tuyến – Tuyến Hoa.',
       },
-      '/assets/aistudio/870853899_122120622951452474_5205984175702478395_n_b6c310c0.jpg': {
+      '/assets/aistudio/870853899_122120622951452474_5205984175702478395_n_b6c310c0.webp': {
         badge: 'Ảnh 2/8 · Mành Trúc Nâu Trầm Vẽ Đầm Sen Hồng & Thư Pháp Vàng Kim Chữ "PHÚC"',
         caption: 'Nét bút thư pháp chữ "Phúc" vàng rực bay bổng phía trên đầm sen hồng nở rộ và lá sen xanh mướt, mang lại phúc khí viên mãn cho gia đình.',
       },
-      '/assets/aistudio/884248146_122120622945452474_6926611193855207442_n_a0bdc48f.jpg': {
+      '/assets/aistudio/884248146_122120622945452474_6926611193855207442_n_a0bdc48f.webp': {
         badge: 'Ảnh 3/8 · Mành Trúc Nâu Trầm Vẽ Đầm Sen Hồng & Thư Pháp Vàng Kim Chữ "ĐỨC"',
         caption: 'Tác phẩm "Đầm Sen Chữ Đức" kết hợp hoàn hảo cùng bức chữ Phúc tạo thành bộ đôi "Phúc – Đức" treo gian thờ gia tiên hoặc phòng khách lớn.',
       },
-      '/assets/aistudio/850377391_122117699481452474_5565931910353882378_n_c9a41c5a.jpg': {
+      '/assets/aistudio/850377391_122117699481452474_5565931910353882378_n_c9a41c5a.webp': {
         badge: 'Ảnh 4/8 · Mành Trúc Vẽ Danh Thắng "Chùa Một Cột – Liên Hoa Đài" Cổ Kính',
         caption: 'Tái hiện sống động biểu tượng văn hóa ngàn năm Thăng Long – Hà Nội với mái chùa cong đỏ uy nghi trên trụ đá giữa hồ nước và hàng cau xanh.',
       },
-      '/assets/aistudio/840419467_122116368951452474_7553969230243714643_n_d263ae98.jpg': {
+      '/assets/aistudio/840419467_122116368951452474_7553969230243714643_n_d263ae98.webp': {
         badge: 'Ảnh 5/8 · Bộ Đôi 02 Bức Tranh Mành Trúc Treo Tường Đối Xứng "Trúc Hạc – Tùng Hạc"',
         caption: 'Cặp tranh mành trúc treo đối xứng dưới ánh đèn vàng ấm áp: Bên trái là khóm trúc xanh & đôi hạc trắng, bên phải là tùng cổ thụ & mặt trời đỏ.',
       },
-      '/assets/aistudio/860180872_122119307565452474_8154266768295247578_n_913eab7e.jpg': {
+      '/assets/aistudio/860180872_122119307565452474_8154266768295247578_n_913eab7e.webp': {
         badge: 'Ảnh 6/8 · Bộ Ghép Đôi 02 Tấm Mành Khổ Lớn "Đại Cảnh Tùng Trúc Hạc Hội Tụ"',
         caption: 'Hai tấm mành trúc khổ lớn ghép liền mạch tại xưởng tạo nên bức đại cảnh Tùng – Trúc – Hạc hùng vĩ dùng cho hiên nhà chính hoặc sảnh lớn.',
       },
-      '/assets/aistudio/863444160_122119307577452474_9091571183187625771_n_3adffd96.jpg': {
+      '/assets/aistudio/863444160_122119307577452474_9091571183187625771_n_3adffd96.webp': {
         badge: 'Ảnh 7/8 · Mành Trúc Vẽ Tranh "Trúc Lâm Sơn Thủy – Núi Non Trùng Điệp"',
         caption: 'Khóm trúc quân tử xanh biếc vươn lên bên ghềnh đá và dãy núi non ẩn hiện trong mây trắng, mang lại cảm giác thư thái, tĩnh tại.',
       },
-      '/assets/aistudio/839936573_122116369563452474_6804773238405536847_n_4f5c9990.jpg': {
+      '/assets/aistudio/839936573_122116369563452474_6804773238405536847_n_4f5c9990.webp': {
         badge: 'Ảnh 8/8 · Thiết Kế & Vẽ Tên Thương Hiệu Riêng: Mẫu "Salon Tóc Thanh Vân"',
         caption: 'Bức mành trúc Trúc Hạc được nghệ nhân Ngọc Tuyến vẽ nổi tên thương hiệu "Salon Tóc Thanh Vân" và biểu tượng cây kéo vàng kim cực kỳ sang trọng.',
       },
@@ -2808,41 +2808,41 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 tấm Đệm Lò Xo Túi Độc Lập Vikosan chính hãng (Chiết khấu 30% · Bảo hành 7 năm)',
     standardDimensions: 'Đủ 5 cỡ: 120×190cm | 150×190cm | 160×200cm | 180×200cm | 200×220cm (Dày 22cm & 30cm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/DLX_VK_01_bang_gia_dem_lo_xo_vikosan_hd.jpg',
+    imageUrl: '/assets/aistudio/DLX_VK_01_bang_gia_dem_lo_xo_vikosan_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/DLX_VK_02_vikosan_standard_3sao_5sao_hd.jpg',
-      '/assets/aistudio/DLX_VK_03_vikosan_vip_dluxe_30cm_hd.jpg',
-      '/assets/aistudio/IMG_5415_deebcd3c.JPG',
-      '/assets/aistudio/IMG_5416_0a1f5739.JPG',
-      '/assets/aistudio/IMG_5422_465eefd4.JPG',
-      '/assets/aistudio/IMG_5408_6fe9b9bd.JPG',
+      '/assets/aistudio/DLX_VK_02_vikosan_standard_3sao_5sao_hd.webp',
+      '/assets/aistudio/DLX_VK_03_vikosan_vip_dluxe_30cm_hd.webp',
+      '/assets/aistudio/IMG_5415_deebcd3c.webp',
+      '/assets/aistudio/IMG_5416_0a1f5739.webp',
+      '/assets/aistudio/IMG_5422_465eefd4.webp',
+      '/assets/aistudio/IMG_5408_6fe9b9bd.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/DLX_VK_01_bang_gia_dem_lo_xo_vikosan_hd.jpg': {
+      '/assets/aistudio/DLX_VK_01_bang_gia_dem_lo_xo_vikosan_hd.webp': {
         badge: 'Ảnh 1/7 · Bảng Giá Tổng Hợp Đệm Lò Xo Túi Độc Lập Vikosan 3 Sao · 5 Sao · VIP D\'luxe',
         caption: 'Điền sẵn giá chiết khấu 30% tại Tuyến Hoa: Standard 3 Sao (3,48Tr–4,89Tr), Standard 5 Sao (4,33Tr–6,15Tr) và VIP 5 Sao D\'luxe dày 30cm (6,33Tr–8,99Tr).',
       },
-      '/assets/aistudio/DLX_VK_02_vikosan_standard_3sao_5sao_hd.jpg': {
+      '/assets/aistudio/DLX_VK_02_vikosan_standard_3sao_5sao_hd.webp': {
         badge: 'Ảnh 2/7 · Bảng Giá Chi Tiết Từng Cỡ: Vikosan Standard 3 Sao (3*22) & 5 Sao (5*22)',
         caption: 'Đối chiếu trực tiếp Giá Hãng và Giá Tuyến Hoa cho 5 kích thước từ 120×190×22cm đến 200×220×22cm.',
       },
-      '/assets/aistudio/DLX_VK_03_vikosan_vip_dluxe_30cm_hd.jpg': {
+      '/assets/aistudio/DLX_VK_03_vikosan_vip_dluxe_30cm_hd.webp': {
         badge: 'Ảnh 3/7 · Bảng Giá Chi Tiết Vikosan VIP 5 Sao D\'luxe (Dày 30cm) & Đệm Bông Ép Vikosan',
         caption: 'Bản thượng hạng 3 viền EuroTop dày 30cm (6.080.000đ – 8.990.000đ) và bảng giá Đệm Bông Ép Gấp 3 Vikosan (1.350.000đ – 2.250.000đ).',
       },
-      '/assets/aistudio/IMG_5415_deebcd3c.JPG': {
+      '/assets/aistudio/IMG_5415_deebcd3c.webp': {
         badge: 'Ảnh 4/7 · Thực Tế Đệm Lò Xo Túi Độc Lập Standard 3 Sao (Dày 22cm)',
         caption: 'Mặt đệm chần gấm trắng kháng khuẩn họa tiết lục giác, thành đệm bọc nỉ xám nâu chần múi dọc sang trọng.',
       },
-      '/assets/aistudio/IMG_5416_0a1f5739.JPG': {
+      '/assets/aistudio/IMG_5416_0a1f5739.webp': {
         badge: 'Ảnh 5/7 · Thực Tế Đệm Lò Xo Túi Độc Lập Standard 5 Sao (Dày 22cm · Pillow Top)',
         caption: 'Tích hợp lớp Pillow Top êm ái phía trên hệ lò xo túi độc lập mật độ cao, triệt tiêu hoàn toàn rung động khi người nằm cạnh xoay mình.',
       },
-      '/assets/aistudio/IMG_5422_465eefd4.JPG': {
+      '/assets/aistudio/IMG_5422_465eefd4.webp': {
         badge: 'Ảnh 6/7 · Thực Tế Đệm Lò Xo Túi VIP 5 Sao D\'luxe (VIP*30 Dày 30cm Thượng Hạng)',
         caption: 'Thiết kế 3 viền hoàng gia bề thế dày 30cm kết hợp lớp EuroTop cao su và Foam đàn hồi kép chuẩn khách sạn 5 sao.',
       },
-      '/assets/aistudio/IMG_5408_6fe9b9bd.JPG': {
+      '/assets/aistudio/IMG_5408_6fe9b9bd.webp': {
         badge: 'Ảnh 7/7 · Cận Cảnh Hệ Thống Lõi Lò Xo Túi Độc Lập & Kho Đệm Xuất Xưởng',
         caption: 'Hàng nghìn con lò xo thép cacbon chống gỉ được bọc trong từng túi vải không dệt độc lập, bảo hành chính hãng 7 năm.',
       },
@@ -2938,9 +2938,9 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 set Ga Gối Lụa Tencel EU chính hãng kèm túi khóa kéo',
     standardDimensions: 'Đủ cỡ đệm 1,6m × 2,0m | 1,8m × 2,0m | 2,0m × 2,2m (Chun bo cao cấp ôm đệm dày tới 25cm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/CGL_EU_01_tencel_eu_eumd_bang_gia_hd.jpg',
+    imageUrl: '/assets/aistudio/CGL_EU_01_tencel_eu_eumd_bang_gia_hd.webp',
     imageCaptions: {
-      '/assets/aistudio/CGL_EU_01_tencel_eu_eumd_bang_gia_hd.jpg': {
+      '/assets/aistudio/CGL_EU_01_tencel_eu_eumd_bang_gia_hd.webp': {
         badge: 'Bảng Giá Điền Sẵn: Set Ga Gối Tencel EU (390k), Tổ Ong (550k) & Đũi Xước (950k)',
         caption: 'Tổng hợp 3 phân khúc ga gối Tencel EU bán chạy nhất kèm đơn giá rõ ràng cho cỡ 1m6/1m8 và cỡ đại 2m2.',
       },
@@ -3027,31 +3027,31 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ Chăn Ga Gối Lụa Tencel Dream World Thêu Nhành Trúc (Đủ 6 màu)',
     standardDimensions: 'Đủ cỡ giường 1,6m × 2,0m | 1,8m × 2,0m | 2,0m × 2,2m (6 màu phong thủy)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/CGL_DW_01_dream_world_theu_truc_bang_gia_hd.jpg',
+    imageUrl: '/assets/aistudio/CGL_DW_01_dream_world_theu_truc_bang_gia_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/1792915265308_4373635352308930219_4373635352308930219_b56e4b9672559f5c6e88ef6004c1b545.jpg',
-      '/assets/aistudio/1792915265363_4373635352308930219_4373635352308930219_78b0d21996bd9d26062f5d73560dcf8b.jpg',
-      '/assets/aistudio/1792915265337_4373635352308930219_4373635352308930219_d8688e0d29240a931b6c455495632f75.jpg',
-      '/assets/aistudio/1792915265388_4373635352308930219_4373635352308930219_001d049ce5ae17faba67925ee554de97.jpg',
+      '/assets/aistudio/1792915265308_4373635352308930219_4373635352308930219_b56e4b9672559f5c6e88ef6004c1b545.webp',
+      '/assets/aistudio/1792915265363_4373635352308930219_4373635352308930219_78b0d21996bd9d26062f5d73560dcf8b.webp',
+      '/assets/aistudio/1792915265337_4373635352308930219_4373635352308930219_d8688e0d29240a931b6c455495632f75.webp',
+      '/assets/aistudio/1792915265388_4373635352308930219_4373635352308930219_001d049ce5ae17faba67925ee554de97.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/CGL_DW_01_dream_world_theu_truc_bang_gia_hd.jpg': {
+      '/assets/aistudio/CGL_DW_01_dream_world_theu_truc_bang_gia_hd.webp': {
         badge: 'Ảnh 1/5 · Bảng Giá Điền Sẵn Bộ Chăn Ga Gối Lụa Tencel Dream World Thêu Trúc (1.350.000đ)',
         caption: 'Tổng hợp bảng giá 6 gam màu phong thủy thêu nhành trúc & khung viền đôi sang trọng tại Showroom Tuyến Hoa.',
       },
-      '/assets/aistudio/1792915265308_4373635352308930219_4373635352308930219_b56e4b9672559f5c6e88ef6004c1b545.jpg': {
+      '/assets/aistudio/1792915265308_4373635352308930219_4373635352308930219_b56e4b9672559f5c6e88ef6004c1b545.webp': {
         badge: 'Ảnh 2/5 · Tông Xanh Rêu Trúc Lâm & Xanh Tím Than (Giá 1.350.000đ/bộ)',
         caption: 'Nền lụa Tencel xanh mát rượi kết hợp nhành lá thanh mảnh thêu chỉ tơ trắng bạc nổi bật.',
       },
-      '/assets/aistudio/1792915265363_4373635352308930219_4373635352308930219_78b0d21996bd9d26062f5d73560dcf8b.jpg': {
+      '/assets/aistudio/1792915265363_4373635352308930219_4373635352308930219_78b0d21996bd9d26062f5d73560dcf8b.webp': {
         badge: 'Ảnh 3/5 · Tông Đỏ Đô Hỷ Sự Phòng Cưới (Giá 1.350.000đ/bộ)',
         caption: 'Gam đỏ đô trầm ấm sang trọng, thêu khung viền đôi và họa tiết lá trúc may mắn cho phòng tân hôn.',
       },
-      '/assets/aistudio/1792915265337_4373635352308930219_4373635352308930219_d8688e0d29240a931b6c455495632f75.jpg': {
+      '/assets/aistudio/1792915265337_4373635352308930219_4373635352308930219_d8688e0d29240a931b6c455495632f75.webp': {
         badge: 'Ảnh 4/5 · Tông Hồng Đất Pastel Thanh Lịch (Giá 1.350.000đ/bộ)',
         caption: 'Sắc hồng đất dịu dàng, tôn sáng không gian nội thất gỗ và giường bọc nệm.',
       },
-      '/assets/aistudio/1792915265388_4373635352308930219_4373635352308930219_001d049ce5ae17faba67925ee554de97.jpg': {
+      '/assets/aistudio/1792915265388_4373635352308930219_4373635352308930219_001d049ce5ae17faba67925ee554de97.webp': {
         badge: 'Ảnh 5/5 · Tông Xám Ghi Chì Hiện Đại (Giá 1.350.000đ/bộ)',
         caption: 'Chăn và diềm ga chần bông quả trám tỉ mỉ, sạch sẽ và bền màu vượt thời gian.',
       },
@@ -3148,56 +3148,56 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 m² hoàn thiện cả bộ dây kéo ròng rọc & công lắp đặt',
     standardDimensions: 'Nhận đặt làm theo mọi kích thước cửa sổ, vách phòng trà & gian thờ (Rộng 0,8m – 4,5m × Cao 1,2m – 3,5m)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/MT_PT_01_manh_truc_phong_tho_hd.jpg',
+    imageUrl: '/assets/aistudio/MT_PT_01_manh_truc_phong_tho_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/MT_TH_01_manh_truc_nghe_thuat_hd.jpg',
-      '/assets/aistudio/MT_PT_01_luong_long_chau_tho_hd.jpg',
-      '/assets/aistudio/MT_PT_01_van_co_anh_linh_sen_trang_hd.jpg',
-      '/assets/aistudio/MT_PT_01_chu_hieu_sen_vang_hd.jpg',
-      '/assets/aistudio/MT_TH_01_lien_hoa_cuu_ngu_hd.jpg',
-      '/assets/aistudio/MT_TH_01_son_thuy_tung_hac_binh_an_hd.jpg',
-      '/assets/aistudio/MT_TH_01_hoa_mau_don_den_long_hd.jpg',
-      '/assets/aistudio/IMG_9290_f6c3666b.JPG',
-      '/assets/aistudio/IMG_9291_36ef56a4.JPG',
+      '/assets/aistudio/MT_TH_01_manh_truc_nghe_thuat_hd.webp',
+      '/assets/aistudio/MT_PT_01_luong_long_chau_tho_hd.webp',
+      '/assets/aistudio/MT_PT_01_van_co_anh_linh_sen_trang_hd.webp',
+      '/assets/aistudio/MT_PT_01_chu_hieu_sen_vang_hd.webp',
+      '/assets/aistudio/MT_TH_01_lien_hoa_cuu_ngu_hd.webp',
+      '/assets/aistudio/MT_TH_01_son_thuy_tung_hac_binh_an_hd.webp',
+      '/assets/aistudio/MT_TH_01_hoa_mau_don_den_long_hd.webp',
+      '/assets/aistudio/IMG_9290_f6c3666b.webp',
+      '/assets/aistudio/IMG_9291_36ef56a4.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/MT_PT_01_manh_truc_phong_tho_hd.jpg': {
+      '/assets/aistudio/MT_PT_01_manh_truc_phong_tho_hd.webp': {
         badge: 'Ảnh 1/10 · Tổng Hợp Mành Tre Trúc Phòng Thờ Gia Tiên (Đã Xóa Sạch Watermark)',
         caption: 'Bố cục Typography HD Be Vietnam Pro sắc nét: Quy tụ 07 mẫu Mành Tre Trúc Phòng Thờ (Lưỡng Long Chầu Thọ, Vạn Cổ Anh Linh – Âm Siêu Dương Thái, Tổ Tiên Công Đức & Hoa Sen Chữ Hiếu).',
       },
-      '/assets/aistudio/MT_TH_01_manh_truc_nghe_thuat_hd.jpg': {
+      '/assets/aistudio/MT_TH_01_manh_truc_nghe_thuat_hd.webp': {
         badge: 'Ảnh 2/10 · Tổng Hợp 14 Mẫu Mành Trúc Nghệ Thuật Phòng Trà & Phòng Khách',
         caption: 'Bố cục Typography HD sắc nét: Các mẫu Liên Hoa Cửu Ngư (Hoa Sen & Cá Chép Koi), Sơn Thủy Tùng Hạc Bình An, Hoa Mẫu Đơn Phú Quý & Đèn Lồng Hoa Đào.',
       },
-      '/assets/aistudio/MT_PT_01_luong_long_chau_tho_hd.jpg': {
+      '/assets/aistudio/MT_PT_01_luong_long_chau_tho_hd.webp': {
         badge: 'Ảnh 3/10 · Mành Trúc Nâu Đỏ Phòng Thờ Vẽ Nhũ Vàng "Lưỡng Long Chầu Chữ Thọ"',
         caption: 'Đôi rồng vàng chầu chữ Thọ tròn và hoa sen vàng nổi bật trên nền trúc nâu đỏ, che phía trên án gian thờ gia tiên cực kỳ uy nghiêm, ấm cúng.',
       },
-      '/assets/aistudio/MT_PT_01_van_co_anh_linh_sen_trang_hd.jpg': {
+      '/assets/aistudio/MT_PT_01_van_co_anh_linh_sen_trang_hd.webp': {
         badge: 'Ảnh 4/10 · Bộ 3 Tấm Mành Trúc Vách Ngăn Gian Thờ "Vạn Cổ Anh Linh – Tổ Tiên Công Đức"',
         caption: 'Thiết kế ghép 3 tấm mành trúc liền mạch vẽ Bạch Liên Hoa – Hồng Liên Hoa và thư pháp chữ Hán – Việt trang trọng, ánh nến xuyên qua khe trúc lung linh.',
       },
-      '/assets/aistudio/MT_PT_01_chu_hieu_sen_vang_hd.jpg': {
+      '/assets/aistudio/MT_PT_01_chu_hieu_sen_vang_hd.webp': {
         badge: 'Ảnh 5/10 · Mành Trúc Nâu Cánh Gián Vẽ Hoa Sen Vàng Kim & Thư Pháp Chữ "HIẾU"',
         caption: 'Mẫu mành trúc nâu trầm vẽ Hoa Sen Vàng Kim và bài thơ thư pháp chữ "Hiếu", đồng điệu hoàn hảo với bàn thờ gỗ gụ, gỗ hương và hoành phi câu đối.',
       },
-      '/assets/aistudio/MT_TH_01_lien_hoa_cuu_ngu_hd.jpg': {
+      '/assets/aistudio/MT_TH_01_lien_hoa_cuu_ngu_hd.webp': {
         badge: 'Ảnh 6/10 · Mành Trúc Phòng Trà "Liên Hoa Cửu Ngư" (Đầm Sen, Chim Bói Cá & Cá Chép Koi)',
         caption: 'Bức tranh đầm sen hồng nở rộ cùng đôi chim bói cá và đàn cá chép Koi bơi lội sống động, lọc nắng dịu nhẹ cho không gian thưởng trà, tiếp khách.',
       },
-      '/assets/aistudio/MT_TH_01_son_thuy_tung_hac_binh_an_hd.jpg': {
+      '/assets/aistudio/MT_TH_01_son_thuy_tung_hac_binh_an_hd.webp': {
         badge: 'Ảnh 7/10 · Mành Trúc Thủy Mặc "Sơn Thủy Hữu Tình – Tùng Hạc Diên Niên & Hoa Mai Đỏ"',
         caption: 'Sự kết hợp tinh tế giữa núi non mây phủ, cây tùng cổ thụ, đôi hạc trắng và cành mai đỏ mùa xuân bên bức thư pháp "Bình An".',
       },
-      '/assets/aistudio/MT_TH_01_hoa_mau_don_den_long_hd.jpg': {
+      '/assets/aistudio/MT_TH_01_hoa_mau_don_den_long_hd.webp': {
         badge: 'Ảnh 8/10 · Mành Trúc "Hoa Mẫu Đơn Phú Quý & Đèn Lồng Đỏ Hoa Đào Cổ Phong"',
         caption: 'Mẫu mành trúc đôi lắp khung cửa kính lớn phòng khách hiện đại: Bông mẫu đơn hồng rực rỡ kết hợp đèn lồng đỏ hoa đào mang vượng khí tài lộc.',
       },
-      '/assets/aistudio/IMG_9290_f6c3666b.JPG': {
+      '/assets/aistudio/IMG_9290_f6c3666b.webp': {
         badge: 'Ảnh 9/10 · Công Trình Thực Tế Biệt Thự 3 Tầng: Mành Trúc Tranh Đồng Quê Khi Thả Kín',
         caption: 'Hình ảnh lắp đặt thực tế tại Biệt Thự 3 Tầng: Tầng 1 vẽ tranh Đôi Hạc Lúa Vàng bảo vệ cửa gỗ lim đại sảnh, Tầng 2 vẽ tranh Mục Đồng Chăn Trâu.',
       },
-      '/assets/aistudio/IMG_9291_36ef56a4.JPG': {
+      '/assets/aistudio/IMG_9291_36ef56a4.webp': {
         badge: 'Ảnh 10/10 · Công Trình Thực Tế Biệt Thự 3 Tầng: Kéo Lửng Mành Trúc Mở Lối Đi Đón Gió',
         caption: 'Hệ ròng rọc trợ lực giúp gia chủ kéo lửng bức mành trúc sảnh chính nhẹ nhàng để mở lối đi thông thoáng mà vẫn che mát phần hiên trên.',
       },
@@ -3286,21 +3286,21 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 tấm Đệm Cao Su Non American / King Sleep xuất xưởng',
     standardDimensions: 'Đủ cỡ: 1,2m×1,9m | 1,6m×2,0m | 1,8m×2,0m | 2,0m×2,2m (Nhận cắt mọi cỡ lẻ)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/KXD_AM_01_cao_su_non_american_hd.jpg',
+    imageUrl: '/assets/aistudio/KXD_AM_01_cao_su_non_american_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/1792918016702_4373635352308930219_4373635352308930219_4911d2249505ab896640c28518a2313f_4ecf452b.jpg',
-      '/assets/aistudio/1792918016727_4373635352308930219_4373635352308930219_7bf37d678a6e59c76c1278c6e258a872_b3bd3aac.jpg',
+      '/assets/aistudio/1792918016702_4373635352308930219_4373635352308930219_4911d2249505ab896640c28518a2313f_4ecf452b.webp',
+      '/assets/aistudio/1792918016727_4373635352308930219_4373635352308930219_7bf37d678a6e59c76c1278c6e258a872_b3bd3aac.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/KXD_AM_01_cao_su_non_american_hd.jpg': {
+      '/assets/aistudio/KXD_AM_01_cao_su_non_american_hd.webp': {
         badge: 'Ảnh 1/3 · Banner HD Tổng Kho Đệm Cao Su Non American & King Sleep',
         caption: 'Bố cục Typography HD Be Vietnam Pro sắc nét: Tổng kho Đệm Cao Su Non American bọc góc đen logo Kim Cương vàng, khóa kéo trắng, uốn gập đôi dẻo dai trong thang nâng hàng inox.',
       },
-      '/assets/aistudio/1792918016702_4373635352308930219_4373635352308930219_4911d2249505ab896640c28518a2313f_4ecf452b.jpg': {
+      '/assets/aistudio/1792918016702_4373635352308930219_4373635352308930219_4911d2249505ab896640c28518a2313f_4ecf452b.webp': {
         badge: 'Ảnh 2/3 · Cận Cảnh Lõi Phôi Cao Su Tổng Hợp Ép Nhiệt (18×2×19cm)',
         caption: 'Công khai kết cấu lõi phôi đa sắc ép nhiệt đặc khít bên trong kết hợp mặt bông trắng chần múi và các kiện Cao Su Non American xếp tầng tại xưởng.',
       },
-      '/assets/aistudio/1792918016727_4373635352308930219_4373635352308930219_7bf37d678a6e59c76c1278c6e258a872_b3bd3aac.jpg': {
+      '/assets/aistudio/1792918016727_4373635352308930219_4373635352308930219_7bf37d678a6e59c76c1278c6e258a872_b3bd3aac.webp': {
         badge: 'Ảnh 3/3 · Toàn Cảnh Tổng Kho Hàng Trăm Kiện Đệm Sẵn Sàng Xuất Xưởng',
         caption: 'Hàng trăm tấm đệm Cao Su Non American, King Sleep, DER LAMOR và đệm gấp 2 bo viền xếp thành từng kiện lớn từ 15–20 tấm tại kho xưởng mái tôn rộng lớn.',
       },
@@ -3383,26 +3383,26 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 tấm Đệm Kim Cương Mặt Trần chính hãng (BH 5 năm)',
     standardDimensions: 'Đủ kích thước: 1,5m×1,9m | 1,6m×2,0m | 1,8m×2,0m | 2,0m×2,2m (Độ dày 9cm / 14cm / 18cm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/DKC_TH_01_kim_cuong_mat_tran_hd.jpg',
+    imageUrl: '/assets/aistudio/DKC_TH_01_kim_cuong_mat_tran_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/1792918003089_4373635352308930219_4373635352308930219_a5ccc3d45dfc907903e18cbbbb8e9365_bf882307.jpg',
-      '/assets/aistudio/1792918003163_4373635352308930219_4373635352308930219_3f68d7dd8f736b30aab8ab95a3d71907_285e6b75.jpg',
-      '/assets/aistudio/1792918016556_4373635352308930219_4373635352308930219_e5e9f00e0ae5608b681c11af93f12660_7e65653b.jpg',
+      '/assets/aistudio/1792918003089_4373635352308930219_4373635352308930219_a5ccc3d45dfc907903e18cbbbb8e9365_bf882307.webp',
+      '/assets/aistudio/1792918003163_4373635352308930219_4373635352308930219_3f68d7dd8f736b30aab8ab95a3d71907_285e6b75.webp',
+      '/assets/aistudio/1792918016556_4373635352308930219_4373635352308930219_e5e9f00e0ae5608b681c11af93f12660_7e65653b.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/DKC_TH_01_kim_cuong_mat_tran_hd.jpg': {
+      '/assets/aistudio/DKC_TH_01_kim_cuong_mat_tran_hd.webp': {
         badge: 'Ảnh 1/4 · Banner HD Đệm Kim Cương Mặt Trần Good Luck & Kim Cương Plaza',
         caption: 'Tổng hợp sắc nét dòng Đệm Bông Tinh Khiết Mặt Trần Kim Cương & Kim Cương Plaza Hoàng Gia Airy Polyester Mattress bảo hành 5 năm.',
       },
-      '/assets/aistudio/1792918003089_4373635352308930219_4373635352308930219_a5ccc3d45dfc907903e18cbbbb8e9365_bf882307.jpg': {
+      '/assets/aistudio/1792918003089_4373635352308930219_4373635352308930219_a5ccc3d45dfc907903e18cbbbb8e9365_bf882307.webp': {
         badge: 'Ảnh 2/4 · Bộ 4 Tấm Đệm Mặt Trần Xám Ghi Xếp Chéo Kèm 4 Bộ Tem Nhãn Vàng Xanh',
         caption: 'So sánh trực tiếp 4 họa tiết chần mặt trần (Lá Trúc, Hoa Mai Good Luck, Kẻ Caro, Tổ Ong) kèm 4 bộ tem nhãn vàng xanh Kim Cương & bảng giá nhà máy.',
       },
-      '/assets/aistudio/1792918003163_4373635352308930219_4373635352308930219_3f68d7dd8f736b30aab8ab95a3d71907_285e6b75.jpg': {
+      '/assets/aistudio/1792918003163_4373635352308930219_4373635352308930219_3f68d7dd8f736b30aab8ab95a3d71907_285e6b75.webp': {
         badge: 'Ảnh 3/4 · Đệm Kim Cương Plaza Hoàng Gia Airy Polyester Chần Lông Vũ Trắng',
         caption: '2 tấm đệm mặt trần xám ghi chần lông vũ trắng, tem xanh dương "Kim Cương Plaza – Đệm Cao Su Non Tổng Hợp & Bông Tinh Khiết Mặt Trần – Bảo hành 5 năm".',
       },
-      '/assets/aistudio/1792918016556_4373635352308930219_4373635352308930219_e5e9f00e0ae5608b681c11af93f12660_7e65653b.jpg': {
+      '/assets/aistudio/1792918016556_4373635352308930219_4373635352308930219_e5e9f00e0ae5608b681c11af93f12660_7e65653b.webp': {
         badge: 'Ảnh 4/4 · Cận Cảnh Góc Bọc Da Đen-Kem, Tem Kim Cương & Bảng Giá Niêm Yết',
         caption: 'Mỗi tấm đệm đều có 4 góc bọc da đen-kem chống trầy xước, tem xanh vàng "KIM CƯƠNG – ĐỆM BÔNG TINH KHIẾT" và bảng giá chính hãng.',
       },
@@ -3485,31 +3485,31 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 tấm đệm gấp 2 chần múi lông vũ (Bảo hành 5 năm)',
     standardDimensions: 'Đủ cỡ: 1,6m × 2,0m | 1,8m × 2,0m | 2,0m × 2,2m (Độ dày 18cm – 20cm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/DLV_TH_01_dem_long_vu_mat_tran_hd.jpg',
+    imageUrl: '/assets/aistudio/DLV_TH_01_dem_long_vu_mat_tran_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/1792918016457_4373635352308930219_4373635352308930219_ce5968c3bf0facffcac3c3337b6368f8_6a935b43.jpg',
-      '/assets/aistudio/1792918016482_4373635352308930219_4373635352308930219_4312b35fb8fb2294dae9814c0fd63b76_efca6d23.jpg',
-      '/assets/aistudio/1792918016506_4373635352308930219_4373635352308930219_64e0bdcea0b4a6a81dd49838bee4f92b_9aa612e6.jpg',
-      '/assets/aistudio/1792918016531_4373635352308930219_4373635352308930219_923776db7491fe49943cc0401d79b4a6_02f36a9c.jpg',
+      '/assets/aistudio/1792918016457_4373635352308930219_4373635352308930219_ce5968c3bf0facffcac3c3337b6368f8_6a935b43.webp',
+      '/assets/aistudio/1792918016482_4373635352308930219_4373635352308930219_4312b35fb8fb2294dae9814c0fd63b76_efca6d23.webp',
+      '/assets/aistudio/1792918016506_4373635352308930219_4373635352308930219_64e0bdcea0b4a6a81dd49838bee4f92b_9aa612e6.webp',
+      '/assets/aistudio/1792918016531_4373635352308930219_4373635352308930219_923776db7491fe49943cc0401d79b4a6_02f36a9c.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/DLV_TH_01_dem_long_vu_mat_tran_hd.jpg': {
+      '/assets/aistudio/DLV_TH_01_dem_long_vu_mat_tran_hd.webp': {
         badge: 'Ảnh 1/5 · Banner HD Đệm Gấp 2 Chần Múi Lông Vũ Thành Vải Bố Dày 18–20cm',
         caption: 'Tổng hợp sắc nét dáng gập chữ A thành vải bố Canvas kem ghi và bề mặt chần múi tổ ong thêu lông vũ trắng tinh khôi.',
       },
-      '/assets/aistudio/1792918016457_4373635352308930219_4373635352308930219_ce5968c3bf0facffcac3c3337b6368f8_6a935b43.jpg': {
+      '/assets/aistudio/1792918016457_4373635352308930219_4373635352308930219_ce5968c3bf0facffcac3c3337b6368f8_6a935b43.webp': {
         badge: 'Ảnh 2/5 · Bề Mặt Đệm Chần Múi Tổ Ong Thêu Lông Vũ Trắng Dựng Ngang Tại Kho',
         caption: 'Khi mở phẳng hai tấm liền mạch khít 100%, bề mặt vải gấm dệt kim xám bạc chần múi tổ ong thêu nổi họa tiết Lông Vũ trắng tinh xảo.',
       },
-      '/assets/aistudio/1792918016482_4373635352308930219_4373635352308930219_4312b35fb8fb2294dae9814c0fd63b76_efca6d23.jpg': {
+      '/assets/aistudio/1792918016482_4373635352308930219_4373635352308930219_4312b35fb8fb2294dae9814c0fd63b76_efca6d23.webp': {
         badge: 'Ảnh 3/5 · Dáng Gập Chữ A Thành Vải Bố Canvas Dày 18–20cm',
         caption: 'Thành đệm bọc vải bố Canvas kem ghi đứng phom vuông vức như đệm khách sạn 5 sao, gập đôi linh hoạt dễ qua cầu thang.',
       },
-      '/assets/aistudio/1792918016506_4373635352308930219_4373635352308930219_64e0bdcea0b4a6a81dd49838bee4f92b_9aa612e6.jpg': {
+      '/assets/aistudio/1792918016506_4373635352308930219_4373635352308930219_64e0bdcea0b4a6a81dd49838bee4f92b_9aa612e6.webp': {
         badge: 'Ảnh 4/5 · Cận Cảnh Bản Lề Gập Đôi & Viền Bo Xương Cá',
         caption: 'Đường viền bo xương cá to bản khâu máy công nghiệp 2 kim ôm chặt cạnh đệm, chống sờn rách và chống xẹp góc suốt 10 năm.',
       },
-      '/assets/aistudio/1792918016531_4373635352308930219_4373635352308930219_923776db7491fe49943cc0401d79b4a6_02f36a9c.jpg': {
+      '/assets/aistudio/1792918016531_4373635352308930219_4373635352308930219_923776db7491fe49943cc0401d79b4a6_02f36a9c.webp': {
         badge: 'Ảnh 5/5 · Cận Cảnh Ô Múi Chần Nổi Đa Điểm Thoáng Khí',
         caption: 'Các rãnh múi chần sâu tạo khe thoáng khí đối lưu, nâng đỡ êm ái vùng vai gáy và thắt lưng, không gây hầm bí mùa hè.',
       },
@@ -3593,21 +3593,21 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 tấm Đệm Gấm Đỏ / Gấm Xám Lá Phong chính hãng',
     standardDimensions: '1,5m×1,9m | 1,6m×2,0m | 1,8m×2,0m | 2,0m×2,2m (Độ dày 9cm / 14cm / 18cm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/DGD_TH_01_dem_gam_do_la_phong_hd.jpg',
+    imageUrl: '/assets/aistudio/DGD_TH_01_dem_gam_do_la_phong_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/1792918003114_4373635352308930219_4373635352308930219_183a5322d1c3677c81ea3c6eed04d596_c7602f66.jpg',
-      '/assets/aistudio/1792918003138_4373635352308930219_4373635352308930219_8dab47a7f373f06a9c0f8a93b6f426a3_9e0a77a6.jpg',
+      '/assets/aistudio/1792918003114_4373635352308930219_4373635352308930219_183a5322d1c3677c81ea3c6eed04d596_c7602f66.webp',
+      '/assets/aistudio/1792918003138_4373635352308930219_4373635352308930219_8dab47a7f373f06a9c0f8a93b6f426a3_9e0a77a6.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/DGD_TH_01_dem_gam_do_la_phong_hd.jpg': {
+      '/assets/aistudio/DGD_TH_01_dem_gam_do_la_phong_hd.webp': {
         badge: 'Ảnh 1/3 · Banner HD Đệm Gấm Đỏ Hoàng Gia & Gấm Xám Lá Phong',
         caption: 'Bố cục Typography HD Be Vietnam Pro sắc nét: Bộ sưu tập Đệm Gấm Đỏ Phòng Cưới và Gấm Xám Lá Phong đóng túi Kim Cương vàng.',
       },
-      '/assets/aistudio/1792918003114_4373635352308930219_4373635352308930219_183a5322d1c3677c81ea3c6eed04d596_c7602f66.jpg': {
+      '/assets/aistudio/1792918003114_4373635352308930219_4373635352308930219_183a5322d1c3677c81ea3c6eed04d596_c7602f66.webp': {
         badge: 'Ảnh 2/3 · Bộ 3 Tấm Đệm Mặt Trần Dựng Đứng (2 Gấm Đỏ Hoàng Gia & 1 Gấm Xám Lá Phong)',
         caption: 'Hai tấm Đệm Gấm Đỏ Hoàng Gia chần bông rực rỡ đặt hai bên tấm Đệm Gấm Xám Lá Phong ở giữa, bọc góc đen-vàng sang trọng.',
       },
-      '/assets/aistudio/1792918003138_4373635352308930219_4373635352308930219_8dab47a7f373f06a9c0f8a93b6f426a3_9e0a77a6.jpg': {
+      '/assets/aistudio/1792918003138_4373635352308930219_4373635352308930219_8dab47a7f373f06a9c0f8a93b6f426a3_9e0a77a6.webp': {
         badge: 'Ảnh 3/3 · Chồng 6 Kiện Đệm Gấp 3 Đóng Túi Khóa Kéo Góc Đen Logo Kim Cương Vàng',
         caption: '6 kiện đệm gấp 3 đóng túi khóa kéo "100% Poly Ester": Gồm 2 kiện Gấm Đỏ, 2 kiện Gấm Lá Phong và 2 kiện Gấm Hoa Cổ Điển.',
       },
@@ -3690,26 +3690,26 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 tấm Đệm TH VICUNA Luxury Sleep 5 Sao',
     standardDimensions: 'Đủ cỡ: 1,6m × 2,0m | 1,8m × 2,0m | 2,0m × 2,2m (Độ dày 18cm – 20cm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/DVC_TH_01_th_vicuna_5sao_bang_gia_hd.jpg',
+    imageUrl: '/assets/aistudio/DVC_TH_01_th_vicuna_5sao_bang_gia_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/1792918016629_4373635352308930219_4373635352308930219_d5df01664878568ea8e6066bf3bdb431_97fe4b70.jpg',
-      '/assets/aistudio/1792918016605_4373635352308930219_4373635352308930219_ff42bd0c92e3d13ea3f0b5801bac59b4_4b51f748.jpg',
-      '/assets/aistudio/1792918016580_4373635352308930219_4373635352308930219_3fd82c5b2fa089ea2e68a07151974250_668f1bab.jpg',
+      '/assets/aistudio/1792918016629_4373635352308930219_4373635352308930219_d5df01664878568ea8e6066bf3bdb431_97fe4b70.webp',
+      '/assets/aistudio/1792918016605_4373635352308930219_4373635352308930219_ff42bd0c92e3d13ea3f0b5801bac59b4_4b51f748.webp',
+      '/assets/aistudio/1792918016580_4373635352308930219_4373635352308930219_3fd82c5b2fa089ea2e68a07151974250_668f1bab.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/DVC_TH_01_th_vicuna_5sao_bang_gia_hd.jpg': {
+      '/assets/aistudio/DVC_TH_01_th_vicuna_5sao_bang_gia_hd.webp': {
         badge: 'Bảng Giá Điền Sẵn · Đệm TH VICUNA Luxury Sleep 5 Sao (2,15Tr – 2,65Tr)',
         caption: 'Banner HD tổng hợp 3 góc chụp thực tế kèm bảng giá niêm yết theo kích thước 1m6×2m (2.150.000đ), 1m8×2m (2.350.000đ) và 2m0×2m2 (2.650.000đ).',
       },
-      '/assets/aistudio/1792918016629_4373635352308930219_4373635352308930219_d5df01664878568ea8e6066bf3bdb431_97fe4b70.jpg': {
+      '/assets/aistudio/1792918016629_4373635352308930219_4373635352308930219_d5df01664878568ea8e6066bf3bdb431_97fe4b70.webp': {
         badge: 'Ảnh 2/4 · Trọn Vẹn Dáng Đứng Đệm TH VICUNA Luxury Sleep 5 Sao',
         caption: 'Đã căn chỉnh khung 4:3 hiển thị trọn vẹn 4 góc bọc da thêu kim cương vàng, mặt chần múi lông vũ & tem bảng giá xanh lá.',
       },
-      '/assets/aistudio/1792918016605_4373635352308930219_4373635352308930219_ff42bd0c92e3d13ea3f0b5801bac59b4_4b51f748.jpg': {
+      '/assets/aistudio/1792918016605_4373635352308930219_4373635352308930219_ff42bd0c92e3d13ea3f0b5801bac59b4_4b51f748.webp': {
         badge: 'Ảnh 3/4 · Cận Cảnh Tem Góc Vàng Kim "TH VICUNA – 100% Poly Ester"',
         caption: 'Các kiện đệm TH VICUNA đóng túi khóa kéo nguyên đai nguyên kiện, thành túi thêu logo Vương Miện & Kim Cương vàng kim.',
       },
-      '/assets/aistudio/1792918016580_4373635352308930219_4373635352308930219_3fd82c5b2fa089ea2e68a07151974250_668f1bab.jpg': {
+      '/assets/aistudio/1792918016580_4373635352308930219_4373635352308930219_3fd82c5b2fa089ea2e68a07151974250_668f1bab.webp': {
         badge: 'Ảnh 4/4 · Tổng Kho Hàng Trăm Tấm Đệm TH VICUNA Sẵn Hàng Xuất Xưởng',
         caption: 'Sẵn kho đầy đủ các độ dày 14cm, 18cm, 20cm và kích thước 1m6, 1m8, 2m2 phục vụ đại lý và khách mua lẻ giá gốc.',
       },
@@ -3792,21 +3792,21 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 tấm Đệm Gấp 2 Chần Múi Kẻ Caro dày 18cm',
     standardDimensions: '1,6m × 2,0m × 18cm | 1,8m × 2,0m × 18cm | 2,0m × 2,2m × 18cm',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/DCR_TH_01_dem_caro_18cm_bang_gia_hd.jpg',
+    imageUrl: '/assets/aistudio/DCR_TH_01_dem_caro_18cm_bang_gia_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/1792918016653_4373635352308930219_4373635352308930219_4e5893d4d7b1a42ce14f5c79a80e3b74_5615ca60.jpg',
-      '/assets/aistudio/1792918016678_4373635352308930219_4373635352308930219_e02b93233d85d3ba3faf920984a28150_e939a0e0.jpg',
+      '/assets/aistudio/1792918016653_4373635352308930219_4373635352308930219_4e5893d4d7b1a42ce14f5c79a80e3b74_5615ca60.webp',
+      '/assets/aistudio/1792918016678_4373635352308930219_4373635352308930219_e02b93233d85d3ba3faf920984a28150_e939a0e0.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/DCR_TH_01_dem_caro_18cm_bang_gia_hd.jpg': {
+      '/assets/aistudio/DCR_TH_01_dem_caro_18cm_bang_gia_hd.webp': {
         badge: 'Bảng Giá Điền Sẵn · Đệm Gấp 2 Chần Múi Kẻ Caro Dày 18cm (1,75Tr – 2,25Tr)',
         caption: 'Banner HD so sánh trực tiếp 2 phiên bản màu thành đệm (Xám Ghi Đậm & Kem Sáng) kèm bảng giá theo cỡ 1m6 (1.750.000đ), 1m8 (1.950.000đ) và 2m2 (2.250.000đ).',
       },
-      '/assets/aistudio/1792918016653_4373635352308930219_4373635352308930219_4e5893d4d7b1a42ce14f5c79a80e3b74_5615ca60.jpg': {
+      '/assets/aistudio/1792918016653_4373635352308930219_4373635352308930219_4e5893d4d7b1a42ce14f5c79a80e3b74_5615ca60.webp': {
         badge: 'Ảnh 2/3 · Phiên Bản Thành Vải Bố Màu Xám Ghi Đậm (Dày 18cm)',
         caption: 'Mặt trên chần múi vuông kẻ Caro khỏe khoắn, thành đệm bọc vải bố màu Xám Ghi đậm sạch sẽ, đặt trên kiện phôi 18×2×18.',
       },
-      '/assets/aistudio/1792918016678_4373635352308930219_4373635352308930219_e02b93233d85d3ba3faf920984a28150_e939a0e0.jpg': {
+      '/assets/aistudio/1792918016678_4373635352308930219_4373635352308930219_e02b93233d85d3ba3faf920984a28150_e939a0e0.webp': {
         badge: 'Ảnh 3/3 · Phiên Bản Thành Vải Bố Màu Kem Sáng (Thông Số 18×2×18)',
         caption: 'Cùng mặt chần múi vuông kẻ Caro nhưng phối thành vải bố màu Kem Sáng thanh lịch, có tem góc Kim Cương chính hãng.',
       },
@@ -3901,31 +3901,31 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'Đại lý cấp 1 chính hãng – Giao & lắp đặt miễn phí tận nhà',
     standardDimensions: 'Mặt tiền 2 mặt thoáng · Chuyên Sông Hồng · Everhome · Everon · Kymdan',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/SR_NT_01_cua_hang_ngoc_tuyen_typography_hd.jpg',
+    imageUrl: '/assets/aistudio/SR_NT_01_cua_hang_ngoc_tuyen_typography_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/IMG_5432_ngoc_tuyen_goc_1_hd.jpg',
-      '/assets/aistudio/IMG_5432_ngoc_tuyen_goc_2_hd.jpg',
-      '/assets/aistudio/Gemini_Generated_Image_v2fukev2fukev2fu_6f3f19ae.png',
-      '/assets/aistudio/SR_TH_02_gian_kinh_tang_1.jpg',
+      '/assets/aistudio/IMG_5432_ngoc_tuyen_goc_1_hd.webp',
+      '/assets/aistudio/IMG_5432_ngoc_tuyen_goc_2_hd.webp',
+      '/assets/aistudio/Gemini_Generated_Image_v2fukev2fukev2fu_6f3f19ae.webp',
+      '/assets/aistudio/SR_TH_02_gian_kinh_tang_1.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/SR_NT_01_cua_hang_ngoc_tuyen_typography_hd.jpg': {
+      '/assets/aistudio/SR_NT_01_cua_hang_ngoc_tuyen_typography_hd.webp': {
         badge: 'Ảnh 1/5 · Poster HD Cửa Hàng Chăn Ga Gối Đệm Ngọc Tuyến (Phông Chữ Rõ Nét)',
         caption: 'Bản thiết kế chuẩn phông chữ Be Vietnam Pro sắc nét: Cửa Hàng Chăn Ga Gối Đệm Ngọc Tuyến – Chuyên Sông Hồng, Everhome, Everon, Kymdan (ĐT/Zalo: 0344.727.528).',
       },
-      '/assets/aistudio/IMG_5432_ngoc_tuyen_goc_1_hd.jpg': {
+      '/assets/aistudio/IMG_5432_ngoc_tuyen_goc_1_hd.webp': {
         badge: 'Ảnh 2/5 · Mặt Tiền Góc Ngã Ba Cửa Hàng Ngọc Tuyến (Đã Phục Chế Biển Hiệu)',
         caption: 'Biển hiệu chính diện đã được thay thế hoàn toàn phần chữ AI bị nhòe bằng phông chữ vàng kim – trắng tinh khôi, đọc rõ từng thương hiệu và số điện thoại 0344.727.528.',
       },
-      '/assets/aistudio/IMG_5432_ngoc_tuyen_goc_2_hd.jpg': {
+      '/assets/aistudio/IMG_5432_ngoc_tuyen_goc_2_hd.webp': {
         badge: 'Ảnh 3/5 · Không Gian Trưng Bày Đệm Gấp 3 & Chăn Ga Cưới (Góc Phải)',
         caption: 'Hàng chục kiện đệm bông ép gấp 3 Sông Hồng, Everhome, Everon xếp ngay ngắn cùng hệ kệ chăn ga gối lụa rực rỡ bên trong cửa hàng.',
       },
-      '/assets/aistudio/Gemini_Generated_Image_v2fukev2fukev2fu_6f3f19ae.png': {
+      '/assets/aistudio/Gemini_Generated_Image_v2fukev2fukev2fu_6f3f19ae.webp': {
         badge: 'Ảnh 4/5 · Toàn Cảnh Mặt Tiền Tòa Nhà 2 Tầng Showroom Tuyến Hoa',
         caption: 'Mặt tiền 3 gian kính lớn nằm ngay trục đường chính, vỉa hè rộng rãi đỗ ô tô tận cửa.',
       },
-      '/assets/aistudio/SR_TH_02_gian_kinh_tang_1.jpg': {
+      '/assets/aistudio/SR_TH_02_gian_kinh_tang_1.webp': {
         badge: 'Ảnh 5/5 · Cận Cảnh 3 Gian Kính Trưng Bày Giường Đệm & Rèm Vải',
         caption: 'Gian trái trưng bày giường chăn ga gối đệm mẫu; gian phải trưng bày hàng trăm dải phông rèm đủ sắc màu.',
       },
@@ -4004,46 +4004,46 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 tấm chính hãng Everhome (Miễn phí xe bán tải giao tận giường)',
     standardDimensions: 'Đủ cỡ 1,6m × 2,0m · 1,8m × 2,0m · 2,0m × 2,2m (Dày 23cm – 30cm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/DLX_EH_01_dem_lo_xo_everhome_typography_hd.jpg',
+    imageUrl: '/assets/aistudio/DLX_EH_01_dem_lo_xo_everhome_typography_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/IMG_5413_everhome_gold_3_vien_studio.jpg',
-      '/assets/aistudio/IMG_5416_everhome_pillow_top_giuong_trang.jpg',
-      '/assets/aistudio/IMG_5422_everhome_luxury_phong_ngu_go.jpg',
-      '/assets/aistudio/IMG_5415_everhome_lo_xo_tui_giuong_trang.jpg',
-      '/assets/aistudio/IMG_5408_kho_loi_lo_xo_tui_everhome.jpg',
-      '/assets/aistudio/IMG_5406_everhome_lo_xo_tui_cuon.jpg',
-      '/assets/aistudio/IMG_5407_tem_everhome_lo_xo_tui.jpg',
+      '/assets/aistudio/IMG_5413_everhome_gold_3_vien_studio.webp',
+      '/assets/aistudio/IMG_5416_everhome_pillow_top_giuong_trang.webp',
+      '/assets/aistudio/IMG_5422_everhome_luxury_phong_ngu_go.webp',
+      '/assets/aistudio/IMG_5415_everhome_lo_xo_tui_giuong_trang.webp',
+      '/assets/aistudio/IMG_5408_kho_loi_lo_xo_tui_everhome.webp',
+      '/assets/aistudio/IMG_5406_everhome_lo_xo_tui_cuon.webp',
+      '/assets/aistudio/IMG_5407_tem_everhome_lo_xo_tui.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/DLX_EH_01_dem_lo_xo_everhome_typography_hd.jpg': {
+      '/assets/aistudio/DLX_EH_01_dem_lo_xo_everhome_typography_hd.webp': {
         badge: 'Ảnh 1/8 · Bảng Báo Giá 4 Dòng Đệm Lò Xo Everhome Chính Hãng (Typography HD)',
         caption: 'Tổng hợp 4 phiên bản cao cấp nhất: Gold 3 Viền (4,85Tr), Pillow Top Viền Xám (5,25Tr), Luxury Chần Kim Cương (5,60Tr) và Lò Xo Túi Độc Lập.',
       },
-      '/assets/aistudio/IMG_5413_everhome_gold_3_vien_studio.jpg': {
+      '/assets/aistudio/IMG_5413_everhome_gold_3_vien_studio.webp': {
         badge: 'Ảnh 2/8 · Đệm Lò Xo Everhome Gold 3 Viền Cao Cấp (IMG_5413)',
         caption: 'Thiết kế 3 đường viền bo tròn chắc chắn, thành đệm dệt lượn sóng thêu logo vàng kim "GOLD – everhome", bảo hành chính hãng 10 năm.',
       },
-      '/assets/aistudio/IMG_5416_everhome_pillow_top_giuong_trang.jpg': {
+      '/assets/aistudio/IMG_5416_everhome_pillow_top_giuong_trang.webp': {
         badge: 'Ảnh 3/8 · Đệm Lò Xo Everhome Pillow Top Viền Xám Than Trên Giường Trắng (IMG_5416)',
         caption: 'Ảnh chụp thực tế tại phòng mẫu: Thành đệm xám than kẻ ô vuông thêu logo cam-xanh Everhome sắc nét, mặt trên phủ lớp Pillow Top trắng tinh khôi.',
       },
-      '/assets/aistudio/IMG_5422_everhome_luxury_phong_ngu_go.jpg': {
+      '/assets/aistudio/IMG_5422_everhome_luxury_phong_ngu_go.webp': {
         badge: 'Ảnh 4/8 · Đệm Lò Xo Túi Độc Lập Everhome Luxury Phòng Ngủ Ốp Gỗ (IMG_5422)',
         caption: 'Bề mặt chần gấm kim cương dày dặn kết hợp thành đệm thêu vương miện vàng kim sang trọng bậc nhất cho phòng ngủ Master.',
       },
-      '/assets/aistudio/IMG_5415_everhome_lo_xo_tui_giuong_trang.jpg': {
+      '/assets/aistudio/IMG_5415_everhome_lo_xo_tui_giuong_trang.webp': {
         badge: 'Ảnh 5/8 · Đệm Lò Xo Túi Độc Lập Thành Nỉ Nâu Xám Múi Dọc (IMG_5415)',
         caption: 'Mặt đệm chần gấm trắng họa tiết lục giác tổ ong êm ái, thành đệm bọc nỉ nâu xám chần múi dọc hiện đại đặt trên giường tân cổ điển.',
       },
-      '/assets/aistudio/IMG_5408_kho_loi_lo_xo_tui_everhome.jpg': {
+      '/assets/aistudio/IMG_5408_kho_loi_lo_xo_tui_everhome.webp': {
         badge: 'Ảnh 6/8 · Kho Lõi Lò Xo Túi Độc Lập & Đệm Chần Gấm Tại Nhà Máy (IMG_5408)',
         caption: 'Cận cảnh hàng nghìn con lò xo túi độc lập bọc vải không dệt trắng tinh khiết xếp tầng tại kho nhà máy trước khi bọc gấm.',
       },
-      '/assets/aistudio/IMG_5406_everhome_lo_xo_tui_cuon.jpg': {
+      '/assets/aistudio/IMG_5406_everhome_lo_xo_tui_cuon.webp': {
         badge: 'Ảnh 7/8 · Lô Đệm Lò Xo Túi Độc Lập Cuộn Tròn Hút Chân Không (IMG_5406)',
         caption: 'Công nghệ ép hút chân không cuộn gọn (Roll-pack) dễ dàng vận chuyển qua cầu thang nhỏ hẹp.',
       },
-      '/assets/aistudio/IMG_5407_tem_everhome_lo_xo_tui.jpg': {
+      '/assets/aistudio/IMG_5407_tem_everhome_lo_xo_tui.webp': {
         badge: 'Ảnh 8/8 · Cận Cảnh Tem Chính Hãng Everhome Lò Xo Túi (IMG_5407)',
         caption: 'Tem cam chính hãng "everhome ĐỆM LÒ XO TÚI - Hạnh phúc bền lâu" có mã QR xác thực xuất xứ.',
       },
@@ -4127,31 +4127,31 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 tấm cao su thiên nhiên nguyên khối (Tặng kèm 2 gối cao su)',
     standardDimensions: 'Đủ cỡ 1,6m × 2,0m · 1,8m × 2,0m · Độ dày 5cm / 10cm / 15cm',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/DCS_EH_01_nem_cao_su_everhome_typography_hd.jpg',
+    imageUrl: '/assets/aistudio/DCS_EH_01_nem_cao_su_everhome_typography_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/IMG_5412_phoi_cao_su_lo_vuong_hd.jpg',
-      '/assets/aistudio/IMG_5410_kien_7_tam_cao_su_hd.jpg',
-      '/assets/aistudio/IMG_5411_kho_phoi_cao_su_boc_nilon_hd.jpg',
-      '/assets/aistudio/IMG_5405_everhome_cao_su_chan_vuong.jpg',
+      '/assets/aistudio/IMG_5412_phoi_cao_su_lo_vuong_hd.webp',
+      '/assets/aistudio/IMG_5410_kien_7_tam_cao_su_hd.webp',
+      '/assets/aistudio/IMG_5411_kho_phoi_cao_su_boc_nilon_hd.webp',
+      '/assets/aistudio/IMG_5405_everhome_cao_su_chan_vuong.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/DCS_EH_01_nem_cao_su_everhome_typography_hd.jpg': {
+      '/assets/aistudio/DCS_EH_01_nem_cao_su_everhome_typography_hd.webp': {
         badge: 'Ảnh 1/5 · Bảng Báo Giá & Cấu Tạo Nệm Cao Su 100% Thiên Nhiên Everhome (HD)',
         caption: 'Thiết kế 4 khung ảnh sắc nét với phông chữ Be Vietnam Pro rõ ràng: Phôi cao su trắng sữa nguyên khối, cấu trúc lỗ tròn – chân vuông và giá ưu đãi tại Tuyến Hoa.',
       },
-      '/assets/aistudio/IMG_5412_phoi_cao_su_lo_vuong_hd.jpg': {
+      '/assets/aistudio/IMG_5412_phoi_cao_su_lo_vuong_hd.webp': {
         badge: 'Ảnh 2/5 · Thực Tế 3 Tấm Phôi Cao Su Lộ Rõ Mặt Lỗ Tròn & Chân Vuông (IMG_5412)',
         caption: 'Nhìn trực diện cả mặt trên hàng nghìn lỗ thông hơi tròn nhỏ và mặt đáy cấu trúc chân vuông chịu lực vững chãi (Đã gắn nhãn chữ sắc nét).',
       },
-      '/assets/aistudio/IMG_5410_kien_7_tam_cao_su_hd.jpg': {
+      '/assets/aistudio/IMG_5410_kien_7_tam_cao_su_hd.webp': {
         badge: 'Ảnh 3/5 · Kiện 7 Tấm Phôi Nệm Cao Su Trắng Sữa Nguyên Khối (IMG_5410)',
         caption: 'Phôi cao su thiên nhiên màu trắng sữa tinh khiết dày 10cm–15cm, khử mùi tuyệt đối, bọc nilon chống bụi nguyên kiện.',
       },
-      '/assets/aistudio/IMG_5411_kho_phoi_cao_su_boc_nilon_hd.jpg': {
+      '/assets/aistudio/IMG_5411_kho_phoi_cao_su_boc_nilon_hd.webp': {
         badge: 'Ảnh 4/5 · Kho Phôi Nệm Cao Su Đóng Gói Nilon Tiêu Chuẩn Tại Xưởng (IMG_5411)',
         caption: 'Sẵn hàng số lượng lớn đủ kích thước 1m6×2m, 1m8×2m, 2m×2m2 tại Tổng Kho Đệm Tuyến Hoa, giao ngay trong ngày.',
       },
-      '/assets/aistudio/IMG_5405_everhome_cao_su_chan_vuong.jpg': {
+      '/assets/aistudio/IMG_5405_everhome_cao_su_chan_vuong.webp': {
         badge: 'Ảnh 5/5 · Cận Cảnh Logo Dập Nổi EVERHOME 100% Thiên Nhiên (IMG_5405)',
         caption: 'Thành nệm dập nổi chữ EVERHOME chính hãng sắc nét, cam kết 15–20 năm không xẹp lún.',
       },
@@ -4233,21 +4233,21 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 m² hoàn thiện khung nhôm định hình & công lắp đặt',
     standardDimensions: 'Gia công theo kích thước cửa vòm cong, cửa thông phòng, vách ngăn điều hòa',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/RTO_TH_01_vach_to_ong_cua_vom_typography_hd.jpg',
+    imageUrl: '/assets/aistudio/RTO_TH_01_vach_to_ong_cua_vom_typography_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/IMG_5433_vach_to_ong_cua_vom_nan_quat.jpg',
-      '/assets/aistudio/IMG_5434_vach_to_ong_doi_phong_khach.jpg',
+      '/assets/aistudio/IMG_5433_vach_to_ong_cua_vom_nan_quat.webp',
+      '/assets/aistudio/IMG_5434_vach_to_ong_doi_phong_khach.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/RTO_TH_01_vach_to_ong_cua_vom_typography_hd.jpg': {
+      '/assets/aistudio/RTO_TH_01_vach_to_ong_cua_vom_typography_hd.webp': {
         badge: 'Ảnh 1/3 · Bảng Giá Vách Rèm Tổ Ong Cửa Vòm & Ngăn Phòng Điều Hòa (HD)',
         caption: 'So sánh trực quan 2 mẫu thi công thực tế: Cửa vòm nan quạt xòe (IMG_5433) và Bộ đôi vách rèm tổ ong phòng khách lắp điều hòa (IMG_5434).',
       },
-      '/assets/aistudio/IMG_5433_vach_to_ong_cua_vom_nan_quat.jpg': {
+      '/assets/aistudio/IMG_5433_vach_to_ong_cua_vom_nan_quat.webp': {
         badge: 'Ảnh 2/3 · Thực Tế Vách Rèm Tổ Ong Cửa Vòm Kết Hợp Nan Quạt Xòe (IMG_5433)',
         caption: 'Phần vòm cong phía trên tạo hình nan quạt xòe sang trọng, phần dưới là cửa kéo ngang 2 cánh màu nâu cà phê khít tuyệt đối.',
       },
-      '/assets/aistudio/IMG_5434_vach_to_ong_doi_phong_khach.jpg': {
+      '/assets/aistudio/IMG_5434_vach_to_ong_doi_phong_khach.webp': {
         badge: 'Ảnh 3/3 · Bộ Đôi Vách Rèm Tổ Ong Lắp Ô Kính Vòm Phòng Khách (IMG_5434)',
         caption: 'Hai bộ vách rèm tổ ong lắp đồng bộ dưới ô kính vòm trong phòng khách có điều hòa, lõi tráng bạc cản nhiệt và giữ lạnh 98%.',
       },
@@ -4327,31 +4327,31 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 m² hoàn thiện cả phụ kiện ống nhôm & công lắp đặt',
     standardDimensions: 'May đo lọt lòng khuôn cửa sổ hoặc phủ bì vách kính văn phòng lớn',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/RC_TH_01_rem_cuon_van_phong_typography_hd.jpg',
+    imageUrl: '/assets/aistudio/RC_TH_01_rem_cuon_van_phong_typography_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/IMG_5435_rem_cuon_ghi_xam_quay_bar.jpg',
-      '/assets/aistudio/IMG_5437_rem_cuon_kem_vang_vach_kinh.jpg',
-      '/assets/aistudio/IMG_5436_rem_cuon_xanh_ghi_cua_so.jpg',
-      '/assets/aistudio/IMG_5438_rem_cuon_kem_be_van_phong_a5.jpg',
+      '/assets/aistudio/IMG_5435_rem_cuon_ghi_xam_quay_bar.webp',
+      '/assets/aistudio/IMG_5437_rem_cuon_kem_vang_vach_kinh.webp',
+      '/assets/aistudio/IMG_5436_rem_cuon_xanh_ghi_cua_so.webp',
+      '/assets/aistudio/IMG_5438_rem_cuon_kem_be_van_phong_a5.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/RC_TH_01_rem_cuon_van_phong_typography_hd.jpg': {
+      '/assets/aistudio/RC_TH_01_rem_cuon_van_phong_typography_hd.webp': {
         badge: 'Ảnh 1/5 · Bảng Báo Giá 4 Tông Màu Rèm Cuốn Chống Nắng 100% (Typography HD)',
         caption: 'Tổng hợp 4 công trình thực tế với phông chữ Be Vietnam Pro sắc nét: Ghi xám hiện đại, Kem vàng ấm áp, Xanh dương ghi và Kem be trang nhã (Đồng giá 280.000đ/m² cả lắp).',
       },
-      '/assets/aistudio/IMG_5435_rem_cuon_ghi_xam_quay_bar.jpg': {
+      '/assets/aistudio/IMG_5435_rem_cuon_ghi_xam_quay_bar.webp': {
         badge: 'Ảnh 2/5 · Dãy Rèm Cuốn Màu Ghi Xám Lắp Vách Kính Dài Quầy Bar (IMG_5435)',
         caption: 'Hệ 6 tấm rèm cuốn màu ghi xám buông phẳng phiu dọc hành lang kính lớn, cản nắng 100% và làm dịu mát toàn bộ không gian.',
       },
-      '/assets/aistudio/IMG_5437_rem_cuon_kem_vang_vach_kinh.jpg': {
+      '/assets/aistudio/IMG_5437_rem_cuon_kem_vang_vach_kinh.webp': {
         badge: 'Ảnh 3/5 · Hệ Rèm Cuốn Màu Kem Vàng Lắp Full Vách Kính Góc Văn Phòng (IMG_5437)',
         caption: 'Lắp đồng bộ 8 tấm rèm cuốn màu kem vàng dưới trần thạch cao đèn LED hắt sáng, cách nhiệt giảm tải cho điều hòa âm trần.',
       },
-      '/assets/aistudio/IMG_5436_rem_cuon_xanh_ghi_cua_so.jpg': {
+      '/assets/aistudio/IMG_5436_rem_cuon_xanh_ghi_cua_so.webp': {
         badge: 'Ảnh 4/5 · Rèm Cuốn Màu Xanh Dương Ghi Lắp Lọt Lòng Cửa Sổ (IMG_5436)',
         caption: 'Thiết kế lắp gọn trong hốc tường cửa sổ 2 cánh, dây kéo hạt nhựa trợ lực nhẹ nhàng, không chiếm diện tích phòng.',
       },
-      '/assets/aistudio/IMG_5438_rem_cuon_kem_be_van_phong_a5.jpg': {
+      '/assets/aistudio/IMG_5438_rem_cuon_kem_be_van_phong_a5.webp': {
         badge: 'Ảnh 5/5 · Rèm Cuốn Màu Kem Be Phòng Hành Chính Tủ Hồ Sơ A5 (IMG_5438)',
         caption: 'Chống chói màn hình máy tính và máy in tuyệt đối, bề mặt vải phủ nhựa chống bám bụi dễ lau chùi.',
       },
@@ -4436,31 +4436,31 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 m² hoàn thiện cả ống nhôm, thanh đáy & công lắp đặt',
     standardDimensions: 'May đo chuẩn theo kích thước sảnh biệt thự, hiên nhà, hành lang dài',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/BC_TH_01_bat_tu_cuon_hien_nha_typography_hd.jpg',
+    imageUrl: '/assets/aistudio/BC_TH_01_bat_tu_cuon_hien_nha_typography_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/IMG_5454_bat_cuon_hoa_truc_biet_thu.jpg',
-      '/assets/aistudio/IMG_5457_bat_cuon_ke_soc_xanh_trang_hd.jpg',
-      '/assets/aistudio/IMG_5458_rem_bat_cuon_la_co_hanh_lang.jpg',
-      '/assets/aistudio/IMG_5470_rem_bat_luoi_xuyen_sang_hien_nha.jpg',
+      '/assets/aistudio/IMG_5454_bat_cuon_hoa_truc_biet_thu.webp',
+      '/assets/aistudio/IMG_5457_bat_cuon_ke_soc_xanh_trang_hd.webp',
+      '/assets/aistudio/IMG_5458_rem_bat_cuon_la_co_hanh_lang.webp',
+      '/assets/aistudio/IMG_5470_rem_bat_luoi_xuyen_sang_hien_nha.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/BC_TH_01_bat_tu_cuon_hien_nha_typography_hd.jpg': {
+      '/assets/aistudio/BC_TH_01_bat_tu_cuon_hien_nha_typography_hd.webp': {
         badge: 'Ảnh 1/5 · Bảng Báo Giá 4 Mẫu Bạt Tự Cuốn Lò Xo & Rèm Bạt Hiên Nhà (HD)',
         caption: 'Tổng hợp 4 mẫu thực tế với phông chữ Be Vietnam Pro sắc nét: Hoa trúc xanh (220k/m²), Kẻ sọc xanh trắng (220k/m²), Lá cọ nâu đồng (240k/m²) và Lưới xuyên sáng (280k/m²).',
       },
-      '/assets/aistudio/IMG_5454_bat_cuon_hoa_truc_biet_thu.jpg': {
+      '/assets/aistudio/IMG_5454_bat_cuon_hoa_truc_biet_thu.webp': {
         badge: 'Ảnh 2/5 · Bạt Tự Cuốn Hoa Văn Trúc Xanh Che Sảnh Biệt Thự Mái Nhật (IMG_5454)',
         caption: 'Lắp đặt 2 bộ bạt tự cuốn họa tiết lá trúc xanh dịu mát che nắng mưa cho sảnh chính và ban công tầng 2 biệt thự.',
       },
-      '/assets/aistudio/IMG_5457_bat_cuon_ke_soc_xanh_trang_hd.jpg': {
+      '/assets/aistudio/IMG_5457_bat_cuon_ke_soc_xanh_trang_hd.webp': {
         badge: 'Ảnh 3/5 · Bạt Tự Cuốn Lò Xo PVC Kẻ Sọc Xanh Trắng Che Kín Hiên Nhà (IMG_5457)',
         caption: 'Bạt nhựa PVC 3 lớp tráng nhựa bóng 2 mặt cản mưa tạt và nắng gắt 100%, neo dây cố định chắc chắn chống gió bão.',
       },
-      '/assets/aistudio/IMG_5458_rem_bat_cuon_la_co_hanh_lang.jpg': {
+      '/assets/aistudio/IMG_5458_rem_bat_cuon_la_co_hanh_lang.webp': {
         badge: 'Ảnh 4/5 · Hệ Rèm Bạt Cuốn Hoa Văn Lá Cọ Nâu Đồng Che Hành Lang Dài (IMG_5458)',
         caption: 'Dãy 4 tấm rèm bạt cuốn họa tiết lá cọ nhiệt đới tông nâu đồng sang trọng, bảo vệ cửa gỗ và hành lang khỏi nắng hướng Tây.',
       },
-      '/assets/aistudio/IMG_5470_rem_bat_luoi_xuyen_sang_hien_nha.jpg': {
+      '/assets/aistudio/IMG_5470_rem_bat_luoi_xuyen_sang_hien_nha.webp': {
         badge: 'Ảnh 5/5 · Thực Tế Rèm Bạt Cuốn Lưới Đen Nâu Lắp Hiên Mái Ngói (IMG_5470)',
         caption: 'Rèm bạt lưới Polyester phủ nhựa màu đen nâu lắp lọt khung hiên nhà mái ngói đỏ: Cản nắng mưa 95% nhưng vẫn giữ tầm nhìn thoáng đãng.',
       },
@@ -4540,26 +4540,26 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'Trọn bộ: 1 Chiếu mây NICOLAS + 2 Vỏ gối mây + Túi xách xanh navy',
     standardDimensions: 'Đủ cỡ 1,6m × 2,0m (450k) · 1,8m × 2,0m (490k) · 2,0m × 2,2m (550k)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/chieu_may_dieu_hoa_tuyen_hoa.png',
+    imageUrl: '/assets/aistudio/chieu_may_dieu_hoa_tuyen_hoa.webp',
     secondaryImages: [
-      '/assets/aistudio/IMG_5508_chieu_may_nicolas_mat_tren.jpg',
-      '/assets/aistudio/IMG_5519_chieu_may_nicolas_luoi_3d_tui_xanh.jpg',
-      '/assets/aistudio/IMG_5527_chieu_may_nicolas_dai_chun_luxury.jpg',
+      '/assets/aistudio/IMG_5508_chieu_may_nicolas_mat_tren.webp',
+      '/assets/aistudio/IMG_5519_chieu_may_nicolas_luoi_3d_tui_xanh.webp',
+      '/assets/aistudio/IMG_5527_chieu_may_nicolas_dai_chun_luxury.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/chieu_may_dieu_hoa_tuyen_hoa.png': {
+      '/assets/aistudio/chieu_may_dieu_hoa_tuyen_hoa.webp': {
         badge: 'Ảnh 1/4 · Bảng Giá & Cấu Tạo Chiếu Mây Ngải Cứu NICOLAS Nature Home',
         caption: 'Tổng hợp 3 kích thước chuẩn (1m6×2m: 450k · 1m8×2m: 490k · 2m0×2m2: 550k) kèm 2 vỏ gối mây và túi đựng chính hãng tại Showroom Tuyến Hoa.',
       },
-      '/assets/aistudio/IMG_5508_chieu_may_nicolas_mat_tren.jpg': {
+      '/assets/aistudio/IMG_5508_chieu_may_nicolas_mat_tren.webp': {
         badge: 'Ảnh 2/4 · Bề Mặt Sợi Mây Tự Nhiên & Ngải Cứu Thêu Logo NICOLAS (IMG_5508 – IMG_5511)',
         caption: 'Mặt trên đan khít từ sợi mây tự nhiên kết hợp tinh chất ngải cứu kháng khuẩn màu nâu trà sang trọng, viền lụa gấm thêu nhành trúc & chữ NICOLAS Nature Home.',
       },
-      '/assets/aistudio/IMG_5519_chieu_may_nicolas_luoi_3d_tui_xanh.jpg': {
+      '/assets/aistudio/IMG_5519_chieu_may_nicolas_luoi_3d_tui_xanh.webp': {
         badge: 'Ảnh 3/4 · Mặt Dưới Lót Lưới Tổ Ong 3D & Túi Đựng Xanh Navy (IMG_5519 – IMG_5523)',
         caption: 'Lớp đệm lưới tổ ong 3D màu xanh ghi dày dặn đối lưu không khí 100%, đi kèm túi xách bảo quản màu xanh navy có quai xách tiện lợi.',
       },
-      '/assets/aistudio/IMG_5527_chieu_may_nicolas_dai_chun_luxury.jpg': {
+      '/assets/aistudio/IMG_5527_chieu_may_nicolas_dai_chun_luxury.webp': {
         badge: 'Ảnh 4/4 · Cận Cảnh Sợi Đan Mịn & Đai Chun Định Vị NICOLAS LUXURY (IMG_5527 – IMG_5531)',
         caption: 'Sợi mây đan chéo bóng mịn không dằm xước, mặt sau trang bị đai chun dệt chữ vàng "NICOLAS LUXURY" cố định chắc chắn vào 4 góc đệm.',
       },
@@ -4638,26 +4638,26 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'Trưng bày đầy đủ Chăn Ga Gối Đệm & Rèm Cửa chính hãng',
     standardDimensions: 'Giấc ngủ ngon - Cuộc sống trọn vẹn (Kính chào Quý khách)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/Showroom_Ch_n_Ga_G_i___m_Tuy_n_Hoa_0311597c.png',
+    imageUrl: '/assets/aistudio/Showroom_Ch_n_Ga_G_i___m_Tuy_n_Hoa_0311597c.webp',
     secondaryImages: [
-      '/assets/aistudio/SR_TH_01_khu_chan_ga_goi_dem_ben_trai.jpg',
-      '/assets/aistudio/SR_TH_01_khu_rem_vai_rem_go_ben_phai.jpg',
-      '/assets/aistudio/showroom_tuyen_hoa_stamped.png',
+      '/assets/aistudio/SR_TH_01_khu_chan_ga_goi_dem_ben_trai.webp',
+      '/assets/aistudio/SR_TH_01_khu_rem_vai_rem_go_ben_phai.webp',
+      '/assets/aistudio/showroom_tuyen_hoa_stamped.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/Showroom_Ch_n_Ga_G_i___m_Tuy_n_Hoa_0311597c.png': {
+      '/assets/aistudio/Showroom_Ch_n_Ga_G_i___m_Tuy_n_Hoa_0311597c.webp': {
         badge: 'Ảnh 1/4 · Toàn Cảnh Mặt Tiền Showroom Chăn Ga Gối Đệm & Rèm Cửa Tuyến Hoa',
         caption: 'Biển hiệu hoa sen hồng "Tuyến Hoa Chăn Ga Gối Đệm – Giấc ngủ ngon - Cuộc sống trọn vẹn" cùng không gian trưng bày sáng sang trọng.',
       },
-      '/assets/aistudio/SR_TH_01_khu_chan_ga_goi_dem_ben_trai.jpg': {
+      '/assets/aistudio/SR_TH_01_khu_chan_ga_goi_dem_ben_trai.webp': {
         badge: 'Ảnh 2/4 · Phân Khu Bên Trái: Kệ Gỗ Trưng Bày Chăn Ga – Gối – Đệm Chính Hãng',
         caption: 'Hệ tủ kệ gỗ chiếu sáng LED ấm áp trưng bày hàng trăm bộ chăn ga lụa, gối nằm thư giãn và giường mẫu trải sẵn để quý khách thử trực tiếp.',
       },
-      '/assets/aistudio/SR_TH_01_khu_rem_vai_rem_go_ben_phai.jpg': {
+      '/assets/aistudio/SR_TH_01_khu_rem_vai_rem_go_ben_phai.webp': {
         badge: 'Ảnh 3/4 · Phân Khu Bên Phải: Hệ Rèm Vải – Rèm Cửa – Rèm Gỗ – Rèm Trúc',
         caption: 'Khu vực treo mẫu thực tế đa dạng sắc màu rèm vải cản nắng, rèm voan thêu, rèm gỗ tự nhiên và bộ giường mẫu hoa xanh thanh lịch.',
       },
-      '/assets/aistudio/showroom_tuyen_hoa_stamped.png': {
+      '/assets/aistudio/showroom_tuyen_hoa_stamped.webp': {
         badge: 'Ảnh 4/4 · Bảng Niêm Yết Giá Tận Xưởng & Hotline Tư Vấn Tuyến Hoa',
         caption: 'Tổng hợp thông tin liên hệ và cam kết dịch vụ "Tư vấn nhiệt tình – Phục vụ chu đáo – Giá hợp lý" tại Showroom Tuyến Hoa (0344.727.528).',
       },
@@ -4738,51 +4738,51 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ Chăn Ga Gối Chần Bông Phối Ren Công Chúa (Có sẵn ruột chăn chần · Đủ 8 màu)',
     standardDimensions: 'Đủ cỡ giường 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m (8 màu Pastel)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/CGL_CC_01_ren_cong_chua_bang_gia_hd.jpg',
+    imageUrl: '/assets/aistudio/CGL_CC_01_ren_cong_chua_bang_gia_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/1792915225334_4373635352308930219_4373635352308930219_b1cc4f9fe287531332cb288e86597c7e_3574b865.jpg',
-      '/assets/aistudio/1792915225360_4373635352308930219_4373635352308930219_e38fff738e62a19643254e199a9e5550.jpg',
-      '/assets/aistudio/1792915225384_4373635352308930219_4373635352308930219_5dc45ce571529f90650ad1416fd99bc4.jpg',
-      '/assets/aistudio/1792915225409_4373635352308930219_4373635352308930219_5b23f6c6a529f7a52a4e56fbaf9883e1.jpg',
-      '/assets/aistudio/1792915225435_4373635352308930219_4373635352308930219_9dadbcffcbb6a7f2dd3a6fc4e50c509b.jpg',
-      '/assets/aistudio/1792915225461_4373635352308930219_4373635352308930219_3c349c87e8e53b1f67cf72b3db09c36c.jpg',
-      '/assets/aistudio/1792915225486_4373635352308930219_4373635352308930219_da4f8871606e7946c006883a8d8cdad5.jpg',
-      '/assets/aistudio/1792915225513_4373635352308930219_4373635352308930219_8b6e1f9698779e80aff9b2765b034825.jpg',
+      '/assets/aistudio/1792915225334_4373635352308930219_4373635352308930219_b1cc4f9fe287531332cb288e86597c7e_3574b865.webp',
+      '/assets/aistudio/1792915225360_4373635352308930219_4373635352308930219_e38fff738e62a19643254e199a9e5550.webp',
+      '/assets/aistudio/1792915225384_4373635352308930219_4373635352308930219_5dc45ce571529f90650ad1416fd99bc4.webp',
+      '/assets/aistudio/1792915225409_4373635352308930219_4373635352308930219_5b23f6c6a529f7a52a4e56fbaf9883e1.webp',
+      '/assets/aistudio/1792915225435_4373635352308930219_4373635352308930219_9dadbcffcbb6a7f2dd3a6fc4e50c509b.webp',
+      '/assets/aistudio/1792915225461_4373635352308930219_4373635352308930219_3c349c87e8e53b1f67cf72b3db09c36c.webp',
+      '/assets/aistudio/1792915225486_4373635352308930219_4373635352308930219_da4f8871606e7946c006883a8d8cdad5.webp',
+      '/assets/aistudio/1792915225513_4373635352308930219_4373635352308930219_8b6e1f9698779e80aff9b2765b034825.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/CGL_CC_01_ren_cong_chua_bang_gia_hd.jpg': {
+      '/assets/aistudio/CGL_CC_01_ren_cong_chua_bang_gia_hd.webp': {
         badge: 'Bảng Giá Điền Sẵn · Trọn Bộ 08 Màu Ren Công Chúa Hàn Quốc (1.350.000đ/bộ)',
         caption: 'Banner HD quy tụ đủ 8 gam màu Pastel Ren Công Chúa Hàn Quốc kèm bảng giá niêm yết: 1.350.000đ/bộ (1m6 & 1m8) và 1.550.000đ/bộ (2m0×2m2).',
       },
-      '/assets/aistudio/1792915225334_4373635352308930219_4373635352308930219_b1cc4f9fe287531332cb288e86597c7e_3574b865.jpg': {
+      '/assets/aistudio/1792915225334_4373635352308930219_4373635352308930219_b1cc4f9fe287531332cb288e86597c7e_3574b865.webp': {
         badge: 'Màu 1/8 · Tím Khoai Môn Đậm (Deep Taro / Lavender)',
         caption: 'Gam màu Tím Khoai Môn lãng mạn, kết hợp dải ren hoa trắng nổi bật ở chân ga phủ chần bông quả trám.',
       },
-      '/assets/aistudio/1792915225360_4373635352308930219_4373635352308930219_e38fff738e62a19643254e199a9e5550.jpg': {
+      '/assets/aistudio/1792915225360_4373635352308930219_4373635352308930219_e38fff738e62a19643254e199a9e5550.webp': {
         badge: 'Màu 2/8 · Hồng Phấn Pastel (Blush Pink Tiểu Thư)',
         caption: 'Tông Hồng Phấn ngọt ngào chuẩn phòng cưới Hàn Quốc, tôn sáng không gian phòng ngủ của các cặp đôi trẻ.',
       },
-      '/assets/aistudio/1792915225384_4373635352308930219_4373635352308930219_5dc45ce571529f90650ad1416fd99bc4.jpg': {
+      '/assets/aistudio/1792915225384_4373635352308930219_4373635352308930219_5dc45ce571529f90650ad1416fd99bc4.webp': {
         badge: 'Màu 3/8 · Xanh Cốm Matcha (Sage Green Thanh Mát)',
         caption: 'Sắc Xanh Cốm non dịu mắt, mang lại cảm giác thư thái, tươi mát suốt 4 mùa (Đã lọc 1 ảnh trùng lặp).',
       },
-      '/assets/aistudio/1792915225409_4373635352308930219_4373635352308930219_5b23f6c6a529f7a52a4e56fbaf9883e1.jpg': {
+      '/assets/aistudio/1792915225409_4373635352308930219_4373635352308930219_5b23f6c6a529f7a52a4e56fbaf9883e1.webp': {
         badge: 'Màu 4/8 · Xám Ghi Ánh Tím (Lilac Ash Grey Hiện Đại)',
         caption: 'Gam Xám Ghi pha ánh tím nhẹ nhàng, cực kỳ sạch sẽ, sang trọng và dễ phối với mọi màu sơn tường.',
       },
-      '/assets/aistudio/1792915225435_4373635352308930219_4373635352308930219_9dadbcffcbb6a7f2dd3a6fc4e50c509b.jpg': {
+      '/assets/aistudio/1792915225435_4373635352308930219_4373635352308930219_9dadbcffcbb6a7f2dd3a6fc4e50c509b.webp': {
         badge: 'Màu 5/8 · Hồng Đào Dâu Tây (Rose Pink Ấm Áp)',
         caption: 'Sắc Hồng Đào đậm đà, tươi tắn hơn hồng phấn, được ưa chuộng làm bộ chăn ga tân hôn may mắn.',
       },
-      '/assets/aistudio/1792915225461_4373635352308930219_4373635352308930219_3c349c87e8e53b1f67cf72b3db09c36c.jpg': {
+      '/assets/aistudio/1792915225461_4373635352308930219_4373635352308930219_3c349c87e8e53b1f67cf72b3db09c36c.webp': {
         badge: 'Màu 6/8 · Xanh Ngọc Băng (Ice Blue Pastel Tinh Khôi)',
         caption: 'Gam Xanh Băng trong trẻo phối ren hoa trắng tạo hiệu ứng mát lạnh, thanh lịch cho phòng ngủ.',
       },
-      '/assets/aistudio/1792915225486_4373635352308930219_4373635352308930219_da4f8871606e7946c006883a8d8cdad5.jpg': {
+      '/assets/aistudio/1792915225486_4373635352308930219_4373635352308930219_da4f8871606e7946c006883a8d8cdad5.webp': {
         badge: 'Màu 7/8 · Tím Tử Đinh Hương Nhạt (Light Lilac Pastel)',
         caption: 'Tông Tím Lilac pha kem sáng nhẹ nhàng, dịu dàng hơn bản Tím Khoai Môn đậm.',
       },
-      '/assets/aistudio/1792915225513_4373635352308930219_4373635352308930219_8b6e1f9698779e80aff9b2765b034825.jpg': {
+      '/assets/aistudio/1792915225513_4373635352308930219_4373635352308930219_8b6e1f9698779e80aff9b2765b034825.webp': {
         badge: 'Màu 8/8 · Cam Đào San Hô (Peach Apricot Rạng Rỡ)',
         caption: 'Gam Cam Đào ấm áp, trẻ trung, lên đèn vàng phòng ngủ cực kỳ lung linh và ấm cúng.',
       },
@@ -4869,31 +4869,31 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ Chăn Ga Gối Lụa Tencel Chần Bông Thêu D – Dror (Đủ 4 màu)',
     standardDimensions: 'Đủ cỡ giường 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m (4 màu sang trọng)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/CGL_DR_01_dror_hoa_anh_dao_bang_gia_hd.jpg',
+    imageUrl: '/assets/aistudio/CGL_DR_01_dror_hoa_anh_dao_bang_gia_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/1792915265308_4373635352308930219_4373635352308930219_b56e4b9672559f5c6e88ef6004c1b545.jpg',
-      '/assets/aistudio/1792915265337_4373635352308930219_4373635352308930219_d8688e0d29240a931b6c455495632f75.jpg',
-      '/assets/aistudio/1792915265363_4373635352308930219_4373635352308930219_78b0d21996bd9d26062f5d73560dcf8b.jpg',
-      '/assets/aistudio/1792915265388_4373635352308930219_4373635352308930219_001d049ce5ae17faba67925ee554de97.jpg',
+      '/assets/aistudio/1792915265308_4373635352308930219_4373635352308930219_b56e4b9672559f5c6e88ef6004c1b545.webp',
+      '/assets/aistudio/1792915265337_4373635352308930219_4373635352308930219_d8688e0d29240a931b6c455495632f75.webp',
+      '/assets/aistudio/1792915265363_4373635352308930219_4373635352308930219_78b0d21996bd9d26062f5d73560dcf8b.webp',
+      '/assets/aistudio/1792915265388_4373635352308930219_4373635352308930219_001d049ce5ae17faba67925ee554de97.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/CGL_DR_01_dror_hoa_anh_dao_bang_gia_hd.jpg': {
+      '/assets/aistudio/CGL_DR_01_dror_hoa_anh_dao_bang_gia_hd.webp': {
         badge: 'Bảng Giá Điền Sẵn · 04 Màu Lụa Tencel Thêu D – Dror & Hoa Anh Đào (1.450.000đ/bộ)',
         caption: 'Banner HD tổng hợp đủ 4 gam màu (Xanh Rêu Ngọc Bích, Hồng Đất, Đỏ Ruby, Xám Ghi Chì) kèm bảng giá 1.450.000đ/bộ (1m6 & 1m8) và 1.650.000đ/bộ (2m0×2m2).',
       },
-      '/assets/aistudio/1792915265308_4373635352308930219_4373635352308930219_b56e4b9672559f5c6e88ef6004c1b545.jpg': {
+      '/assets/aistudio/1792915265308_4373635352308930219_4373635352308930219_b56e4b9672559f5c6e88ef6004c1b545.webp': {
         badge: 'Màu 1/4 · Xanh Rêu Ngọc Bích (Sage Jade Green Sang Trọng)',
         caption: 'Nền lụa Tencel Xanh Rêu Ngọc Bích mát rượi làm nổi bật họa tiết thêu nhành Hoa Anh Đào kem trắng & biểu tượng D – Dror.',
       },
-      '/assets/aistudio/1792915265337_4373635352308930219_4373635352308930219_d8688e0d29240a931b6c455495632f75.jpg': {
+      '/assets/aistudio/1792915265337_4373635352308930219_4373635352308930219_d8688e0d29240a931b6c455495632f75.webp': {
         badge: 'Màu 2/4 · Hồng Đất Quý Phái (Dusty Rose Hiện Đại)',
         caption: 'Tông Hồng Đất trầm ấm, thanh lịch, không kén tuổi và giữ vẻ sang trọng chuẩn phòng ngủ Master.',
       },
-      '/assets/aistudio/1792915265363_4373635352308930219_4373635352308930219_78b0d21996bd9d26062f5d73560dcf8b.jpg': {
+      '/assets/aistudio/1792915265363_4373635352308930219_4373635352308930219_78b0d21996bd9d26062f5d73560dcf8b.webp': {
         badge: 'Màu 3/4 · Đỏ Ruby Hỷ Sự (Ruby Red Phòng Cưới)',
         caption: 'Sắc Đỏ Ruby rực rỡ vượng khí kết hợp hoa anh đào thêu nổi ánh kim, lựa chọn hoàn hảo cho mùa cưới hỏi.',
       },
-      '/assets/aistudio/1792915265388_4373635352308930219_4373635352308930219_001d049ce5ae17faba67925ee554de97.jpg': {
+      '/assets/aistudio/1792915265388_4373635352308930219_4373635352308930219_001d049ce5ae17faba67925ee554de97.webp': {
         badge: 'Màu 4/4 · Xám Ghi Chì Chần Quả Trám (Charcoal Grey)',
         caption: 'Gam Xám Ghi Chì nam tính, sạch sẽ, tôn bật đường chần bông quả trám và chỉ thêu nổi sắc nét.',
       },
@@ -4981,10 +4981,10 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ Full 7 món Lụa Tencel Alyda® (Có sẵn ruột chăn & đủ 3 màu)',
     standardDimensions: 'Đủ cỡ 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m (Quy cách 7 món)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/1792915211500_4373635352308930219_4373635352308930219_04e295b3aa5b354be1569c1d47ab183e_3f6b8135.jpg',
+    imageUrl: '/assets/aistudio/1792915211500_4373635352308930219_4373635352308930219_04e295b3aa5b354be1569c1d47ab183e_3f6b8135.webp',
     secondaryImages: [
-      '/assets/aistudio/1792915211554_4373635352308930219_4373635352308930219_51ff76f8ad7f55bb77456bc2a8119010_91199a71.jpg',
-      '/assets/aistudio/1792915211670_4373635352308930219_4373635352308930219_dcf43bbff59df1a2035f4e523e822d87_1a356b82.jpg',
+      '/assets/aistudio/1792915211554_4373635352308930219_4373635352308930219_51ff76f8ad7f55bb77456bc2a8119010_91199a71.webp',
+      '/assets/aistudio/1792915211670_4373635352308930219_4373635352308930219_dcf43bbff59df1a2035f4e523e822d87_1a356b82.webp',
     ],
     highlightTag: 'Alyda® 7 Món · Thêu Hoa Mẫu Đơn Phú Quý (3 Màu)',
     summary:
@@ -5063,21 +5063,21 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ Full 7 món Lụa Tencel Alyda® (Có sẵn ruột chăn & đủ 3 mẫu)',
     standardDimensions: 'Đủ cỡ 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m (Quy cách 7 món)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/1792915211805_4373635352308930219_4373635352308930219_6ca642034a200526a07f3b3f046af50c_fd787acc.jpg',
+    imageUrl: '/assets/aistudio/1792915211805_4373635352308930219_4373635352308930219_6ca642034a200526a07f3b3f046af50c_fd787acc.webp',
     secondaryImages: [
-      '/assets/aistudio/1792915211896_4373635352308930219_4373635352308930219_a5377eb5effcd428845780be6f157f97_effdffc5.jpg',
-      '/assets/aistudio/1792915211612_4373635352308930219_4373635352308930219_d492e56ecdfbfc29bbffc018169defff_bb528983.jpg',
+      '/assets/aistudio/1792915211896_4373635352308930219_4373635352308930219_a5377eb5effcd428845780be6f157f97_effdffc5.webp',
+      '/assets/aistudio/1792915211612_4373635352308930219_4373635352308930219_d492e56ecdfbfc29bbffc018169defff_bb528983.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/1792915211805_4373635352308930219_4373635352308930219_6ca642034a200526a07f3b3f046af50c_fd787acc.jpg': {
+      '/assets/aistudio/1792915211805_4373635352308930219_4373635352308930219_6ca642034a200526a07f3b3f046af50c_fd787acc.webp': {
         badge: 'Mẫu 1/3 · Đỏ Hỷ Sự Thêu Hoa Văn Baroque Đại Cát (Full 7 Món)',
         caption: 'Thêu cụm hoa văn Baroque vàng kim bề thế ở trung tâm chăn, dọc gối ôm và cả 2 góc chân ga phủ.',
       },
-      '/assets/aistudio/1792915211896_4373635352308930219_4373635352308930219_a5377eb5effcd428845780be6f157f97_effdffc5.jpg': {
+      '/assets/aistudio/1792915211896_4373635352308930219_4373635352308930219_a5377eb5effcd428845780be6f157f97_effdffc5.webp': {
         badge: 'Mẫu 2/3 · Đỏ Hỷ Sự Thêu Khung Cung Điện Versailles Chỉ Vàng',
         caption: 'Khung viền chữ U thêu hoa văn cổ điển Pháp chạy dọc mặt chăn và 4 góc vỏ gối đầu cực kỳ sang trọng.',
       },
-      '/assets/aistudio/1792915211612_4373635352308930219_4373635352308930219_d492e56ecdfbfc29bbffc018169defff_bb528983.jpg': {
+      '/assets/aistudio/1792915211612_4373635352308930219_4373635352308930219_d492e56ecdfbfc29bbffc018169defff_bb528983.webp': {
         badge: 'Mẫu 3/3 · Ghi Tím Khói Thêu Khung Versailles Chỉ Vàng',
         caption: 'Phối màu Ghi Tím trầm ấm cùng chỉ thêu vàng ánh kim nổi bật cho phòng ngủ hiện đại.',
       },
@@ -5159,10 +5159,10 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ Full 7 món Lụa Tencel Alyda® (Có sẵn ruột chăn & đủ 3 màu)',
     standardDimensions: 'Đủ cỡ 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m (Quy cách 7 món)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/1792915211449_4373635352308930219_4373635352308930219_e510b69a1604206e2f95a4c9066f8007_f46e8239.jpg',
+    imageUrl: '/assets/aistudio/1792915211449_4373635352308930219_4373635352308930219_e510b69a1604206e2f95a4c9066f8007_f46e8239.webp',
     secondaryImages: [
-      '/assets/aistudio/1792915211725_4373635352308930219_4373635352308930219_1fa60294180917c6906684498dbe263c_d804d0dc.jpg',
-      '/assets/aistudio/1792915211527_4373635352308930219_4373635352308930219_d60f07cd91339803fe6a144c786dcbbe_6f96e9ba.jpg',
+      '/assets/aistudio/1792915211725_4373635352308930219_4373635352308930219_1fa60294180917c6906684498dbe263c_d804d0dc.webp',
+      '/assets/aistudio/1792915211527_4373635352308930219_4373635352308930219_d60f07cd91339803fe6a144c786dcbbe_6f96e9ba.webp',
     ],
     highlightTag: 'Alyda® 7 Món · Thêu Vương Miện & Viền Sóng (3 Màu)',
     summary:
@@ -5241,9 +5241,9 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ Full 7 món Lụa Tencel Alyda® Luxury (Có sẵn ruột chăn & đủ 2 màu)',
     standardDimensions: 'Đủ cỡ 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m (Quy cách 7 món)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/1792915211698_4373635352308930219_4373635352308930219_ded577f4f7bab7dfecdc3b7f2ecce26b_756efc26.jpg',
+    imageUrl: '/assets/aistudio/1792915211698_4373635352308930219_4373635352308930219_ded577f4f7bab7dfecdc3b7f2ecce26b_756efc26.webp',
     secondaryImages: [
-      '/assets/aistudio/1792915211583_4373635352308930219_4373635352308930219_c93bd92548eea948f5817d2363fcc431_3d40a498.jpg',
+      '/assets/aistudio/1792915211583_4373635352308930219_4373635352308930219_c93bd92548eea948f5817d2363fcc431_3d40a498.webp',
     ],
     highlightTag: 'Alyda® Luxury 7 Món · Báo Gấm Haute Couture (2 Màu)',
     summary:
@@ -5321,31 +5321,31 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ Full 7 món Lụa Tencel Alyda® (Có sẵn ruột chăn & đủ 5 mẫu)',
     standardDimensions: 'Đủ cỡ 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m (Quy cách 7 món)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/1792915211832_4373635352308930219_4373635352308930219_c4966f3ae03156b04fa4394b17e74e2c_76003d64.jpg',
+    imageUrl: '/assets/aistudio/1792915211832_4373635352308930219_4373635352308930219_c4966f3ae03156b04fa4394b17e74e2c_76003d64.webp',
     secondaryImages: [
-      '/assets/aistudio/1792915211778_4373635352308930219_4373635352308930219_7598a63eeea1f74b3bb881fbcca01067_0e9245a1.jpg',
-      '/assets/aistudio/1792915211473_4373635352308930219_4373635352308930219_48ced99a070fee3313ed92993558ea0a_7180765f.jpg',
-      '/assets/aistudio/1792915211870_4373635352308930219_4373635352308930219_f450e9ac2d42de96976826e7ba24ebb8_90820a26.jpg',
-      '/assets/aistudio/1792915211641_4373635352308930219_4373635352308930219_9ff3cff2fc2aec1560b697991e4dbdae_15077a40.jpg',
+      '/assets/aistudio/1792915211778_4373635352308930219_4373635352308930219_7598a63eeea1f74b3bb881fbcca01067_0e9245a1.webp',
+      '/assets/aistudio/1792915211473_4373635352308930219_4373635352308930219_48ced99a070fee3313ed92993558ea0a_7180765f.webp',
+      '/assets/aistudio/1792915211870_4373635352308930219_4373635352308930219_f450e9ac2d42de96976826e7ba24ebb8_90820a26.webp',
+      '/assets/aistudio/1792915211641_4373635352308930219_4373635352308930219_9ff3cff2fc2aec1560b697991e4dbdae_15077a40.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/1792915211832_4373635352308930219_4373635352308930219_c4966f3ae03156b04fa4394b17e74e2c_76003d64.jpg': {
+      '/assets/aistudio/1792915211832_4373635352308930219_4373635352308930219_c4966f3ae03156b04fa4394b17e74e2c_76003d64.webp': {
         badge: 'Mẫu 1/5 · Xanh Ngọc Lục Bảo Thêu Đàn Bướm Mùa Xuân (Full 7 Món)',
         caption: 'Họa tiết đàn bướm 3D tung cánh sống động trên nền lụa Tencel xanh ngọc mát lành.',
       },
-      '/assets/aistudio/1792915211778_4373635352308930219_4373635352308930219_7598a63eeea1f74b3bb881fbcca01067_0e9245a1.jpg': {
+      '/assets/aistudio/1792915211778_4373635352308930219_4373635352308930219_7598a63eeea1f74b3bb881fbcca01067_0e9245a1.webp': {
         badge: 'Mẫu 2/5 · Xanh Coban Hoàng Gia Thêu Hoa Mẫu Đơn Thanh Hoa',
         caption: 'Nền lụa xanh Coban chiều sâu tôn bật đóa hoa mẫu đơn thêu chỉ kem trắng & vàng kim.',
       },
-      '/assets/aistudio/1792915211473_4373635352308930219_4373635352308930219_48ced99a070fee3313ed92993558ea0a_7180765f.jpg': {
+      '/assets/aistudio/1792915211473_4373635352308930219_4373635352308930219_48ced99a070fee3313ed92993558ea0a_7180765f.webp': {
         badge: 'Mẫu 3/5 · Ghi Tím Khói Thêu Vườn Hoa Cẩm Tú "Love is promise"',
         caption: 'Chân chăn thêu vườn hoa cẩm tú cầu và bướm nhỏ kèm dòng chữ "Alyda – Love is promise".',
       },
-      '/assets/aistudio/1792915211870_4373635352308930219_4373635352308930219_f450e9ac2d42de96976826e7ba24ebb8_90820a26.jpg': {
+      '/assets/aistudio/1792915211870_4373635352308930219_4373635352308930219_f450e9ac2d42de96976826e7ba24ebb8_90820a26.webp': {
         badge: 'Mẫu 4/5 · Hồng Đào San Hô Thêu Hoa Nhí & Lá Ngân Hạnh Rơi',
         caption: 'Dải hoa nhí 5 cánh kết thành vòm ngang ngực chăn và điểm xuyết lá ngân hạnh rơi lãng mạn.',
       },
-      '/assets/aistudio/1792915211641_4373635352308930219_4373635352308930219_9ff3cff2fc2aec1560b697991e4dbdae_15077a40.jpg': {
+      '/assets/aistudio/1792915211641_4373635352308930219_4373635352308930219_9ff3cff2fc2aec1560b697991e4dbdae_15077a40.webp': {
         badge: 'Mẫu 5/5 · Xanh Lam Sapphire Thêu Hoa Nhí & Lá Ngân Hạnh Rơi',
         caption: 'Phiên bản màu Xanh Lam Sapphire mát mắt của họa tiết Hoa Nhí & Lá Ngân Hạnh Rơi.',
       },
@@ -5434,21 +5434,21 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ Full 7 món chính hãng Alyda® (Có sẵn ruột chăn · Đủ 2 màu Đỏ & Xanh Than)',
     standardDimensions: 'Đủ cỡ giường 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m (Quy cách chuẩn 7 món)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/CGL_LT_28_alyda_7_mon_bang_gia_hd.jpg',
+    imageUrl: '/assets/aistudio/CGL_LT_28_alyda_7_mon_bang_gia_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/1792915211423_4373635352308930219_4373635352308930219_72e61c228464506313c098328bfdea78_43281348.jpg',
-      '/assets/aistudio/1792915211751_4373635352308930219_4373635352308930219_6920ebd645008b5baade37215ee7eea0_024ddbcb.jpg',
+      '/assets/aistudio/1792915211423_4373635352308930219_4373635352308930219_72e61c228464506313c098328bfdea78_43281348.webp',
+      '/assets/aistudio/1792915211751_4373635352308930219_4373635352308930219_6920ebd645008b5baade37215ee7eea0_024ddbcb.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/CGL_LT_28_alyda_7_mon_bang_gia_hd.jpg': {
+      '/assets/aistudio/CGL_LT_28_alyda_7_mon_bang_gia_hd.webp': {
         badge: 'Bảng Giá Điền Sẵn · Bộ Chăn Ga Gối Cưới Lụa Tencel Alyda® 7 Món (2.150.000đ/bộ)',
         caption: 'Banner HD tổng hợp 6 mã thêu Hoàng Gia tiêu biểu (LT 28, LT 26, LT 21, LT 19, LT 31, LT 35) kèm bảng giá trọn bộ 7 món có sẵn ruột chăn.',
       },
-      '/assets/aistudio/1792915211423_4373635352308930219_4373635352308930219_72e61c228464506313c098328bfdea78_43281348.jpg': {
+      '/assets/aistudio/1792915211423_4373635352308930219_4373635352308930219_72e61c228464506313c098328bfdea78_43281348.webp': {
         badge: 'Mẫu 1 · Bộ Lụa Tencel Alyda® LT 28 Đỏ Ruby Hoàng Gia (Full 7 Món)',
         caption: 'Sắc đỏ Ruby vượng khí phòng tân hôn, thêu nổi hoa văn cung đình Châu Âu ánh kim trên chăn và 5 vỏ gối.',
       },
-      '/assets/aistudio/1792915211751_4373635352308930219_4373635352308930219_6920ebd645008b5baade37215ee7eea0_024ddbcb.jpg': {
+      '/assets/aistudio/1792915211751_4373635352308930219_4373635352308930219_6920ebd645008b5baade37215ee7eea0_024ddbcb.webp': {
         badge: 'Mẫu 2 · Bộ Lụa Tencel Alyda® LT 28 Xanh Than Quý Phái (Full 7 Món)',
         caption: 'Phiên bản màu Xanh Than (Royal Navy) lịch lãm, làm nổi bật đường thêu chỉ vàng kim tinh xảo.',
       },
@@ -5534,26 +5534,26 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ 5 món Lụa Tencel Sky Silk (Đủ 3 mã: SKY24, SKY1, SKY14)',
     standardDimensions: 'Đủ cỡ 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m (Miễn phí bo chun theo cỡ đệm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/CGL_SK_01_sky_silk_17_mau_bang_gia_hd.jpg',
+    imageUrl: '/assets/aistudio/CGL_SK_01_sky_silk_17_mau_bang_gia_hd.webp',
     secondaryImages: [
-      '/assets/aistudio/1792915211191_4373635352308930219_4373635352308930219_89ee19d8559544880707e8019ec9c5d6_3e4457fc.jpg',
-      '/assets/aistudio/1792915211216_4373635352308930219_4373635352308930219_937cb974dfdfec95a6dfdacbe4887284_d0d5f770.jpg',
-      '/assets/aistudio/1792915210976_4373635352308930219_4373635352308930219_230c053dddb35b8567efb4925e7f7e43_bcf990bc.jpg',
+      '/assets/aistudio/1792915211191_4373635352308930219_4373635352308930219_89ee19d8559544880707e8019ec9c5d6_3e4457fc.webp',
+      '/assets/aistudio/1792915211216_4373635352308930219_4373635352308930219_937cb974dfdfec95a6dfdacbe4887284_d0d5f770.webp',
+      '/assets/aistudio/1792915210976_4373635352308930219_4373635352308930219_230c053dddb35b8567efb4925e7f7e43_bcf990bc.webp',
     ],
     imageCaptions: {
-      '/assets/aistudio/CGL_SK_01_sky_silk_17_mau_bang_gia_hd.jpg': {
+      '/assets/aistudio/CGL_SK_01_sky_silk_17_mau_bang_gia_hd.webp': {
         badge: 'Bảng Giá Điền Sẵn · BST 17 Mã Màu Lụa Tencel Sky Silk 60s (1.150.000đ/bộ)',
         caption: 'Banner HD tổng hợp các mã màu Sky Silk 60s bán chạy kèm bảng giá niêm yết: 1.150.000đ/bộ 5 món (1m6 & 1m8) và 1.350.000đ/bộ (2m0×2m2).',
       },
-      '/assets/aistudio/1792915211191_4373635352308930219_4373635352308930219_89ee19d8559544880707e8019ec9c5d6_3e4457fc.jpg': {
+      '/assets/aistudio/1792915211191_4373635352308930219_4373635352308930219_89ee19d8559544880707e8019ec9c5d6_3e4457fc.webp': {
         badge: 'Mã SKY24 · Đỏ Tươi Hỷ Sự Rực Rỡ Phòng Tân Hôn',
         caption: 'Sắc Đỏ Tươi truyền thống kết hợp chữ thêu nổi Sky Silk trắng tinh khôi trên mặt chăn và gối ôm.',
       },
-      '/assets/aistudio/1792915211216_4373635352308930219_4373635352308930219_937cb974dfdfec95a6dfdacbe4887284_d0d5f770.jpg': {
+      '/assets/aistudio/1792915211216_4373635352308930219_4373635352308930219_937cb974dfdfec95a6dfdacbe4887284_d0d5f770.webp': {
         badge: 'Mã SKY1 · Đỏ Đô Rượu Vang Trầm Ấm Quý Phái',
         caption: 'Gam Đỏ Đô chiều sâu chuẩn Châu Âu, tôn da và cực kỳ sang trọng dưới ánh đèn vàng phòng ngủ.',
       },
-      '/assets/aistudio/1792915210976_4373635352308930219_4373635352308930219_230c053dddb35b8567efb4925e7f7e43_bcf990bc.jpg': {
+      '/assets/aistudio/1792915210976_4373635352308930219_4373635352308930219_230c053dddb35b8567efb4925e7f7e43_bcf990bc.webp': {
         badge: 'Mã SKY14 · Hồng Phấn Pastel Ngọt Ngào Lãng Mạn',
         caption: 'Sắc Hồng Phấn nhẹ nhàng, chất lụa Tencel 60s mát mịn nâng niu giấc ngủ suốt 4 mùa.',
       },
@@ -5635,10 +5635,10 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ 5 món Lụa Tencel Sky Silk (Đủ 3 mã: SKY225, SKY25, SKY27)',
     standardDimensions: 'Đủ cỡ 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m (Ga phủ hoặc bo chun)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/1792915211087_4373635352308930219_4373635352308930219_04634c9b4c9c90fdaf3bdb657c425647_2906e971.jpg',
+    imageUrl: '/assets/aistudio/1792915211087_4373635352308930219_4373635352308930219_04634c9b4c9c90fdaf3bdb657c425647_2906e971.webp',
     secondaryImages: [
-      '/assets/aistudio/1792915211242_4373635352308930219_4373635352308930219_cdbc2ca46348ef830d619821cacb6431_2cabba17.jpg',
-      '/assets/aistudio/1792915211268_4373635352308930219_4373635352308930219_903485b44e9fa135a8195bf5ff38f066_3fd589a2.jpg',
+      '/assets/aistudio/1792915211242_4373635352308930219_4373635352308930219_cdbc2ca46348ef830d619821cacb6431_2cabba17.webp',
+      '/assets/aistudio/1792915211268_4373635352308930219_4373635352308930219_903485b44e9fa135a8195bf5ff38f066_3fd589a2.webp',
     ],
     highlightTag: 'Tông Sáng Resort 5 Sao · SKY225 · SKY25 · SKY27',
     summary:
@@ -5717,11 +5717,11 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ 5 món Lụa Tencel Sky Silk (Đủ 4 mã: SKY352, SKY12, SKY362, SKY7)',
     standardDimensions: 'Đủ cỡ 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/1792915211165_4373635352308930219_4373635352308930219_79e8453be4ed01196756b172fb03eaec_44e9bd52.jpg',
+    imageUrl: '/assets/aistudio/1792915211165_4373635352308930219_4373635352308930219_79e8453be4ed01196756b172fb03eaec_44e9bd52.webp',
     secondaryImages: [
-      '/assets/aistudio/1792915211113_4373635352308930219_4373635352308930219_18656ab8f37e99d74e56ab19f48f4c07_5be1967c.jpg',
-      '/assets/aistudio/1792915211139_4373635352308930219_4373635352308930219_2001c9d89df8f4f1e251822c047364e5_c05643c5.jpg',
-      '/assets/aistudio/1792915211372_4373635352308930219_4373635352308930219_810a1836769f2bf469f1034cdce1e7e0_bddd1d35.jpg',
+      '/assets/aistudio/1792915211113_4373635352308930219_4373635352308930219_18656ab8f37e99d74e56ab19f48f4c07_5be1967c.webp',
+      '/assets/aistudio/1792915211139_4373635352308930219_4373635352308930219_2001c9d89df8f4f1e251822c047364e5_c05643c5.webp',
+      '/assets/aistudio/1792915211372_4373635352308930219_4373635352308930219_810a1836769f2bf469f1034cdce1e7e0_bddd1d35.webp',
     ],
     highlightTag: 'Xanh Ngọc & Lục Bảo · SKY352 · SKY12 · SKY362',
     summary:
@@ -5800,11 +5800,11 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ 5 món Lụa Tencel Sky Silk (Đủ 4 mã: SKY343, SKY308, SKY338, SKY26)',
     standardDimensions: 'Đủ cỡ 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/1792915211346_4373635352308930219_4373635352308930219_35c17f5e89823d1d8ffeae5e4f272b12_233b5411.jpg',
+    imageUrl: '/assets/aistudio/1792915211346_4373635352308930219_4373635352308930219_35c17f5e89823d1d8ffeae5e4f272b12_233b5411.webp',
     secondaryImages: [
-      '/assets/aistudio/1792915211320_4373635352308930219_4373635352308930219_44065cce3fbf14de9cf2d727d9537fa9_28379d5e.jpg',
-      '/assets/aistudio/1792915211397_4373635352308930219_4373635352308930219_b2fed4ab02f536dcc537698d21f4e6af_fde3fc32.jpg',
-      '/assets/aistudio/1792915211062_4373635352308930219_4373635352308930219_714d2bf69fc437cc1ebf50ebe5ee7cad_e319b6f9.jpg',
+      '/assets/aistudio/1792915211320_4373635352308930219_4373635352308930219_44065cce3fbf14de9cf2d727d9537fa9_28379d5e.webp',
+      '/assets/aistudio/1792915211397_4373635352308930219_4373635352308930219_b2fed4ab02f536dcc537698d21f4e6af_fde3fc32.webp',
+      '/assets/aistudio/1792915211062_4373635352308930219_4373635352308930219_714d2bf69fc437cc1ebf50ebe5ee7cad_e319b6f9.webp',
     ],
     highlightTag: 'Xanh Dương & Băng Tuyết · SKY343 · SKY308 · SKY338',
     summary:
@@ -5883,10 +5883,10 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ 5 món Lụa Tencel Sky Silk (Đủ 3 mã: SKY10, SKY334, SKY8)',
     standardDimensions: 'Đủ cỡ 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/1792915211011_4373635352308930219_4373635352308930219_d1e3997b7240d7fb7f5069950733f5cc_99031ef0.jpg',
+    imageUrl: '/assets/aistudio/1792915211011_4373635352308930219_4373635352308930219_d1e3997b7240d7fb7f5069950733f5cc_99031ef0.webp',
     secondaryImages: [
-      '/assets/aistudio/1792915211294_4373635352308930219_4373635352308930219_4dde5f640cbfc704aeeaecd7a0bd9224_276bd3a6.jpg',
-      '/assets/aistudio/1792915211036_4373635352308930219_4373635352308930219_a997e16bcd4b1084137a0e38f69d5377_08db1949.jpg',
+      '/assets/aistudio/1792915211294_4373635352308930219_4373635352308930219_4dde5f640cbfc704aeeaecd7a0bd9224_276bd3a6.webp',
+      '/assets/aistudio/1792915211036_4373635352308930219_4373635352308930219_a997e16bcd4b1084137a0e38f69d5377_08db1949.webp',
     ],
     highlightTag: 'Tông Ghi Xám Hiện Đại · SKY10 · SKY334 · SKY8',
     summary:
@@ -5970,9 +5970,9 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 tấm chính hãng Sông Hồng (Kèm quà tặng & miễn phí giao tận nhà)',
     standardDimensions: 'Đủ cỡ 1,6m × 2,0m & 1,8m × 2,0m (Độ dày: 17cm, 22cm, 27cm, 32cm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/dem_song_hong_back_essential_1.png',
+    imageUrl: '/assets/aistudio/dem_song_hong_back_essential_1.webp',
     secondaryImages: [
-      '/assets/aistudio/dem_song_hong_back_essential_2.png',
+      '/assets/aistudio/dem_song_hong_back_essential_2.webp',
     ],
     highlightTag: 'Mẫu Đệm Mới Nhất · Sông Hồng Thế Hệ 4',
     summary:
@@ -6053,7 +6053,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 tấm 100% cao su thiên nhiên (Kèm quà tặng gối cao su & bảo hành 12 năm)',
     standardDimensions: 'Cỡ 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m (Độ dày: 5cm, 10cm, 15cm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/nem_cao_su_kim_cuong_happy_gold_1.jpg',
+    imageUrl: '/assets/aistudio/nem_cao_su_kim_cuong_happy_gold_1.webp',
     highlightTag: '100% Cao Su Thiên Nhiên · Bảo Hành 12 Năm',
     summary:
       'Hình ảnh thực tế cấu tạo lõi Nệm Cao Su Thiên Nhiên Kim Cương Happy Gold: Phía trong lớp áo nệm vải gấm xốp kháng khuẩn khóa kéo sang trọng là phôi cao su trắng sữa 100% tự nhiên với hơn 5.000 lỗ thoáng khí tròn đều tăm tắp, khử sạch mùi cao su hắc và nâng đỡ êm ái suốt 20 năm.',
@@ -6133,9 +6133,9 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 tấm chính hãng Everon Hàn Quốc (Đầy đủ tem chống giả & bảo hành 5 năm)',
     standardDimensions: 'Cỡ 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m (Độ dày: 9cm, 15cm, 18cm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/dem_everon_artemis_1.png',
+    imageUrl: '/assets/aistudio/dem_everon_artemis_1.webp',
     secondaryImages: [
-      '/assets/aistudio/dem_everon_artemis_2.jpg',
+      '/assets/aistudio/dem_everon_artemis_2.webp',
     ],
     highlightTag: 'Chính Hãng Everon Hàn Quốc · Bông Advansa Đức',
     summary:
@@ -6215,9 +6215,9 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 tấm cao su Liên Á chính hãng (Bảo hành 12 năm & tặng bộ gối cao su)',
     standardDimensions: 'Cỡ 1,6m × 2,0m & 1,8m × 2,0m (Độ dày: 10cm, 15cm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/nem_cao_su_lien_a_ladome_1.jpg',
+    imageUrl: '/assets/aistudio/nem_cao_su_lien_a_ladome_1.webp',
     secondaryImages: [
-      '/assets/aistudio/nem_cao_su_lien_a_ladome_2.jpg',
+      '/assets/aistudio/nem_cao_su_lien_a_ladome_2.webp',
     ],
     highlightTag: 'Liên Á L\'A Dome · Cấu Trúc Mái Vòm 12 Năm BH',
     summary:
@@ -6297,9 +6297,9 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 tấm chính hãng Hanvico (Bảo hành 5 năm & miễn phí vận chuyển)',
     standardDimensions: 'Cỡ 1,6m × 2,0m, 1,8m × 2,0m & 2,0m × 2,2m (Độ dày: 9cm, 14cm, 18cm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/dem_hanvico_nano_khang_khuan_1.png',
+    imageUrl: '/assets/aistudio/dem_hanvico_nano_khang_khuan_1.webp',
     secondaryImages: [
-      '/assets/aistudio/dem_hanvico_nano_eros_2.png',
+      '/assets/aistudio/dem_hanvico_nano_eros_2.webp',
     ],
     highlightTag: 'Hanvico Nano Bạc · Diệt 99% Vi Khuẩn Mùa Nồm',
     summary:
@@ -6384,7 +6384,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 m² rèm sáo gỗ tự nhiên | 850.000đ / m ngang rèm vải 2 lớp',
     standardDimensions: 'Thi công trọn gói đồng bộ ngoại thất & nội thất biệt thự 3 tầng',
     mediaType: 'video',
-    imageUrl: '/assets/aistudio/poster_biet_thu_manh_truc_rem_go.jpg',
+    imageUrl: '/assets/aistudio/poster_biet_thu_manh_truc_rem_go.webp',
     videoUrl: '/assets/aistudio/2026-10-27-120102922_bd1f1539.mp4',
     highlightTag: 'Video Toàn Cảnh Biệt Thự · Rèm Gỗ & Rèm 2 Lớp',
     summary:
@@ -6461,9 +6461,9 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ hoàn thiện cả hộp vân gỗ, khung Inox 304 & công lắp đặt',
     standardDimensions: 'Hộp thu gọn 20cm × 17,5cm × 170cm (Bung màn chuẩn giường 1m6×2m & 1m8×2m)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/IMG_9295_0a9c81ad.JPG',
+    imageUrl: '/assets/aistudio/IMG_9295_0a9c81ad.webp',
     secondaryImages: [
-      '/assets/aistudio/IMG_9296_1c66df97.JPG',
+      '/assets/aistudio/IMG_9296_1c66df97.webp',
     ],
     highlightTag: 'Màn Hộp Vân Gỗ · Thu Gọn 100% Vào Hộp',
     summary:
@@ -6544,10 +6544,10 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ chính hãng xuất xưởng (Đầy đủ tem QR & phiếu bảo hành)',
     standardDimensions: 'Đóng thùng nguyên kiện 200 × 175 × 1700 mm (Nặng ~7,5kg – 8,5kg/hộp)',
     mediaType: 'video',
-    imageUrl: '/assets/aistudio/IMG_9297_395de9ac.JPG',
+    imageUrl: '/assets/aistudio/IMG_9297_395de9ac.webp',
     videoUrl: '/assets/aistudio/efac290438e544afea301caf4816b714_2cb14457.mp4',
     secondaryImages: [
-      '/assets/aistudio/IMG_9294_917bb5f1.JPG',
+      '/assets/aistudio/IMG_9294_917bb5f1.webp',
     ],
     highlightTag: 'Video Xưởng Sản Xuất · Khắc Laser Chính Hãng',
     summary:
@@ -6630,7 +6630,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 m² hoàn thiện cả hộp máng nhôm & công lắp đặt',
     standardDimensions: 'May đo lọt lòng khuôn cửa sổ khung nhôm kính & chấn song Inox',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/1792619301615_1293093313519991016_1293093313519991016_001b83f41e2f124f06dffb5c9042fba8_3768728a.jpg',
+    imageUrl: '/assets/aistudio/1792619301615_1293093313519991016_1293093313519991016_001b83f41e2f124f06dffb5c9042fba8_3768728a.webp',
     highlightTag: 'Rèm Cầu Vồng Ngọc Tuyến · Đã Lọc 7 Bản Trùng',
     summary:
       'Hình ảnh thực tế bộ Rèm Cầu Vồng Ngọc Tuyến màu nâu cafe ấm áp được Anh Tuyến trực tiếp lắp lọt lòng trong khuôn cửa sổ có khung chấn song Inox bảo vệ. Thiết kế 2 lớp vải – lưới đan xen giúp điều chỉnh ánh sáng linh hoạt từ 0% đến 100% chỉ bằng thao tác kéo dây nhẹ nhàng.',
@@ -6706,9 +6706,9 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 m² rèm cầu vồng | 600.000đ / m ngang rèm vải hoàn thiện',
     standardDimensions: 'May đo chuẩn theo ô cửa sổ phòng học, ô thoáng cầu thang & cửa ban công',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/20261017_162136_c08f9065.jpg',
+    imageUrl: '/assets/aistudio/20261017_162136_c08f9065.webp',
     secondaryImages: [
-      '/assets/aistudio/1792619301743_1293093313519991016_1293093313519991016_c3b884b0135e24592fd618ad629e07fd_9004b446.jpg',
+      '/assets/aistudio/1792619301743_1293093313519991016_1293093313519991016_c3b884b0135e24592fd618ad629e07fd_9004b446.webp',
     ],
     highlightTag: 'Anh Tuyến Trực Tiếp Lắp Đặt · Đã Lọc 11 Bản Trùng',
     summary:
@@ -6783,9 +6783,9 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 mét ngang hoàn thiện (Miễn phí xe tải giao & lắp đặt)',
     standardDimensions: 'Cửa chính đại sảnh rộng 2,8m – 4,0m × cao 2,7m – 3,0m',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/1792619301814_1293093313519991016_1293093313519991016_7660cb9abb659911e5fe3cd71a7f60bb_2e6c2394.jpg',
+    imageUrl: '/assets/aistudio/1792619301814_1293093313519991016_1293093313519991016_7660cb9abb659911e5fe3cd71a7f60bb_2e6c2394.webp',
     secondaryImages: [
-      '/assets/aistudio/1792619301680_1293093313519991016_1293093313519991016_e1e1340b0c22b60107b156d2a1eeaa43_4fe9d601.jpg',
+      '/assets/aistudio/1792619301680_1293093313519991016_1293093313519991016_e1e1340b0c22b60107b156d2a1eeaa43_4fe9d601.webp',
     ],
     highlightTag: 'Xe Tải Giao Tận Sân · Rèm Vải 600k/m',
     summary:
@@ -6864,10 +6864,10 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 m² cửa lưới chống muỗi | 650.000đ / m² vách rèm tổ ong',
     standardDimensions: 'Gia công theo kích thước lọt lòng đố cửa nhôm Xingfa (dày 3cm–4cm)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/1792658171296_1293093313519991016_1293093313519991016_f85acd8d91ec951798f3b410a5744ecc_-_Copy_-_Copy_78dd3953.jpg',
+    imageUrl: '/assets/aistudio/1792658171296_1293093313519991016_1293093313519991016_f85acd8d91ec951798f3b410a5744ecc_-_Copy_-_Copy_78dd3953.webp',
     secondaryImages: [
-      '/assets/aistudio/1792658171183_1293093313519991016_1293093313519991016_10108ab564c8fb6ade925f6a8e609889_1971346a.jpg',
-      '/assets/aistudio/1792658171075_1293093313519991016_1293093313519991016_0f9d66d4bfaa9005e2909eb62a753963_bebb2fef.jpg',
+      '/assets/aistudio/1792658171183_1293093313519991016_1293093313519991016_10108ab564c8fb6ade925f6a8e609889_1971346a.webp',
+      '/assets/aistudio/1792658171075_1293093313519991016_1293093313519991016_0f9d66d4bfaa9005e2909eb62a753963_bebb2fef.webp',
     ],
     highlightTag: 'Khảo Sát Cửa View Hồ · Đã Lọc 2 Bản Trùng',
     summary:
@@ -6948,10 +6948,10 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 mét ngang rèm hoàn thiện (Hỗ trợ nâng cấp Motor tự động)',
     standardDimensions: 'Thiết kế may đo theo cửa phòng khách, phòng thờ, biệt thự & nhà thông minh',
     mediaType: 'video',
-    imageUrl: '/assets/aistudio/IMG_5314_ae0205c4.PNG',
+    imageUrl: '/assets/aistudio/IMG_5314_ae0205c4.webp',
     videoUrl: '/assets/videos/motorized_drapery_dual.mp4',
     secondaryImages: [
-      '/assets/aistudio/IMG_5312_c3f3e101.PNG',
+      '/assets/aistudio/IMG_5312_c3f3e101.webp',
     ],
     highlightTag: 'Rèm Tự Động Thông Minh · Đã Lọc Video Trùng',
     summary:
@@ -7034,7 +7034,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'Tổ hợp 3 tầng: Mành Rèm – Chăn Ga Gối Đệm – Nội Thất – Đặc Sản Ngọc Tuyến',
     standardDimensions: 'Mặt tiền 3 ô rộng thoáng · Tầng 1 Rèm Cửa · Tầng 2 Đệm & Nội Thất · Tầng 3 Công Nghệ & Đặc Sản',
     mediaType: 'video',
-    imageUrl: '/assets/aistudio/poster_tuyen_hoa_install.jpg',
+    imageUrl: '/assets/aistudio/poster_tuyen_hoa_install.webp',
     videoUrl: '/assets/aistudio/lv_0_20260706112032_1ddbd08c.mp4',
     highlightTag: 'Tổ Hợp 3 Tầng · Đã Gộp 3 Video Trùng',
     summary:
@@ -7117,7 +7117,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 mét ngang hoàn thiện cả thanh treo & công lắp',
     standardDimensions: 'May đo theo kích thước cửa buồng, cửa phòng cưới, cửa cầu thang & phòng khách',
     mediaType: 'video',
-    imageUrl: '/assets/aistudio/poster_curtain_floral.jpg',
+    imageUrl: '/assets/aistudio/poster_curtain_floral.webp',
     videoUrl: '/assets/aistudio/2026-07-05-161259219_b4419ba0.mp4',
     highlightTag: 'Video Quay Thật 100% · Yếm Nơ Pha Lê',
     summary:
@@ -7195,7 +7195,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'Trọn bộ Khung võng xếp + Lưới võng 2 lớp Ngọc Tuyến',
     standardDimensions: 'Khung ống chịu lực 200kg · Gấp gọn trong 30 giây · Có túi xách đi kèm',
     mediaType: 'video',
-    imageUrl: '/assets/aistudio/poster_vong_xep_ngoc_tuyen.jpg',
+    imageUrl: '/assets/aistudio/poster_vong_xep_ngoc_tuyen.webp',
     videoUrl: '/assets/aistudio/gemini_generated_video_493AC8E9_855479a1.mp4',
     highlightTag: 'Video Võng Xếp Ngọc Tuyến · Đưa Êm Mát Lưng',
     summary:
@@ -7278,7 +7278,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 m² hoàn thiện khung nhôm sơn tĩnh điện & công lắp',
     standardDimensions: 'Cắt khung nhôm & gia công chuẩn từng milimet theo ô cửa thực tế',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/xuong_san_xuat_rem_tuyen_hoa.png',
+    imageUrl: '/assets/aistudio/xuong_san_xuat_rem_tuyen_hoa.webp',
     secondaryImages: [],
     highlightTag: 'Ảnh Đã Chèn Chữ Tuyến Hoa',
     summary:
@@ -7356,9 +7356,9 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'Quy trình 7 bước chuẩn mực – Phục vụ tận tâm từ A đến Z',
     standardDimensions: 'Chuyên Sông Hồng · Everhome · Everon · Kim Đoan · Rèm Mành Bạt Che Nắng',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/quy_trinh_7_buoc_ngoc_tuyen.png',
+    imageUrl: '/assets/aistudio/quy_trinh_7_buoc_ngoc_tuyen.webp',
     secondaryImages: [
-      '/assets/aistudio/20261023_112551_27542eea.jpg',
+      '/assets/aistudio/20261023_112551_27542eea.webp',
     ],
     highlightTag: 'Quy Trình 7 Bước Chuẩn · Đại Lý Cấp 1',
     summary:
@@ -7438,7 +7438,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ hoàn thiện (Rộng 1,8m × Dài 2,0m)',
     standardDimensions: 'Rộng 1,8m × Dài 2,0m × Cao 2,15m',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/IMG_4550_18a407c3.JPG',
+    imageUrl: '/assets/aistudio/IMG_4550_18a407c3.webp',
     highlightTag: '1.000.000đ / Bộ (1,8m × 2,0m)',
     summary:
       'Mẫu màn khung ròng rọc cao cấp màu xanh biển dịu mát, đỉnh màn 2 tầng thêu nổi cành hoa mai trắng nhụy vàng kết hợp chân diềm ren dệt kim tuyến vàng đồng hoàng gia. Trọn gói 1.000.000đ/bộ chuẩn giường 1,8m × 2,0m.',
@@ -7519,7 +7519,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ hoàn thiện (Rộng 1,8m × Dài 2,0m)',
     standardDimensions: 'Rộng 1,8m × Dài 2,0m × Cao 2,15m',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/IMG_4551_a163b8cb.JPG',
+    imageUrl: '/assets/aistudio/IMG_4551_a163b8cb.webp',
     highlightTag: '1.000.000đ / Bộ Phòng Cưới',
     summary:
       'Mẫu màn khung màu tím Huế mộng mơ chuyên dụng cho phòng cưới và phòng ngủ vợ chồng. Khung bắt tường trên cao gọn gàng, diềm thêu hoa hồng kem phối ren trắng 2 tầng, giá trọn bộ 1.000.000đ (Rộng 1,8m × Dài 2,0m).',
@@ -7600,7 +7600,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ màn khung 1,8m × 2,0m (Rèm cửa tính riêng 600k/m)',
     standardDimensions: 'Màn khung: Rộng 1,8m × Dài 2,0m | Rèm cửa sổ: May đo theo cửa',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/IMG_4552_1e188f79.JPG',
+    imageUrl: '/assets/aistudio/IMG_4552_1e188f79.webp',
     highlightTag: '1.000.000đ / Bộ + Rèm Cửa 600k/m',
     summary:
       'Công trình thực tế lắp đặt trọn bộ phòng ngủ: Màn khung xanh lam pastel phối chân ren trắng tinh khôi (1.000.000đ/bộ rộng 1,8m dài 2,0m) kết hợp Rèm vải ore màu ghi đậm cản nắng 100% cho cửa sổ (600.000đ/m ngang).',
@@ -7675,7 +7675,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bộ màn khung 1,8m × 2,0m (Đệm & Rèm tính theo kích thước)',
     standardDimensions: 'Màn khung: Rộng 1,8m × Dài 2,0m | Đệm bông ép gấp 3 | Rèm cửa sổ',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/IMG_4553_3bdc7af1.JPG',
+    imageUrl: '/assets/aistudio/IMG_4553_3bdc7af1.webp',
     highlightTag: 'Trọn Bộ 3 Món Phòng Ngủ',
     summary:
       'Bàn giao trọn gói 3 sản phẩm tại phòng ngủ khách hàng: (1) Màn khung xanh cốm phối ren vàng hoàng gia 1.000.000đ/bộ rộng 1,8m dài 2,0m; (2) Đệm bông ép gấp 3 kháng khuẩn nguyên nilon; (3) Rèm vải cửa sổ màu ghi xám 600.000đ/m ngang.',
@@ -7757,7 +7757,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 chai thủy tinh 500ml niêm phong an toàn',
     standardDimensions: 'Dung tích thực: 500ml (Chai thủy tinh dày cao cấp)',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/Bao_b__t__ng_Ng_c_Tuy_n_th__c_ng_b04e6f94.png',
+    imageUrl: '/assets/aistudio/Bao_b__t__ng_Ng_c_Tuy_n_th__c_ng_b04e6f94.webp',
     highlightTag: '65.000đ / Chai Thủy Tinh 500ml',
     summary:
       'Đặc sản Tương Ngọc Tuyến ủ chượp thủ công truyền thống từ đậu tương tuyển chọn, nếp cái hoa vàng ủ mốc tự nhiên và muối sạch trong chum sành. Đóng chai thủy tinh 500ml nắp vặn niêm phong an toàn thực phẩm.',
@@ -7838,7 +7838,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'Đặt mua chai 500ml (Quy trình chuẩn truyền thống)',
     standardDimensions: 'Bảng giới thiệu 9 công đoạn vàng làm tương Ngọc Tuyến',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/B_ng_Qu_ng_C_o_T__ng_Ng_c_Tuy_n__m__p_86dbb55c.png',
+    imageUrl: '/assets/aistudio/B_ng_Qu_ng_C_o_T__ng_Ng_c_Tuy_n__m__p_86dbb55c.webp',
     highlightTag: 'Quy Trình 9 Bước Truyền Thống',
     summary:
       'Bảng thuyết minh chi tiết 9 công đoạn làm nên giọt Tương Ngọc Tuyến: Từ cánh đồng đậu tương xanh mướt, tuyển chọn hạt đậu, ủ mốc cơm nếp trên nong tre, ngâm ủ trong chum sành lớn đến khi rót ra dòng tương sánh mịn.',
@@ -7913,7 +7913,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'Chai thủy tinh 500ml (Đặt sỉ & lẻ 0344.727.528)',
     standardDimensions: 'Chai thủy tinh 500ml – Thùng quà 6 chai / 12 chai',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/_nh_ChatGPT_14_17_01_23_thg_10__2026_0ef46668.png',
+    imageUrl: '/assets/aistudio/_nh_ChatGPT_14_17_01_23_thg_10__2026_0ef46668.webp',
     highlightTag: 'Đậm Đà Bữa Cơm Việt',
     summary:
       'Bảng hình ảnh quảng bá dòng sản phẩm Tương & Nước chấm truyền thống Ngọc Tuyến: Ủ chượp tự nhiên giữ trọn vị ngon nguyên bản, giúp các món chấm, nêm, kho, xào thêm đậm đà và gắn kết bữa cơm gia đình 3 thế hệ.',
@@ -7986,7 +7986,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: '1 bình thủy tinh lục giác 750ml khắc chữ Thọ',
     standardDimensions: 'Dung tích 750ml – Bình thủy tinh lục giác dập nổi + Nút gỗ bọc giấy Kraft',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/Gemini_Generated_Image_a02k7ha02k7ha02k_8ab38dbe.png',
+    imageUrl: '/assets/aistudio/Gemini_Generated_Image_a02k7ha02k7ha02k_8ab38dbe.webp',
     highlightTag: '120.000đ / Bình Quà Biếu 750ml',
     summary:
       'Phiên bản đặc biệt "Tương Ngọc Tuyến Gia Truyền" đựng trong bình thủy tinh lục giác chạm nổi hoa văn chữ Thọ cổ điển, cổ bình bọc giấy Kraft buộc dây gai mộc mạc kèm thẻ treo thủ công và nhãn họa tiết trống đồng Đông Sơn.',
@@ -8065,10 +8065,10 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'mét ngang hoàn thiện (Rèm vải) / m² (Rèm cầu vồng)',
     standardDimensions: 'Thi công trọn gói phòng khách & phòng ngủ nhà vườn số 20',
     mediaType: 'video',
-    imageUrl: '/assets/aistudio/poster_video_cong_trinh_so_20.jpg',
+    imageUrl: '/assets/aistudio/poster_video_cong_trinh_so_20.webp',
     videoUrl: '/assets/aistudio/20261024_105539_124c8af1.mp4',
     secondaryImages: [
-      '/assets/aistudio/poster_video_cong_trinh_so_20.jpg',
+      '/assets/aistudio/poster_video_cong_trinh_so_20.webp',
     ],
     highlightTag: 'Video Thực Tế Tại Nhà Khách',
     summary:
@@ -8142,10 +8142,10 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'mét ngang hoàn thiện trọn gói',
     standardDimensions: 'Lắp âm trần thạch cao full tường phòng khách hiện đại',
     mediaType: 'video',
-    imageUrl: '/assets/aistudio/poster_video_anh_tuyen_rem_tu_dong.jpg',
+    imageUrl: '/assets/aistudio/poster_video_anh_tuyen_rem_tu_dong.webp',
     videoUrl: '/assets/aistudio/f03efb8a2a264f82b668b69ba4ffc276_7aa20115.mov',
     secondaryImages: [
-      '/assets/aistudio/poster_video_anh_tuyen_rem_tu_dong.jpg',
+      '/assets/aistudio/poster_video_anh_tuyen_rem_tu_dong.webp',
     ],
     highlightTag: 'Video Chia Sẻ Từ Chủ Tiệm',
     summary:
@@ -8220,7 +8220,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'Trọn gói Rèm cửa & Màn khung biệt thự',
     standardDimensions: 'Full hệ thống cửa 3 tầng + 4 phòng ngủ giường 1,8m × 2,0m',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/Gemini_Generated_Image_ft96peft96peft96_a2a207a7.png',
+    imageUrl: '/assets/aistudio/Gemini_Generated_Image_ft96peft96peft96_a2a207a7.webp',
     highlightTag: 'Công Trình Biệt Thự Tiêu Biểu',
     summary:
       'Phối cảnh & phương án thi công trọn gói toàn bộ rèm cửa hoàng gia và màn khung phòng ngủ cho công trình biệt thự tân cổ điển 3 tầng có sân vườn hồ cá Koi và giàn hoa giấy.',
@@ -8292,11 +8292,11 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'mét ngang rèm (Đặt lịch đo trước khi sơn hoàn thiện)',
     standardDimensions: 'Khảo sát hộc rèm âm trần & kích thước cửa biệt thự thực tế',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/20261023_112522_44728187.jpg',
+    imageUrl: '/assets/aistudio/20261023_112522_44728187.webp',
     secondaryImages: [
-      '/assets/aistudio/20261023_112522_44728187.jpg',
-      '/assets/aistudio/20261023_112551_27542eea.jpg',
-      '/assets/aistudio/20261023_112553_6ffdc042.jpg',
+      '/assets/aistudio/20261023_112522_44728187.webp',
+      '/assets/aistudio/20261023_112551_27542eea.webp',
+      '/assets/aistudio/20261023_112553_6ffdc042.webp',
     ],
     highlightTag: 'Khảo Sát Công Trình Thực Tế',
     summary:
@@ -8369,10 +8369,10 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'Đầy đủ Chăn Ga Gối Đệm – Màn Khung 1Tr – Rèm Cửa',
     standardDimensions: 'Phục vụ tận nơi tại Chợ Cháy, Chợ Ngăm, Đại Cường, Ứng Hòa & lân cận',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/20261023_112551_27542eea.jpg',
+    imageUrl: '/assets/aistudio/20261023_112551_27542eea.webp',
     secondaryImages: [
-      '/assets/aistudio/20261023_112553_6ffdc042.jpg',
-      '/assets/aistudio/20261023_112522_44728187.jpg',
+      '/assets/aistudio/20261023_112553_6ffdc042.webp',
+      '/assets/aistudio/20261023_112522_44728187.webp',
     ],
     highlightTag: 'Hình Ảnh Thực Tế Tại Ứng Hòa',
     summary:
@@ -8445,7 +8445,7 @@ export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
     unitLabel: 'Giao lắp miễn phí Màn khung 1Tr, Đệm & Rèm cửa',
     standardDimensions: 'Thùng xe rộng chở nguyên tấm đệm 1,8m × 2,0m & khung rèm dài 3m–4m',
     mediaType: 'image',
-    imageUrl: '/assets/aistudio/Gemini_Generated_Image_uzr9k0uzr9k0uzr9_704694ed.png',
+    imageUrl: '/assets/aistudio/Gemini_Generated_Image_uzr9k0uzr9k0uzr9_704694ed.webp',
     highlightTag: 'Giao Lắp Miễn Phí Tận Nhà',
     summary:
       'Hình ảnh chiếc xe bán tải gắn biển thương hiệu "Ngọc Tuyến" đại diện cho dịch vụ vận chuyển chuyên nghiệp: Chở đệm bông ép, khung màn inox 1,8m × 2,0m, thanh ray rèm cửa và các thùng Tương Ngọc Tuyến giao tận cửa nhà khách hàng.',

@@ -99,7 +99,7 @@ export const LogoModal: React.FC<LogoModalProps> = ({ isOpen, onClose }) => {
         role="dialog"
         aria-modal="true"
         aria-label="Logo Chính Thức Ngọc Tuyến – Tuyến Hoa"
-        className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-[#0B261D]/75 backdrop-blur-xs"
+        className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-[#0B261D]/75 backdrop-blur-xs"
       >
         <div className="absolute inset-0" onClick={onClose} />
 
@@ -108,15 +108,15 @@ export const LogoModal: React.FC<LogoModalProps> = ({ isOpen, onClose }) => {
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.95, y: 16 }}
           transition={{ duration: 0.25 }}
-          className="relative w-full max-w-2xl bg-[#FAF7F2] rounded-lg shadow-2xl border border-[#DFD6C3] overflow-hidden flex flex-col z-10 max-h-[92vh]"
+          className="relative w-full max-w-2xl bg-[#FAF7F2] rounded-t-2xl sm:rounded-lg shadow-2xl border border-[#DFD6C3] overflow-hidden flex flex-col z-10 max-h-[92dvh] sm:max-h-[92vh]"
         >
           {/* Header */}
-          <div className="bg-[#0E2E23] text-[#FAF7F2] px-6 py-4 flex items-center justify-between border-b border-[#1E4B3B]">
+          <div className="bg-[#0E2E23] text-[#FAF7F2] px-4 sm:px-6 py-3.5 sm:py-4 flex items-center justify-between border-b border-[#1E4B3B]">
             <div>
-              <div className="text-[10px] uppercase tracking-[0.2em] text-[#DFB96E]">
+              <div className="text-[10px] uppercase tracking-[0.16em] sm:tracking-[0.2em] text-[#DFB96E]">
                 Bộ Nhận Diện Phong Thủy Đinh Mão 1987 · Lư Trung Hỏa
               </div>
-              <h3 className="text-lg font-editorial font-semibold tracking-wide mt-0.5">
+              <h3 className="text-base sm:text-lg font-editorial font-semibold tracking-wide mt-0.5">
                 Logo Chính Thức Ngọc Tuyến – Tuyến Hoa
               </h3>
             </div>
@@ -125,20 +125,20 @@ export const LogoModal: React.FC<LogoModalProps> = ({ isOpen, onClose }) => {
               type="button"
               onClick={onClose}
               aria-label="Đóng"
-              className="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 text-[#D4E2DC] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+              className="min-w-[38px] min-h-[38px] rounded-lg bg-white/10 hover:bg-white/20 text-[#D4E2DC] hover:text-white flex items-center justify-center transition-colors cursor-pointer shrink-0 ml-2"
             >
               <X className="w-4 h-4" />
             </button>
           </div>
 
           {/* Showcase Body */}
-          <div className="p-6 space-y-6 overflow-y-auto">
+          <div className="p-4 sm:p-6 space-y-4 sm:space-y-6 overflow-y-auto pb-safe">
             {/* Dual Brand Showcase: Imperial Emerald Edition + Warm Silk Ivory Edition */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div className="bg-[#0E2E23] border border-[#225543] rounded-xl p-7 flex flex-col items-center justify-center text-center space-y-3">
-                <NgocTuyenCrest className="w-24 h-24" tone="gold-on-dark" />
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+              <div className="bg-[#0E2E23] border border-[#225543] rounded-xl p-5 sm:p-7 flex flex-col items-center justify-center text-center space-y-2.5 sm:space-y-3">
+                <NgocTuyenCrest className="w-20 h-20 sm:w-24 sm:h-24" tone="gold-on-dark" />
                 <div>
-                  <div className="text-xl font-editorial font-semibold tracking-[0.14em] uppercase text-[#FAF7F2]">
+                  <div className="text-lg sm:text-xl font-editorial font-semibold tracking-[0.14em] uppercase text-[#FAF7F2]">
                     Ngọc Tuyến
                   </div>
                   <div className="text-sm font-editorial italic text-[#DFB96E] tracking-[0.05em]">
@@ -150,10 +150,10 @@ export const LogoModal: React.FC<LogoModalProps> = ({ isOpen, onClose }) => {
                 </span>
               </div>
 
-              <div className="bg-white border border-[#E3DDD2] rounded-xl p-7 flex flex-col items-center justify-center text-center space-y-3">
-                <NgocTuyenCrest className="w-24 h-24" tone="dark-on-light" />
+              <div className="bg-white border border-[#E3DDD2] rounded-xl p-5 sm:p-7 flex flex-col items-center justify-center text-center space-y-2.5 sm:space-y-3">
+                <NgocTuyenCrest className="w-20 h-20 sm:w-24 sm:h-24" tone="dark-on-light" />
                 <div>
-                  <div className="text-xl font-editorial font-semibold tracking-[0.14em] uppercase text-[#11382B]">
+                  <div className="text-lg sm:text-xl font-editorial font-semibold tracking-[0.14em] uppercase text-[#11382B]">
                     Ngọc Tuyến
                   </div>
                   <div className="text-sm font-editorial italic text-[#842029] tracking-[0.05em]">

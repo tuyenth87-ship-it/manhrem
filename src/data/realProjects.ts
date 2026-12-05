@@ -19,7 +19,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Đệm Lò Xo Everhome Chính Hãng',
     category: 'story',
     location: 'Showroom Tuyến Hoa, Chợ Cháy, Huyện Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/dem_lo_xo_everhome_tuyen_hoa.png',
+    image: '/assets/aistudio/dem_lo_xo_everhome_tuyen_hoa.webp',
     aspect: 'landscape',
     description:
       'Phân phối chính hãng dòng Đệm Lò Xo Túi Độc Lập và Đệm Lò Xo Gold 3 Viền Everhome (Tập đoàn G.Home): Hệ thống lò xo thép cacbon chống gỉ nâng đỡ cột sống chuẩn y khoa, mặt chần bông kháng khuẩn Nano êm ái không rung lắc, bảo hành 10 năm.',
@@ -38,7 +38,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Nệm Cao Su Everhome Bảo Hành 10 Năm',
     category: 'story',
     location: 'Showroom Tuyến Hoa, Chợ Cháy, Huyện Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/dem_cao_su_everhome_tuyen_hoa.png',
+    image: '/assets/aistudio/dem_cao_su_everhome_tuyen_hoa.webp',
     aspect: 'landscape',
     description:
       'Nệm Cao Su Everhome đúc nguyên khối từ mủ cao su tự nhiên với hơn 5.000 lỗ thoáng khí mặt trên và 500 ô vuông chịu lực mặt dưới. Nâng đỡ trọn vẹn cột sống lưng – cổ – vai gáy, không xẹp lún, bảo hành chính hãng 10 năm.',
@@ -57,7 +57,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Vách Rèm Tổ Ong Cửa Vòm 650k/m²',
     category: 'honeycomb',
     location: 'Xưởng Nhôm Kính & Rèm Tổ Ong Tuyến Hoa – Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/vach_rem_to_ong_cua_vom_tuyen_hoa.png',
+    image: '/assets/aistudio/vach_rem_to_ong_cua_vom_tuyen_hoa.webp',
     aspect: 'landscape',
     description:
       'Chuyên uốn vòm nhôm CNC và lắp đặt Vách Rèm Tổ Ong ngăn lạnh điều hòa 2 lớp tráng bạc cho cửa sổ vòm biệt thự, lối đi cầu thang và phòng khách liền bếp. Kéo xếp gọn sát tường chỉ còn 10cm.',
@@ -76,7 +76,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Rèm Cuốn Văn Phòng 280k/m²',
     category: 'curtain',
     location: 'Văn phòng công ty & Nhà phố tại Ứng Hòa – Hà Nội',
-    image: '/assets/aistudio/rem_cuon_van_phong_tuyen_hoa.png',
+    image: '/assets/aistudio/rem_cuon_van_phong_tuyen_hoa.webp',
     aspect: 'landscape',
     description:
       'Lắp đặt trọn gói Rèm Cuốn Chống Nắng 100% vải Polyester phủ nhựa PVC cách nhiệt chống tia UV và chống chói màn hình máy tính. Trục cuốn nhôm hợp kim sơn tĩnh điện kèm dây kéo bi trợ lực bền bỉ trên 7 năm.',
@@ -95,7 +95,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Quy Trình 7 Bước Chuyên Nghiệp',
     category: 'story',
     location: 'Chợ Cháy, Huyện Ứng Hòa, Hà Nội (Phục vụ toàn quốc)',
-    image: '/assets/aistudio/quy_trinh_7_buoc_ngoc_tuyen.png',
+    image: '/assets/aistudio/quy_trinh_7_buoc_ngoc_tuyen.webp',
     aspect: 'landscape',
     description:
       'Cam kết quy trình 7 bước làm việc minh bạch từ tư vấn báo giá, mang mẫu tận nhà đo đạc miễn phí, may đo tại xưởng đến lắp đặt gọn sạch, nghiệm thu ưng ý mới thu tiền và bảo hành 3–10 năm.',
@@ -114,7 +114,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Chiếu Mây Tuyến Hoa 450k/Bộ',
     category: 'story',
     location: 'Showroom Tuyến Hoa, Chợ Cháy, Huyện Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/chieu_may_dieu_hoa_tuyen_hoa.png',
+    image: '/assets/aistudio/chieu_may_dieu_hoa_tuyen_hoa.webp',
     aspect: 'landscape',
     description:
       'Chiếu Mây Điều Hòa Cao Cấp mang thương hiệu TUYẾN HOA Nature Home: Mặt trên đan sợi mây tự nhiên kết hợp ngải cứu mát lưng, mặt dưới lót lưới tổ ong 3D thoáng khí kèm chun 4 góc. Tặng kèm 02 vỏ gối mây và túi xách chính hãng.',
@@ -133,7 +133,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Bạt Tự Cuốn Tuyến Hoa 220k/m²',
     category: 'full-house',
     location: 'Xưởng Bạt & Mành Rèm Tuyến Hoa – Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/bat_tu_cuon_nang_mua_tuyen_hoa.png',
+    image: '/assets/aistudio/bat_tu_cuon_nang_mua_tuyen_hoa.webp',
     aspect: 'landscape',
     description:
       'Thi công trọn gói Bạt Tự Cuốn Lò Xo và Mái Hiên Di Động Tay Khuỷu mang thương hiệu Tuyến Hoa: Đầy đủ mẫu bạt kẻ sọc xanh trắng (220k/m²), bạt hoa văn nâu đồng & lá trúc (240k/m²), và bạt lưới đen ghi xuyên sáng (280k/m²).',
@@ -152,7 +152,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Xưởng Rèm Tổ Ong & Cửa Lưới',
     category: 'honeycomb',
     location: 'Xưởng Nhôm Kính & Mành Rèm Tuyến Hoa – Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/xuong_san_xuat_rem_tuyen_hoa.png',
+    image: '/assets/aistudio/xuong_san_xuat_rem_tuyen_hoa.webp',
     aspect: 'landscape',
     description:
       'Dây chuyền cắt khung nhôm định hình và gia công trực tiếp Vách Rèm Tổ Ong ngăn lạnh điều hòa (650.000đ/m²) và Cửa Lưới Chống Muỗi xếp xích (550.000đ/m²) tại Xưởng Tuyến Hoa.',
@@ -171,7 +171,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Showroom Chính Hãng Tuyến Hoa',
     category: 'story',
     location: 'Showroom Tuyến Hoa, Chợ Cháy, Huyện Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/showroom_tuyen_hoa_stamped.png',
+    image: '/assets/aistudio/showroom_tuyen_hoa_stamped.webp',
     aspect: 'landscape',
     description:
       'Không gian trưng bày chính hãng của Showroom Chăn Ga Gối Đệm & Rèm Cửa Tuyến Hoa ("Giấc ngủ ngon - Cuộc sống trọn vẹn"): Khu bên trái trưng bày Chăn Ga êm ái thoáng mát, Gối thư giãn tốt cho sức khỏe, Đệm êm ấm vững chãi; khu bên phải trưng bày Rèm Vải, Rèm Cửa, Rèm Gỗ, Rèm Trúc sang trọng thẩm mỹ.',
@@ -190,7 +190,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Toàn Cảnh Showroom 2 Tầng',
     category: 'story',
     location: 'Mặt đường lớn khu vực Chợ Cháy, Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/Gemini_Generated_Image_v2fukev2fukev2fu_6f3f19ae.png',
+    image: '/assets/aistudio/Gemini_Generated_Image_v2fukev2fukev2fu_6f3f19ae.webp',
     aspect: 'landscape',
     description:
       'Toàn cảnh tòa nhà 2 tầng bề thế của Showroom Tuyến Hoa (Chăn - Ga - Gối - Đệm - Phông - Rèm) với 3 gian cửa kính mặt tiền rộng rãi trưng bày giường mẫu và hệ rèm cửa đủ màu sắc. Vỉa hè lát gạch rộng thoáng thuận tiện cho quý khách đỗ xe máy và ô tô ghé thăm.',
@@ -209,7 +209,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Mái Bạt Xếp Sân Vườn 350k/m²',
     category: 'full-house',
     location: 'Sân hiên nhà vườn truyền thống tại Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/IMG_6787_3dc0c93a.JPG',
+    image: '/assets/aistudio/IMG_6787_3dc0c93a.webp',
     aspect: 'portrait',
     description: 'Thi công trọn gói hệ mái bạt xếp lượn sóng màu nâu cà phê trầm ấm che mát toàn bộ sân gạch đỏ và hiên nhà gỗ kê bàn trà. Đơn giá niêm yết 350.000đ / 1 m² đã bao gồm cả khung kèo sắt mạ kẽm, bạt Hàn Quốc 3 lớp và công thợ lắp đặt hoàn thiện.',
     specs: [
@@ -227,7 +227,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Mái Bạt Xếp Sân Thượng 350k/m²',
     category: 'full-house',
     location: 'Sân thượng nhà cao tầng khu đô thị',
-    image: '/assets/aistudio/IMG_6788_36978811.JPG',
+    image: '/assets/aistudio/IMG_6788_36978811.webp',
     aspect: 'portrait',
     description: 'Lắp đặt hệ khung kèo thép hộp mạ kẽm hàn gông kiên cố trên sân thượng tầng cao kết hợp mái bạt xếp lượn sóng cách nhiệt. Chống nóng trực tiếp cho trần bê tông tầng dưới, giá trọn gói 350.000đ/m² cả công lắp đặt.',
     specs: [
@@ -245,7 +245,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Biệt Thự Mái Thái Khung Mỹ Thuật',
     category: 'full-house',
     location: 'Biệt thự mái Thái tại Huyện Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/IMG_6789_90126eda.JPG',
+    image: '/assets/aistudio/IMG_6789_90126eda.webp',
     aspect: 'portrait',
     description: 'Thiết kế khung dầm vòm uốn hoa văn mỹ thuật sơn tĩnh điện sang trọng nâng đỡ hệ mái bạt xếp lượn sóng trước sảnh chính biệt thự mái Thái. Bảo vệ cửa gỗ đại hội và sân gạch đỏ với đơn giá trọn gói 350.000đ/m² cả công lắp.',
     specs: [
@@ -263,7 +263,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Mái Bạt Che Sân Ô Tô 350k/m²',
     category: 'full-house',
     location: 'Sân đỗ xe ô tô gia đình & cơ quan',
-    image: '/assets/aistudio/IMG_6790_02a22c42.JPG',
+    image: '/assets/aistudio/IMG_6790_02a22c42.webp',
     aspect: 'portrait',
     description: 'Thi công mái bạt xếp lượn sóng màu ghi sáng trên hệ dầm kèo đôi vượt nhịp lớn che sân đỗ xe ô tô bán tải và xe con. Không vướng cột giữa sân, bảo vệ sơn xe và nội thất da khỏi nắng gắt với giá 350.000đ/m² cả lắp đặt.',
     specs: [
@@ -281,7 +281,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Mái Bạt Mặt Tiền Nhà Phố',
     category: 'full-house',
     location: 'Nhà phố liền kề & Cửa hàng kinh doanh',
-    image: '/assets/aistudio/IMG_6791_228353ec.JPG',
+    image: '/assets/aistudio/IMG_6791_228353ec.webp',
     aspect: 'portrait',
     description: 'Hệ mái bạt xếp di động lắp gọn gàng ngay dưới gầm ban công tầng 2 cho dãy nhà phố sơn trắng hiện đại. Kéo ra che mát toàn bộ mặt tiền tầng 1 và chỗ để xe của khách, thu gọn sát tường trong 10 giây.',
     specs: [
@@ -299,7 +299,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Phục Vụ Mọi Miền Tổ Quốc',
     category: 'curtain',
     location: 'Chợ Cháy, Ứng Hòa & Phục vụ toàn quốc',
-    image: '/assets/aistudio/IMG_5314_ae0205c4.PNG',
+    image: '/assets/aistudio/IMG_5314_ae0205c4.webp',
     aspect: 'portrait',
     description: 'Chủ cửa hàng Chăn Ga Gối Đệm & Mành Rèm Tuyến Hoa trực tiếp lắp đặt và nghiệm thu bộ rèm vải chống nắng màu ghi xám hiện đại tại nhà khách hàng. Đơn giá ưu đãi trọn gói chỉ 600.000đ / mét ngang đã bao gồm cả vải, thanh suốt hợp kim, dây vén rèm và công thợ thi công lắp đặt hoàn thiện.',
     specs: [
@@ -317,7 +317,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Không Gian Phòng Thờ & Sập Gụ',
     category: 'curtain',
     location: 'Nhà truyền thống tại Huyện Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/IMG_5312_c3f3e101.PNG',
+    image: '/assets/aistudio/IMG_5312_c3f3e101.webp',
     aspect: 'portrait',
     description: 'Bộ rèm vải gấm màu ghi xám trầm mặc được lắp đặt trang nghiêm bên cạnh án gian thờ gia tiên và sập gụ trải chiếu cói chữ Thọ. Từng múi sóng rèm suôn thẳng tắp, cản nắng gắt chiếu vào đồ gỗ quý với mức giá trọn gói 600.000đ/m ngang cả công lắp đặt.',
     specs: [
@@ -335,7 +335,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Công Trình Biệt Thự & Căn Hộ Cao Cấp',
     category: 'full-house',
     location: 'Khu đô thị & Biệt thự Ứng Hòa - Hà Nội',
-    image: '/assets/aistudio/IMG_5310_8f861c11.JPG',
+    image: '/assets/aistudio/IMG_5310_8f861c11.webp',
     aspect: 'landscape',
     description: 'Thi công hệ rèm vải 2 lớp màu kem sữa (Cream Beige) lắp âm trần full tường kết hợp hệ đèn thả trần nghệ thuật. Lớp vải chính vén gọn hai bên bằng đai đồng bộ, lớp voan trắng lụa xuyên sáng tạo không gian ấm áp, lộng lẫy dịp lễ Giáng Sinh và năm mới.',
     specs: [
@@ -353,7 +353,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Rèm Vải 2 Lớp Voan Thêu',
     category: 'curtain',
     location: 'Trầm Lộng - Chợ Cháy, Ứng Hòa',
-    image: '/assets/aistudio/IMG_5293_ff6844ca.JPG',
+    image: '/assets/aistudio/IMG_5293_ff6844ca.webp',
     aspect: 'landscape',
     description: 'Sự kết hợp tinh tế giữa bộ bàn ghế gỗ tự nhiên truyền thống và hệ rèm vải 2 lớp: Lớp vải cản nắng màu xanh ghi lịch lãm đi cùng lớp voan trắng thêu hoa lá sống động, mang lại sinh khí tươi mới cho phòng khách gia đình.',
     specs: [
@@ -371,7 +371,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Rèm Gấm Phối Viền Cổ Điển',
     category: 'curtain',
     location: 'Phòng khách & Phòng thờ gia đình tại Ứng Hòa',
-    image: '/assets/aistudio/IMG_5304_60468f41.JPG',
+    image: '/assets/aistudio/IMG_5304_60468f41.webp',
     aspect: 'portrait',
     description: 'Mẫu rèm vải gấm màu nâu đồng ánh kim điểm xuyết đường viền thổ cẩm cổ điển trên cổ rèm, lắp đặt trong hộc thạch cao có đèn LED vàng hắt sáng. Vẻ đẹp bề thế, ấm áp, cực kỳ hợp với nội thất gỗ và chiếu hoa gia đình.',
     specs: [
@@ -389,7 +389,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Rèm Cửa Sổ Phối Cổ Vàng',
     category: 'curtain',
     location: 'Nhà mới xây tại Huyện Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/IMG_5306_e08d9303.JPG',
+    image: '/assets/aistudio/IMG_5306_e08d9303.webp',
     aspect: 'portrait',
     description: 'Bộ rèm cửa sổ nhôm kính 2 cánh mới hoàn thiện: Thân rèm màu ghi sáng hiện đại phối cổ rèm màu vàng hoàng gia có viền kim tuyến, treo trên thanh suốt hợp kim mạ vàng đồng chạm đầu rồng phượng. Giá trọn gói 600.000đ/m ngang cả công lắp.',
     specs: [
@@ -407,7 +407,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Phòng Ngủ Hiện Đại',
     category: 'curtain',
     location: 'Nhà phố hiện đại tại Vân Đình - Ứng Hòa',
-    image: '/assets/aistudio/IMG_5282_af0ccdef.JPG',
+    image: '/assets/aistudio/IMG_5282_af0ccdef.webp',
     aspect: 'portrait',
     description: 'Không gian phòng ngủ yên bình và sang trọng với hệ rèm vải 2 lớp lắp âm trần thạch cao: Lớp vải gấm bố màu ghi xám cản sáng tuyệt đối giúp ngủ sâu giấc, kết hợp lớp voan trắng mềm mại lọc ánh sáng tự nhiên.',
     specs: [
@@ -425,7 +425,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Rèm Spa & Thẩm Mỹ Viện',
     category: 'curtain',
     location: 'Tiệm Spa & Chăm sóc sắc đẹp tại Ứng Hòa',
-    image: '/assets/aistudio/IMG_5290_021aafcc.JPG',
+    image: '/assets/aistudio/IMG_5290_021aafcc.webp',
     aspect: 'portrait',
     description: 'Thi công hệ rèm vải trang trí và ngăn không gian cho Spa gội đầu dưỡng sinh: Phối hợp nhịp nhàng giữa dải vải màu xanh cổ vịt (Teal Blue) và màu ghi sáng tạo cảm giác thư giãn, sang trọng và chuyên nghiệp. Giá trọn gói 600.000đ/m ngang cả lắp đặt.',
     specs: [
@@ -443,7 +443,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Công Trình Biệt Thự Nhà Phố',
     category: 'curtain',
     location: 'Khu vực Chợ Cháy - Đồng Tân, Ứng Hòa',
-    image: '/assets/aistudio/1792619301814_1293093313519991016_1293093313519991016_7660cb9abb659911e5fe3cd71a7f60bb_2e6c2394.jpg',
+    image: '/assets/aistudio/1792619301814_1293093313519991016_1293093313519991016_7660cb9abb659911e5fe3cd71a7f60bb_2e6c2394.webp',
     aspect: 'landscape',
     description: 'Thi công hoàn thiện phòng khách thông tầng cao cấp: Rèm vải 2 lớp gấm thô màu ghi xám sang trọng cản sáng 100%, lớp voan trắng xước tinh tế tại cửa chính; kết hợp rèm cầu vồng Hàn Quốc tại cửa sổ cầu thang. Xe tải Tuyến Hoa chở phụ kiện và lắp đặt trọn gói trong ngày.',
     specs: [
@@ -461,7 +461,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Chi Tiết Kỹ Thuật May Đo',
     category: 'curtain',
     location: 'Lắp đặt tại nhà khách hàng Ứng Hòa',
-    image: '/assets/aistudio/1792619301680_1293093313519991016_1293093313519991016_e1e1340b0c22b60107b156d2a1eeaa43_4fe9d601.jpg',
+    image: '/assets/aistudio/1792619301680_1293093313519991016_1293093313519991016_e1e1340b0c22b60107b156d2a1eeaa43_4fe9d601.webp',
     aspect: 'portrait',
     description: 'Từng nếp sóng rèm được thợ Tuyến Hoa là hơi định hình ly sóng chuẩn tỉ lệ vàng 2.5m vải/1m cửa. Đai buộc rèm đính nút tinh tế cùng thanh suốt trắng sứ hài hòa với trần thạch cao.',
     specs: [
@@ -479,7 +479,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Rèm Cầu Vồng Hàn Quốc',
     category: 'zebra',
     location: 'Trầm Lộng, Huyện Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/1792619301615_1293093313519991016_1293093313519991016_001b83f41e2f124f06dffb5c9042fba8_3768728a.jpg',
+    image: '/assets/aistudio/1792619301615_1293093313519991016_1293093313519991016_001b83f41e2f124f06dffb5c9042fba8_3768728a.webp',
     aspect: 'portrait',
     description: 'Bộ rèm cầu vồng Hàn Quốc 2 lớp so le màu ghi bạc lắp lọt lòng cửa sổ an toàn. Điều chỉnh ánh sáng linh hoạt 0% - 100%, hộp máng nhôm hợp kim chống rung lắc, sợi vải polyester cản nắng 95% chống bám bụi.',
     specs: [
@@ -497,7 +497,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Toàn Cảnh Không Gian Sống',
     category: 'full-house',
     location: 'Thị trấn Vân Đình, Ứng Hòa',
-    image: '/assets/aistudio/1792619301743_1293093313519991016_1293093313519991016_c3b884b0135e24592fd618ad629e07fd_9004b446.jpg',
+    image: '/assets/aistudio/1792619301743_1293093313519991016_1293093313519991016_c3b884b0135e24592fd618ad629e07fd_9004b446.webp',
     aspect: 'landscape',
     description: 'Góc nhìn từ tầng 2 nhìn xuống cầu thang và sảnh chính: Sự đồng điệu hoàn hảo giữa rèm cầu vồng tại các cửa sổ lấy sáng và rèm vải 2 lớp mở ra ban công thoáng đãng, mang đến vẻ đẹp sang trọng hiện đại.',
     specs: [
@@ -515,7 +515,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Câu Chuyện & Uy Tín Tuyến Hoa',
     category: 'story',
     location: 'Làng quê Chợ Cháy, Huyện Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/__i_ti_c_b_ng_bay_gi_a_l_ng_qu__-_Copy_5de32935.png',
+    image: '/assets/aistudio/__i_ti_c_b_ng_bay_gi_a_l_ng_qu__-_Copy_5de32935.webp',
     aspect: 'landscape',
     description: 'Khoảnh khắc sum vầy ngập tràn sắc hoa và bóng bay của đại gia đình Tuyến Hoa cùng các thế hệ gắn bó với nghề tại mảnh đất Chợ Cháy, Ứng Hòa. Chúng tôi kinh doanh bằng chữ TÂM, coi mỗi khách hàng như bà con lối xóm, luôn tận tình bảo hành và đồng hành dài lâu.',
     specs: [
@@ -533,7 +533,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Chủ Tiệm & Thợ May Đo Tuyến Hoa',
     category: 'curtain',
     location: 'Công trình nhà phố tại Chợ Cháy, Ứng Hòa',
-    image: '/assets/aistudio/20261017_162136_c08f9065.jpg',
+    image: '/assets/aistudio/20261017_162136_c08f9065.webp',
     aspect: 'portrait',
     description: 'Nụ cười rạng rỡ của anh Tuyến sau khi hoàn tất lắp đặt hệ thống rèm vải 2 lớp và rèm cầu vồng thông tầng. Với tay nghề may đo tỉ mỉ và cái tâm của người con đất Chợ Cháy, anh trực tiếp tư vấn, đo đạc và kiểm tra từng đường chỉ, nếp sóng rèm trước khi bàn giao cho gia chủ.',
     specs: [
@@ -551,7 +551,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Vách Rèm Tổ Ong Cản Nhiệt',
     category: 'honeycomb',
     location: 'Nhà phố hiện đại tại Chợ Cháy, Ứng Hòa',
-    image: '/assets/aistudio/1792658171075_1293093313519991016_1293093313519991016_0f9d66d4bfaa9005e2909eb62a753963_bebb2fef.jpg',
+    image: '/assets/aistudio/1792658171075_1293093313519991016_1293093313519991016_0f9d66d4bfaa9005e2909eb62a753963_bebb2fef.webp',
     aspect: 'portrait',
     description: 'Anh Tuyến trực tiếp nghiệm thu và bàn giao hệ vách rèm tổ ong màu ghi than chì cao cấp tại nhà khách hàng Ứng Hòa. Cấu trúc tổ ong ép nhiệt dập nếp định hình, lớp bạc kép bên trong cản 100% thất thoát nhiệt điều hòa, khi không dùng có thể xếp gọn gàng sát tường tiết kiệm không gian tối đa.',
     specs: [
@@ -569,7 +569,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Cửa Lưới Chống Muỗi Cao Cấp',
     category: 'honeycomb',
     location: 'Khu dân cư Chợ Cháy - Hòa Xá, Ứng Hòa',
-    image: '/assets/aistudio/1792658171183_1293093313519991016_1293093313519991016_10108ab564c8fb6ade925f6a8e609889_1971346a.jpg',
+    image: '/assets/aistudio/1792658171183_1293093313519991016_1293093313519991016_10108ab564c8fb6ade925f6a8e609889_1971346a.webp',
     aspect: 'portrait',
     description: 'Anh Tuyến trực tiếp tiếp nhận điện thoại từ khách hàng, tư vấn đo đạc lắp đặt cửa lưới chống muỗi xếp ly bên khung cửa sổ. Mắt lưới sợi thủy tinh siêu mịn ngăn 100% muỗi, dĩn, kiến ba khoang bay vào nhà mà vẫn thông gió đón ánh sáng tự nhiên chan hòa.',
     specs: [
@@ -587,7 +587,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Khảo Sát Thực Tế Công Trình',
     category: 'full-house',
     location: 'Biệt thự ven sông/hồ tại huyện Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/1792658171296_1293093313519991016_1293093313519991016_f85acd8d91ec951798f3b410a5744ecc_-_Copy_-_Copy_78dd3953.jpg',
+    image: '/assets/aistudio/1792658171296_1293093313519991016_1293093313519991016_f85acd8d91ec951798f3b410a5744ecc_-_Copy_-_Copy_78dd3953.webp',
     aspect: 'portrait',
     description: 'Anh Tuyến tại công trình nhà phố ven hồ Ứng Hòa: Kiểm tra thực tế kích thước khung bao cửa nhôm xingfa và khung nan inox bảo vệ trước khi may đo rèm vải 2 lớp và rèm cầu vồng, đảm bảo rèm kéo êm mượt và không vướng nan sắt.',
     specs: [
@@ -605,7 +605,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Công Trình Từ Đường Dòng Họ',
     category: 'curtain',
     location: 'Từ Đường Nguyễn Gia Trang, Ứng Hòa, Hà Nội',
-    image: '/assets/aistudio/IMG_5064_22d927b3.JPG',
+    image: '/assets/aistudio/IMG_5064_22d927b3.webp',
     aspect: 'landscape',
     description: 'Tuyến Hoa vinh dự hoàn thiện bộ tam mành tre tăm vẽ tay phong thủy cho Từ Đường Nguyễn Gia Trang: Gian giữa vẽ chữ PHÚC viền vàng tôn nghiêm trên nền đầm sen, hai gian bên là Tùng Hạc diên niên và Trúc Quân Tử đón điềm lành, chuẩn kích thước Thước Lỗ Ban 38.8cm cung đỏ cát tường.',
     specs: [
@@ -623,7 +623,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Công Trình Tâm Linh Trang Nghiêm',
     category: 'curtain',
     location: 'Nhà tưởng niệm Tổ Quốc Ghi Công, Ứng Hòa',
-    image: '/assets/aistudio/IMG_5066_874ef5f2.JPG',
+    image: '/assets/aistudio/IMG_5066_874ef5f2.webp',
     aspect: 'landscape',
     description: 'Thi công tấm mành tre phong thủy khổ lớn che chắn tiền đường Nhà Tưởng Niệm Liệt Sĩ "Tổ Quốc Ghi Công": Bức tranh chữ Thọ tròn viên mãn cùng đàn cá chép bơi lội dưới bóng hoa sen hồng, mang ý nghĩa non sông trường tồn, đời đời nhớ ơn các anh hùng liệt sĩ.',
     specs: [
@@ -641,7 +641,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Biệt Phủ & Nhà Vườn Sinh Thái',
     category: 'full-house',
     location: 'Nhà vườn sinh thái cao cấp tại Ứng Hòa',
-    image: '/assets/aistudio/IMG_5063_cdc2f3cd.JPG',
+    image: '/assets/aistudio/IMG_5063_cdc2f3cd.webp',
     aspect: 'square',
     description: 'Không gian chòi lục giác mái ngói đỏ được bao quanh bởi 6 bức mành tre vẽ tay liên hoàn đầm sen hồng và bầy hạc trắng. Vừa che mưa hắt bảo vệ bàn trà gỗ gụ, vừa tạo cảm giác thư thái bồng lai tiên cảnh khi ngồi đàm đạo ngắm trăng.',
     specs: [
@@ -659,7 +659,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Nhà Cổ Truyền Thống Miền Bắc',
     category: 'curtain',
     location: 'Làng cổ ven sông Đáy, Huyện Ứng Hòa',
-    image: '/assets/aistudio/IMG_5058_5cb633e1.JPG',
+    image: '/assets/aistudio/IMG_5058_5cb633e1.webp',
     aspect: 'portrait',
     description: 'Lắp đặt đồng bộ dãy mành tre trúc hun khói sơn phủ PU màu cánh gián cho hiên nhà cổ gỗ lim 5 gian. Ngăn chặn 100% ánh nắng gay gắt chiếu trực tiếp vào hàng cột gỗ lim và cửa bức bàn, chống nứt nẻ cong vênh gỗ quý.',
     specs: [
@@ -677,7 +677,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Di Tích Đình Làng Cổ Kính',
     category: 'curtain',
     location: 'Đình làng truyền thống huyện Ứng Hòa',
-    image: '/assets/aistudio/IMG_5068_fb7355e6.JPG',
+    image: '/assets/aistudio/IMG_5068_fb7355e6.webp',
     aspect: 'landscape',
     description: 'Hệ mành tre trầm mặc che mưa nắng gian tiền tế ngôi đình làng cổ kính: Chữ PHÚC đại tự thư pháp vàng óng ở vị trí trung tâm, đôi hạc trắng chầu tùng bách hai bên, gìn giữ nét văn hóa làng quê Chợ Cháy.',
     specs: [
@@ -695,7 +695,7 @@ export const REAL_PROJECTS: RealProjectItem[] = [
     tag: 'Rèm Tự Động Thông Minh',
     category: 'curtain',
     location: 'Khu đô thị mới thị trấn Vân Đình, Ứng Hòa',
-    image: '/assets/aistudio/IMG_5053_4a4c9d67.JPG',
+    image: '/assets/aistudio/IMG_5053_4a4c9d67.webp',
     aspect: 'portrait',
     description: 'Nâng cấp rèm cuốn tự động thông minh: Hộp máng nhôm hợp kim sơn tĩnh điện màu ghi sang trọng, tích hợp động cơ tubular siêu êm điều khiển qua remote và kết nối điều khiển bằng giọng nói trên điện thoại thông minh.',
     specs: [

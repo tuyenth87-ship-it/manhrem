@@ -36,7 +36,7 @@ const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'nha-may-showroom-ngoc-tuyen',
     chapter: '01',
-    image: '/assets/aistudio/Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.png',
+    image: '/assets/aistudio/Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.webp',
     kicker: 'Tổ Hợp Nhà Máy & Showroom 3 Tầng · Chợ Cháy, Ứng Hòa',
     headline: 'Nghệ Thuật Rèm Cửa &',
     italicAccent: 'Chăn Ga Gối Đệm Cao Cấp',
@@ -48,7 +48,7 @@ const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'showroom-3-tang-panorama',
     chapter: '02',
-    image: '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.png',
+    image: '/assets/aistudio/Gemini_Generated_Image_pmcpzzpmcpzzpmcp_6d5cc9a9.webp',
     kicker: 'Kiến Trúc Trưng Bày 3 Tầng Kính Panorama',
     headline: 'Không Gian Trải Nghiệm',
     italicAccent: 'Ngọc Tuyến – Tuyến Hoa',
@@ -60,7 +60,7 @@ const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'sanh-cuoi-hoang-gia',
     chapter: '03',
-    image: '/assets/aistudio/S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.png',
+    image: '/assets/aistudio/S_nh_c__i_h_ng_v_ng_Ng_c_Tuy_n_L__Hoa_a2276db1.webp',
     kicker: 'Phông Rèm Khánh Tiết & Phòng Tân Hôn',
     headline: 'Tuyệt Tác Phông Rèm',
     italicAccent: 'Sảnh Tiệc Cưới Hoàng Gia',
@@ -73,7 +73,7 @@ const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'chan-lua-tencel-jacquard',
     chapter: '04',
-    image: '/assets/aistudio/0731458554958077870_b79e49e0.jpg',
+    image: '/assets/aistudio/IMG_9507_1503f7a8.webp',
     kicker: 'Bộ Sưu Tập Lụa Tencel 60s · 22 Sắc Màu',
     headline: 'Chạm Vào Sự Êm Ái Của',
     italicAccent: 'Lụa Gấm Jacquard 5 Món',
@@ -86,7 +86,7 @@ const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'xuong-tuong-truyen-thong',
     chapter: '05',
-    image: '/assets/aistudio/X__ng_t__ng_Ng_c_Tuy_n_truy_n_th_ng_196aaa5d.png',
+    image: '/assets/aistudio/X__ng_t__ng_Ng_c_Tuy_n_truy_n_th_ng_196aaa5d.webp',
     kicker: 'Di Sản Ẩm Thực Gia Truyền Ngọc Tuyến',
     headline: 'Tương Cổ Truyền Ủ Chum Sành',
     italicAccent: 'Đậm Đà Hương Vị Quê Hương',
@@ -133,7 +133,7 @@ export const Hero: React.FC<HeroProps> = ({
     <section className="relative w-full">
       {/* FULL-BLEED CINEMATIC EDITORIAL HERO */}
       <div
-        className="relative w-full h-[540px] sm:h-[600px] lg:h-[660px] bg-[#0B261D] overflow-hidden"
+        className="relative w-full min-h-[430px] h-[440px] sm:h-[600px] lg:h-[660px] bg-[#0B261D] overflow-hidden"
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
       >
@@ -156,18 +156,18 @@ export const Hero: React.FC<HeroProps> = ({
               className="w-full h-full object-cover animate-ken-burns"
             />
             {/* Measured Dual-Axis Deep Imperial Emerald Scrim for Crisp WCAG AA/AAA Contrast */}
-            <div className="absolute inset-0 bg-[#0B261D]/45 md:bg-transparent" />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#092119]/92 via-[#0C2A20]/66 to-[#0B261D]/18" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#092119]/82 via-transparent to-[#0B261D]/28" />
+            <div className="absolute inset-0 bg-[#092119]/52 md:bg-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#092119]/94 via-[#0C2A20]/74 to-[#0B261D]/24" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#092119]/88 via-transparent to-[#0B261D]/30" />
           </motion.div>
         </AnimatePresence>
 
         {/* Foreground Editorial Typography & Controls */}
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex flex-col justify-between py-10 sm:py-14 lg:py-16">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex flex-col justify-between py-5 sm:py-14 lg:py-16">
           {/* Top Subtle Architectural Chapter Counter */}
-          <div className="flex items-center justify-between gap-3 text-[10.5px] sm:text-[11px] uppercase tracking-[0.14em] sm:tracking-[0.22em] text-[#DFB96E]">
-            <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
-              <span className="w-6 sm:w-8 h-[1px] bg-[#DFB96E]/80 shrink-0" aria-hidden="true" />
+          <div className="flex items-center justify-between gap-3 text-[10px] sm:text-[11px] uppercase tracking-[0.12em] sm:tracking-[0.22em] text-[#DFB96E]">
+            <div className="flex items-center gap-2 sm:gap-3 min-w-0">
+              <span className="w-5 sm:w-8 h-[1px] bg-[#DFB96E]/80 shrink-0" aria-hidden="true" />
               <span className="font-medium truncate">Ngọc Tuyến – Tuyến Hoa Maison</span>
             </div>
             <span className="font-mono tabular-nums text-[#FAF7F2]/85 shrink-0">
@@ -176,7 +176,7 @@ export const Hero: React.FC<HeroProps> = ({
           </div>
 
           {/* Center-Left Commanding Editorial Headline */}
-          <div className="max-w-2xl space-y-5 sm:space-y-6 my-auto">
+          <div className="max-w-2xl space-y-3.5 sm:space-y-6 my-auto">
             <AnimatePresence mode="wait">
               <motion.div
                 key={`copy-${currentSlide.id}`}
@@ -184,34 +184,34 @@ export const Hero: React.FC<HeroProps> = ({
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -10 }}
                 transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-                className="space-y-4"
+                className="space-y-2.5 sm:space-y-4"
               >
-                <div className="text-[11px] sm:text-xs font-medium uppercase tracking-[0.18em] text-[#DFB96E]">
+                <div className="text-[10.5px] sm:text-xs font-medium uppercase tracking-[0.14em] sm:tracking-[0.18em] text-[#DFB96E] line-clamp-1">
                   {currentSlide.kicker}
                 </div>
 
-                <h1 className="text-[2rem] sm:text-[2.85rem] lg:text-[3.5rem] font-editorial font-semibold text-[#FAF7F2] leading-[1.18] tracking-[-0.012em]">
+                <h1 className="text-[1.68rem] sm:text-[2.85rem] lg:text-[3.5rem] font-editorial font-semibold text-[#FAF7F2] leading-[1.18] tracking-[-0.012em]">
                   {currentSlide.headline}{' '}
-                  <span className="block italic font-medium text-[#EAD098] mt-1">
+                  <span className="block italic font-medium text-[#EAD098] mt-0.5 sm:mt-1">
                     {currentSlide.italicAccent}
                   </span>
                 </h1>
 
-                <p className="text-sm sm:text-base text-[#E2ECE7]/92 leading-relaxed max-w-xl font-light">
+                <p className="text-[13px] sm:text-base text-[#E2ECE7]/92 leading-relaxed max-w-xl font-light line-clamp-3 sm:line-clamp-none">
                   {currentSlide.subtitle}
                 </p>
               </motion.div>
             </AnimatePresence>
 
             {/* Two Authoritative Luxury CTAs */}
-            <div className="flex flex-wrap items-center gap-3.5 pt-2">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2.5 sm:gap-3.5 pt-1 sm:pt-2">
               <button
                 type="button"
                 onClick={() => handleSlideCta(currentSlide)}
-                className="btn-luxury-champagne px-6 sm:px-7 py-3.5 rounded-md text-xs sm:text-sm font-semibold tracking-[0.04em] uppercase flex items-center gap-2.5 cursor-pointer"
+                className="btn-luxury-champagne px-5 sm:px-7 py-3 sm:py-3.5 rounded-md text-xs sm:text-sm font-semibold tracking-[0.04em] uppercase flex items-center justify-center gap-2.5 cursor-pointer"
               >
                 <span>{currentSlide.ctaLabel}</span>
-                <ArrowRight className="w-4 h-4" />
+                <ArrowRight className="w-4 h-4 shrink-0" />
               </button>
 
               <button
@@ -219,9 +219,9 @@ export const Hero: React.FC<HeroProps> = ({
                 onClick={() =>
                   onRequestConsultation ? onRequestConsultation() : onExploreProducts()
                 }
-                className="btn-luxury-glass px-5 sm:px-6 py-3.5 rounded-md text-xs sm:text-sm font-medium tracking-[0.03em] flex items-center gap-2 cursor-pointer"
+                className="btn-luxury-glass px-4 sm:px-6 py-2.5 sm:py-3.5 rounded-md text-xs sm:text-sm font-medium tracking-[0.03em] flex items-center justify-center gap-2 cursor-pointer"
               >
-                <CalendarCheck className="w-4 h-4 text-[#DFB96E]" />
+                <CalendarCheck className="w-4 h-4 text-[#DFB96E] shrink-0" />
                 <span>Đặt Lịch Khảo Sát Tận Nhà</span>
               </button>
             </div>
@@ -294,10 +294,10 @@ export const Hero: React.FC<HeroProps> = ({
         </div>
       </div>
 
-      {/* SEAMLESS 4-COLUMN ARCHITECTURAL PILLARS STRIP */}
+      {/* SEAMLESS 4-COLUMN ARCHITECTURAL PILLARS STRIP (2x2 Bento on Mobile) */}
       <div className="bg-white border-b border-[#E3DDD2]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[#EAE3D7]">
+        <div className="max-w-7xl mx-auto px-0 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-2 lg:grid-cols-4">
             {[
               {
                 index: '01',
@@ -309,7 +309,7 @@ export const Hero: React.FC<HeroProps> = ({
               {
                 index: '02',
                 title: 'Chăn Ga Lụa Tencel & Đệm',
-                price: '1.250.000đ – 1.450.000đ',
+                price: '1.250k – 1.450k',
                 detail: 'Bộ 5 món gấm Jacquard 22 màu · Đệm hãng giảm tới 40%',
                 onClick: () =>
                   onSelectShowcaseCategory
@@ -336,31 +336,33 @@ export const Hero: React.FC<HeroProps> = ({
                     ? onSelectShowcaseCategory('tuong-ngoc-tuyen')
                     : onExploreProducts(),
               },
-            ].map((pillar) => (
+            ].map((pillar, idx) => (
               <button
                 key={pillar.index}
                 type="button"
                 onClick={pillar.onClick}
-                className="group relative py-6 sm:px-6 first:sm:pl-0 last:sm:pr-0 text-left hover:bg-[#FAF7F2] transition-colors duration-300 cursor-pointer"
+                className={`group relative p-3.5 sm:py-6 sm:px-6 first:sm:pl-0 last:lg:pr-0 text-left hover:bg-[#FAF7F2] active:bg-[#F5EFE5] transition-colors duration-300 cursor-pointer border-[#EAE3D7] ${
+                  idx % 2 === 0 ? 'border-r lg:border-r' : 'lg:border-r lg:last:border-r-0'
+                } ${idx < 2 ? 'border-b lg:border-b-0' : ''}`}
               >
                 {/* Animated Top Imperial Burgundy-Gold Hairline Accent on Hover */}
                 <span
                   aria-hidden="true"
                   className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#842029] to-[#C59643] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300"
                 />
-                <div className="flex items-center justify-between gap-2 mb-1.5">
-                  <span className="text-[11px] font-mono font-medium text-[#8F6824] tracking-[0.14em]">
+                <div className="flex items-center justify-between gap-1.5 mb-1 sm:mb-1.5">
+                  <span className="text-[10px] sm:text-[11px] font-mono font-medium text-[#8F6824] tracking-[0.14em]">
                     {pillar.index}
                   </span>
-                  <ArrowUpRight className="w-4 h-4 text-stone-300 group-hover:text-[#842029] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
+                  <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-stone-300 group-hover:text-[#842029] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
                 </div>
-                <div className="text-[15px] font-editorial font-semibold text-[#11382B] group-hover:text-[#842029] transition-colors">
+                <div className="text-[13px] sm:text-[15px] font-editorial font-semibold text-[#11382B] group-hover:text-[#842029] transition-colors leading-snug line-clamp-2">
                   {pillar.title}
                 </div>
-                <div className="text-sm font-mono font-semibold text-[#842029] tabular-nums mt-1">
+                <div className="text-xs sm:text-sm font-mono font-semibold text-[#842029] tabular-nums mt-1">
                   {pillar.price}
                 </div>
-                <p className="text-xs text-stone-500 mt-1.5 leading-relaxed">
+                <p className="text-[11px] sm:text-xs text-stone-500 mt-1 sm:mt-1.5 leading-relaxed line-clamp-2">
                   {pillar.detail}
                 </p>
               </button>

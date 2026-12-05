@@ -440,7 +440,7 @@ export const CurtainEstimator: React.FC<CurtainEstimatorProps & { initialCurtain
             <div className="flex items-center gap-2.5 p-2.5 bg-amber-50/90 rounded-xl border border-amber-200/80">
               <div className="w-10 h-10 rounded-lg overflow-hidden border border-amber-300 shrink-0">
                 <img
-                  src="/assets/aistudio/1792658171075_1293093313519991016_1293093313519991016_0f9d66d4bfaa9005e2909eb62a753963_bebb2fef.jpg"
+                  src="/assets/aistudio/1792658171075_1293093313519991016_1293093313519991016_0f9d66d4bfaa9005e2909eb62a753963_bebb2fef.webp"
                   alt="Thợ Tuyến Hoa cam kết đo đạc tận nhà"
                   className="w-full h-full object-cover object-[50%_15%]"
                 />

@@ -354,7 +354,7 @@ export default function App() {
 
   return (
     <div
-      className={`w-full max-w-full overflow-x-hidden min-h-screen flex flex-col font-sans selection:bg-[#E7D8BE] selection:text-[#11382B] pb-20 md:pb-0 ${
+      className={`w-full max-w-full overflow-x-hidden min-h-screen flex flex-col font-sans selection:bg-[#E7D8BE] selection:text-[#11382B] pb-[78px] md:pb-0 ${
         isMobileFrameMode
           ? 'bg-stone-200 md:py-6 md:px-4 items-center'
           : 'bg-[#FAF7F2]'
@@ -490,7 +490,7 @@ export default function App() {
         {/* Main Workspace */}
         <main
           id="main-workspace"
-          className="w-full min-w-0 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16"
+          className="w-full min-w-0 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-14 lg:py-16"
         >
           <AnimatePresence mode="wait">
             {/* 1. BỘ SƯU TẬP */}

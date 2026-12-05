@@ -28,7 +28,7 @@ const MATTRESS_COMPARISONS: MattressBrandComparison[] = [
     durability: '15 - 20 năm sử dụng',
     priceRange: '1.450.000 đ – 7.850.000 đ',
     bestFor: 'Phòng ngủ Master, phòng cưới sang trọng (ELAN VIP III / ELANNOVA) & người đau lưng thích nằm phẳng êm (Nano Foam / SEE Vỏ Chần)',
-    image: '/assets/aistudio/IMG_9328_elan_vip_iii_phong_ngu_hd.jpg',
+    image: '/assets/aistudio/IMG_9328_elan_vip_iii_phong_ngu_hd.webp',
   },
   {
     brand: 'Vikosan',
@@ -41,7 +41,7 @@ const MATTRESS_COMPARISONS: MattressBrandComparison[] = [
     durability: '10 - 15 năm không xẹp lún',
     priceRange: '1.350.000 đ – 8.990.000 đ',
     bestFor: 'Khách hàng tìm đệm lò xo túi cao cấp hoặc đệm bông ép bền bỉ, tiết kiệm chi phí',
-    image: '/assets/aistudio/DLX_VK_01_bang_gia_dem_lo_xo_vikosan_hd.jpg',
+    image: '/assets/aistudio/DLX_VK_01_bang_gia_dem_lo_xo_vikosan_hd.webp',
   },
   {
     brand: 'Sông Hồng',
@@ -54,7 +54,7 @@ const MATTRESS_COMPARISONS: MattressBrandComparison[] = [
     durability: '10 - 12 năm',
     priceRange: '2.380.000 đ – 8.850.000 đ',
     bestFor: 'Gia đình chuộng đệm có độ nảy êm nhẹ, an toàn tuyệt đối cho da nhạy cảm và trẻ sơ sinh',
-    image: '/assets/aistudio/dem_song_hong_back_essential_1.png',
+    image: '/assets/aistudio/dem_song_hong_back_essential_1.webp',
   },
   {
     brand: 'Everon & Everhome',
@@ -67,7 +67,7 @@ const MATTRESS_COMPARISONS: MattressBrandComparison[] = [
     durability: '12 - 20 năm',
     priceRange: '2.850.000 đ – 6.450.000 đ',
     bestFor: 'Phòng tân hôn cưới hỏi, gia đình thích hàng thương hiệu Hàn Quốc cao cấp, bền đẹp',
-    image: '/assets/aistudio/DLX_EH_01_dem_lo_xo_everhome_typography_hd.jpg',
+    image: '/assets/aistudio/DLX_EH_01_dem_lo_xo_everhome_typography_hd.webp',
   },
 ];
 

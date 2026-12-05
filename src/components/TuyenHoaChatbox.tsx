@@ -265,15 +265,15 @@ export const TuyenHoaChatbox: React.FC<TuyenHoaChatboxProps> = ({
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 40, scale: 0.96 }}
               transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-              className="relative w-full sm:max-w-md h-[90vh] sm:h-[620px] bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-[#D8CBB5] flex flex-col overflow-hidden pointer-events-auto"
+              className="relative w-full sm:max-w-md h-[88dvh] sm:h-[620px] bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl border border-[#DDD5C7] flex flex-col overflow-hidden pointer-events-auto"
             >
               {/* Header */}
-              <div className="bg-[#FAF8F5] text-[#181615] p-3.5 sm:p-4 flex items-center justify-between shrink-0 border-b border-[#E8E0D2]">
+              <div className="bg-[#0E2E23] text-[#FAF7F2] p-3.5 sm:p-4 flex items-center justify-between shrink-0 border-b border-[#225543]">
                 <div className="flex items-center gap-3">
                   <div className="relative">
-                    <div className="w-10 h-10 rounded-full bg-white border border-[#C59B4D] overflow-hidden shrink-0">
+                    <div className="w-10 h-10 rounded-full bg-white border border-[#DFB96E] overflow-hidden shrink-0">
                       <img
-                        src="/assets/aistudio/1792658171183_1293093313519991016_1293093313519991016_10108ab564c8fb6ade925f6a8e609889_1971346a.jpg"
+                        src="/assets/aistudio/1792658171183_1293093313519991016_1293093313519991016_10108ab564c8fb6ade925f6a8e609889_1971346a.webp"
                         alt="Anh Tuyến tư vấn trực tiếp"
                         referrerPolicy="no-referrer"
                         className="w-full h-full object-cover object-[50%_25%]"
@@ -282,12 +282,12 @@ export const TuyenHoaChatbox: React.FC<TuyenHoaChatboxProps> = ({
                   </div>
                   <div>
                     <div className="flex items-center gap-1.5">
-                      <h3 className="text-sm font-semibold tracking-tight text-[#181615] font-display">
+                      <h3 className="text-sm font-semibold tracking-tight text-[#FAF7F2] font-display">
                         Anh Tuyến · Tư Vấn Trực Tiếp
                       </h3>
                     </div>
-                    <p className="text-[11px] text-stone-600 flex items-center gap-1">
-                      <MapPin className="w-2.5 h-2.5 text-[#8C6224]" />
+                    <p className="text-[11px] text-[#C8DBD3] flex items-center gap-1">
+                      <MapPin className="w-2.5 h-2.5 text-[#DFB96E]" />
                       Chợ Cháy, Ứng Hòa · {STORE_INFO.hotlineDisplay}
                     </p>
                   </div>
@@ -296,15 +296,15 @@ export const TuyenHoaChatbox: React.FC<TuyenHoaChatboxProps> = ({
                 <div className="flex items-center gap-1">
                   <a
                     href={`tel:${STORE_INFO.hotline}`}
-                    className="p-2 rounded-xl text-[#181615] hover:bg-[#F2ECE1] transition-colors"
+                    className="min-w-[38px] min-h-[38px] flex items-center justify-center rounded-xl text-[#DFB96E] hover:bg-white/10 transition-colors"
                     title="Gọi ngay 0344727528"
                   >
-                    <PhoneCall className="w-4 h-4 text-[#8C6224]" />
+                    <PhoneCall className="w-4 h-4" />
                   </a>
                   <button
                     type="button"
                     onClick={onClose}
-                    className="p-2 rounded-xl text-stone-600 hover:text-[#181615] hover:bg-[#F2ECE1] transition-colors"
+                    className="min-w-[38px] min-h-[38px] flex items-center justify-center rounded-xl text-[#C8DBD3] hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
                     aria-label="Đóng khung chat"
                   >
                     <X className="w-5 h-5" />
@@ -446,7 +446,7 @@ export const TuyenHoaChatbox: React.FC<TuyenHoaChatboxProps> = ({
               </div>
 
               {/* Chat Input Bar */}
-              <div className="p-3 bg-white border-t border-stone-200 shrink-0">
+              <div className="p-3 bg-white border-t border-[#E3DDD2] shrink-0 pb-safe">
                 <form
                   onSubmit={(e) => {
                     e.preventDefault();
@@ -460,12 +460,12 @@ export const TuyenHoaChatbox: React.FC<TuyenHoaChatboxProps> = ({
                     value={inputText}
                     onChange={(e) => setInputText(e.target.value)}
                     placeholder="Hỏi giá đệm Vikosan, rèm vải, chiếu trúc..."
-                    className="flex-1 text-xs sm:text-sm bg-stone-50 border border-stone-200 rounded-xl px-3.5 py-2.5 focus:outline-hidden focus:border-amber-900 focus:bg-white transition-all min-h-[42px]"
+                    className="flex-1 text-base sm:text-sm bg-[#FAF7F2] border border-[#DDD5C7] rounded-xl px-3.5 py-2.5 focus:outline-hidden focus:border-[#11382B] focus:bg-white transition-all min-h-[44px]"
                   />
                   <button
                     type="submit"
                     disabled={!inputText.trim()}
-                    className="min-h-[42px] px-3.5 bg-stone-900 hover:bg-stone-800 disabled:bg-stone-200 disabled:text-stone-400 text-white rounded-xl transition-all flex items-center justify-center cursor-pointer shadow-xs"
+                    className="min-h-[44px] min-w-[44px] px-3.5 bg-[#11382B] hover:bg-[#842029] disabled:bg-stone-200 disabled:text-stone-400 text-[#FAF7F2] rounded-xl transition-all flex items-center justify-center cursor-pointer shadow-xs"
                     aria-label="Gửi tin nhắn"
                   >
                     <Send className="w-4 h-4" />

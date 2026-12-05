@@ -32,7 +32,7 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
         forceVisible ? 'max-w-[430px] mx-auto rounded-b-2xl' : 'md:hidden'
       }`}
     >
-      <div className="grid grid-cols-5 items-center h-[60px] px-1">
+      <div className="grid grid-cols-5 items-center h-[62px] px-1">
         {navItems.map((item) => {
           const Icon = item.icon;
           const isActive = activeTab === item.id;
@@ -47,13 +47,13 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
             >
               <div className="relative flex flex-col items-center">
                 <Icon
-                  className={`w-5 h-5 transition-colors ${isActive ? 'text-[#842029]' : 'text-stone-500'}`}
+                  className={`w-[19px] h-[19px] transition-colors ${isActive ? 'text-[#842029]' : 'text-stone-500'}`}
                 />
                 {isActive && (
                   <span className="w-4 h-[2px] rounded-full bg-[#842029] mt-1" />
                 )}
               </div>
-              <span className={`text-[11px] whitespace-nowrap ${isActive ? 'mt-0.5' : 'mt-1'}`}>
+              <span className={`text-[10.5px] leading-none whitespace-nowrap ${isActive ? 'mt-1' : 'mt-1.5'}`}>
                 {item.label}
               </span>
             </button>
@@ -70,7 +70,7 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
           <div className="w-8 h-8 rounded-md bg-[#11382B] text-[#DFB96E] flex items-center justify-center shadow-xs">
             <PhoneCall className="w-4 h-4" />
           </div>
-          <span className="text-[11px] font-medium mt-0.5 whitespace-nowrap text-[#842029]">
+          <span className="text-[10.5px] leading-none font-semibold mt-1 whitespace-nowrap text-[#842029]">
             Gọi Ngay
           </span>
         </button>

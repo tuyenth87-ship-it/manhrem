@@ -15,9 +15,9 @@ export const Footer: React.FC<FooterProps> = ({
   onOpenLogoModal,
 }) => {
   return (
-    <footer className="bg-[#0A221A] text-[#C4D5CE] pt-14 pb-10 border-t border-[#C59643]/35 text-sm">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
+    <footer className="bg-[#0A221A] text-[#C4D5CE] pt-10 sm:pt-14 pb-8 sm:pb-10 border-t border-[#C59643]/35 text-sm">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 sm:space-y-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 lg:gap-12">
           {/* Col 1: Brand Identity Crest, Address & Google Maps Direct Navigation */}
           <div className="space-y-5">
             {onOpenLogoModal ? (
@@ -73,7 +73,7 @@ export const Footer: React.FC<FooterProps> = ({
                 target="_blank"
                 rel="noopener noreferrer"
                 data-testid="footer-google-maps-link"
-                className="btn-luxury-champagne inline-flex items-center gap-2 px-4 py-2.5 rounded-md text-xs font-semibold tracking-[0.03em]"
+                className="btn-luxury-champagne w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-3 sm:py-2.5 rounded-md text-xs font-semibold tracking-[0.03em] min-h-[44px]"
               >
                 <Navigation className="w-3.5 h-3.5 shrink-0" />
                 <span>Chỉ Đường Google Maps</span>
