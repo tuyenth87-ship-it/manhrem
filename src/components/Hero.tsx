@@ -34,8 +34,21 @@ interface HeroSlide {
 
 const HERO_SLIDES: HeroSlide[] = [
   {
-    id: 'lich-tet-2027-tho-luc-bat-ngoc-tuyen-tuyen-hoa',
+    id: 'chuyen-de-rem-ngoc-tuyen-2027',
     chapter: '01',
+    image: '/assets/aistudio/REM_NT_2027_01_rem_vai_2_lop_am_tran_biet_thu.webp',
+    kicker: 'Chuyên Đề Rèm Cửa Ngọc Tuyến 2026–2027 · Xu Hướng Quiet Luxury & Sóng Âm Wave Curtain',
+    headline: 'Tuyệt Tác Rèm Vải 2 Lớp Âm Trần &',
+    italicAccent: 'Rèm Kiến Trúc Ngọc Tuyến',
+    subtitle:
+      'Tổng hợp xu hướng rèm cửa quốc tế 2026–2027: Rèm vải 2 lớp sóng âm (Wave Curtain) cản sáng 100%, rèm sáo gỗ bản 50mm và rèm tự động Smart Home — giá gốc xuất xưởng chỉ từ 600.000đ/m ngang cả lắp đặt.',
+    ctaLabel: 'Đọc Chuyên Đề Rèm Ngọc Tuyến',
+    targetTab: 'catalog',
+    showcaseCategory: 'cong-trinh-video',
+  },
+  {
+    id: 'lich-tet-2027-tho-luc-bat-ngoc-tuyen-tuyen-hoa',
+    chapter: '02',
     image: '/assets/aistudio/Gemini_Generated_Image_q0bdc6q0bdc6q0bd_65f67820.webp',
     kicker: 'Chúc Mừng Năm Mới Xuân Đinh Mùi 2027 · Thơ Lục Bát & Album Lịch Tết Bốn Mùa',
     headline: 'Tuyến Hoa Dệt Những Yêu Thương',
@@ -47,7 +60,7 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'nha-may-showroom-ngoc-tuyen',
-    chapter: '02',
+    chapter: '03',
     image: '/assets/aistudio/Nh__m_y_Ng_c_Tuy_n_gi_a___ng_xanh_458fd435.webp',
     kicker: 'Tổ Hợp Nhà Máy & Showroom 3 Tầng · Chợ Cháy, Ứng Hòa',
     headline: 'Nghệ Thuật Rèm Cửa &',

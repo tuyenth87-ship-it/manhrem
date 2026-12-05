@@ -43,10 +43,10 @@ test('Multi-set Màn khung order applies 50,000 VND/set discount and calculates 
   assert.equal(comboOrder.finalTotal, 3650000);
 });
 
-test('Deduplication removes all duplicate primary and secondary images across all 82 annotated posts', () => {
+test('Deduplication removes all duplicate primary and secondary images across all 84 annotated posts', () => {
   const dedupedPosts = getDeduplicatedProductPosts();
-  assert.equal(dedupedPosts.length, 82);
-  assert.equal(ANNOTATED_PRODUCT_POSTS.length, 82);
+  assert.equal(dedupedPosts.length, 84);
+  assert.equal(ANNOTATED_PRODUCT_POSTS.length, 84);
   assert.equal(MARKET_PRICE_SUMMARY_TABLE.length, 36);
 
   // Verify no two posts share the exact same primary imageUrl
@@ -83,15 +83,33 @@ test('Deduplication removes all duplicate primary and secondary images across al
   }
 
   // Verify deduplication summary accounting
-  assert.equal(DEDUPLICATION_SUMMARY.totalUploaded, 481);
+  assert.equal(DEDUPLICATION_SUMMARY.totalUploaded, 488);
   assert.equal(DEDUPLICATION_SUMMARY.totalRemovedDuplicates, 67);
-  assert.equal(DEDUPLICATION_SUMMARY.totalUniquePublished, 414);
-  assert.equal(DEDUPLICATION_SUMMARY.groups.length, 26);
+  assert.equal(DEDUPLICATION_SUMMARY.totalUniquePublished, 421);
+  assert.equal(DEDUPLICATION_SUMMARY.groups.length, 27);
 });
 
 test('All annotated products have market price tiers, visual annotations, specs, and clear Facebook post copy', () => {
   const canopyAndBeddingItems = filterAnnotatedProducts('man-khung-1tr');
   assert.equal(canopyAndBeddingItems.length, 41);
+
+  const remNt01 = getCanopyProductById('REM-NT-01');
+  assert.ok(remNt01);
+  assert.equal(
+    remNt01?.imageUrl,
+    '/assets/aistudio/REM_NT_2027_01_rem_vai_2_lop_am_tran_biet_thu.webp'
+  );
+  assert.equal(remNt01?.secondaryImages?.length, 3);
+  assert.equal(Object.keys(remNt01?.imageCaptions || {}).length, 4);
+
+  const remNt02 = getCanopyProductById('REM-NT-02');
+  assert.ok(remNt02);
+  assert.equal(
+    remNt02?.imageUrl,
+    '/assets/aistudio/REM_NT_2027_03_rem_cau_vong_han_quoc_modero.webp'
+  );
+  assert.equal(remNt02?.secondaryImages?.length, 2);
+  assert.equal(Object.keys(remNt02?.imageCaptions || {}).length, 3);
 
   const tet01 = getCanopyProductById('TET-2027-01');
   assert.ok(tet01);
@@ -391,10 +409,12 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.equal(videoVongXep?.mediaType, 'video');
   assert.equal(videoVongXep?.numericPrice, 550000);
 
-  // Verify the 2 Tet 2027 Luc Bat posts (TET-2027-01, TET-2027-02) + 3 Smart Interior Tuyến Hoa posts (MH-TH-01, XMH-TH-01, VID-BT-01) followed by Factory-Showroom + Soy Sauce Workshop + Wedding Hall + Flagship Showroom + Jacquard Tencel posts are at the very top
+  // Verify the 2 new Rèm Ngọc Tuyến 2026-2027 posts (REM-NT-01, REM-NT-02) + 2 Tet 2027 Luc Bat posts + 3 Smart Interior Tuyến Hoa posts are at the very top
   assert.deepEqual(
-    ANNOTATED_PRODUCT_POSTS.slice(0, 22).map((p) => p.code),
+    ANNOTATED_PRODUCT_POSTS.slice(0, 24).map((p) => p.code),
     [
+      'REM-NT-01',
+      'REM-NT-02',
       'TET-2027-01',
       'TET-2027-02',
       'MH-TH-01',
@@ -521,7 +541,7 @@ test('All annotated products have market price tiers, visual annotations, specs,
   }
 
   const projectItems = filterAnnotatedProducts('cong-trinh-video');
-  assert.equal(projectItems.length, 36);
+  assert.equal(projectItems.length, 38);
   for (const item of projectItems) {
     assert.ok(item.marketPriceTiers.length >= 3);
   }

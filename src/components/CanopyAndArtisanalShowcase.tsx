@@ -945,6 +945,196 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
           )}
         </AnimatePresence>
 
+        {/* 1A. CHUYÊN ĐỀ RÈM CỬA NGỌC TUYẾN 2026–2027: XU HƯỚNG QUỐC TẾ & BỘ 07 ẢNH RÈM KIẾN TRÚC */}
+        <div
+          data-testid="ngoc-tuyen-curtain-article-showcase"
+          className="bg-white rounded-xl border border-[#DFD6C7] shadow-[0_14px_34px_-16px_rgba(17,56,43,0.12)] overflow-hidden"
+        >
+          <div className="px-5 py-4 sm:px-7 sm:py-5 bg-gradient-to-r from-[#0E2E23] via-[#154132] to-[#0E2E23] text-[#FAF7F2] flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#C59643]/35">
+            <div className="space-y-1">
+              <div className="text-[11px] font-semibold tracking-[0.14em] uppercase text-[#DFB96E]">
+                Chuyên Đề Mới Đăng · Nhà Máy Sản Xuất &amp; Showroom Rèm Ngọc Tuyến
+              </div>
+              <h3 className="text-lg sm:text-2xl font-display font-bold text-[#FAF7F2] tracking-[-0.01em]">
+                Xu Hướng Rèm Cửa Ngọc Tuyến 2026–2027 &amp; Bộ Sưu Tập Ảnh Rèm Kiến Trúc Cao Cấp
+              </h3>
+            </div>
+            <div className="flex flex-wrap items-center gap-2 shrink-0">
+              {(() => {
+                const remPost1 = DEDUPLICATED_POSTS.find((p) => p.code === 'REM-NT-01');
+                if (!remPost1) return null;
+                return (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => handleCopyPost(remPost1)}
+                      data-testid="copy-rem-ngoc-tuyen-btn"
+                      className="btn-luxury-champagne px-3.5 py-2 rounded-md text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <Copy className="w-3.5 h-3.5 shrink-0" />
+                      <span>
+                        {copiedId === remPost1.id
+                          ? 'Đã Copy Bài Viết Rèm'
+                          : 'Copy Bài Đăng Rèm Ngọc Tuyến'}
+                      </span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setActiveArticleModal(remPost1);
+                        setActiveGalleryImg(remPost1.imageUrl);
+                        setShowModalFbCopy(false);
+                      }}
+                      className="btn-luxury-glass px-3.5 py-2 rounded-md text-xs font-medium flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <span>Đọc Trọn Bộ Chuyên Đề</span>
+                      <ArrowRight className="w-3.5 h-3.5 text-[#DFB96E]" />
+                    </button>
+                  </>
+                );
+              })()}
+            </div>
+          </div>
+
+          <div className="p-5 sm:p-7 space-y-6">
+            {/* Editorial Article Summary & 4 Architectural Curtain Trends */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+              <div className="lg:col-span-7 p-5 sm:p-6 rounded-xl bg-[#FAF7F2] border border-[#E2D9C8] space-y-3.5 flex flex-col justify-between">
+                <div className="space-y-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#E6DEC9] pb-2.5">
+                    <span className="text-[13px] sm:text-sm font-display font-bold text-[#842029]">
+                      Bài Viết Chuyên Sâu · Nghệ Thuật Điều Tiết Ánh Sáng &amp; Không Gian Sống
+                    </span>
+                    <span className="text-xs font-mono font-semibold text-[#8F6824]">
+                      Mã: REM-NT-01 &amp; REM-NT-02
+                    </span>
+                  </div>
+                  <p className="text-[14px] sm:text-[15px] text-[#11382B] leading-[1.75]">
+                    Bước sang giai đoạn <strong>2026–2027</strong>, xu hướng rèm cửa thế giới và Việt Nam hội tụ vào 3 chuẩn mực: <strong>Quiet Luxury</strong> (Sang trọng thầm lặng với gam màu trung tính ấm), <strong>Kỹ thuật may Sóng Âm (Wave Curtain)</strong> đổ múi suôn thẳng từ hộc thạch cao âm trần kịch sàn, và <strong>Tự động hóa Smart Home</strong>.
+                  </p>
+                  <p className="text-[14px] sm:text-[15px] text-[#243830] leading-[1.75]">
+                    Tại <strong>Nhà Máy Sản Xuất &amp; Showroom Rèm Ngọc Tuyến – Tuyến Hoa</strong> (Chợ Cháy, Ứng Hòa, Hà Nội), mỗi bộ rèm đều được cắt may trên dây chuyền công nghiệp với tỷ lệ độ nhún vàng <strong>2,5 mét vải / 1 mét ngang cửa</strong>, sử dụng vải gấm Linen dệt 3 lớp lõi sợi đen cản nắng 100%, ngăn 99% tia UV và tiết kiệm tới 40% điện năng điều hòa.
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2 border-t border-[#E6DEC9]">
+                  {[
+                    { label: 'Rèm Vải 1 Lớp Cản Nắng', price: '600.000đ / m ngang' },
+                    { label: 'Rèm Vải 2 Lớp Âm Trần', price: '850.000đ / m ngang' },
+                    { label: 'Rèm Cầu Vồng Hàn Quốc', price: '480.000đ / m²' },
+                    { label: 'Rèm Sáo Gỗ Bản 50mm', price: '680.000đ / m²' },
+                  ].map((tier) => (
+                    <div
+                      key={tier.label}
+                      className="p-2.5 rounded-lg bg-white border border-[#E5DEC9]"
+                    >
+                      <div className="text-[11.5px] font-medium text-[#34473F]">{tier.label}</div>
+                      <div className="text-[13.5px] font-bold text-[#842029] font-mono tabular-nums mt-0.5">
+                        {tier.price}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div className="lg:col-span-5 p-5 sm:p-6 rounded-xl bg-[#FAF7F2] border border-[#E2D9C8] space-y-3">
+                <div className="text-[13px] sm:text-sm font-display font-bold text-[#11382B] border-b border-[#E6DEC9] pb-2.5">
+                  4 Xu Hướng Rèm Cửa Chủ Đạo Tại Rèm Ngọc Tuyến
+                </div>
+                <ul className="space-y-2.5 text-[13.5px] sm:text-[14px] text-[#243830] leading-[1.65]">
+                  <li>
+                    <strong className="text-[#11382B]">1. Rèm vải 2 lớp âm trần sóng âm:</strong> Giấu kín thanh ray trong hộc thạch cao, kết hợp lớp gấm cản sáng 100% và lớp voan lụa trắng lọc nắng sớm.
+                  </li>
+                  <li>
+                    <strong className="text-[#11382B]">2. Bảng màu Warm Neutrals (Trung tính ấm):</strong> Kem ngà, nâu cát, ghi sáng giúp phòng khách và phòng ngủ Master rộng thoáng, sang trọng vượt thời gian.
+                  </li>
+                  <li>
+                    <strong className="text-[#11382B]">3. Rèm sáo gỗ 50mm &amp; Rèm cầu vồng Modero:</strong> Lắp gọn lọt lòng khuôn cửa sổ, xoay lật lá gỗ 180° hoặc đan xen dải lưới điều sáng thông minh.
+                  </li>
+                  <li>
+                    <strong className="text-[#842029]">4. Động cơ rèm tự động Smart Home:</strong> Vận hành siêu êm dưới 30dB, điều khiển 1 chạm qua Remote, Smartphone hoặc chạm nhẹ tay rèm tự chạy.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* 4 Featured Downloaded Curtain Images with Detailed Captions */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {[
+                {
+                  postCode: 'REM-NT-01',
+                  imgUrl: '/assets/aistudio/REM_NT_2027_01_rem_vai_2_lop_am_tran_biet_thu.webp',
+                  kicker: 'Mẫu Rèm 01 · Rèm 2 Lớp Âm Trần 850k/m',
+                  title: 'Hệ Rèm Vải 2 Lớp Âm Trần Chuẩn Khách Sạn 5 Sao & Biệt Thự',
+                  note: 'Lớp vải chính tông kem cát cản sáng 100% phối lớp voan lụa trắng mịn ở giữa, giấu toàn bộ thanh ray đôi tĩnh âm trong hộc trần.',
+                },
+                {
+                  postCode: 'REM-NT-01',
+                  imgUrl: '/assets/aistudio/REM_NT_2027_02_rem_vai_phong_ngu_master_linen.webp',
+                  kicker: 'Mẫu Rèm 02 · Phòng Ngủ Master 600k/m',
+                  title: 'Rèm Vải Gấm Linen & Voan Thấu Sáng Phòng Ngủ Master',
+                  note: 'Bố trí đồng bộ trên hai khung cửa sổ lớn hai bên đầu giường, giúp tản xạ ánh sáng tự nhiên dịu mắt ban ngày và tối tuyệt đối ban đêm.',
+                },
+                {
+                  postCode: 'REM-NT-02',
+                  imgUrl: '/assets/aistudio/REM_NT_2027_03_rem_cau_vong_han_quoc_modero.webp',
+                  kicker: 'Mẫu Rèm 03 · Warm Neutrals Kịch Sàn',
+                  title: 'Rèm Vải Phòng Khách Hiện Đại Tông Kem Ấm Kịch Sàn',
+                  note: 'Tông màu trung tính ấm (Warm Sand) đổ suôn thẳng trên thanh suốt kim loại tối giản, tôn lên vẻ thanh lịch cho sofa phòng khách.',
+                },
+                {
+                  postCode: 'REM-NT-02',
+                  imgUrl: '/assets/aistudio/REM_NT_2027_04_rem_sao_go_tu_nhien_biet_thu.webp',
+                  kicker: 'Mẫu Rèm 04 · Rèm Sáo Gỗ 680k/m²',
+                  title: 'Rèm Sáo Gỗ Lá Ngang Bản 50mm Điều Tiết Nắng Nghệ Thuật',
+                  note: 'Bản lá gỗ tự nhiên sấy nhiệt chống cong vênh, xoay lật 180° cản nắng gắt mà vẫn đón gió trời thoáng mát cho phòng thờ và phòng làm việc.',
+                },
+              ].map((item) => {
+                const targetPost = DEDUPLICATED_POSTS.find((p) => p.code === item.postCode);
+                return (
+                  <div
+                    key={item.imgUrl}
+                    onClick={() => {
+                      if (targetPost) {
+                        setActiveArticleModal(targetPost);
+                        setActiveGalleryImg(item.imgUrl);
+                        setShowModalFbCopy(false);
+                      }
+                    }}
+                    className="group bg-[#FAF7F2] hover:bg-white rounded-lg border border-[#E5DEC9] hover:border-[#C59643] overflow-hidden flex flex-col justify-between transition-all duration-300 cursor-pointer"
+                  >
+                    <div>
+                      <div className="aspect-4/3 bg-[#EFE9DE] overflow-hidden border-b border-[#EAE2D3]">
+                        <img
+                          src={item.imgUrl}
+                          alt={item.title}
+                          loading="lazy"
+                          decoding="async"
+                          referrerPolicy="no-referrer"
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        />
+                      </div>
+                      <div className="p-4 space-y-1.5">
+                        <div className="text-xs font-semibold text-[#8F6824]">
+                          {item.kicker}
+                        </div>
+                        <h4 className="text-[15px] font-display font-semibold text-[#11382B] group-hover:text-[#842029] transition-colors leading-snug">
+                          {item.title}
+                        </h4>
+                        <p className="text-[13px] text-[#34473F] leading-relaxed">{item.note}</p>
+                      </div>
+                    </div>
+                    <div className="px-4 pb-3.5 pt-1 flex items-center justify-between text-xs font-semibold text-[#842029]">
+                      <span>Xem chi tiết &amp; bảng giá</span>
+                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+
         {/* 1B. KHÚC THƠ LỤC BÁT CHÚC MỪNG NĂM MỚI XUÂN ĐINH MÙI 2027 & GHI CHÚ 04 ẤN PHẨM LỊCH TẾT */}
         <div
           data-testid="tet-2027-luc-bat-showcase"

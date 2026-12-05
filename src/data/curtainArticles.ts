@@ -46,6 +46,112 @@ export interface CurtainArticle {
 
 export const CURTAIN_ARTICLES: CurtainArticle[] = [
   {
+    id: 'bai-viet-chuyen-de-rem-ngoc-tuyen-2027',
+    curtainType: 'fabric',
+    categoryLabel: 'Chuyên Đề Rèm Ngọc Tuyến 2027',
+    badge: 'Xu Hướng Rèm Kiến Trúc 2026–2027 · Giá Gốc Nhà Máy',
+    badgeColor: 'bg-[#11382B] text-white',
+    title: 'Chuyên Đề Rèm Cửa Ngọc Tuyến 2026–2027: Xu Hướng Rèm Vải 2 Lớp Âm Trần Sóng Âm (Wave Curtain), Rèm Sáo Gỗ Bản 50mm & Hệ Rèm Tự Động Thông Minh',
+    subtitle: 'Tổng hợp nghiên cứu xu hướng rèm cửa quốc tế Quiet Luxury & Biophilic Design kèm bộ 07 hình ảnh rèm kiến trúc sắc nét và báo giá xuất xưởng trực tiếp từ Nhà Máy Sản Xuất Rèm Ngọc Tuyến – Tuyến Hoa (Đồng giá rèm vải 600.000đ/m ngang, rèm 2 lớp âm trần 850.000đ/m ngang).',
+    primaryImage: '/assets/aistudio/REM_NT_2027_01_rem_vai_2_lop_am_tran_biet_thu.webp',
+    primaryImageCaption: 'Hệ rèm vải 2 lớp âm trần sóng âm (Wave Curtain) tông kem cát (Warm Sand Beige) kết hợp voan lụa trắng lọc sáng chuẩn khách sạn 5 sao & biệt thự hiện đại.',
+    galleryImages: [
+      {
+        src: '/assets/aistudio/REM_NT_2027_02_rem_vai_phong_ngu_master_linen.webp',
+        caption: 'Rèm vải Linen & voan thấu sáng bố trí đồng bộ cho phòng ngủ Master có nhiều ô cửa sổ lớn.',
+      },
+      {
+        src: '/assets/aistudio/REM_NT_2027_03_rem_cau_vong_han_quoc_modero.webp',
+        caption: 'Rèm vải kịch sàn tông màu trung tính ấm (Warm Neutrals) phối thanh suốt kim loại tối giản cho phòng khách hiện đại.',
+      },
+      {
+        src: '/assets/aistudio/REM_NT_2027_04_rem_sao_go_tu_nhien_biet_thu.webp',
+        caption: 'Rèm sáo gỗ tự nhiên bản lá ngang 50mm xoay lật 180° điều tiết tia nắng mặt trời tinh tế (680.000đ/m²).',
+      },
+      {
+        src: '/assets/aistudio/REM_NT_2027_05_vach_rem_to_ong_can_nhiet.webp',
+        caption: 'Cận cảnh kỹ thuật may định hình sóng âm (Wave Curtain) với các múi sóng đổ đều tăm tắp trên ray âm trần.',
+      },
+      {
+        src: '/assets/aistudio/REM_NT_2027_06_rem_tu_dong_smart_home_ngoc_tuyen.webp',
+        caption: 'Hộc rèm âm trần thẳng tắp trong phòng ngủ hiện đại sẵn sàng tích hợp động cơ tự động Smart Home điều khiển 1 chạm.',
+      },
+      {
+        src: '/assets/aistudio/REM_NT_2027_07_rem_voan_lua_biet_thu.webp',
+        caption: 'Cận cảnh lớp voan lụa trắng Hàn Quốc tản xạ ánh nắng bình minh dịu nhẹ, giữ trọn sự riêng tư.',
+      },
+    ],
+    materialHeadline: '4 Trụ Cột Công Nghệ & Chất Liệu Làm Nên Thương Hiệu Rèm Ngọc Tuyến',
+    materialDetails: [
+      {
+        part: '1. Vải Gấm Linen & Gấm Lụa 3 Lớp Cản Sáng 100%',
+        material: 'Sợi Polyester mật độ cao dệt kẹp lõi sợi đen cản sáng (Blackout Core) & bề mặt vân Linen tự nhiên',
+        origin: 'Nhập khẩu Hàn Quốc / Nhật Bản – May tại Nhà máy Ngọc Tuyến',
+        feature: 'Cản nắng 100%, ngăn 99% tia UV, cách nhiệt chống thất thoát hơi lạnh điều hòa tới 40%',
+      },
+      {
+        part: '2. Kỹ Thuật May Sóng Âm (Wave Curtain) & Hộc Âm Trần',
+        material: 'Dây chạy định hình bước sóng 6cm–8cm kết hợp thanh ray hợp kim nhôm phủ nano tĩnh âm',
+        origin: 'Dây chuyền hấp sóng định hình công nghiệp Ngọc Tuyến',
+        feature: 'Múi sóng rèm đổ tròn đều từ trần xuống sàn, kéo nhẹ tay không tiếng rít, giữ phom sau nhiều lần giặt',
+      },
+      {
+        part: '3. Rèm Sáo Gỗ Tự Nhiên Bản 50mm & Rèm Cầu Vồng Hàn Quốc',
+        material: 'Gỗ Tùng Trắng (Basswood) sấy nhiệt sơn UV mờ chống cong vênh & Vải cầu vồng Modero kháng khuẩn',
+        origin: 'Chính hãng bảo hành 3–5 năm',
+        feature: 'Lắp gọn lọt lòng khuôn cửa sổ, xoay lật lá gỗ 180° hoặc đan xen dải lưới lấy sáng linh hoạt 0%–100%',
+      },
+      {
+        part: '4. Động Cơ Rèm Tự Động Smart Home (Tùy Chọn Nâng Cấp)',
+        material: 'Động cơ không chổi than Dooya / Tuya Wifi & Zigbee siêu êm < 30dB, tải trọng 60kg–80kg',
+        origin: 'Đồng bộ Smart Home Ngọc Tuyến',
+        feature: 'Điều khiển 1 chạm bằng Remote, ứng dụng điện thoại hoặc kéo nhẹ tay rèm tự chạy (Touch & Go)',
+      },
+    ],
+    sizeGuides: [
+      {
+        doorType: 'Hệ Rèm Vải 1 Lớp Cản Nắng 100% (Cửa Sổ & Cửa Ban Công Gia Đình)',
+        recommendedSize: 'Rộng 1,5m – 3,5m × Cao 2,2m – 2,8m (Độ nhún vải chuẩn 2,5 lần)',
+        installStyle: 'Phủ bì cửa (đẹp nhất)',
+        unitCalc: 'Đồng giá xuất xưởng 600.000đ / mét ngang hoàn thiện (Đã gồm thanh treo & công lắp)',
+        approxPriceRange: '900.000đ – 2.100.000đ / bộ hoàn thiện',
+        note: 'Ví dụ: Cửa rộng 2,0m ngang × 600.000đ/m = 1.200.000đ trọn gói, không phát sinh bất kỳ chi phí phụ kiện nào.',
+      },
+      {
+        doorType: 'Hệ Rèm Vải 2 Lớp Âm Trần Sóng Âm (Phòng Khách Biệt Thự & Phòng Ngủ Master)',
+        recommendedSize: 'Rộng 2,5m – 5,0m × Cao kịch trần 2,7m – 3,4m (Hộc thạch cao sâu 15cm × rộng 20cm)',
+        installStyle: 'Trần kịch sàn',
+        unitCalc: '850.000đ / mét ngang hoàn thiện (Gồm 1 lớp vải gấm cản sáng + 1 lớp voan lụa + ray đôi âm trần)',
+        approxPriceRange: '2.125.000đ – 4.250.000đ / bộ 2 lớp hoàn thiện',
+        note: 'Mép dưới rèm được thợ Ngọc Tuyến căn chỉnh cách mặt sàn đúng 1,5cm để rèm rủ suôn thẳng mà không quệt bụi sàn.',
+      },
+      {
+        doorType: 'Rèm Sáo Gỗ Tự Nhiên 50mm / Rèm Cầu Vồng Hàn Quốc / Vách Rèm Tổ Ong',
+        recommendedSize: 'Lắp lọt lòng khung cửa sổ Rộng 0,8m – 2,4m × Cao 1,2m – 2,2m',
+        installStyle: 'Lọt lòng khuôn bao',
+        unitCalc: 'Tính theo m²: Rèm cuốn 280k/m² · Cầu vồng 480k–520k/m² · Tổ ong 650k/m² · Sáo gỗ 680k/m²',
+        approxPriceRange: '520.000đ – 2.400.000đ / bộ cửa sổ',
+        note: 'Tối ưu diện tích tối đa cho các ô cửa sổ đặt sát bàn làm việc, bàn học, quầy bếp hoặc phòng thờ gia tiên.',
+      },
+    ],
+    measurementTip: 'Khi xây hoặc sửa nhà có làm trần thạch cao, quý khách nên dặn thợ thạch cao chừa sẵn HỘC RÈM ÂM TRẦN với kích thước tiêu chuẩn: Rộng 18cm–22cm (cho rèm 2 lớp) và Sâu 15cm, dài hơn mép cửa mỗi bên 20cm–30cm. Khi lắp lên sẽ giấu kín hoàn toàn thanh ray và tạo hiệu ứng rèm chảy từ trần nhà xuống sang trọng như khách sạn 5 sao!',
+    promoHighlights: [
+      'Giá gốc trực tiếp từ Nhà máy sản xuất Rèm Ngọc Tuyến: Rèm vải 1 lớp 600.000đ/m ngang · Rèm 2 lớp âm trần 850.000đ/m ngang',
+      'Đầy đủ các dòng rèm kiến trúc 2027: Rèm cầu vồng Hàn Quốc (480k/m²), Rèm sáo gỗ 50mm (680k/m²), Vách tổ ong (650k/m²)',
+      'Miễn phí 100% mang quyển mẫu vải – mẫu gỗ tận nhà khảo sát, đo đạc và lắp đặt hoàn thiện',
+      'Bảo hành đường may, độ bền màu vải, thanh ray trượt và phụ kiện từ 3 đến 5 năm tận nơi',
+    ],
+    adCopy: {
+      heading: 'NHÀ MÁY SẢN XUẤT & SHOWROOM RÈM NGỌC TUYẾN – CHUYÊN ĐỀ RÈM CỬA KIẾN TRÚC 2026–2027 GIÁ GỐC XUẤT XƯỞNG!',
+      body: 'Khám phá xu hướng rèm cửa "Quiet Luxury" (Sang trọng thầm lặng) mới nhất 2026–2027 tại Nhà Máy & Showroom Rèm Ngọc Tuyến – Tuyến Hoa (Chợ Cháy, Ứng Hòa, Hà Nội):\n\n✨ RÈM VẢI 2 LỚP ÂM TRẦN SÓNG ÂM (WAVE CURTAIN): Lớp vải gấm Linen dệt 3 lớp cản nắng 100% kết hợp lớp voan lụa trắng lọc sáng bình minh, múi sóng đổ suôn thẳng từ trần xuống sàn.\n✨ BẢNG GIÁ GỐC NHÀ MÁY TRỌN GÓI CẢ LẮP ĐẶT:\n- Rèm vải cản nắng 100% (1 lớp, độ nhún 2,5 lần): Đồng giá 600.000đ / mét ngang.\n- Rèm vải 2 lớp âm trần (Vải chính + Voan lụa + Ray đôi): Chỉ 850.000đ / mét ngang.\n- Rèm cuốn chống nắng văn phòng & gia đình: 280.000đ / m².\n- Rèm cầu vồng Hàn Quốc Modero kháng khuẩn: 480.000đ – 520.000đ / m².\n- Vách rèm tổ ong tráng bạc kép ngăn lạnh điều hòa: 650.000đ / m².\n- Rèm sáo gỗ tự nhiên bản lá lớn 50mm: 680.000đ / m².',
+      offer: '🔥 ĐẶC QUYỀN TẠI RÈM NGỌC TUYẾN: Miễn phí 100% mang mẫu tận nhà tư vấn, đo đạc & thi công lắp đặt trọn gói không phát sinh!',
+      cta: '👉 Gọi/Zalo ngay Anh Tuyến: 0344.727.528 – 0989.655.388 để nhận báo giá và đặt lịch khảo sát tận nhà hôm nay!',
+    },
+    priceFrom: 600000,
+    priceUnit: 'mét ngang hoàn thiện',
+    estimatorTypeId: 'rem-vai-2-lop',
+  },
+  {
     id: 'bai-viet-man-khung-1-trieu-1m8-x-2m-va-tuong-ngoc-tuyen',
     curtainType: 'fabric',
     categoryLabel: 'Màn Khung 1Tr/Bộ (1,8m×2m) & Tương Ngọc Tuyến',
@@ -627,19 +733,19 @@ export const CURTAIN_ARTICLES: CurtainArticle[] = [
     badgeColor: 'bg-amber-600 text-white',
     title: 'Mành Hạt Nhựa Các Hình Dạng & Mành Hạt Gỗ Kết Tranh Phong Thủy: Báo Giá & Kích Cỡ Chuẩn Lỗ Ban',
     subtitle: 'Tổng hợp các kiểu hạt giọt lệ pha lê, hạt tròn, quả trám kim cương và tranh Đôi Chim Công, Tùng Hạc, Hoa Sen, Phúc Lộc Thọ. Báo giá: 1m×2m giá 600k, 1.2m×2m giá 1.3 triệu, hạt gỗ từ 1.2 triệu.',
-    primaryImage: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=1000&auto=format&fit=crop',
+    primaryImage: '/assets/aistudio/MT_PT_01_manh_truc_phong_tho_hd.webp',
     primaryImageCaption: 'Mẫu mành hạt nhựa giọt lệ pha lê và hạt kết tranh phong thủy xâu tay tỉ mỉ, rủ sóng đều tăm tắp, khúc xạ ánh sáng lấp lánh cho cửa thông phòng và phòng thờ.',
     galleryImages: [
       {
-        src: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=1000&auto=format&fit=crop',
+        src: '/assets/aistudio/REM_NT_2027_03_rem_cau_vong_han_quoc_modero.webp',
         caption: 'Mành hạt nhựa kết tranh Đôi Chim Công Phú Quý khổ 1.2m x 2.0m giá 1.3 triệu.',
       },
       {
-        src: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1000&auto=format&fit=crop',
+        src: '/assets/aistudio/REM_NT_2027_04_rem_sao_go_tu_nhien_biet_thu.webp',
         caption: 'Mành hạt gỗ Bồ Đề tự nhiên kết chữ Phúc - Lộc - Thọ phòng thờ giá từ 1.2 triệu.',
       },
       {
-        src: 'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?q=80&w=1000&auto=format&fit=crop',
+        src: '/assets/aistudio/REM_NT_2027_07_rem_voan_lua_biet_thu.webp',
         caption: 'Mành hạt gỗ Hương thơm tự nhiên xua đuổi tà khí, chuẩn cung đỏ Lỗ Ban.',
       },
     ],
