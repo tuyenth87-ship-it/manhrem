@@ -66,6 +66,10 @@ const CONSULTATION_ONLY_CODES = new Set([
 ]);
 
 const BAKED_BRAND_CODES = new Set([
+  'DKD-NT-01',
+  'DSH-NT-01',
+  'DEV-NT-01',
+  'DVK-NT-01',
   'TET-2027-01',
   'TET-2027-02',
   'NM-NT-01',
@@ -944,6 +948,288 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
             </motion.div>
           )}
         </AnimatePresence>
+
+        {/* 0.9 CHUYÊN ĐỀ 38 ẢNH CÔNG TRÌNH THỰC TẾ MỚI NHẤT VỪA TẢI LÊN: RÈM 2 LỚP ÂM TRẦN LUXURY · ĐẠI SẢNH & PHÒNG NGỦ MASTER · RÈM ORE TRƯỜNG HỌC · ĐỆM GHẾ GỖ MAY ĐO */}
+        <div
+          data-testid="actual-curtain-projects-2027-showcase"
+          className="bg-white rounded-xl border border-[#DFD6C7] shadow-[0_14px_34px_-16px_rgba(17,56,43,0.12)] overflow-hidden"
+        >
+          <div className="px-5 py-4 sm:px-7 sm:py-5 bg-gradient-to-r from-[#0E2E23] via-[#154132] to-[#0E2E23] text-[#FAF7F2] flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#C59643]/35">
+            <div className="space-y-1">
+              <div className="text-[11px] font-semibold tracking-[0.14em] uppercase text-[#DFB96E]">
+                Hồ Sơ 38 Ảnh Công Trình Thực Tế Vừa Bàn Giao · Đã Viết Chú Thích Chi Tiết Từng Ảnh
+              </div>
+              <h3 className="text-lg sm:text-2xl font-display font-bold text-[#FAF7F2] tracking-[-0.01em]">
+                Thực Tế Thi Công Rèm Vải 2 Lớp Âm Trần Luxury, Rèm Đại Sảnh, Rèm Trường Học &amp; Đệm Ghế Gỗ May Đo
+              </h3>
+            </div>
+            <div className="flex flex-wrap items-center gap-2 shrink-0">
+              {(() => {
+                const leadProjectPost = DEDUPLICATED_POSTS.find((p) => p.code === 'CT-REM-2027-01');
+                if (!leadProjectPost) return null;
+                return (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => handleCopyPost(leadProjectPost)}
+                      data-testid="copy-actual-curtain-projects-btn"
+                      className="btn-luxury-champagne px-3.5 py-2 rounded-md text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <Copy className="w-3.5 h-3.5 shrink-0" />
+                      <span>
+                        {copiedId === leadProjectPost.id
+                          ? 'Đã Copy Bài Viết Công Trình'
+                          : 'Copy Bài Đăng Công Trình Rèm'}
+                      </span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setActiveArticleModal(leadProjectPost);
+                        setActiveGalleryImg(leadProjectPost.imageUrl);
+                        setShowModalFbCopy(false);
+                      }}
+                      className="btn-luxury-glass px-3.5 py-2 rounded-md text-xs font-medium flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <span>Xem Trọn Bộ 38 Ảnh &amp; Chú Thích</span>
+                      <ArrowRight className="w-3.5 h-3.5 text-[#DFB96E]" />
+                    </button>
+                  </>
+                );
+              })()}
+            </div>
+          </div>
+
+          <div className="p-5 sm:p-7 space-y-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {[
+                {
+                  postCode: 'CT-REM-2027-01',
+                  imgUrl:
+                    '/assets/aistudio/936734911_2670401270048209_4812994824941129673_n_806d8567.webp',
+                  kicker: '1. Rèm 2 Lớp Âm Trần Luxury · 14 Ảnh',
+                  title: 'Anh Tuyến Trực Tiếp Thi Công Rèm 2 Lớp Âm Trần Trần Gương Đen & Góc Chữ L',
+                  price: '600.000đ – 850.000đ / m ngang',
+                  note: '14 góc chụp thực tế phòng khách trần gương đen bóng, sofa da góc chữ L với tông màu Nâu Be Taupe, Ghi Than Đậm, Vàng Đồng Trà Sữa & Xanh Than.',
+                },
+                {
+                  postCode: 'CT-REM-2027-02',
+                  imgUrl:
+                    '/assets/aistudio/832913661_2602457276842609_7727801877299632772_n_dba68766.webp',
+                  kicker: '2. Đại Sảnh & Phòng Ngủ 2 Trong 1 · 11 Ảnh',
+                  title: 'Rèm Đại Sảnh Biệt Thự Mặt Tiền Lớn, Phòng Ngủ Master 2 Trong 1 & Sáo Nhôm',
+                  price: '320.000đ/m² – 850.000đ/m ngang',
+                  note: '11 ảnh bàn giao hệ rèm 2 lớp đại sảnh dưới đèn chùm pha lê, cấu hình Rèm Cầu Vồng + Rèm Vải Âm Trần phòng ngủ ốp gỗ, Voan lụa trắng & Sáo nhôm.',
+                },
+                {
+                  postCode: 'CT-REM-2027-03',
+                  imgUrl:
+                    '/assets/aistudio/935144996_2667010997053903_8455788800232964574_n_73ee3b16.webp',
+                  kicker: '3. Rèm Ore Gia Đình & Trường Học · 09 Ảnh',
+                  title: 'Rèm Vải Ore Xanh Cổ Vịt · Ghi Xám Phòng Khách & Dự Án Rèm Lớp Học Trường Học',
+                  price: '500.000đ – 600.000đ / m ngang',
+                  note: '09 ảnh thực tế lắp đặt rèm Ore sóng tròn sâu cản nắng 100% cho phòng khách sàn gỗ và hệ rèm lớp học màu Xanh Dương Đậm · Vàng Kim Ánh Đồng.',
+                },
+                {
+                  postCode: 'DG-NT-2027-01',
+                  imgUrl:
+                    '/assets/aistudio/916149584_2655933174828352_1494451808136905988_n_863cc740.webp',
+                  kicker: '4. Đệm Ghế Gỗ May Đo · 04 Ảnh',
+                  title: 'Bộ Đệm Ghế Gỗ Gụ Đỏ Đô Thêu Chữ Thọ Vàng Kim & Đệm Sofa Gỗ Nâu Socola',
+                  price: '1.850.000đ – 3.450.000đ / bộ',
+                  note: '04 ảnh bàn giao bộ đệm ghế gỗ truyền thống kèm 05 gối tựa thêu Chữ Thọ vàng kim và bộ đệm sofa gỗ tự nhiên dày 9cm màu Nâu Socola cạnh cầu thang kính.',
+                },
+              ].map((item) => {
+                const targetPost = DEDUPLICATED_POSTS.find((p) => p.code === item.postCode);
+                return (
+                  <div
+                    key={item.postCode}
+                    onClick={() => {
+                      if (targetPost) {
+                        setActiveArticleModal(targetPost);
+                        setActiveGalleryImg(item.imgUrl);
+                        setShowModalFbCopy(false);
+                      }
+                    }}
+                    className="group rounded-lg border border-[#E6DFD2] bg-[#FAF8F4] hover:bg-white hover:border-[#C59643] transition-all overflow-hidden flex flex-col cursor-pointer shadow-xs"
+                  >
+                    <div className="aspect-4/3 bg-[#122820] overflow-hidden relative">
+                      <img
+                        src={item.imgUrl}
+                        alt={item.title}
+                        loading="lazy"
+                        decoding="async"
+                        referrerPolicy="no-referrer"
+                        className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                      />
+                    </div>
+                    <div className="p-4 flex-1 flex flex-col justify-between gap-2.5">
+                      <div className="space-y-1.5">
+                        <div className="text-[11px] font-semibold uppercase tracking-wider text-[#8C6523]">
+                          {item.kicker}
+                        </div>
+                        <h4 className="text-[15px] font-display font-semibold text-[#11382B] group-hover:text-[#842029] transition-colors leading-snug">
+                          {item.title}
+                        </h4>
+                        <div className="text-[13.5px] font-mono tabular-nums font-bold text-[#842029] whitespace-nowrap">
+                          Giá Xưởng: {item.price}
+                        </div>
+                        <p className="text-xs text-[#5E574D] leading-relaxed line-clamp-3">
+                          {item.note}
+                        </p>
+                      </div>
+                      <div className="pt-2 border-t border-[#EAE3D5] flex items-center justify-between gap-2">
+                        <span className="text-xs font-medium text-[#5E574D] whitespace-nowrap">
+                          Mã: {item.postCode}
+                        </span>
+                        <span className="text-xs font-semibold text-[#8C6523] group-hover:underline whitespace-nowrap shrink-0">
+                          Xem chú thích →
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+
+        {/* 1.0 CHUYÊN ĐỀ 4 THƯƠNG HIỆU ĐỆM CHÍNH HÃNG ĐÃ CHỈNH SỬA BẢNG GIÁ HD: SÔNG HỒNG · EVERON · KYMDAN · VIKOSAN */}
+        <div
+          data-testid="four-mattress-brands-showcase"
+          className="bg-white rounded-xl border border-[#DFD6C7] shadow-[0_14px_34px_-16px_rgba(17,56,43,0.12)] overflow-hidden"
+        >
+          <div className="px-5 py-4 sm:px-7 sm:py-5 bg-gradient-to-r from-[#0E2E23] via-[#154132] to-[#0E2E23] text-[#FAF7F2] flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#C59643]/35">
+            <div className="space-y-1">
+              <div className="text-[11px] font-semibold tracking-[0.14em] uppercase text-[#DFB96E]">
+                Chuyên Đề Mới Nhất · Đã Xóa Watermark &amp; Chỉnh Sửa Bảng Giá HD WebP
+              </div>
+              <h3 className="text-lg sm:text-2xl font-display font-bold text-[#FAF7F2] tracking-[-0.01em]">
+                Tổng Hợp 4 Thương Hiệu Đệm Chính Hãng: Sông Hồng · Everon · Kymdan · Vikosan
+              </h3>
+            </div>
+            <div className="flex flex-wrap items-center gap-2 shrink-0">
+              {(() => {
+                const kymdanPost = DEDUPLICATED_POSTS.find((p) => p.code === 'DKD-NT-01');
+                if (!kymdanPost) return null;
+                return (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => handleCopyPost(kymdanPost)}
+                      data-testid="copy-four-mattress-btn"
+                      className="btn-luxury-champagne px-3.5 py-2 rounded-md text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <Copy className="w-3.5 h-3.5 shrink-0" />
+                      <span>
+                        {copiedId === kymdanPost.id
+                          ? 'Đã Copy Bài Viết Đệm'
+                          : 'Copy Bài Đăng Đệm Chính Hãng'}
+                      </span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setActiveArticleModal(kymdanPost);
+                        setActiveGalleryImg(kymdanPost.imageUrl);
+                        setShowModalFbCopy(false);
+                      }}
+                      className="btn-luxury-glass px-3.5 py-2 rounded-md text-xs font-medium flex items-center gap-1.5 cursor-pointer"
+                    >
+                      <span>Xem Bảng Giá Chi Tiết</span>
+                      <ArrowRight className="w-3.5 h-3.5 text-[#DFB96E]" />
+                    </button>
+                  </>
+                );
+              })()}
+            </div>
+          </div>
+
+          <div className="p-5 sm:p-7 space-y-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {[
+                {
+                  postCode: 'DSH-NT-01',
+                  imgUrl:
+                    '/assets/aistudio/DSH_NT_2027_01_bang_gia_dem_song_hong_back_essential_sieu_nay_hd.webp',
+                  kicker: '1. Đệm Sông Hồng · Giảm 30%–40%',
+                  title: 'Sông Hồng Back Essential Gen 4 & Bông Tinh Khiết Siêu Nảy Fiber',
+                  price: '2.380.000đ – 7.950.000đ',
+                  note: '100% bông tinh khiết kháng khuẩn Ion Bạc ép lượn sóng không hóa chất & Memory Foam chuẩn Mỹ. Đầy đủ Gấp 3 (9cm), Siêu Nảy Gấp 2 (15–20cm) và Back Essential (22–27cm).',
+                },
+                {
+                  postCode: 'DEV-NT-01',
+                  imgUrl:
+                    '/assets/aistudio/DEV_NT_2027_01_bang_gia_dem_everon_artemis_ceramic_hd.webp',
+                  kicker: '2. Đệm Everon Hàn Quốc · Giảm 25%–30%',
+                  title: 'Đệm Bông Ép Everon Artemis (Advansa Đức) & Everon Ceramic',
+                  price: '2.890.000đ – 7.150.000đ',
+                  note: 'Chuẩn phẳng cột sống Hàn Quốc không võng lưng suốt 10–15 năm. Chần lớp bông Advansa 4 lỗ thoáng khí nhập khẩu CHLB Đức & sợi Ceramic phát tia hồng ngoại lưu thông máu.',
+                },
+                {
+                  postCode: 'DKD-NT-01',
+                  imgUrl:
+                    '/assets/aistudio/DKD_NT_2027_01_bang_gia_nem_cao_su_kymdan_deluxe_hd.webp',
+                  kicker: '3. Nệm Cao Su Kymdan · BH 15 Năm',
+                  title: 'Nệm Cao Su 100% Thiên Nhiên Kymdan Deluxe & Kymdan Massage',
+                  price: '11.260.000đ – 26.850.000đ',
+                  note: 'Cấu trúc chân lỗ vuông tổ ong độc quyền kết hợp hàng nghìn lỗ thông hơi tròn & núm gai massage bấm huyệt chuẩn y khoa. Tặng bộ ga gối Lụa Tencel + 02 gối cao su 1,45Tr.',
+                },
+                {
+                  postCode: 'DVK-NT-01',
+                  imgUrl:
+                    '/assets/aistudio/DVK_NT_2027_01_bang_gia_dem_vikosan_bong_ep_nano_lo_xo_hd.webp',
+                  kicker: '4. Đệm Vikosan · Giảm 30%–35%',
+                  title: "Đệm Bông Ép Nano Gấp 3, M2 Ecolife & Lò Xo Túi VIP D'luxe",
+                  price: '1.650.000đ – 8.990.000đ',
+                  note: "Đủ 2 phân khúc bán chạy nhất tại Chợ Cháy: Bông ép kháng khuẩn Nano Ag+ gấp 3 bền rẻ (1,65Tr–1,85Tr) và Đệm lò xo túi độc lập 3 Sao · 5 Sao · VIP D'luxe 30cm (3,48Tr–8,99Tr).",
+                },
+              ].map((item) => {
+                const targetPost = DEDUPLICATED_POSTS.find((p) => p.code === item.postCode);
+                return (
+                  <div
+                    key={item.postCode}
+                    onClick={() => {
+                      if (targetPost) {
+                        setActiveArticleModal(targetPost);
+                        setActiveGalleryImg(item.imgUrl);
+                        setShowModalFbCopy(false);
+                      }
+                    }}
+                    className="group bg-[#FAF7F2] hover:bg-white rounded-lg border border-[#E5DEC9] hover:border-[#C59643] overflow-hidden flex flex-col justify-between transition-all duration-300 cursor-pointer"
+                  >
+                    <div>
+                      <div className="aspect-4/3 bg-[#EFE9DE] overflow-hidden border-b border-[#EAE2D3]">
+                        <img
+                          src={item.imgUrl}
+                          alt={item.title}
+                          loading="lazy"
+                          decoding="async"
+                          referrerPolicy="no-referrer"
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        />
+                      </div>
+                      <div className="p-4 space-y-1.5">
+                        <div className="text-xs font-semibold text-[#8F6824]">{item.kicker}</div>
+                        <h4 className="text-[15px] font-display font-semibold text-[#11382B] group-hover:text-[#842029] transition-colors leading-snug">
+                          {item.title}
+                        </h4>
+                        <div className="text-[13.5px] font-mono font-bold text-[#842029] tabular-nums">
+                          Giá Tuyến Hoa: {item.price}
+                        </div>
+                        <p className="text-[13px] text-[#34473F] leading-relaxed">{item.note}</p>
+                      </div>
+                    </div>
+                    <div className="px-4 pb-3.5 pt-1 flex items-center justify-between text-xs font-semibold text-[#842029]">
+                      <span>Xem bảng giá HD &amp; bài viết</span>
+                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
 
         {/* 1A. CHUYÊN ĐỀ RÈM CỬA NGỌC TUYẾN 2026–2027: XU HƯỚNG QUỐC TẾ & BỘ 07 ẢNH RÈM KIẾN TRÚC */}
         <div

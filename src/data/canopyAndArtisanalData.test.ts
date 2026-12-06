@@ -43,10 +43,10 @@ test('Multi-set Màn khung order applies 50,000 VND/set discount and calculates 
   assert.equal(comboOrder.finalTotal, 3650000);
 });
 
-test('Deduplication removes all duplicate primary and secondary images across all 84 annotated posts', () => {
+test('Deduplication removes all duplicate primary and secondary images across all 92 annotated posts', () => {
   const dedupedPosts = getDeduplicatedProductPosts();
-  assert.equal(dedupedPosts.length, 84);
-  assert.equal(ANNOTATED_PRODUCT_POSTS.length, 84);
+  assert.equal(dedupedPosts.length, 92);
+  assert.equal(ANNOTATED_PRODUCT_POSTS.length, 92);
   assert.equal(MARKET_PRICE_SUMMARY_TABLE.length, 36);
 
   // Verify no two posts share the exact same primary imageUrl
@@ -83,15 +83,88 @@ test('Deduplication removes all duplicate primary and secondary images across al
   }
 
   // Verify deduplication summary accounting
-  assert.equal(DEDUPLICATION_SUMMARY.totalUploaded, 488);
-  assert.equal(DEDUPLICATION_SUMMARY.totalRemovedDuplicates, 67);
-  assert.equal(DEDUPLICATION_SUMMARY.totalUniquePublished, 421);
-  assert.equal(DEDUPLICATION_SUMMARY.groups.length, 27);
+  assert.equal(DEDUPLICATION_SUMMARY.totalUploaded, 540);
+  assert.equal(DEDUPLICATION_SUMMARY.totalRemovedDuplicates, 76);
+  assert.equal(DEDUPLICATION_SUMMARY.totalUniquePublished, 464);
+  assert.equal(DEDUPLICATION_SUMMARY.groups.length, 29);
 });
 
 test('All annotated products have market price tiers, visual annotations, specs, and clear Facebook post copy', () => {
   const canopyAndBeddingItems = filterAnnotatedProducts('man-khung-1tr');
-  assert.equal(canopyAndBeddingItems.length, 41);
+  assert.equal(canopyAndBeddingItems.length, 46);
+
+  const ctRem01 = getCanopyProductById('CT-REM-2027-01');
+  assert.ok(ctRem01);
+  assert.equal(ctRem01?.numericPrice, 850000);
+  assert.equal(
+    ctRem01?.imageUrl,
+    '/assets/aistudio/936734911_2670401270048209_4812994824941129673_n_806d8567.webp'
+  );
+  assert.equal(ctRem01?.secondaryImages?.length, 13);
+  assert.equal(Object.keys(ctRem01?.imageCaptions || {}).length, 14);
+
+  const ctRem02 = getCanopyProductById('CT-REM-2027-02');
+  assert.ok(ctRem02);
+  assert.equal(ctRem02?.numericPrice, 600000);
+  assert.equal(
+    ctRem02?.imageUrl,
+    '/assets/aistudio/832913661_2602457276842609_7727801877299632772_n_dba68766.webp'
+  );
+  assert.equal(ctRem02?.secondaryImages?.length, 10);
+  assert.equal(Object.keys(ctRem02?.imageCaptions || {}).length, 11);
+
+  const ctRem03 = getCanopyProductById('CT-REM-2027-03');
+  assert.ok(ctRem03);
+  assert.equal(ctRem03?.numericPrice, 550000);
+  assert.equal(
+    ctRem03?.imageUrl,
+    '/assets/aistudio/935144996_2667010997053903_8455788800232964574_n_73ee3b16.webp'
+  );
+  assert.equal(ctRem03?.secondaryImages?.length, 8);
+  assert.equal(Object.keys(ctRem03?.imageCaptions || {}).length, 9);
+
+  const dgNt01 = getCanopyProductById('DG-NT-2027-01');
+  assert.ok(dgNt01);
+  assert.equal(dgNt01?.numericPrice, 1850000);
+  assert.equal(
+    dgNt01?.imageUrl,
+    '/assets/aistudio/916149584_2655933174828352_1494451808136905988_n_863cc740.webp'
+  );
+  assert.equal(dgNt01?.secondaryImages?.length, 3);
+  assert.equal(Object.keys(dgNt01?.imageCaptions || {}).length, 4);
+
+  const dkdNt01 = getCanopyProductById('DKD-NT-01');
+  assert.ok(dkdNt01);
+  assert.equal(dkdNt01?.numericPrice, 11260000);
+  assert.equal(
+    dkdNt01?.imageUrl,
+    '/assets/aistudio/DKD_NT_2027_01_bang_gia_nem_cao_su_kymdan_deluxe_hd.webp'
+  );
+  assert.equal(dkdNt01?.secondaryImages?.length, 1);
+
+  const dshNt01 = getCanopyProductById('DSH-NT-01');
+  assert.ok(dshNt01);
+  assert.equal(dshNt01?.numericPrice, 2380000);
+  assert.equal(
+    dshNt01?.imageUrl,
+    '/assets/aistudio/DSH_NT_2027_01_bang_gia_dem_song_hong_back_essential_sieu_nay_hd.webp'
+  );
+
+  const devNt01 = getCanopyProductById('DEV-NT-01');
+  assert.ok(devNt01);
+  assert.equal(devNt01?.numericPrice, 2890000);
+  assert.equal(
+    devNt01?.imageUrl,
+    '/assets/aistudio/DEV_NT_2027_01_bang_gia_dem_everon_artemis_ceramic_hd.webp'
+  );
+
+  const dvkNt01 = getCanopyProductById('DVK-NT-01');
+  assert.ok(dvkNt01);
+  assert.equal(dvkNt01?.numericPrice, 1650000);
+  assert.equal(
+    dvkNt01?.imageUrl,
+    '/assets/aistudio/DVK_NT_2027_01_bang_gia_dem_vikosan_bong_ep_nano_lo_xo_hd.webp'
+  );
 
   const remNt01 = getCanopyProductById('REM-NT-01');
   assert.ok(remNt01);
@@ -409,10 +482,18 @@ test('All annotated products have market price tiers, visual annotations, specs,
   assert.equal(videoVongXep?.mediaType, 'video');
   assert.equal(videoVongXep?.numericPrice, 550000);
 
-  // Verify the 2 new Rèm Ngọc Tuyến 2026-2027 posts (REM-NT-01, REM-NT-02) + 2 Tet 2027 Luc Bat posts + 3 Smart Interior Tuyến Hoa posts are at the very top
+  // Verify the 4 newest real project posts (CT-REM-2027-01, CT-REM-2027-02, CT-REM-2027-03, DG-NT-2027-01) + 4 Mattress Brand posts + 2 Rèm Ngọc Tuyến posts are at the very top
   assert.deepEqual(
-    ANNOTATED_PRODUCT_POSTS.slice(0, 24).map((p) => p.code),
+    ANNOTATED_PRODUCT_POSTS.slice(0, 32).map((p) => p.code),
     [
+      'CT-REM-2027-01',
+      'CT-REM-2027-02',
+      'CT-REM-2027-03',
+      'DG-NT-2027-01',
+      'DKD-NT-01',
+      'DSH-NT-01',
+      'DEV-NT-01',
+      'DVK-NT-01',
       'REM-NT-01',
       'REM-NT-02',
       'TET-2027-01',
@@ -541,7 +622,7 @@ test('All annotated products have market price tiers, visual annotations, specs,
   }
 
   const projectItems = filterAnnotatedProducts('cong-trinh-video');
-  assert.equal(projectItems.length, 38);
+  assert.equal(projectItems.length, 41);
   for (const item of projectItems) {
     assert.ok(item.marketPriceTiers.length >= 3);
   }

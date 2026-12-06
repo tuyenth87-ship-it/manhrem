@@ -65,10 +65,35 @@ export interface DeduplicatedImageGroup {
 }
 
 export const DEDUPLICATION_SUMMARY = {
-  totalUploaded: 488,
-  totalRemovedDuplicates: 67,
-  totalUniquePublished: 421,
+  totalUploaded: 540,
+  totalRemovedDuplicates: 76,
+  totalUniquePublished: 464,
   groups: [
+    {
+      id: 'dup-lo-47-anh-cong-trinh-rem-2-lop-am-tran-truong-hoc-dem-ghe-go-2027',
+      groupTitle: 'Lô 47 Ảnh Công Trình Thực Tế Vừa Tải Lên (Đã Lọc 09 Bản Sao MD5 & Chuyển Đổi 38 Ảnh Chuẩn WebP): Rèm Vải 2 Lớp Âm Trần Biệt Thự Luxury · Rèm Sảnh Lớn & Phòng Ngủ Master · Rèm Ore Gia Đình & Trường Học · Bộ Đệm Ghế Gỗ May Đo Theo Yêu Cầu (CT-REM-2027-01, CT-REM-2027-02, CT-REM-2027-03 & DG-NT-2027-01)',
+      keptImage: '936734911_2670401270048209_4812994824941129673_n_806d8567.webp',
+      removedCount: 9,
+      removedExamples: [
+        'Kiểm định mã băm MD5 trên toàn bộ 47 file ảnh vừa tải lên: Lọc bỏ chính xác 09 file nhân bản trùng 100% nội dung (__1__, __2__, __3__ của các mã ảnh 902103568, 936734911, 933563250, 938169651, 937601512 và 937258191), giữ lại trọn vẹn 38 bức ảnh công trình độc bản và tối ưu toàn bộ sang định dạng .webp siêu nhẹ.',
+        'Quy hoạch Bài Đăng Số 1 Đầu Trang (Mã CT-REM-2027-01 – 14 Ảnh Công Trình): Anh Tuyến trực tiếp thi công hệ Rèm Vải 2 Lớp Âm Trần Thạch Cao & Trần Gương Đen Bóng cho phòng khách biệt thự Luxury (Tông Nâu Be Taupe, Ghi Than Đậm sau sofa da góc chữ L, Vàng Đồng Trà Sữa và Xanh Than Đậm).',
+        'Quy hoạch Bài Đăng Số 2 Đầu Trang (Mã CT-REM-2027-02 – 11 Ảnh Công Trình): Bàn giao hệ Rèm Vải 2 Lớp Âm Trần Đại Sảnh Biệt Thự Mặt Tiền Lớn, Giải pháp 2 trong 1 (Rèm Cầu Vồng + Rèm Vải Âm Trần) phòng ngủ Master ốp gỗ, Rèm Voan Lụa Trắng kịch sàn, Rèm Sóng Âm Nâu Cafe & Rèm Sáo Nhôm Văn Phòng.',
+        'Quy hoạch Bài Đăng Số 3 & Số 4 Đầu Trang (Mã CT-REM-2027-03 – 09 Ảnh & Mã DG-NT-2027-01 – 04 Ảnh): Thi công Rèm Vải Ore Đục Lỗ màu Xanh Cổ Vịt · Ghi Xám cho phòng khách gia đình & Rèm Công Trình Trường Học (Xanh Dương · Vàng Kim Ánh Đồng) + May đo Đệm Ghế Gỗ Gụ Đỏ Đô Thêu Chữ Thọ Vàng Kim & Đệm Sofa Gỗ Hiện Đại Nâu Socola.',
+      ],
+      reason: 'Viết chú thích kỹ thuật – kiến trúc chi tiết cho từng bức ảnh trong 38 ảnh công trình thực tế vừa tải lên, niêm yết bảng giá minh bạch và đăng thành 04 chuyên đề nổi bật ngay đầu trang web Ngọc Tuyến – Tuyến Hoa.',
+    },
+    {
+      id: 'dup-lo-5-anh-dem-song-hong-everon-kymdan-vikosan-2027',
+      groupTitle: 'Chuyên Đề 4 Thương Hiệu Đệm Chính Hãng 2026–2027 (Đã Xóa Watermark Đơn Vị Khác & Chỉnh Sửa 05 Bảng Giá HD WebP): Sông Hồng · Everon · Kymdan · Vikosan (DKD-NT-01, DSH-NT-01, DEV-NT-01 & DVK-NT-01)',
+      keptImage: 'DKD_NT_2027_01_bang_gia_nem_cao_su_kymdan_deluxe_hd.webp',
+      removedCount: 0,
+      removedExamples: [
+        'Xử lý hậu kỳ xóa sạch toàn bộ logo/watermark bên thứ ba ở góc trên bên phải các ảnh đệm Sông Hồng, Everon, Nano Kháng Khuẩn và đóng dấu huy hiệu chính thức "ĐẠI LÝ CẤP 1 TUYẾN HOA · 0344.727.528".',
+        'Thiết kế & chuẩn hóa 02 Bảng Giá & Mặt Cắt Kỹ Thuật HD WebP cho Nệm Cao Su 100% Thiên Nhiên Kymdan Deluxe & Kymdan Massage cấu trúc lỗ vuông tổ ong – Bảo hành 15 năm (Mã bài DKD-NT-01: 11.260.000đ – 26.850.000đ).',
+        'Thiết kế & chuẩn hóa 03 Bảng Giá Tổng Hợp HD WebP cho Đệm Sông Hồng Back Essential Thế Hệ 4 & Siêu Nảy Fiber (Mã DSH-NT-01: 2.380.000đ – 7.950.000đ), Đệm Bông Ép Hàn Quốc Everon Artemis Bông Advansa Đức & Everon Ceramic (Mã DEV-NT-01: 2.890.000đ – 7.150.000đ) và Đệm Vikosan Bông Ép Nano Gấp 3 · M2 Ecolife · Lò Xo Túi 3 Sao – 5 Sao – VIP D\'luxe (Mã DVK-NT-01: 1.650.000đ – 8.990.000đ).',
+      ],
+      reason: 'Tìm kiếm thông số & mẫu đệm mới nhất của 4 thương hiệu Sông Hồng, Everon, Kymdan và Vikosan, chỉnh sửa hậu kỳ làm sạch ảnh, đóng khung bảng giá chuẩn HD WebP của Đại lý Cấp 1 Ngọc Tuyến – Tuyến Hoa và đưa cả 4 bài đăng lên đầu website.',
+    },
     {
       id: 'dup-lo-7-anh-rem-ngoc-tuyen-internet-2027',
       groupTitle: 'Chuyên Đề Rèm Cửa Ngọc Tuyến 2026–2027: Tổng Hợp Nghiên Cứu Xu Hướng Rèm Kiến Trúc Quốc Tế & Bộ 07 Ảnh Rèm Cao Cấp Tải Về Tối Ưu WebP (REM-NT-01 & REM-NT-02)',
@@ -752,6 +777,965 @@ export const LINKED_AISTUDIO_APP_URL =
   'https://aistudio.google.com/apps/82df7f01-224f-40b4-a83c-01f40a7ff41b?showPreview=true&showAssistant=true';
 
 export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
+  // ===========================================================================
+  // 000-NEWEST-38-REAL-PROJECT-PHOTOS-2027. CHUYÊN ĐỀ 38 ẢNH CÔNG TRÌNH THỰC TẾ VỪA TẢI LÊN (ĐÃ LỌC 09 BẢN SAO MD5 & TỐI ƯU WEBP):
+  //   1. CT-REM-2027-01 (14 ẢNH): THI CÔNG HỆ RÈM VẢI 2 LỚP ÂM TRẦN BIỆT THỰ & PHÒNG KHÁCH LUXURY (TRẦN GƯƠNG ĐEN, SOFA DA GÓC CHỮ L, TÔNG NÂU BE TAUPE · GHI THAN · VÀNG ĐỒNG TRÀ SỮA)
+  //   2. CT-REM-2027-02 (11 ẢNH): BÀN GIAO RÈM ĐẠI SẢNH BIỆT THỰ MẶT TIỀN LỚN, RÈM PHÒNG NGỦ MASTER 2 TRONG 1 (CẦU VỒNG + VẢI ÂM TRẦN), VOAN LỤA TRẮNG & RÈM SÁO NHÔM VĂN PHÒNG
+  //   3. CT-REM-2027-03 (09 ẢNH): THI CÔNG RÈM VẢI ORE ĐỤC LỖ PHÒNG KHÁCH GIA ĐÌNH (XANH CỔ VỊT · GHI XÁM) & RÈM CÔNG TRÌNH TRƯỜNG HỌC – HỘI TRƯỜNG (XANH DƯƠNG · VÀNG KIM ÁNH ĐỒNG)
+  //   4. DG-NT-2027-01 (04 ẢNH): MAY ĐO ĐỆM GHẾ GỖ GỤ ĐỎ ĐÔ THÊU CHỮ THỌ VÀNG KIM & BỘ ĐỆM SOFA GỖ TỰ NHIÊN NÂU SOCOLA THEO KÍCH THƯỚC YÊU CẦU
+  // ===========================================================================
+  {
+    id: 'cong-trinh-rem-vai-2-lop-am-tran-biet-thu-phong-khach-luxury-ngoc-tuyen-2027',
+    code: 'CT-REM-2027-01',
+    category: 'cong-trinh-video',
+    categoryName: 'Rèm · Bạt · Showroom',
+    title:
+      '[Công Trình Thực Tế Biệt Thự & Phòng Khách Luxury] Anh Tuyến Trực Tiếp Thi Công Hệ Rèm Vải 2 Lớp Âm Trần Thạch Cao & Trần Gương Đen Bóng (Tông Nâu Be Taupe · Ghi Than · Vàng Đồng Trà Sữa)',
+    shortTitle: 'Công Trình Rèm Vải 2 Lớp Âm Trần Biệt Thự & Phòng Khách Luxury (14 Ảnh Thực Tế)',
+    priceDisplay: '600.000đ – 850.000đ / m ngang',
+    marketPriceRange: '950.000đ – 1.350.000đ / m ngang',
+    marketPriceNote:
+      'Đơn giá xuất xưởng trọn gói theo mét ngang cửa hoàn thiện (đã bao gồm vải rèm dệt 3 lớp cản sáng, độ chun sóng 2,5–2,7 lần, thanh ray nhôm hợp kim âm trần siêu êm, phụ kiện tay vén & công thợ lắp đặt tận nơi).',
+    marketPriceTiers: [
+      {
+        sizeOrOption: 'Rèm Vải 1 Lớp Âm Trần Sóng Âm / Chiết Ly (Cản nắng 95% – 100%)',
+        marketPrice: '750.000đ – 900.000đ / m ngang',
+        storePrice: '600.000đ / m ngang',
+        note: 'Bao gồm vải gấm/bố dệt 3 lớp sợi đen chống tia UV, thanh ray bi trượt tiêu âm & công lắp đặt',
+      },
+      {
+        sizeOrOption: 'Hệ Rèm Vải 2 Lớp Âm Trần Thạch Cao & Trần Gương (1 Lớp Vải Chính + 1 Lớp Voan Lụa Trắng)',
+        marketPrice: '1.150.000đ – 1.350.000đ / m ngang',
+        storePrice: '850.000đ / m ngang',
+        note: 'Chuẩn biệt thự & phòng khách Luxury: 02 hệ ray âm trần song song ôm góc chữ L, voan lụa xuyên sáng dệt gân chìm',
+      },
+      {
+        sizeOrOption: 'Nâng Cấp Ray Động Cơ Rèm Tự Động Smart Home (Điều Khiển Remote / Giọng Nói / Điện Thoại)',
+        marketPrice: '3.200.000đ – 4.800.000đ / bộ động cơ',
+        storePrice: '2.350.000đ – 3.450.000đ / bộ',
+        note: 'Tích hợp hoàn hảo vào hộc rèm âm trần góc chữ L, kéo tay nhẹ tự chạy khi mất điện, bảo hành động cơ 5 năm',
+      },
+    ],
+    numericPrice: 850000,
+    unitLabel: '1 mét ngang hoàn thiện (Hệ 2 lớp âm trần)',
+    standardDimensions:
+      'May đo kịch trần – sát sàn (chiều cao 2,75m – 3,60m), hộc rèm thạch cao chuẩn Rộng 18–22cm × Sâu 15cm, ôm khít góc chữ L phòng khách lớn',
+    mediaType: 'image',
+    imageUrl:
+      '/assets/aistudio/936734911_2670401270048209_4812994824941129673_n_806d8567.webp',
+    secondaryImages: [
+      '/assets/aistudio/933563250_2670401246714878_2061170761604509950_n_b1abe64a.webp',
+      '/assets/aistudio/937601512_2672720939816242_6073684973415814280_n_2d9a32ae.webp',
+      '/assets/aistudio/938169651_2672720906482912_2593412028403860676_n_bdef29bd.webp',
+      '/assets/aistudio/937258191_2672720916482911_3918288286257018275_n_202b5d03.webp',
+      '/assets/aistudio/923806002_2658144574607212_2005322929998410944_n_bec44bec.webp',
+      '/assets/aistudio/924748467_2658144541273882_9113306512996867381_n_62729f7e.webp',
+      '/assets/aistudio/927852696_2658144584607211_5005951657927452918_n_c6414b13.webp',
+      '/assets/aistudio/925275949_2658144547940548_741090833647696954_n_015738ea.webp',
+      '/assets/aistudio/829332304_2599307513824252_7242552942339072233_n_ba10a77d.webp',
+      '/assets/aistudio/828627602_2599307487157588_6597174282361818936_n_0f6a6694.webp',
+      '/assets/aistudio/829672185_2599307493824254_1317380134321266520_n_27890dc9.webp',
+      '/assets/aistudio/935654275_2663580917396911_4663780902034995970_n_aa919627.webp',
+      '/assets/aistudio/888260762_2637406743347662_4548424418196841893_n_d0b37ff0.webp',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/936734911_2670401270048209_4812994824941129673_n_806d8567.webp': {
+        badge: 'Ảnh 01/14 · Anh Tuyến Trực Tiếp Căn Chỉnh Rèm Phòng Khách Trần Gương Đen',
+        caption:
+          'Anh Tuyến (mặc áo đồng phục xanh cổ vịt thương hiệu Ngọc Tuyến) trực tiếp kiểm tra và vuốt từng múi sóng rèm vải 2 lớp âm trần màu Nâu Be Taupe kết hợp voan lụa trắng tại phòng khách Luxury ốp tường đá tự nhiên & trần gương đen bóng phản chiếu sang trọng.',
+      },
+      '/assets/aistudio/933563250_2670401246714878_2061170761604509950_n_b1abe64a.webp': {
+        badge: 'Ảnh 02/14 · Toàn Cảnh Phòng Khách Luxury Trần Gương Đen & Bàn Trà Marble',
+        caption:
+          'Toàn cảnh không gian phòng khách Luxury sau khi hoàn thiện hệ rèm vải 2 lớp âm trần màu Nâu Be Taupe + voan lụa trắng: Sóng rèm đổ thẳng tắp từ khe trần gương đen xuống sát mặt sàn, tôn vinh bộ sofa da đen và bàn trà mặt đá Marble trắng vân mây.',
+      },
+      '/assets/aistudio/937601512_2672720939816242_6073684973415814280_n_2d9a32ae.webp': {
+        badge: 'Ảnh 03/14 · Rèm 2 Lớp Âm Trần Ghi Than Đậm Sau Sofa Da Góc Chữ L (Góc 1)',
+        caption:
+          'Hệ rèm vải 2 lớp âm trần thạch cao tông màu Ghi Than Đậm (Charcoal Grey) phối voan trắng mịn lắp đặt ngay phía sau bộ sofa da góc chữ L màu xám hiện đại, giúp lọc ánh sáng dịu nhẹ mà vẫn giữ trọn vẻ bề thế cho phòng khách.',
+      },
+      '/assets/aistudio/938169651_2672720906482912_2593412028403860676_n_bdef29bd.webp': {
+        badge: 'Ảnh 04/14 · Rèm 2 Lớp Âm Trần Ghi Than Dưới Trần Thạch Cao Đèn Hắt (Góc 2)',
+        caption:
+          'Góc nhìn toàn diện hệ rèm vải 2 lớp âm trần màu Ghi Than Đậm dưới trần thạch cao giật cấp có đèn LED hắt sáng và quạt trần cánh lá cọ nhiệt đới – toàn bộ phần đầu rèm được giấu kín tinh tế bên trong hộp rèm.',
+      },
+      '/assets/aistudio/937258191_2672720916482911_3918288286257018275_n_202b5d03.webp': {
+        badge: 'Ảnh 05/14 · Đại Cảnh Hệ Rèm 2 Lớp Ôm Trọn Góc Chữ L Phòng Khách (Góc 3)',
+        caption:
+          'Đại cảnh 2 vách cửa kính lớn góc chữ L được bao phủ bởi hệ rèm vải 2 lớp âm trần màu Ghi Than Đậm + voan trắng của Xưởng Rèm Ngọc Tuyến – Tuyến Hoa, tạo nên phông nền kiến trúc liền mạch và cách nhiệt tuyệt đối.',
+      },
+      '/assets/aistudio/923806002_2658144574607212_2005322929998410944_n_bec44bec.webp': {
+        badge: 'Ảnh 06/14 · Nghiệm Thu Rèm 2 Lớp Âm Trần Màu Vàng Đồng Trà Sữa (Góc 1)',
+        caption:
+          'Kỹ thuật viên Ngọc Tuyến trực tiếp kiểm tra độ rủ sóng của hệ rèm vải 2 lớp âm trần màu Vàng Đồng Trà Sữa (Champagne Milk Tea) phối voan trắng dưới ánh đèn LED hắt trần ấm áp.',
+      },
+      '/assets/aistudio/924748467_2658144541273882_9113306512996867381_n_62729f7e.webp': {
+        badge: 'Ảnh 07/14 · Căn Chỉnh Lớp Voan Lụa Trắng Góc Chữ L (Góc 2)',
+        caption:
+          'Kỹ thuật viên tỉ mỉ vuốt chỉnh lớp voan lụa trắng mịn ở điểm giao cắt góc chữ L của hệ rèm 2 lớp âm trần màu Vàng Đồng Trà Sữa, đảm bảo 2 cánh rèm khép kín khít không lọt khe sáng.',
+      },
+      '/assets/aistudio/927852696_2658144584607211_5005951657927452918_n_c6414b13.webp': {
+        badge: 'Ảnh 08/14 · Hoàn Thiện Hệ Rèm 2 Lớp Góc Chữ L Vàng Đồng Trà Sữa (Góc 3)',
+        caption:
+          'Cận cảnh góc chữ L sau khi hoàn thiện: Sắc vải Vàng Đồng Trà Sữa bóng mượt đồng điệu tuyệt đối với bộ công tắc mặt viền vàng kim và ánh đèn hắt khe trần thạch cao.',
+      },
+      '/assets/aistudio/925275949_2658144547940548_741090833647696954_n_015738ea.webp': {
+        badge: 'Ảnh 09/14 · Kiểm Tra Độ Cản Sáng & Độ Cách Sàn Chuẩn 1,5cm (Góc 4)',
+        caption:
+          'Chân rèm được may gấu chì nặng chuẩn kỹ thuật, cách mặt sàn gạch bóng kính đúng 1,5cm để sóng rèm luôn suôn thẳng đứng mà không bị quệt bẩn khi lau nhà.',
+      },
+      '/assets/aistudio/829332304_2599307513824252_7242552942339072233_n_ba10a77d.webp': {
+        badge: 'Ảnh 10/14 · Anh Tuyến Đứng Thang Lắp Đặt Rèm 2 Lớp Phòng Khách Lớn (Góc 1)',
+        caption:
+          'Anh Tuyến trực tiếp đứng thang chữ A thi công hệ ray nhôm âm trần và treo bộ rèm vải 2 lớp góc chữ L tại phòng khách rộng có quạt trần đèn chùm pha lê và kệ tivi gỗ tự nhiên.',
+      },
+      '/assets/aistudio/828627602_2599307487157588_6597174282361818936_n_0f6a6694.webp': {
+        badge: 'Ảnh 11/14 · Toàn Cảnh Phòng Khách Lớn Sau Khi Lắp Xong Rèm Góc Chữ L (Góc 2)',
+        caption:
+          'Toàn cảnh phòng khách gia đình sau khi hoàn thiện hệ rèm vải 2 lớp âm trần góc chữ L màu Ghi Xám Than phối voan trắng dệt chìm – che phủ đồng bộ cả cửa chính lẫn cửa sổ hông.',
+      },
+      '/assets/aistudio/829672185_2599307493824254_1317380134321266520_n_27890dc9.webp': {
+        badge: 'Ảnh 12/14 · Cận Cảnh Rèm 2 Lớp Âm Trần Cửa Phụ Cạnh Tủ Lạnh & Kệ Gỗ (Góc 3)',
+        caption:
+          'Cận cảnh bộ rèm vải 2 lớp âm trần màu Ghi Xám Than + voan trắng kẻ sọc nhẹ được may đo vừa khít cho khung cửa bên cạnh tủ lạnh và tủ gỗ trưng bày.',
+      },
+      '/assets/aistudio/935654275_2663580917396911_4663780902034995970_n_aa919627.webp': {
+        badge: 'Ảnh 13/14 · Rèm 2 Lớp Âm Trần Xanh Than Đậm Phòng Khách Gạch Viền Chỉ Đen',
+        caption:
+          'Hệ rèm vải 2 lớp âm trần góc chữ L tông màu Xanh Than Đậm (Deep Navy Slate) kết hợp voan lụa trắng tinh khiết, nổi bật trên nền gạch bóng kính trắng chạy viền chỉ đen tân cổ điển.',
+      },
+      '/assets/aistudio/888260762_2637406743347662_4548424418196841893_n_d0b37ff0.webp': {
+        badge: 'Ảnh 14/14 · Mẫu Rèm 2 Lớp Âm Trần Ghi Xám Buộc Vén Cân Đối Chuẩn Mực',
+        caption:
+          'Bố cục đối xứng hoàn hảo của bộ rèm vải 2 lớp âm trần: Hai dải vải gấm ghi xám được ôm gọn bằng đai vén đồng màu hai bên, để lộ lớp voan trắng mịn màng lọc sáng giữa khung cửa sổ.',
+      },
+    },
+    highlightTag: '14 Ảnh Công Trình Thực Tế · Rèm 2 Lớp Âm Trần Luxury',
+    summary:
+      'Bộ hồ sơ 14 bức ảnh thực tế ghi lại quá trình Anh Tuyến và đội ngũ kỹ thuật viên Xưởng Rèm Ngọc Tuyến – Tuyến Hoa trực tiếp khảo sát, bắn ray âm trần và hấp sóng định hình hệ Rèm Vải 2 Lớp Âm Trần Thạch Cao & Trần Gương Đen Bóng tại các công trình biệt thự, nhà phố hiện đại.',
+    visualAnnotations: [
+      {
+        label: 'Hộc Rèm Âm Trần Giấu Đầu Rèm 100%',
+        detail:
+          'Toàn bộ thanh ray trượt nhôm hợp kim và cổ rèm được đặt ẩn sâu trong khe trần thạch cao hoặc trần gương đen bóng có đèn LED hắt, tạo hiệu ứng suối vải tuôn chảy liền mạch từ trần xuống sàn.',
+      },
+      {
+        label: 'Ôm Khít Góc Chữ L Không Lọt Sáng',
+        detail:
+          'Các phòng khách có 2 mặt kính giao nhau theo góc chữ L được bố trí hệ ray âm trần nối góc chuẩn xác, giúp rèm kéo khép kín tại góc tường mà không bị hở khe nắng.',
+      },
+      {
+        label: 'Vải Dệt 3 Lớp Cản Sáng 100% + Voan Lụa Xuyên Sáng',
+        detail:
+          'Lớp vải chính dệt sợi cản sáng đen ở giữa chống nắng nóng mùa hè tới 100%, kết hợp lớp voan lụa trắng giúp lấy sáng tự nhiên dịu mắt và bảo vệ sự riêng tư cho gia chủ.',
+      },
+      {
+        label: 'Anh Tuyến Trực Tiếp Thi Công & Nghiệm Thu Từng Nếp Sóng',
+        detail:
+          'Mỗi bộ rèm sau khi treo đều được Anh Tuyến trực tiếp vuốt chỉnh từng múi sóng theo tỷ lệ chun 2,5–2,7 lần và kiểm tra độ cách sàn chuẩn 1,5cm trước khi bàn giao.',
+      },
+    ],
+    specs: [
+      { label: 'Chủng loại', value: 'Hệ Rèm Vải 2 Lớp Âm Trần Thạch Cao / Trần Gương Đen (Vải chính + Voan lụa)' },
+      { label: 'Bảng màu thực tế', value: 'Nâu Be Taupe · Ghi Than Đậm · Vàng Đồng Trà Sữa · Xanh Than · Ghi Xám' },
+      { label: 'Tỷ lệ chun sóng', value: 'Chuẩn 2,5 – 2,7m vải ngang / 1m cửa giúp sóng rèm tròn sâu, đều tăm tắp' },
+      { label: 'Phụ kiện đi kèm', value: 'Thanh ray nhôm hợp kim sơn tĩnh điện tiêu âm, con chạy bi lăn, dải chì chân voan & tay vén' },
+      { label: 'Bảo hành & Dịch vụ', value: 'Bảo hành 5 năm phụ kiện & đường may · Miễn phí khảo sát, mang mẫu vải tận nhà' },
+    ],
+    articleParagraphs: [
+      'Trong kiến trúc biệt thự và nhà phố hiện đại giai đoạn 2026–2027, hệ Rèm Vải 2 Lớp Âm Trần (Double-Layer Recessed Ceiling Drapery) được xem là hạng mục hoàn thiện nội thất quan trọng bậc nhất tại phòng khách. Thay vì sử dụng thanh suốt lộ thiên kiểu cũ, việc giấu toàn bộ hệ thanh ray trượt vào bên trong hộc trần thạch cao hoặc khe trần gương đen bóng có đèn LED hắt sáng giúp trần nhà như cao rộng hơn và biến bộ rèm thành một mảng kiến trúc mềm mại, sang trọng.',
+      'Qua 14 bức ảnh chụp thực tế không qua chỉnh sửa kỹ xảo tại các công trình vừa bàn giao, quý khách có thể thấy rõ Anh Tuyến cùng đội ngũ thợ lành nghề của Xưởng Rèm Ngọc Tuyến – Tuyến Hoa trực tiếp đứng thang lắp đặt, căn chỉnh từng đường ray góc chữ L và vuốt từng nếp sóng rèm. Từ không gian phòng khách trần gương đen bóng ốp đá tự nhiên (phối màu Nâu Be Taupe), phòng khách sofa da góc chữ L (phối màu Ghi Than Đậm) cho tới không gian biệt thự ấm áp (phối màu Vàng Đồng Trà Sữa), mỗi bộ rèm đều được may đo chuẩn xác từng centimet.',
+      'Xưởng Rèm Ngọc Tuyến – Tuyến Hoa cam kết áp dụng đơn giá gốc tận xưởng không qua trung gian: chỉ 600.000đ/m ngang hoàn thiện đối với rèm vải 1 lớp và 850.000đ/m ngang hoàn thiện đối với hệ rèm vải 2 lớp âm trần cao cấp (đã bao gồm toàn bộ vải, voan, thanh ray nhôm hợp kim và công lắp đặt trọn gói tại Ứng Hòa, Hà Nội và các tỉnh lân cận).',
+    ],
+    facebookPostCopy: `🏛️ [14 ẢNH CÔNG TRÌNH THỰC TẾ] ANH TUYẾN TRỰC TIẾP THI CÔNG HỆ RÈM VẢI 2 LỚP ÂM TRẦN BIỆT THỰ & PHÒNG KHÁCH LUXURY 2026–2027
+✨ Đẹp chuẩn khách sạn 5 sao – Giấu kín 100% đầu rèm trong khe trần thạch cao & trần gương đen bóng!
+💰 GIÁ GỐC TẬN XƯỞNG NGỌC TUYẾN – TUYẾN HOA (Bao gồm vải + ray âm trần + phụ kiện + công lắp):
+👉 Rèm Vải 1 Lớp Cản Nắng 95%–100%: 600.000đ / mét ngang hoàn thiện
+👉 Hệ Rèm Vải 2 Lớp Âm Trần (1 Lớp Vải Chính + 1 Lớp Voan Lụa Trắng): 850.000đ / mét ngang hoàn thiện
+🔥 Điểm khác biệt làm nên uy tín của Xưởng Rèm Ngọc Tuyến – Tuyến Hoa:
+✅ Anh Tuyến trực tiếp mang quyển mẫu vải tới tận công trình đo đạc, tư vấn kích thước hộc thạch cao chuẩn (Rộng 18–22cm × Sâu 15cm) ngay từ khi đang làm trần.
+✅ Xử lý hoàn hảo các hệ cửa kính góc chữ L lớn, sóng rèm may tỷ lệ chun 2,5–2,7 lần suôn thẳng tắp từ trần xuống cách sàn đúng 1,5cm.
+✅ Bảng màu thời thượng nhất 2027: Nâu Be Taupe, Ghi Than Đậm (Charcoal), Vàng Đồng Trà Sữa, Xanh Than & Ghi Đá.
+📍 Showroom & Xưởng May: Chợ Cháy – Ứng Hòa – Hà Nội
+🌐 Website: https://tuyenhoa-weld.vercel.app/
+📞 Hotline / Zalo đặt lịch khảo sát miễn phí: 0344.727.528`,
+  },
+  {
+    id: 'ban-giao-rem-dai-sanh-biet-thu-phong-ngu-master-2-trong-1-voan-lua-sao-nhom-2027',
+    code: 'CT-REM-2027-02',
+    category: 'cong-trinh-video',
+    categoryName: 'Rèm · Bạt · Showroom',
+    title:
+      '[Bàn Giao Rèm Đại Sảnh Biệt Thự & Phòng Ngủ Master] Hệ Rèm 2 Lớp Âm Trần Mặt Tiền Lớn, Giải Pháp 2 Trong 1 (Cầu Vồng + Vải Âm Trần), Rèm Voan Lụa Trắng & Rèm Sáo Nhôm Văn Phòng',
+    shortTitle: 'Rèm Đại Sảnh Biệt Thự, Phòng Ngủ Master 2 Trong 1 & Sáo Nhôm (11 Ảnh Thực Tế)',
+    priceDisplay: '320.000đ/m² – 850.000đ/m ngang',
+    marketPriceRange: '480.000đ/m² – 1.350.000đ/m ngang',
+    marketPriceNote:
+      'Báo giá trực tiếp tại xưởng Ngọc Tuyến – Tuyến Hoa cho từng hạng mục cửa: từ hệ rèm vải 2 lớp đại sảnh biệt thự, rèm sóng âm phòng ngủ Master đến rèm cầu vồng Hàn Quốc và rèm sáo nhôm văn phòng.',
+    marketPriceTiers: [
+      {
+        sizeOrOption: 'Hệ Rèm Vải 2 Lớp Âm Trần Đại Sảnh Biệt Thự Mặt Tiền Lớn (Vải Gấm Ghi Đá + Voan Lụa Trắng)',
+        marketPrice: '1.150.000đ – 1.350.000đ / m ngang',
+        storePrice: '850.000đ / m ngang',
+        note: 'May đo khổ lớn kịch trần dưới đèn chùm pha lê, ray hợp kim chịu lực siêu bền',
+      },
+      {
+        sizeOrOption: 'Rèm Vải 1 Lớp Âm Trần Sóng Âm Phòng Ngủ Master (Nâu Cafe / Ghi Xám / Xanh Denim) & Rèm Voan Lụa Kịch Sàn',
+        marketPrice: '720.000đ – 880.000đ / m ngang',
+        storePrice: '550.000đ – 600.000đ / m ngang',
+        note: 'Cản sáng tuyệt đối 100% giúp ngủ sâu giấc, hoặc voan lụa trắng bồng bềnh lọc nắng phòng khách',
+      },
+      {
+        sizeOrOption: 'Rèm Cầu Vồng Hàn Quốc Pilano / Modero (520.000đ/m²) & Rèm Sáo Nhôm Lá Ngang Văn Phòng (320.000đ/m²)',
+        marketPrice: '450.000đ – 750.000đ / m²',
+        storePrice: '320.000đ – 520.000đ / m²',
+        note: 'Lắp lọt lòng gọn gàng trong khung cửa kính Xingfa hoặc kết hợp "2 trong 1" cùng rèm vải âm trần',
+      },
+    ],
+    numericPrice: 600000,
+    unitLabel: '1 mét ngang hoàn thiện (Rèm vải / Voan âm trần)',
+    standardDimensions:
+      'May đo theo từng ô cửa thực tế: Đại sảnh biệt thự rộng 4m–8m, cửa sổ phòng ngủ lọt lòng và vách kính văn phòng nhôm Xingfa',
+    mediaType: 'image',
+    imageUrl:
+      '/assets/aistudio/832913661_2602457276842609_7727801877299632772_n_dba68766.webp',
+    secondaryImages: [
+      '/assets/aistudio/833107006_2602457246842612_1094724217180788369_n_e27fcef3.webp',
+      '/assets/aistudio/832706210_2602457256842611_5257667260099759946_n_edb92176.webp',
+      '/assets/aistudio/935705597_2670401253381544_8745429772199600925_n_f520492f.webp',
+      '/assets/aistudio/902103568_2644472809307722_249574431226779199_n_8a1760b7.webp',
+      '/assets/aistudio/904379575_2645673552520981_8913165565346492538_n_13e9bbeb.webp',
+      '/assets/aistudio/910767577_2650075358747467_7206181854470111326_n_29fa213a.webp',
+      '/assets/aistudio/866165137_2631132793975057_8735937864531408299_n_13bccb3c.webp',
+      '/assets/aistudio/871688496_2631132830641720_8949117062905777102_n_7abc8a3f.webp',
+      '/assets/aistudio/881687948_2631132803975056_6731305730058727285_n_c3db60a7.webp',
+      '/assets/aistudio/875874663_2631132820641721_4405956858004223169_n_d11c6c94.webp',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/832913661_2602457276842609_7727801877299632772_n_dba68766.webp': {
+        badge: 'Ảnh 01/11 · Đại Sảnh Biệt Thự Mặt Tiền Lớn Lắp 02 Hệ Rèm 2 Lớp Âm Trần (Góc 1)',
+        caption:
+          'Toàn cảnh đại sảnh biệt thự có mặt tiền rộng với 2 khung cửa đại đồng bộ hệ rèm vải 2 lớp âm trần màu Ghi Đá phối voan lụa trắng dưới đèn chùm vòng tròn pha lê hiện đại.',
+      },
+      '/assets/aistudio/833107006_2602457246842612_1094724217180788369_n_e27fcef3.webp': {
+        badge: 'Ảnh 02/11 · Góc Nghiêng Hệ Rèm 2 Lớp Âm Trần Đại Sảnh Biệt Thự (Góc 2)',
+        caption:
+          'Góc nhìn nghiêng dọc theo mặt tiền đại sảnh biệt thự cho thấy sự đồng đều tuyệt đối của các múi sóng rèm âm trần và lớp voan trắng che nắng dịu nhẹ suốt chiều dài sảnh.',
+      },
+      '/assets/aistudio/832706210_2602457256842611_5257667260099759946_n_edb92176.webp': {
+        badge: 'Ảnh 03/11 · Chính Diện 01 Khung Cửa Lớn Đại Sảnh Biệt Thự (Góc 3)',
+        caption:
+          'Cận cảnh chính diện 01 bộ rèm vải 2 lớp âm trần tại đại sảnh: Hai bên vải gấm ghi đá được vén gọn thanh lịch, ở giữa là tấm voan lụa trắng nguyên khổ không nối dọc.',
+      },
+      '/assets/aistudio/935705597_2670401253381544_8745429772199600925_n_f520492f.webp': {
+        badge: 'Ảnh 04/11 · Anh Tuyến Lắp Giải Pháp "2 Trong 1": Rèm Cầu Vồng + Rèm Vải Âm Trần',
+        caption:
+          'Anh Tuyến trực tiếp thi công giải pháp "2 trong 1" đẳng cấp cho phòng ngủ Master ốp vách gỗ: Bên trong khung cửa sổ lắp Rèm Cầu Vồng Hàn Quốc lấy sáng linh hoạt ban ngày, bên ngoài lắp Rèm Vải Sóng Âm Âm Trần màu nâu ghi cản sáng 100% ban đêm.',
+      },
+      '/assets/aistudio/902103568_2644472809307722_249574431226779199_n_8a1760b7.webp': {
+        badge: 'Ảnh 05/11 · Hệ Rèm Voan Lụa Trắng Tinh Khiết Âm Trần Kịch Sàn Phòng Khách',
+        caption:
+          'Hệ rèm voan lụa trắng tinh khiết lắp âm trần kịch sàn giữa hai cửa phòng gỗ tự nhiên, mang lại vẻ đẹp thanh thoát, nhẹ nhàng như sương sớm và khuếch tán ánh sáng tự nhiên khắp phòng khách.',
+      },
+      '/assets/aistudio/904379575_2645673552520981_8913165565346492538_n_13e9bbeb.webp': {
+        badge: 'Ảnh 06/11 · Hệ Rèm Vải 1 Lớp Âm Trần Sóng Âm Màu Nâu Cafe Ôm Góc Chữ L',
+        caption:
+          'Hệ rèm vải 1 lớp âm trần may định hình sóng âm màu Nâu Cafe trầm ấm ôm trọn góc chữ L, cản nắng 100% và cách nhiệt tối ưu cho không gian phòng ngủ lớn.',
+      },
+      '/assets/aistudio/910767577_2650075358747467_7206181854470111326_n_29fa213a.webp': {
+        badge: 'Ảnh 07/11 · Rèm Vải Gấm 1 Lớp Màu Ghi Xám Định Hình Sóng Đều Tăm Tắp',
+        caption:
+          'Bộ rèm vải gấm 1 lớp màu Ghi Xám chạy trên thanh ray trượt hợp kim gắn sát trần với các múi sóng tròn đều tăm tắp từ đỉnh rèm xuống tận chân sàn.',
+      },
+      '/assets/aistudio/866165137_2631132793975057_8735937864531408299_n_13bccb3c.webp': {
+        badge: 'Ảnh 08/11 · Rèm Vải 1 Lớp Xanh Denim Phòng Ngủ Sàn Gỗ & Đệm Chần Gấm (Góc 1)',
+        caption:
+          'Không gian phòng ngủ lát sàn gỗ ấm cúng được lắp đặt bộ rèm vải 1 lớp màu Xanh Denim hiện đại đồng bộ cùng giường ngủ và đệm mặt chần gấm chính hãng cung cấp bởi Tuyến Hoa.',
+      },
+      '/assets/aistudio/871688496_2631132830641720_8949117062905777102_n_7abc8a3f.webp': {
+        badge: 'Ảnh 09/11 · Rèm Vải 1 Lớp Xanh Denim Che Kín Cửa Sổ Phòng Ngủ (Góc 2)',
+        caption:
+          'Khi kéo kín, bộ rèm vải Xanh Denim che phủ toàn bộ mảng tường cửa sổ phòng ngủ sàn gỗ, ngăn hoàn toàn ánh nắng gắt và giữ hơi mát điều hòa.',
+      },
+      '/assets/aistudio/881687948_2631132803975056_6731305730058727285_n_c3db60a7.webp': {
+        badge: 'Ảnh 10/11 · Rèm Cầu Vồng Hàn Quốc Pilano Xanh Ghi Đá Dưới Điều Hòa Nagakawa',
+        caption:
+          'Bộ Rèm Cầu Vồng Hàn Quốc chính hãng Pilano màu Xanh Ghi Đá lắp lọt lòng khung cửa sổ ngay dưới máy điều hòa Nagakawa – giải pháp tiết kiệm diện tích tuyệt vời cho phòng ngủ và phòng làm việc.',
+      },
+      '/assets/aistudio/875874663_2631132820641721_4405956858004223169_n_d11c6c94.webp': {
+        badge: 'Ảnh 11/11 · Rèm Sáo Nhôm Lá Ngang Ghi Bạc Lắp Lọt Lòng Khung Nhôm Xingfa',
+        caption:
+          'Bộ Rèm Sáo Nhôm lá ngang sơn tĩnh điện màu Ghi Bạc lắp lọt lòng khung cửa kính nhôm Xingfa tại văn phòng làm việc – dễ dàng xoay lật lá 180 độ để điều tiết ánh sáng và chống chói màn hình máy tính.',
+      },
+    },
+    highlightTag: '11 Ảnh Thực Tế · Đại Sảnh Biệt Thự & Phòng Ngủ Master 2 Trong 1',
+    summary:
+      'Tổng hợp 11 bức ảnh bàn giao thực tế các giải pháp rèm cửa chuyên biệt cho từng không gian: từ Hệ Rèm 2 Lớp Âm Trần Đại Sảnh Biệt Thự Mặt Tiền Lớn, Giải Pháp "2 Trong 1" (Rèm Cầu Vồng kết hợp Rèm Vải Âm Trần) cho Phòng Ngủ Master ốp gỗ, Rèm Voan Lụa Trắng kịch sàn đến Rèm Cầu Vồng Pilano và Rèm Sáo Nhôm Văn Phòng.',
+    visualAnnotations: [
+      {
+        label: 'Đại Sảnh Biệt Thự 2 Khung Cửa Lớn Đồng Bộ',
+        detail:
+          'Thi công liền mạch 2 hệ rèm vải 2 lớp âm trần cỡ đại cho mặt tiền phòng khách lớn, tạo sự bề thế và cân xứng với hệ đèn chùm vòng tròn pha lê.',
+      },
+      {
+        label: 'Giải Pháp "2 Trong 1" Độc Quyền Cho Phòng Ngủ Master',
+        detail:
+          'Kết hợp Rèm Cầu Vồng Hàn Quốc lọt lòng cửa sổ (điều chỉnh sáng gọn gàng ban ngày) cùng Rèm Vải Sóng Âm Âm Trần phủ ngoài (cản sáng 100% và cách âm ban đêm).',
+      },
+      {
+        label: 'Đa Dạng Chất Liệu Từ Voan Lụa Tới Cầu Vồng & Sáo Nhôm',
+        detail:
+          'Đáp ứng trọn gói mọi vị trí cửa trong ngôi nhà: Voan lụa trắng bồng bềnh cho phòng khách, vải gấm cản nắng cho phòng ngủ sàn gỗ, cầu vồng Pilano dưới điều hòa và sáo nhôm cho văn phòng.',
+      },
+    ],
+    specs: [
+      { label: 'Các dòng rèm thực tế', value: 'Rèm Vải 2 Lớp Đại Sảnh · Rèm 2 Trong 1 (Cầu Vồng + Vải) · Rèm Voan Lụa · Rèm Sáo Nhôm' },
+      { label: 'Thương hiệu & Phụ kiện', value: 'Vải gấm/bố Ngọc Tuyến · Rèm cầu vồng Pilano Hàn Quốc · Lá nhôm sơn tĩnh điện bản 25mm' },
+      { label: 'Khả năng cản sáng', value: 'Vải gấm/bố cản sáng 95%–100% · Cầu vồng điều sáng 2 lớp đan xen · Sáo nhôm xoay lật 180°' },
+      { label: 'Đơn giá niêm yết', value: 'Rèm sáo nhôm 320k/m² · Rèm cầu vồng 520k/m² · Rèm vải 1 lớp 600k/m · Rèm 2 lớp 850k/m' },
+      { label: 'Bảo hành chính hãng', value: 'Bảo hành 5 năm toàn bộ cơ cấu thanh ray, hộp máng cầu vồng & dây kéo chịu lực' },
+    ],
+    articleParagraphs: [
+      'Mỗi không gian trong ngôi nhà đều có đặc thù riêng về diện tích, hướng nắng và công năng sử dụng. Vì vậy, thay vì chỉ lắp một kiểu rèm duy nhất cho toàn bộ công trình, Xưởng Rèm Ngọc Tuyến – Tuyến Hoa luôn khảo sát kỹ lưỡng từng ô cửa để tư vấn giải pháp tối ưu nhất cả về thẩm mỹ lẫn chi phí cho gia chủ.',
+      'Tại khu vực đại sảnh biệt thự mặt tiền lớn có đèn chùm pha lê (Ảnh 01–03), hệ rèm vải 2 lớp âm trần màu Ghi Đá kết hợp voan lụa trắng mang lại sự uy nghi, sang trọng. Đặc biệt, tại phòng ngủ Master ốp gỗ cao cấp (Ảnh 04), Anh Tuyến đã trực tiếp thiết kế và lắp đặt cấu hình "2 trong 1": một bộ Rèm Cầu Vồng Hàn Quốc nằm gọn lọt lòng trong khung cửa sổ để lấy sáng thông minh vào ban ngày, kết hợp cùng bộ Rèm Vải Âm Trần Sóng Âm màu nâu ghi phủ bên ngoài để khóa kín 100% ánh sáng khi gia chủ nghỉ ngơi.',
+      'Đối với các ô cửa sổ lắp ngay dưới máy điều hòa hoặc cửa kính nhôm Xingfa tại phòng làm việc (Ảnh 10–11), Rèm Cầu Vồng Pilano Hàn Quốc (520.000đ/m²) và Rèm Sáo Nhôm Lá Ngang sơn tĩnh điện màu ghi bạc (320.000đ/m²) là lựa chọn hoàn hảo nhờ thiết kế gọn gàng, không chiếm diện tích sàn và dễ dàng lau vệ sinh.',
+    ],
+    facebookPostCopy: `🏡 [11 ẢNH BÀN GIAO THỰC TẾ] TỪ RÈM ĐẠI SẢNH BIỆT THỰ, PHÒNG NGỦ MASTER "2 TRONG 1" ĐẾN RÈM VOAN LỤA & SÁO NHÔM VĂN PHÒNG
+✨ Mỗi không gian một giải pháp may đo chuẩn mực – Thi công trực tiếp bởi Anh Tuyến & đội ngũ Xưởng Rèm Ngọc Tuyến – Tuyến Hoa!
+📋 BẢNG GIÁ GỐC TẬN XƯỞNG (Đã bao gồm phụ kiện & công lắp hoàn thiện):
+1️⃣ Hệ Rèm Vải 2 Lớp Âm Trần Đại Sảnh Biệt Thự: 850.000đ / m ngang
+2️⃣ Rèm Vải 1 Lớp Sóng Âm Phòng Ngủ (Nâu Cafe / Ghi Xám / Xanh Denim) & Rèm Voan Lụa Trắng Kịch Sàn: 550.000đ – 600.000đ / m ngang
+3️⃣ Rèm Cầu Vồng Hàn Quốc Pilano Lắp Lọt Lòng Cửa Sổ: 520.000đ / m²
+4️⃣ Rèm Sáo Nhôm Lá Ngang Văn Phòng (Xoay lật 180°): 320.000đ / m²
+💡 Đặc biệt: Giải pháp "2 Trong 1" (Kết hợp Rèm Cầu Vồng lọt lòng + Rèm Vải Âm Trần phủ ngoài) cho phòng ngủ Master ốp gỗ sang trọng bậc nhất!
+📍 Địa chỉ: Chợ Cháy – Ứng Hòa – Hà Nội
+🌐 Website: https://tuyenhoa-weld.vercel.app/
+📞 Hotline / Zalo tư vấn & đo đạc miễn phí: 0344.727.528`,
+  },
+  {
+    id: 'thi-cong-rem-vai-ore-duc-lo-gia-dinh-va-rem-cong-trinh-truong-hoc-ngoc-tuyen-2027',
+    code: 'CT-REM-2027-03',
+    category: 'cong-trinh-video',
+    categoryName: 'Rèm · Bạt · Showroom',
+    title:
+      '[Thi Công Rèm Vải Ore Đục Lỗ Gia Đình & Rèm Công Trình Trường Học] Rèm Vải Gấm Cản Nắng Xanh Cổ Vịt · Ghi Xám Phòng Khách & Rèm Lớp Học Xanh Dương – Vàng Kim Ánh Đồng',
+    shortTitle: 'Rèm Vải Ore Phòng Khách & Công Trình Trường Học (09 Ảnh Thực Tế)',
+    priceDisplay: '500.000đ – 600.000đ / m ngang',
+    marketPriceRange: '700.000đ – 850.000đ / m ngang',
+    marketPriceNote:
+      'Đơn giá trọn gói cả thanh suốt hợp kim nhôm sơn tĩnh điện (hoặc vân gỗ), vòng khuyên Ore nhựa nguyên sinh siêu bền, trụ đỡ, đầu vua và công thợ lắp đặt tận nơi. Chiết khấu ưu đãi đặc biệt cho công trình trường học, ủy ban, hội trường.',
+    marketPriceTiers: [
+      {
+        sizeOrOption: 'Rèm Vải Ore Đục Lỗ Phòng Khách & Phòng Ngủ Gia Đình (Màu Xanh Cổ Vịt / Ghi Xám Cản Nắng 100%)',
+        marketPrice: '750.000đ – 850.000đ / m ngang',
+        storePrice: '600.000đ / m ngang',
+        note: 'Vải gấm dày dệt 3 lớp cản sáng tuyệt đối, suốt nhôm vân gỗ hoặc trắng sứ cao cấp',
+      },
+      {
+        sizeOrOption: 'Rèm Vải Ore Công Trình Trường Học · Lớp Học · Phòng Hội Thảo (Màu Xanh Dương Đậm / Vàng Kim Ánh Đồng)',
+        marketPrice: '650.000đ – 750.000đ / m ngang',
+        storePrice: '500.000đ – 550.000đ / m ngang',
+        note: 'Giá ưu đãi dự án trường học: Chống chói bảng phấn & màn hình máy chiếu, giữ nhiệt điều hòa lớp học',
+      },
+      {
+        sizeOrOption: 'Hợp Đồng Thi Công Số Lượng Lớn Toàn Trường Học / Cơ Quan (> 30 mét ngang)',
+        marketPrice: '650.000đ / m ngang',
+        storePrice: 'Chiết khấu thêm 10% – 15%',
+        note: 'Đội thợ Ngọc Tuyến thi công nhanh gọn ngoài giờ học (cuối tuần), đầy đủ hóa đơn & bảo hành 5 năm',
+      },
+    ],
+    numericPrice: 550000,
+    unitLabel: '1 mét ngang hoàn thiện (Rèm vải Ore đục lỗ)',
+    standardDimensions:
+      'May đo theo kích thước cửa chính phòng khách (cao 2,6m–2,8m) và hệ dãy cửa sổ phòng học tiêu chuẩn trường học các cấp',
+    mediaType: 'image',
+    imageUrl:
+      '/assets/aistudio/935144996_2667010997053903_8455788800232964574_n_73ee3b16.webp',
+    secondaryImages: [
+      '/assets/aistudio/934330745_2667010990387237_8505670354327153121_n_4096439d.webp',
+      '/assets/aistudio/932371354_2667011023720567_4711678875232979188_n_59cbfc13.webp',
+      '/assets/aistudio/888260763_2637406750014328_5352336308211609739_n_a6a3e740.webp',
+      '/assets/aistudio/891703781_2637406766680993_1477742124691632580_n_2dfa2f2a.webp',
+      '/assets/aistudio/807901183_2582169292204741_3215224027096445252_n_385d7b98.webp',
+      '/assets/aistudio/801963451_2582169305538073_4321515521519247853_n_6653c669.webp',
+      '/assets/aistudio/811028726_2584598475295156_8382561811714303719_n_e258dd80.webp',
+      '/assets/aistudio/810659720_2584598468628490_7289108268115561639_n_f3968444.webp',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/935144996_2667010997053903_8455788800232964574_n_73ee3b16.webp': {
+        badge: 'Ảnh 01/09 · Rèm Vải Ore Đục Lỗ Màu Xanh Cổ Vịt Cửa Chính Phòng Khách (Góc 1)',
+        caption:
+          'Chính diện bộ rèm vải Ore đục lỗ màu Xanh Cổ Vịt (Peacock Blue) sang trọng treo trên thanh suốt vân gỗ cho cửa chính phòng khách – chất vải gấm dày dặn giúp sóng rèm đổ suôn thẳng tắp.',
+      },
+      '/assets/aistudio/934330745_2667010990387237_8505670354327153121_n_4096439d.webp': {
+        badge: 'Ảnh 02/09 · Cận Cảnh Sóng Rèm Ore Xanh Cổ Vịt Tròn Sâu Đều Đặn (Góc 2)',
+        caption:
+          'Góc chụp nghiêng tôn lên chiều sâu của từng múi sóng rèm Ore Xanh Cổ Vịt: cổ rèm may mếch nhựa cứng cáp kết hợp khuyên Ore cao cấp kéo trượt nhẹ nhàng trên thanh suốt.',
+      },
+      '/assets/aistudio/932371354_2667011023720567_4711678875232979188_n_59cbfc13.webp': {
+        badge: 'Ảnh 03/09 · Toàn Cảnh Rèm Vải Ore Xanh Cổ Vịt Dưới Trần Quạt 5 Cánh (Góc 3)',
+        caption:
+          'Toàn cảnh bộ rèm vải Ore màu Xanh Cổ Vịt trong phòng khách gia đình có quạt trần 5 cánh hiện đại, mang lại điểm nhấn màu sắc tươi mát và vượng khí cho ngôi nhà.',
+      },
+      '/assets/aistudio/888260763_2637406750014328_5352336308211609739_n_a6a3e740.webp': {
+        badge: 'Ảnh 04/09 · Rèm Vải Ore Màu Ghi Xám Phòng Khách Sàn Gỗ Dưới Điều Hòa Panasonic (Góc 1)',
+        caption:
+          'Bộ rèm vải Ore đục lỗ màu Ghi Xám trung tính lắp ngay dưới máy điều hòa Panasonic cho phòng khách lát sàn gỗ – cản nắng nóng 100% và chống thất thoát nhiệt điều hòa.',
+      },
+      '/assets/aistudio/891703781_2637406766680993_1477742124691632580_n_2dfa2f2a.webp': {
+        badge: 'Ảnh 05/09 · Phối Cảnh Rèm Vải Ore Ghi Xám Cùng Sofa Nệm Sáng Màu (Góc 2)',
+        caption:
+          'Phối cảnh hài hòa giữa bộ rèm vải Ore màu Ghi Xám, sàn gỗ ấm áp và bộ sofa nệm sáng màu trong phòng khách gia đình hiện đại.',
+      },
+      '/assets/aistudio/807901183_2582169292204741_3215224027096445252_n_385d7b98.webp': {
+        badge: 'Ảnh 06/09 · Công Trình Rèm Vải Ore Xanh Dương Đậm Cho Phòng Học Trường Học (Góc 1)',
+        caption:
+          'Hạng mục thi công đồng bộ hệ rèm vải Ore màu Xanh Dương Đậm (Royal Blue) cho dãy cửa sổ lớp học, giúp chống chói ánh nắng lên bảng viết và giữ không gian học tập mát mẻ.',
+      },
+      '/assets/aistudio/801963451_2582169305538073_4321515521519247853_n_6653c669.webp': {
+        badge: 'Ảnh 07/09 · Góc Nhìn Từ Bàn Giáo Viên Xuống Lớp Học Lắp Rèm Xanh Dương (Góc 2)',
+        caption:
+          'Góc nhìn từ bục giảng bàn giáo viên xuống phòng học: Các bộ rèm vải Ore Xanh Dương Đậm được may chuẩn kích thước cách mặt đất và bàn học sinh gọn gàng, bền bỉ khi sử dụng hàng ngày.',
+      },
+      '/assets/aistudio/811028726_2584598475295156_8382561811714303719_n_e258dd80.webp': {
+        badge: 'Ảnh 08/09 · Công Trình Rèm Vải Ore Màu Vàng Kim Ánh Đồng Phòng Học Có Điều Hòa (Góc 1)',
+        caption:
+          'Thi công hệ rèm vải Ore màu Vàng Kim Ánh Đồng trang trọng cho phòng học / phòng hội thảo trang bị điều hòa và bàn giáo viên phủ khăn đỏ.',
+      },
+      '/assets/aistudio/810659720_2584598468628490_7289108268115561639_n_f3968444.webp': {
+        badge: 'Ảnh 09/09 · Toàn Cảnh Hệ Rèm Vải Ore Vàng Kim Ánh Đồng Che Kín Cửa Sổ Lớp Học (Góc 2)',
+        caption:
+          'Toàn cảnh hệ rèm vải Ore màu Vàng Kim Ánh Đồng che kín các ô cửa sổ lớn của lớp học, tạo không gian trang nghiêm, ấm sáng và cản nhiệt hiệu quả suốt mùa hè.',
+      },
+    },
+    highlightTag: '09 Ảnh Thực Tế · Rèm Ore Gia Đình & Dự Án Trường Học',
+    summary:
+      'Chuyên đề 09 bức ảnh thực tế thi công dòng Rèm Vải Ore Đục Lỗ bền đẹp, dễ tháo giặt cho cả hai phân khúc: Phòng khách gia đình (màu Xanh Cổ Vịt & Ghi Xám cản nắng 100%) và Công trình phòng học Trường Học – Hội Trường (màu Xanh Dương Đậm & Vàng Kim Ánh Đồng chống chói bảng, giữ nhiệt điều hòa).',
+    visualAnnotations: [
+      {
+        label: 'Kiểu May Ore Đục Lỗ Sóng Tròn Sâu & Dễ Tháo Giặt',
+        detail:
+          'Thiết kế vòng khuyên Ore luồn trực tiếp qua thanh suốt hợp kim nhôm sơn tĩnh điện giúp thao tác kéo mở nhẹ nhàng, chịu lực giật tốt và cực kỳ thuận tiện khi tháo xuống vệ sinh định kỳ.',
+      },
+      {
+        label: 'Tông Xanh Cổ Vịt & Ghi Xám Sang Trọng Cho Phòng Khách',
+        detail:
+          'Hai gam màu bán chạy nhất cho nhà phố và nhà vườn có trần tường sáng màu hoặc sàn gỗ, giúp không gian phòng khách có chiều sâu và mát mắt ngay khi bước vào.',
+      },
+      {
+        label: 'Năng Lực Thi Công Trọn Gói Công Trình Trường Học & Cơ Quan',
+        detail:
+          'Xưởng may quy mô lớn đáp ứng tiến độ hàng chục phòng học chỉ trong 2–3 ngày cuối tuần với mức giá chiết khấu dự án đặc biệt cho nhà trường và hội phụ huynh.',
+      },
+    ],
+    specs: [
+      { label: 'Kiểu may & Phụ kiện', value: 'May đục lỗ khuyên Ore nhựa nguyên sinh + Mếch cổ rèm bản 10cm + Suốt nhôm hợp kim Ø32mm' },
+      { label: 'Màu sắc gia đình', value: 'Xanh Cổ Vịt (Peacock Blue) · Ghi Xám Hiện Đại (Modern Grey)' },
+      { label: 'Màu sắc trường học', value: 'Xanh Dương Đậm (Chống chói bảng phấn) · Vàng Kim Ánh Đồng (Khánh tiết / Hội trường)' },
+      { label: 'Đơn giá hoàn thiện', value: '500.000đ – 600.000đ / mét ngang cửa (Bao gồm vải + suốt + trụ đỡ + công lắp đặt)' },
+      { label: 'Chính sách bảo hành', value: 'Bảo hành 5 năm thanh suốt, trụ đỡ & khuyên Ore không bong tróc' },
+    ],
+    articleParagraphs: [
+      'Bên cạnh hệ rèm âm trần thạch cao, dòng Rèm Vải Ore Đục Lỗ treo trên thanh suốt hợp kim nhôm vẫn luôn giữ vững vị thế là lựa chọn quốc dân nhờ độ bền cơ học vượt trội, sóng rèm tròn sâu và khả năng lắp đặt linh hoạt trên mọi bề mặt tường gạch ngay cả khi trần nhà không làm hộc thạch cao.',
+      'Tại các công trình nhà ở gia đình (Ảnh 01–05), Xưởng Rèm Ngọc Tuyến – Tuyến Hoa sử dụng chất vải gấm dệt 3 lớp dày dặn với hai gam màu thời thượng là Xanh Cổ Vịt (Peacock Blue) và Ghi Xám trung tính, phối cùng thanh suốt nhôm vân gỗ hoặc trắng sứ giúp phòng khách luôn mát mẻ và sang trọng.',
+      'Đặc biệt, Xưởng Rèm Ngọc Tuyến tự hào là đối tác trực tiếp may đo và lắp đặt rèm cửa cho hàng loạt phòng học, trường học và hội trường trên địa bàn (Ảnh 06–09). Các mẫu rèm lớp học màu Xanh Dương Đậm và Vàng Kim Ánh Đồng giúp cản nắng gắt chiếu vào bàn học sinh, chống lóa bảng phấn, màn hình tivi/máy chiếu và giữ hơi lạnh điều hòa hiệu quả với mức giá gốc tận xưởng ưu đãi nhất.',
+    ],
+    facebookPostCopy: `🏫 [09 ẢNH THI CÔNG THỰC TẾ] RÈM VẢI ORE ĐỤC LỖ PHÒNG KHÁCH GIA ĐÌNH & CÔNG TRÌNH PHÒNG HỌC TRƯỜNG HỌC – XƯỞNG RÈM NGỌC TUYẾN
+✨ Sóng rèm tròn sâu – Kéo trượt siêu êm – Cản nắng nóng 100% & giữ nhiệt điều hòa!
+💰 BÁO GIÁ TRỌN GÓI TẬN XƯỞNG (Đã bao gồm vải + thanh suốt nhôm Ø32 + khuyên Ore + công lắp):
+👉 Rèm Vải Ore Phòng Khách & Phòng Ngủ Gia Đình (Màu Xanh Cổ Vịt / Ghi Xám): 600.000đ / m ngang
+👉 Rèm Vải Ore Công Trình Trường Học · Lớp Học · Hội Trường (Màu Xanh Dương Đậm / Vàng Kim Ánh Đồng): 500.000đ – 550.000đ / m ngang (Ưu đãi chiết khấu thêm cho số lượng lớn toàn trường!)
+✅ Thi công nhanh gọn vào ngày nghỉ cuối tuần để không ảnh hưởng giờ học của các em học sinh.
+✅ Bảo hành 5 năm toàn bộ thanh suốt, trụ đỡ và phụ kiện khuyên Ore.
+📍 Xưởng May & Showroom: Chợ Cháy – Ứng Hòa – Hà Nội
+🌐 Website: https://tuyenhoa-weld.vercel.app/
+📞 Hotline / Zalo liên hệ báo giá công trình & gia đình: 0344.727.528`,
+  },
+  {
+    id: 'may-do-dem-ghe-go-phong-khach-goi-tua-theu-chu-tho-sofa-go-ngoc-tuyen-2027',
+    code: 'DG-NT-2027-01',
+    category: 'man-khung-1tr',
+    categoryName: 'Đệm · Chăn Ga · Màn Khung',
+    title:
+      '[May Đo Đệm Ghế Gỗ Phòng Khách & Gối Tựa Thêu Chữ Thọ Theo Yêu Cầu] Bộ Đệm Ghế Gỗ Gụ Đỏ Đô Thêu Chữ Thọ Vàng Kim & Bộ Đệm Sofa Gỗ Hiện Đại Nâu Socola Cao Cấp',
+    shortTitle: 'May Đo Đệm Ghế Gỗ & Gối Tựa Thêu Chữ Thọ Theo Yêu Cầu (04 Ảnh Thực Tế)',
+    priceDisplay: '1.850.000đ – 3.450.000đ / bộ',
+    marketPriceRange: '2.650.000đ – 4.950.000đ / bộ',
+    marketPriceNote:
+      'Giá xuất xưởng may đo trực tiếp theo đúng số đo lòng ghế của từng gia đình (đã bao gồm ruột đệm bông ép/mút ép PE tỷ trọng cao chống xẹp lún, vỏ gấm thêu hoặc vải nỉ/bố nhập khẩu có khóa kéo tháo giặt & trọn bộ gối tựa lưng đồng màu).',
+    marketPriceTiers: [
+      {
+        sizeOrOption: 'Bộ Đệm Ghế Gỗ Truyền Thống (Trường Kỷ / Minh Quốc Đào / Tần Thủy Hoàng: 01 Ghế Dài + 02 Ghế Đơn + 05 Gối Tựa Thêu Chữ Thọ)',
+        marketPrice: '2.650.000đ – 3.200.000đ / bộ',
+        storePrice: '1.850.000đ – 2.250.000đ / bộ',
+        note: 'Vỏ gấm lụa Đỏ Đô / Vàng Hoàng Gia thêu Chữ Thọ vàng kim sắc nét, dày 5cm hoặc 7cm vừa khít lòng ghế',
+      },
+      {
+        sizeOrOption: 'Bộ Đệm Sofa Gỗ Tự Nhiên Hiện Đại Dày 9cm – 12cm (Gỗ Sồi / Gỗ Óc Chó / Gỗ Hương Xám: Văng Dài + Ghế Đơn + Đôn + Gối Tựa)',
+        marketPrice: '3.800.000đ – 4.950.000đ / bộ',
+        storePrice: '2.650.000đ – 3.450.000đ / bộ',
+        note: 'Vỏ vải nỉ/bố Hàn Quốc màu Nâu Socola / Ghi Xám / Kem Be, lõi mút ép PE hoặc cao su tổng hợp vuông thành sắc cạnh',
+      },
+      {
+        sizeOrOption: 'Đặt May Lẻ Đệm Ghế Gỗ Hoặc Thay Vỏ Đệm Ghế – Gối Tựa Theo Kích Thước Riêng',
+        marketPrice: '550.000đ – 850.000đ / m dài',
+        storePrice: '380.000đ – 580.000đ / m dài',
+        note: 'Thợ Tuyến Hoa tới tận nhà đo dưỡng giấy cho các bộ ghế có tay vịn lượn cong phức tạp, bảo hành lõi đệm 5 năm',
+      },
+    ],
+    numericPrice: 1850000,
+    unitLabel: '1 bộ hoàn thiện (Đệm ghế dài + ghế đơn + gối tựa)',
+    standardDimensions:
+      'Đo cắt trực tiếp theo lòng ghế thực tế (dày 5cm · 7cm · 9cm · 10cm · 12cm), cắt lượn góc tay ghế chuẩn từng milimet',
+    mediaType: 'image',
+    imageUrl:
+      '/assets/aistudio/916149584_2655933174828352_1494451808136905988_n_863cc740.webp',
+    secondaryImages: [
+      '/assets/aistudio/914715303_2653464348408568_6227092824584064503_n_3cf13d20.webp',
+      '/assets/aistudio/916579881_2653464345075235_3318266605503937616_n_5b471eb2.webp',
+      '/assets/aistudio/913323933_2653464388408564_7475319076685946512_n_33b628ae.webp',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/916149584_2655933174828352_1494451808136905988_n_863cc740.webp': {
+        badge: 'Ảnh 01/04 · Bộ Đệm Ghế Gỗ Gụ & 05 Gối Tựa Đỏ Đô Thêu Chữ Thọ Vàng Kim',
+        caption:
+          'Bàn giao thực tế bộ đệm ghế gỗ chạm khắc truyền thống kèm 05 gối tựa lưng bọc gấm Đỏ Đô thêu biểu tượng Chữ Thọ Tròn vàng kim rực rỡ tại phòng khách gia đình treo bức tranh "Sơn Thủy Hữu Tình".',
+      },
+      '/assets/aistudio/914715303_2653464348408568_6227092824584064503_n_3cf13d20.webp': {
+        badge: 'Ảnh 02/04 · Bộ Đệm Sofa Gỗ Tự Nhiên Hiện Đại Màu Nâu Socola Cạnh Cầu Thang Kính (Góc 1)',
+        caption:
+          'Bộ đệm ghế sofa gỗ tự nhiên chân choãi hiện đại bọc vải nỉ/bố cao cấp màu Nâu Socola ấm áp, gồm đệm ngồi dày 9cm và hệ đệm tựa lưng đồng bộ đặt cạnh vách cầu thang kính cường lực.',
+      },
+      '/assets/aistudio/916579881_2653464345075235_3318266605503937616_n_5b471eb2.webp': {
+        badge: 'Ảnh 03/04 · Chính Diện Bộ Đệm Sofa Gỗ Nâu Socola Quanh Bàn Trà Mặt Kính Đen (Góc 2)',
+        caption:
+          'Góc chụp chính diện bộ đệm sofa gỗ màu Nâu Socola: Từng tấm đệm văng dài, ghế đơn và đôn ngồi được cắt may vuông thành sắc cạnh, ôm khít 100% khung gỗ tự nhiên mà không bị xô lệch.',
+      },
+      '/assets/aistudio/913323933_2653464388408564_7475319076685946512_n_33b628ae.webp': {
+        badge: 'Ảnh 04/04 · Góc Nhìn Từ Trên Cao Kiểm Chứng Độ Phẳng Phiu & Khít Khung Gỗ (Góc 3)',
+        caption:
+          'Góc nhìn từ tầng lửng xuống bộ sofa gỗ cho thấy bề mặt đệm Nâu Socola phẳng phiu tuyệt đối, đường may viền chỉ đôi sắc sảo và phôi đệm tỷ trọng cao ngồi êm không xẹp lún.',
+      },
+    },
+    highlightTag: '04 Ảnh Thực Tế · May Đo Đệm Ghế Gỗ Chuẩn Từng Milimet',
+    summary:
+      'Dịch vụ đo đạc tận nhà và gia công trực tiếp tại Xưởng Ngọc Tuyến – Tuyến Hoa cho cả 2 dòng ghế phòng khách phổ biến nhất: Bộ Đệm Ghế Gỗ Chạm Khắc Truyền Thống Gấm Đỏ Đô Thêu Chữ Thọ Vàng Kim và Bộ Đệm Sofa Gỗ Tự Nhiên Hiện Đại Bọc Vải Nỉ/Bố Nâu Socola Dày 9–12cm.',
+    visualAnnotations: [
+      {
+        label: 'May Đo Chuẩn Khít Từng Góc Cột & Tay Vịn Ghế Gỗ',
+        detail:
+          'Thợ kỹ thuật trực tiếp đo từng chiều rộng, chiều sâu lòng ghế và cắt dưỡng góc trụ cột để tấm đệm nằm khít 100% trong lòng ghế gỗ gụ, gỗ hương hay sofa gỗ sồi.',
+      },
+      {
+        label: 'Gấm Thêu Chữ Thọ Truyền Thống & Nỉ Bố Hiện Đại',
+        detail:
+          'Đầy đủ 2 phong cách: Vải gấm Đỏ Đô thêu Chữ Thọ vàng kim mang tài lộc, trường thọ cho ghế gỗ truyền thống; và vải nỉ/bố Nâu Socola sang trọng cho sofa gỗ hiện đại.',
+      },
+      {
+        label: 'Lõi Bông Ép Hàn Quốc / Mút Ép PE Chống Xẹp Lún 5 Năm',
+        detail:
+          'Sử dụng phôi bông ép cứng phẳng hoặc mút ép PE/cao su tổng hợp đàn hồi cao, giữ form vuông thành sắc cạnh suốt nhiều năm sử dụng và có khóa kéo chữ L dễ tháo vỏ giặt.',
+      },
+    ],
+    specs: [
+      { label: 'Chất liệu vỏ bọc', value: 'Vải Gấm Lụa Thêu Chữ Thọ Vàng Kim · Vải Nỉ Nhung / Vải Bố Hàn Quốc / Da Công Nghiệp' },
+      { label: 'Chất liệu ruột đệm', value: 'Bông ép Hàn Quốc ép nhiệt cứng phẳng hoặc Mút ép PE / Cao su tổng hợp đàn hồi cao' },
+      { label: 'Độ dày tùy chọn', value: '5cm · 7cm (Ghế gỗ truyền thống) | 9cm · 10cm · 12cm (Sofa gỗ hiện đại)' },
+      { label: 'Thiết kế tiện ích', value: 'Khóa kéo giấu kín hình chữ L dễ tháo vỏ giặt, mặt đáy lót hạt chống trượt' },
+      { label: 'Bảo hành & Đo đạc', value: 'Bảo hành lõi đệm 5 năm không xẹp lún · Miễn phí đo đạc & giao lắp tận phòng khách' },
+    ],
+    articleParagraphs: [
+      'Những bộ bàn ghế gỗ tự nhiên (từ ghế gỗ gụ, gỗ hương chạm khắc truyền thống tới các bộ sofa gỗ sồi, gỗ óc chó hiện đại) khi được trang bị thêm bộ đệm ngồi và gối tựa lưng may đo vừa vặn không chỉ giúp bảo vệ bề mặt mặt ghế gỗ quý khỏi trầy xước mà còn mang lại sự êm ái, ấm áp cho cả gia đình và khách quý mỗi khi sum họp.',
+      'Qua 04 bức ảnh bàn giao thực tế tại phòng khách khách hàng, Xưởng Chăn Ga Gối Đệm Ngọc Tuyến – Tuyến Hoa giới thiệu hai mẫu đệm ghế gỗ được yêu thích nhất: Mẫu đệm gấm Đỏ Đô kèm 05 gối tựa thêu Chữ Thọ Tròn vàng kim (Ảnh 01) tôn vinh vẻ đẹp trang nghiêm, phú quý của bộ ghế gỗ chạm trổ truyền thống; và Mẫu đệm bọc vải nỉ/bố màu Nâu Socola dày 9cm gồm cả đệm ngồi lẫn tựa lưng đứng (Ảnh 02–04) mang hơi thở hiện đại, thanh lịch cho bộ sofa gỗ chân choãi cạnh cầu thang kính.',
+      'Khác với các loại đệm ghế may sẵn đại trà thường bị hụt hoặc thừa kích thước, Xưởng Ngọc Tuyến – Tuyến Hoa nhận đo đạc trực tiếp từng milimet lòng ghế tại nhà khách hàng, cắt lượn chuẩn xác quanh các góc cột tay vịn và bảo hành phôi đệm không xẹp lún suốt 5 năm.',
+    ],
+    facebookPostCopy: `🛋️ [04 ẢNH BÀN GIAO THỰC TẾ] MAY ĐO ĐỆM GHẾ GỖ PHÒNG KHÁCH & GỐI TỰA THÊU CHỮ THỌ THEO KÍCH THƯỚC YÊU CẦU – XƯỞNG NGỌC TUYẾN – TUYẾN HOA
+✨ Đo cắt chuẩn từng milimet lòng ghế – Vuông thành sắc cạnh – Ngồi êm không xẹp lún bảo hành 5 năm!
+💰 BẢNG GIÁ XUẤT XƯỞNG TRỌN BỘ (Cả đệm ghế dài + ghế đơn + bộ gối tựa đồng màu):
+1️⃣ Bộ Đệm Ghế Gỗ Truyền Thống (Gấm Đỏ Đô / Vàng Hoàng Gia + 05 Gối Tựa Thêu Chữ Thọ Vàng Kim, dày 5–7cm): 1.850.000đ – 2.250.000đ / bộ
+2️⃣ Bộ Đệm Sofa Gỗ Tự Nhiên Hiện Đại (Vải Nỉ/Bố Hàn Quốc Màu Nâu Socola / Ghi Xám / Kem Be, dày 9–12cm cả đệm ngồi & tựa lưng): 2.650.000đ – 3.450.000đ / bộ
+3️⃣ Đặt may lẻ đệm ghế / Thay vỏ đệm ghế có khóa kéo tháo giặt: 380.000đ – 580.000đ / m dài
+✅ Miễn phí mang bảng mẫu vải Gấm – Nỉ – Bố – Da tới tận nhà đo đạc lòng ghế và cắt dưỡng góc tay vịn.
+📍 Showroom & Xưởng May: Chợ Cháy – Ứng Hòa – Hà Nội
+🌐 Website: https://tuyenhoa-weld.vercel.app/
+📞 Hotline / Zalo đặt lịch đo đệm ghế gỗ tại nhà: 0344.727.528`,
+  },
+
+  // ===========================================================================
+  // 00A-FOUR-FLAGSHIP-MATTRESS-BRANDS-2027. CHUYÊN ĐỀ 4 THƯƠNG HIỆU ĐỆM LỚN ĐÃ CHỈNH SỬA ẢNH BẢNG GIÁ HD WEBP:
+  //   1. DKD-NT-01: NỆM CAO SU 100% THIÊN NHIÊN KYMDAN DELUXE & MASSAGE (BẢO HÀNH 15 NĂM)
+  //   2. DSH-NT-01: ĐỆM SÔNG HỒNG BACK ESSENTIAL THẾ HỆ 4 & ĐỆM BÔNG TINH KHIẾT SIÊU NẢY FIBER VỎ GẤM
+  //   3. DEV-NT-01: ĐỆM BÔNG ÉP HÀN QUỐC EVERON ARTEMIS (BÔNG ADVANSA ĐỨC) & EVERON CERAMIC TIA HỒNG NGOẠI
+  //   4. DVK-NT-01: ĐỆM BÔNG ÉP NANO KHÁNG KHUẨN GẤP 3, M2 ECOLIFE & ĐỆM LÒ XO TÚI ĐỘC LẬP VIKOSAN
+  // ===========================================================================
+  {
+    id: 'chuyen-de-nem-cao-su-thien-nhien-kymdan-deluxe-massage-dkdnt01',
+    code: 'DKD-NT-01',
+    category: 'man-khung-1tr',
+    categoryName: 'Chuyên Đề 4 Thương Hiệu Đệm · Nệm Cao Su Thiên Nhiên Kymdan',
+    title: '[Chuyên Đề Nệm Cao Su Kymdan 2026–2027] Nệm Cao Su 100% Thiên Nhiên Kymdan Deluxe & Kymdan Massage Cấu Trúc Lỗ Vuông Tổ Ong – Bảo Hành Chính Hãng 15 Năm',
+    shortTitle: 'Nệm Cao Su 100% Thiên Nhiên Kymdan Deluxe & Massage (BH 15 Năm)',
+    priceDisplay: '11.260.000đ – 26.850.000đ / tấm',
+    marketPriceRange: 'Giá niêm yết hãng: 12.500.000đ – 29.800.000đ / tấm (Tặng bộ ga gối lụa Tencel & gối cao su 1,45Tr)',
+    marketPriceNote: 'Đã chỉnh sửa bộ đôi bảng giá & sơ đồ kỹ thuật chuẩn HD WebP tại Đại lý Chăn Ga Gối Đệm Ngọc Tuyến – Tuyến Hoa: Nệm Kymdan được đúc nguyên khối từ 100% mủ cao su thiên nhiên tinh khiết với cấu trúc chân lỗ vuông tổ ong kết hợp hàng nghìn lỗ thông hơi tròn và núm gai massage bấm huyệt mặt trên, nâng đỡ cột sống chuẩn y khoa.',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. Nệm Cao Su Kymdan Deluxe Tiêu Chuẩn · Cỡ 1m6×2m & 1m8×2m (Độ Dày 5cm)',
+        marketPrice: '12.500.000đ – 14.100.000đ',
+        storePrice: '11.260.000đ – 12.690.000đ',
+        note: 'Bọc sẵn áo gấm thun khóa kéo chữ U chính hãng, bảo hành 15 năm không xẹp lún, gọn nhẹ dễ vệ sinh',
+      },
+      {
+        sizeOrOption: '2. Nệm Cao Su Kymdan Deluxe Chuẩn Y Khoa · Cỡ 1m6×2m & 1m8×2m (Độ Dày 10cm – Bán Chạy Nhất)',
+        marketPrice: '18.600.000đ – 21.100.000đ',
+        storePrice: '16.740.000đ – 18.990.000đ',
+        note: 'Độ dày vàng 10cm nâng đỡ hoàn hảo 5 vùng cột sống, tặng kèm bộ ga gối Lụa Tencel 60s + 02 gối cao su',
+      },
+      {
+        sizeOrOption: '3. Nệm Cao Su Kymdan Massage Bấm Huyệt & Phiên Bản Biệt Thự Dày 15cm (1m6×2m & 1m8×2m)',
+        marketPrice: '19.900.000đ – 29.800.000đ',
+        storePrice: '17.950.000đ – 26.850.000đ',
+        note: 'Bề mặt đúc liền hàng nghìn núm gai massage kích thích tuần hoàn máu vùng thắt lưng, giảm đau mỏi vai gáy',
+      },
+    ],
+    numericPrice: 11260000,
+    unitLabel: '1 tấm Nệm Cao Su 100% Thiên Nhiên Kymdan chính hãng kèm áo bọc gấm thun & bộ quà tặng 1,45Tr',
+    standardDimensions: 'Đủ kích thước: 1m2×2m · 1m4×2m · 1m6×2m · 1m8×2m · 2m×2m2 | Độ dày: 5cm · 7.5cm · 10cm · 12.5cm · 15cm',
+    mediaType: 'image',
+    imageUrl: '/assets/aistudio/DKD_NT_2027_01_bang_gia_nem_cao_su_kymdan_deluxe_hd.webp',
+    secondaryImages: [
+      '/assets/aistudio/DKD_NT_2027_02_nem_kymdan_massage_cau_truc_to_ong_hd.webp',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/DKD_NT_2027_01_bang_gia_nem_cao_su_kymdan_deluxe_hd.webp': {
+        badge: 'Ảnh 1/2 · Bảng Giá Nệm Cao Su 100% Thiên Nhiên Kymdan Deluxe & Massage 2026–2027 (HD WebP)',
+        caption: 'Thiết kế bảng giá trực quan sắc nét kèm sơ đồ cấu trúc mặt dưới lỗ vuông tổ ong chịu lực và mặt trên hàng nghìn lỗ tròn thoáng khí & núm gai massage tại Showroom Ngọc Tuyến – Tuyến Hoa.',
+      },
+      '/assets/aistudio/DKD_NT_2027_02_nem_kymdan_massage_cau_truc_to_ong_hd.webp': {
+        badge: 'Ảnh 2/2 · Chuyên Đề Y Khoa Giấc Ngủ: Mặt Cắt Đàn Hồi Đa Tầng & So Sánh Kymdan Deluxe – Massage',
+        caption: 'Phân tích tỷ trọng bọt cao su 175–200 kg/m³ nâng đỡ cột sống theo đường cong sinh lý, đối lưu không khí kép và đặc quyền bảo hành 15 năm tại Đại lý Tuyến Hoa.',
+      },
+    },
+    highlightTag: 'Đã Chỉnh Sửa HD · Bảo Hành 15 Năm · Chuẩn Y Khoa',
+    summary:
+      'Cập nhật bảng giá và hình ảnh chỉnh sửa HD chuẩn WebP cho dòng Nệm Cao Su 100% Thiên Nhiên Kymdan Deluxe & Kymdan Massage tại Đại lý Ngọc Tuyến – Tuyến Hoa: Đúc nguyên khối từ mủ cao su tự nhiên với cấu trúc lỗ vuông tổ ong độc quyền, nâng đỡ cột sống chuẩn y khoa cho người đau thắt lưng – thoát vị đĩa đệm, kháng khuẩn, chống cháy lan và bảo hành chính hãng 15 năm.',
+    visualAnnotations: [
+      {
+        label: 'Cấu trúc độc quyền 01: Chân nệm lỗ vuông tổ ong & Mặt trên hàng nghìn lỗ thông hơi tròn',
+        detail:
+          'Sự kết hợp giữa hệ chân vuông chịu lực mặt dưới và hàng nghìn lỗ tròn đối lưu không khí mặt trên giúp nệm Kymdan chịu lực nén cực cao mà vẫn thoáng mát suốt mùa hè miền Bắc.',
+      },
+      {
+        label: 'Giá trị y khoa 02: Tỷ trọng cao su chuẩn 175–200 kg/m³ giữ thẳng cột sống thắt lưng',
+        detail:
+          'Độ đàn hồi tối ưu giúp nâng đỡ đồng đều 5 vùng cơ thể (đầu, vai, lưng, hông, chân), không gây lún võng và hoàn toàn không truyền rung động sang người nằm cạnh khi trở mình.',
+      },
+      {
+        label: 'Đặc quyền Tuyến Hoa 03: Bảo hành 15 năm trùng mã dập nổi & Tặng bộ quà 1.450.000đ',
+        detail:
+          'Khách mua nệm Kymdan tại Showroom Tuyến Hoa được kiểm tra mã số dập nổi trên thành nệm trùng khớp sổ bảo hành 15 năm, tặng ngay 01 bộ ga gối Lụa Tencel 60s + 02 gối cao su thiên nhiên.',
+      },
+    ],
+    specs: [
+      { label: 'Thương hiệu & Dòng nệm', value: 'Kymdan Chính Hãng (Kymdan Deluxe Tiêu Chuẩn & Kymdan Massage Bấm Huyệt)' },
+      { label: 'Chất liệu lõi nệm', value: '100% Mủ cao su thiên nhiên nguyên chất · Cấu trúc lỗ vuông tổ ong + lỗ tròn' },
+      { label: 'Độ dày & Kích thước', value: 'Dày 5cm, 7.5cm, 10cm, 15cm | Rộng 1m2, 1m4, 1m6, 1m8, 2m×2m2' },
+      { label: 'Thời hạn bảo hành', value: '15 Năm chính hãng (Độ bền thực tế 20 – 25 năm sử dụng)' },
+      { label: 'Quà tặng & Giao lắp', value: 'Tặng bộ ga gối Lụa Tencel + 02 gối cao su · Miễn phí giao lắp tận giường' },
+    ],
+    articleParagraphs: [
+      'Trong thế giới chăm sóc giấc ngủ, Nệm Cao Su Thiên Nhiên Kymdan luôn giữ vị thế biểu tượng nhờ công nghệ chế biến 100% mủ cao su tự nhiên không pha tạp chất, đạt tỷ trọng bọt cao su lý tưởng 175–200 kg/m³. Khác với các dòng đệm quá mềm gây võng lưng hoặc quá cứng gây chèn ép bả vai, nệm Kymdan ôm sát đường cong sinh lý của cột sống ở mọi tư thế nằm ngửa hay nằm nghiêng.',
+      'Tại Đại lý Chăn Ga Gối Đệm Ngọc Tuyến – Tuyến Hoa (Chợ Cháy, Ứng Hòa, Hà Nội), chúng tôi đã biên tập và chỉnh sửa bộ đôi bảng giá – sơ đồ kỹ thuật HD sắc nét cho cả hai dòng chủ lực: Kymdan Deluxe (bề mặt phẳng mịn thoáng khí cho mọi lứa tuổi) và Kymdan Massage (bề mặt đúc liền hàng nghìn núm gai massage bấm huyệt nhẹ nhàng giúp tăng tuần hoàn máu và xua tan đau mỏi thắt lưng).',
+      'Mỗi tấm nệm Kymdan bàn giao tới tay khách hàng đều nguyên đai nguyên kiện, có mã số dập nổi trên thành phôi cao su trùng khớp hoàn toàn với phiếu bảo hành 15 năm, đi kèm gói quà tặng bộ ga gối lụa Tencel 60s, đôi gối cao su thiên nhiên và tấm bảo vệ nệm chống thấm cao cấp.'
+    ],
+    facebookPostCopy: `👑 [CHUYÊN ĐỀ NỆM CAO SU KYMDAN CHÍNH HÃNG 2026–2027] NỆM CAO SU 100% THIÊN NHIÊN KYMDAN DELUXE & MASSAGE – BẢO HÀNH 15 NĂM TẠI SHOWROOM TUYẾN HOA 👑
+✨ Đỉnh cao nâng đỡ cột sống chuẩn y khoa – Độ bền thực tế 20–25 năm – Không truyền động khi người nằm cạnh trở mình!
+
+🌿 5 ƯU ĐIỂM VÀNG CỦA NỆM CAO SU KYMDAN TẠI ĐẠI LÝ NGỌC TUYẾN – TUYẾN HOA:
+✅ 100% mủ cao su thiên nhiên nguyên khối: Mặt dưới cấu trúc lỗ vuông tổ ong chịu lực, mặt trên hàng nghìn lỗ thông hơi tròn thoáng mát 4 mùa.
+✅ Dòng Kymdan Massage đúc liền hàng nghìn núm gai bấm huyệt lưng, hỗ trợ tuyệt vời cho người đau thắt lưng, thoát vị đĩa đệm và người lớn tuổi.
+✅ Kháng khuẩn tự nhiên, kháng côn trùng, không mùi hôi và chống cháy lan đạt chuẩn quốc tế.
+
+💰 BẢNG GIÁ ƯU ĐÃI NỆM KYMDAN TẠI SHOWROOM TUYẾN HOA:
+• Kymdan Deluxe 1m6×2m (dày 5cm): 11.260.000đ | 1m8×2m (dày 5cm): 12.690.000đ
+• Kymdan Deluxe 1m6×2m (dày 10cm chuẩn y khoa): 16.740.000đ | 1m8×2m (dày 10cm): 18.990.000đ
+• Kymdan Massage 1m6×2m (dày 10cm): 17.950.000đ | 1m8×2m (dày 10cm): 20.250.000đ
+🎁 TẶNG NGAY: 01 Bộ Ga Gối Lụa Tencel 60s + 02 Gối Cao Su Thiên Nhiên + Tấm bảo vệ nệm chống thấm (Tổng trị giá 1.450.000đ)!
+📍 Showroom Ngọc Tuyến – Tuyến Hoa: Chợ Cháy, Ứng Hòa, Hà Nội
+📞 Hotline / Zalo tư vấn & giao lắp tận giường: 0344.727.528
+🌐 Website: https://tuyenhoa-weld.vercel.app/`,
+  },
+  {
+    id: 'chuyen-de-dem-song-hong-back-essential-sieu-nay-dshnt01',
+    code: 'DSH-NT-01',
+    category: 'man-khung-1tr',
+    categoryName: 'Chuyên Đề 4 Thương Hiệu Đệm · Đệm Sông Hồng Chính Hãng',
+    title: '[Chuyên Đề Đệm Sông Hồng 2026–2027] Đệm Sông Hồng Back Essential Thế Hệ 4 & Đệm Bông Tinh Khiết Siêu Nảy Fiber Vỏ Gấm – Chiết Khấu 30%–40% Tại Kho',
+    shortTitle: 'Đệm Sông Hồng Back Essential Gen 4 & Siêu Nảy Fiber (Giảm 35%)',
+    priceDisplay: '2.380.000đ – 7.950.000đ / tấm',
+    marketPriceRange: 'Giá niêm yết hãng: 3.650.000đ – 12.900.000đ / tấm (Chiết khấu 30% – 40% tại Đại lý Cấp 1 Tuyến Hoa)',
+    marketPriceNote: 'Đã xử lý xóa sạch logo đơn vị khác trên ảnh gốc và đóng khung Bảng Giá Tổng Hợp Đệm Sông Hồng 2026–2027 chuẩn HD WebP: Quy tụ trọn bộ 3 dòng đệm Sông Hồng bán chạy nhất gồm Đệm Bông Tinh Khiết Vỏ Gấm Gấp 3 (9cm), Đệm Sông Hồng Siêu Nảy Fiber Gấp 2 (15cm–20cm) và tuyệt tác Đệm Cao Cấp Back Essential Thế Hệ 4 (17cm–32cm).',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. Đệm Bông Tinh Khiết Sông Hồng Vỏ Gấm Gấp 3 Truyền Thống · 1m6×2m & 1m8×2m (Dày 9cm)',
+        marketPrice: '3.650.000đ – 4.150.000đ',
+        storePrice: '2.380.000đ – 2.690.000đ',
+        note: 'Lõi bông tinh khiết kháng khuẩn ép nhiệt không dùng keo hóa chất, gọn nhẹ, bền bỉ, bảo hành 5 năm',
+      },
+      {
+        sizeOrOption: '2. Đệm Sông Hồng Siêu Nảy Fiber Thế Hệ Mới Gấp 2 · 1m6×2m & 1m8×2m (Dày 15cm – 20cm)',
+        marketPrice: '5.950.000đ – 7.800.000đ',
+        storePrice: '3.850.000đ – 4.950.000đ',
+        note: 'Công nghệ ép lượn sóng kết hợp lớp Foam đàn hồi cao ở giữa, bề thế như đệm lò xo nhưng dễ gấp gọn',
+      },
+      {
+        sizeOrOption: '3. Đệm Cao Cấp Sông Hồng Back Essential Thế Hệ 4 Nguyên Tấm · 1m6×2m & 1m8×2m (Dày 22cm – 27cm)',
+        marketPrice: '10.800.000đ – 12.900.000đ',
+        storePrice: '6.750.000đ – 7.950.000đ',
+        note: 'Mặt gấm thun co giãn 4 chiều chần Memory Foam chuẩn Mỹ, cảm giác nằm êm sang trọng chuẩn khách sạn 5 sao',
+      },
+    ],
+    numericPrice: 2380000,
+    unitLabel: '1 tấm Đệm Sông Hồng chính hãng nguyên tem chống giả SMS kèm quà tặng đôi gối Sông Hồng',
+    standardDimensions: 'Đủ kích thước: 1m2×1m9 · 1m5×1m9 · 1m6×2m · 1m8×2m · 2m×2m2 | Độ dày: 9cm · 15cm · 20cm · 22cm · 27cm',
+    mediaType: 'image',
+    imageUrl: '/assets/aistudio/DSH_NT_2027_01_bang_gia_dem_song_hong_back_essential_sieu_nay_hd.webp',
+    imageCaptions: {
+      '/assets/aistudio/DSH_NT_2027_01_bang_gia_dem_song_hong_back_essential_sieu_nay_hd.webp': {
+        badge: 'Bảng Giá & Hình Ảnh Đã Chỉnh Sửa HD · Đệm Sông Hồng Back Essential Gen 4 & Siêu Nảy Fiber',
+        caption: 'Tổng hợp hình ảnh thực tế đã làm sạch watermark và bảng giá niêm yết 7 quy cách Đệm Sông Hồng chính hãng (chiết khấu 30%–40%) tại Đại lý Cấp 1 Ngọc Tuyến – Tuyến Hoa.',
+      },
+    },
+    highlightTag: 'Đại Lý Cấp 1 Sông Hồng · Giảm 30%–40%',
+    summary:
+      'Chuyên đề tổng hợp và bảng giá HD chuẩn WebP cho toàn bộ các dòng Đệm Sông Hồng chính hãng 2026–2027 tại Showroom Tuyến Hoa: Từ dòng Bông Tinh Khiết Vỏ Gấm Gấp 3 quốc dân (chỉ từ 2.380.000đ), dòng Sông Hồng Siêu Nảy Fiber Gấp 2 dày 15–20cm đến dòng cao cấp Back Essential Thế Hệ 4 kết hợp Memory Foam chuẩn Mỹ.',
+    visualAnnotations: [
+      {
+        label: 'Công nghệ lõi bông 01: Ép cách nhiệt lượn sóng chữ S không dùng hóa chất',
+        detail:
+          'Khác với đệm bông ép thông thường ép ngang dễ xẹp, Sông Hồng ép sợi bông tinh khiết kháng khuẩn Ion Bạc theo cấu trúc lượn sóng thẳng đứng, giúp tấm đệm có độ đàn hồi tự nhiên và thoáng khí gấp đôi.',
+      },
+      {
+        label: 'Đột phá Thế Hệ 4: Sự kết hợp giữa Bông Tinh Khiết & Memory Foam chuẩn Mỹ',
+        detail:
+          'Dòng Back Essential Gen 4 và Siêu Nảy Fiber bổ sung tầng Memory Foam nâng đỡ 5 vùng cơ thể cùng bề mặt vải gấm dệt kim chần xoáy sang trọng, mang lại diện mạo bề thế như đệm lò xo khách sạn 5 sao.',
+      },
+      {
+        label: 'Cam kết chính hãng 03: Logo dập nổi trên lõi bông & Tem điện tử cào SMS',
+        detail:
+          'Mỗi tấm đệm Sông Hồng tại Đại lý Cấp 1 Tuyến Hoa đều có logo Sông Hồng dập nổi trực tiếp trên từng tấm ruột bông trắng tinh khiết, khóa kéo dập logo và tem cào chống hàng giả của nhà máy.',
+      },
+    ],
+    specs: [
+      { label: 'Thương hiệu', value: 'Chăn Ga Gối Đệm Sông Hồng Chính Hãng (Đại Lý Cấp 1 Tuyến Hoa)' },
+      { label: 'Các dòng sản phẩm', value: 'Bông Tinh Khiết Gấp 3 (9cm) · Siêu Nảy Fiber Gấp 2 (15–20cm) · Back Essential Gen 4 (22–27cm)' },
+      { label: 'Chất liệu an toàn', value: '100% Bông tinh khiết kháng khuẩn Ion Bạc + Memory Foam đàn hồi cao' },
+      { label: 'Mức chiết khấu', value: 'Giảm trực tiếp 30% – 40% so với giá niêm yết nhà máy + Tặng đôi ruột gối' },
+      { label: 'Bảo hành & Giao nhận', value: 'Bảo hành chính hãng 5 năm · Miễn phí giao đệm tận giường' },
+    ],
+    articleParagraphs: [
+      'Suốt hơn hai thập kỷ qua, Đệm Sông Hồng luôn được mệnh danh là "thương hiệu đệm quốc dân" của người Việt nhờ triết lý sản xuất xanh: sử dụng 100% bông tinh khiết kháng khuẩn ép lượn sóng không dùng keo dính hóa học, an toàn tuyệt đối cho cả trẻ sơ sinh, phụ nữ mang thai và người lớn tuổi có làn da nhạy cảm.',
+      'Trong bộ ảnh chuyên đề DSH-NT-01 vừa được chỉnh sửa chuẩn HD trên website Ngọc Tuyến – Tuyến Hoa, quý khách có thể dễ dàng so sánh trực quan 3 phân khúc Đệm Sông Hồng: Dòng Vỏ Gấm Gấp 3 dày 9cm gọn nhẹ (2.380.000đ – 2.690.000đ); dòng Siêu Nảy Fiber Gấp 2 dày 15cm–20cm cho phòng cưới hiện đại (3.850.000đ – 4.950.000đ); và dòng đỉnh cao Back Essential Thế Hệ 4 dày 22cm–27cm chuẩn khách sạn 5 sao (6.750.000đ – 7.950.000đ).',
+      'Là Đại lý Cấp 1 phân phối trực tiếp từ nhà máy Sông Hồng về tổng kho Chợ Cháy – Ứng Hòa, Showroom Tuyến Hoa cam kết chiết khấu sâu 30%–40% kèm quà tặng ruột gối Sông Hồng chính hãng và miễn phí vận chuyển tận nhà.'
+    ],
+    facebookPostCopy: `🌸 [BẢNG GIÁ ĐỆM SÔNG HỒNG CHÍNH HÃNG 2026–2027] BACK ESSENTIAL GEN 4 & ĐỆM BÔNG TINH KHIẾT SIÊU NẢY FIBER – GIẢM SÂU 30%–40% TẠI ĐẠI LÝ CẤP 1 TUYẾN HOA 🌸
+✨ Bông tinh khiết kháng khuẩn Ion Bạc không hóa chất – Ép lượn sóng siêu nảy không xẹp lún – An toàn tuyệt đối cho cả gia đình!
+
+💎 BẢNG GIÁ ƯU ĐÃI CÁC DÒNG ĐỆM SÔNG HỒNG TẠI SHOWROOM TUYẾN HOA:
+1️⃣ Đệm Bông Tinh Khiết Vỏ Gấm Gấp 3 (Dày 9cm):
+• Cỡ 1m6×2m: Giá hãng 3.650.000đ  sale còn 👉 2.380.000đ
+• Cỡ 1m8×2m: Giá hãng 4.150.000đ sale còn 👉 2.690.000đ
+2️⃣ Đệm Sông Hồng Siêu Nảy Fiber Gấp 2 (Kết hợp Foam đàn hồi cao):
+• Cỡ 1m6×2m (dày 15cm): 3.850.000đ | 1m8×2m (dày 15cm): 4.350.000đ | 1m8×2m (dày 20cm): 4.950.000đ
+3️⃣ Đệm Cao Cấp Sông Hồng Back Essential Thế Hệ 4 (Chuẩn khách sạn 5 sao):
+• Cỡ 1m6×2m (dày 22cm): 6.750.000đ | 1m8×2m (dày 27cm): 7.950.000đ
+
+🎁 TẶNG KÈM đôi ruột gối Sông Hồng chính hãng + Miễn phí giao lắp tận giường!
+📍 Đại Lý Cấp 1 Ngọc Tuyến – Tuyến Hoa: Chợ Cháy, Ứng Hòa, Hà Nội
+📞 ĐT / Zalo đặt hàng: 0344.727.528
+🌐 Website: https://tuyenhoa-weld.vercel.app/`,
+  },
+  {
+    id: 'chuyen-de-dem-everon-artemis-ceramic-han-quoc-devnt01',
+    code: 'DEV-NT-01',
+    category: 'man-khung-1tr',
+    categoryName: 'Chuyên Đề 4 Thương Hiệu Đệm · Đệm Everon Hàn Quốc',
+    title: '[Chuyên Đề Đệm Hàn Quốc Everon 2026–2027] Đệm Bông Ép Everon Artemis Bông Advansa Đức, Everon Ceramic Tia Hồng Ngoại & Vỏ Gấm Truyền Thống – Giảm 25%–30%',
+    shortTitle: 'Đệm Bông Ép Hàn Quốc Everon Artemis & Ceramic (Giảm 30%)',
+    priceDisplay: '2.890.000đ – 7.150.000đ / tấm',
+    marketPriceRange: 'Giá niêm yết hãng: 3.890.000đ – 9.850.000đ / tấm (Chiết khấu 25% – 30% tại Đại lý Tuyến Hoa)',
+    marketPriceNote: 'Đã xử lý làm sạch watermark đơn vị khác và biên tập Bảng Giá Đệm Everon Hàn Quốc 2026–2027 chuẩn HD WebP: Tổng hợp đầy đủ 3 dòng đệm bông ép danh tiếng của tập đoàn Everpia Hàn Quốc gồm Everon Vỏ Gấm Jacquard Truyền Thống, Everon Ceramic Phát Tia Hồng Ngoại và dòng hoàng gia Everon Artemis chần bông Advansa nhập khẩu Đức.',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. Đệm Bông Ép Everon Vỏ Gấm Jacquard Truyền Thống Gấp 3 · 1m6×2m & 1m8×2m (Dày 9cm)',
+        marketPrice: '3.890.000đ – 4.350.000đ',
+        storePrice: '2.890.000đ – 3.250.000đ',
+        note: '100% xơ bông Polyester Hàn Quốc ép nhiệt phẳng chuẩn cột sống, khóa kéo YKK & dấu nhiệt Everpia',
+      },
+      {
+        sizeOrOption: '2. Đệm Bông Ép Everon Ceramic Phát Tia Hồng Ngoại · 1m6×2m (9cm) & 1m8×2m (15cm)',
+        marketPrice: '4.450.000đ – 6.850.000đ',
+        storePrice: '3.350.000đ – 4.950.000đ',
+        note: 'Tích hợp sợi Ceramic phát tia hồng ngoại xa thúc đẩy tuần hoàn máu, giữ ấm lưng cho người già',
+      },
+      {
+        sizeOrOption: '3. Đệm Cao Cấp Everon Artemis Chần Bông Advansa Nhập Khẩu Đức · 1m6×2m & 1m8×2m (Dày 15cm – 18cm)',
+        marketPrice: '7.650.000đ – 9.850.000đ',
+        storePrice: '5.550.000đ – 7.150.000đ',
+        note: 'Vải gấm hoa văn hoàng gia chần lớp bông Advansa (Đức) 4 lỗ thoáng khí kháng khuẩn, chống mạt bụi',
+      },
+    ],
+    numericPrice: 2890000,
+    unitLabel: '1 tấm Đệm Bông Ép Hàn Quốc Everon chính hãng nguyên tem điện tử Everpia & quà tặng ga gối',
+    standardDimensions: 'Đủ kích thước: 1m2×1m9 · 1m5×1m9 · 1m6×2m · 1m8×2m · 2m×2m2 | Độ dày: 5cm · 9cm · 15cm · 18cm',
+    mediaType: 'image',
+    imageUrl: '/assets/aistudio/DEV_NT_2027_01_bang_gia_dem_everon_artemis_ceramic_hd.webp',
+    imageCaptions: {
+      '/assets/aistudio/DEV_NT_2027_01_bang_gia_dem_everon_artemis_ceramic_hd.webp': {
+        badge: 'Bảng Giá & Hình Ảnh Đã Chỉnh Sửa HD · Đệm Hàn Quốc Everon Artemis & Everon Ceramic',
+        caption: 'Bố cục Studio HD sắc nét kết hợp ảnh thực tế Đệm Everon Artemis vỏ gấm vàng hoàng gia đã làm sạch logo bên thứ ba cùng bảng báo giá 7 quy cách chiết khấu 25%–30% tại Showroom Tuyến Hoa.',
+      },
+    },
+    highlightTag: 'Chuẩn Hàn Quốc Everon · Bông Advansa Đức',
+    summary:
+      'Tổng hợp các mẫu Đệm Bông Ép Hàn Quốc Everon chính hãng đã được chỉnh sửa ảnh bảng giá HD WebP tại Đại lý Ngọc Tuyến – Tuyến Hoa: Nổi bật với độ phẳng chuẩn y khoa bảo vệ cột sống suốt 10–15 năm, lớp bông Advansa nhập khẩu CHLB Đức trên dòng Everon Artemis và sợi Ceramic hồng ngoại lưu thông khí huyết trên dòng Everon Ceramic.',
+    visualAnnotations: [
+      {
+        label: 'Tinh hoa vật liệu 01: Lớp bông Advansa nhập khẩu CHLB Đức trên dòng Everon Artemis',
+        detail:
+          'Bề mặt đệm Everon Artemis được chần thêm lớp bông Advansa siêu mảnh có cấu trúc 4 lỗ thông khí ngăn chặn sự xâm nhập của vi khuẩn, nấm mốc và mạt bụi, đồng thời tạo độ êm dịu ngay khi đặt lưng.',
+      },
+      {
+        label: 'Công nghệ sức khỏe 02: Sợi Ceramic phát tia hồng ngoại xa (Far-Infrared)',
+        detail:
+          'Dòng Everon Ceramic sử dụng nguyên liệu sợi gốm Ceramic bền vững dù qua nhiều lần giặt, giúp kích thích tuần hoàn máu dưới da, giữ ấm cơ thể vào mùa đông và giảm đau mỏi lưng cho người lớn tuổi.',
+      },
+      {
+        label: 'Chuẩn mực Hàn Quốc 03: Dấu dập nhiệt Everpia trên lõi bông & Khóa kéo YKK bền bỉ',
+        detail:
+          'Khi mở khóa kéo YKK kiểm tra bên trong, mỗi tấm phôi bông trắng tinh khiết của Everon đều có dấu dập nhiệt chìm của nhà máy Everpia Hàn Quốc kèm tem điện tử chống giả kích hoạt SMS.',
+      },
+    ],
+    specs: [
+      { label: 'Thương hiệu', value: 'Everon Hàn Quốc Chính Hãng – Tập Đoàn Everpia (Phân phối tại Tuyến Hoa)' },
+      { label: 'Các dòng đệm chủ lực', value: 'Everon Vỏ Gấm Truyền Thống · Everon Ceramic Hồng Ngoại · Everon Artemis (Advansa Đức)' },
+      { label: 'Độ phẳng & Độ bền', value: 'Phẳng chuẩn cột sống (9/10) · Không võng lún suốt 10 – 15 năm sử dụng' },
+      { label: 'Bảo hành chính hãng', value: '5 Năm chính hãng Everpia (Tem điện tử SMS & Dấu dập nhiệt lõi bông)' },
+      { label: 'Ưu đãi tại Tuyến Hoa', value: 'Chiết khấu 25% – 30% + Tặng bộ ga chun hoặc đôi ruột gối hơi Everon' },
+    ],
+    articleParagraphs: [
+      'Đệm bông ép Everon từ lâu đã trở thành chuẩn mực cho các phòng cưới tân hôn và những gia đình yêu thích bề mặt nằm phẳng vững chãi theo tiêu chuẩn Hàn Quốc. Toàn bộ xơ bông Polyester nguyên sinh được nhập khẩu trực tiếp từ Hàn Quốc, ép cách nhiệt ở mật độ cao nên tấm đệm đanh chắc, nặng tay và giữ phẳng cột sống suốt 10–15 năm.',
+      'Để giúp quý khách hàng tại Ứng Hòa – Mỹ Đức – Hà Nội dễ dàng tra cứu, Đại lý Ngọc Tuyến – Tuyến Hoa đã chỉnh sửa và xuất bản bảng giá HD WebP (mã bài DEV-NT-01) đối chiếu rõ ràng cả 3 phân khúc: Everon Vỏ Gấm Truyền Thống 9cm (2.890.000đ – 3.250.000đ), Everon Ceramic tia hồng ngoại (3.350.000đ – 4.950.000đ) và dòng cao cấp nhất Everon Artemis chần bông Advansa Đức dày 15cm–18cm (5.550.000đ – 7.150.000đ).',
+      'Mỗi sản phẩm Everon mua tại Showroom Tuyến Hoa đều được hưởng mức chiết khấu trực tiếp 25%–30% so với giá niêm yết hãng, tặng kèm ga gối theo bộ và miễn phí giao lắp tận giường.'
+    ],
+    facebookPostCopy: `🇰🇷 [BẢNG GIÁ ĐỆM HÀN QUỐC EVERON CHÍNH HÃNG 2026–2027] EVERON ARTEMIS (BÔNG ADVANSA ĐỨC) & EVERON CERAMIC HỒNG NGOẠI – GIẢM 25%–30% TẠI TUYẾN HOA 🇰🇷
+✨ Chuẩn phẳng cột sống Hàn Quốc – Không võng lưng suốt 10–15 năm – Đầy đủ dấu dập nhiệt Everpia & tem điện tử SMS!
+
+💎 BẢNG GIÁ ƯU ĐÃI ĐỆM EVERON TẠI SHOWROOM NGỌC TUYẾN – TUYẾN HOA:
+1️⃣ Đệm Bông Ép Everon Vỏ Gấm Truyền Thống Gấp 3 (Dày 9cm):
+• Cỡ 1m6×2m: Giá hãng 3.890.000đ giảm còn 👉 2.890.000đ
+• Cỡ 1m8×2m: Giá hãng 4.350.000đ giảm còn 👉 3.250.000đ
+2️⃣ Đệm Bông Ép Everon Ceramic Phát Tia Hồng Ngoại (Lưu thông tuần hoàn máu):
+• Cỡ 1m6×2m (dày 9cm): 3.350.000đ | Cỡ 1m8×2m (dày 15cm): 4.950.000đ
+3️⃣ Đệm Hoàng Gia Everon Artemis (Chần bông Advansa nhập khẩu CHLB Đức):
+• Cỡ 1m6×2m (dày 15cm): 5.550.000đ | 1m8×2m (dày 15cm): 6.150.000đ | 1m8×2m (dày 18cm): 7.150.000đ
+
+🎁 TẶNG NGAY bộ ga chun hoặc đôi ruột gối hơi Everon chính hãng + Miễn phí giao lắp tận nơi!
+📍 Showroom Ngọc Tuyến – Tuyến Hoa: Chợ Cháy, Ứng Hòa, Hà Nội
+📞 ĐT / Zalo đặt hàng: 0344.727.528
+🌐 Website: https://tuyenhoa-weld.vercel.app/`,
+  },
+  {
+    id: 'chuyen-de-dem-vikosan-bong-ep-nano-lo-xo-tui-dvknt01',
+    code: 'DVK-NT-01',
+    category: 'man-khung-1tr',
+    categoryName: 'Chuyên Đề 4 Thương Hiệu Đệm · Tổng Kho Đệm Vikosan',
+    title: '[Chuyên Đề Đệm Vikosan 2026–2027] Đệm Bông Ép Kháng Khuẩn Nano Gấp 3, Vikosan M2 Ecolife & Đệm Lò Xo Túi Độc Lập 3 Sao · 5 Sao · VIP D\'luxe – Giảm 30%–35%',
+    shortTitle: 'Tổng Hợp Đệm Bông Ép Nano & Lò Xo Túi Vikosan (Giảm 35%)',
+    priceDisplay: '1.650.000đ – 8.990.000đ / tấm',
+    marketPriceRange: 'Giá niêm yết hãng: 2.450.000đ – 12.850.000đ / tấm (Chiết khấu 30% – 35% tại Tổng kho Tuyến Hoa)',
+    marketPriceNote: 'Đã biên tập và đóng khung Bảng Giá Tổng Hợp Đệm Vikosan 2026–2027 chuẩn HD WebP: Kết hợp trọn vẹn cả 2 phân khúc thế mạnh của thương hiệu Vikosan trên cùng một chuyên đề gồm Đệm Bông Ép Kháng Khuẩn Nano Gấp 3 / M2 Ecolife Chần Foam và Hệ Đệm Lò Xo Túi Độc Lập Standard 3 Sao · 5 Sao · VIP D\'luxe 30cm.',
+    marketPriceTiers: [
+      {
+        sizeOrOption: '1. Đệm Bông Ép Kháng Khuẩn Vikosan Nano Gấp 3 Vỏ Gấm Jacquard · 1m6×2m & 1m8×2m (Dày 9cm)',
+        marketPrice: '2.450.000đ – 2.750.000đ',
+        storePrice: '1.650.000đ – 1.850.000đ',
+        note: 'Bán chạy số 1 tại khu vực Chợ Cháy – Ứng Hòa: Phẳng lưng, bền bỉ, kháng khuẩn Nano Ag+, bảo hành 5 năm',
+      },
+      {
+        sizeOrOption: '2. Đệm Vikosan M2 Ecolife Chần Foam 2 Mặt (14cm) & Đệm Lò Xo Vikosan Standard 3 Sao (23cm)',
+        marketPrice: '4.350.000đ – 5.370.000đ',
+        storePrice: '2.950.000đ – 3.750.000đ',
+        note: 'Thiết kế 2 mặt cứng – mềm linh hoạt hoặc lõi lò xo thép cacbon chống gỉ êm ái, tiết kiệm chi phí',
+      },
+      {
+        sizeOrOption: '3. Đệm Lò Xo Túi Độc Lập Vikosan Standard 5 Sao (25cm) & VIP D\'luxe Pillow-Top (30cm)',
+        marketPrice: '9.640.000đ – 12.850.000đ',
+        storePrice: '6.740.000đ – 8.990.000đ',
+        note: 'Hệ lò xo túi độc lập không truyền động kết hợp mặt Pillow-Top 3 viền hoàng gia chuẩn Resort 5 sao',
+      },
+    ],
+    numericPrice: 1650000,
+    unitLabel: '1 tấm Đệm Vikosan chính hãng (Bông ép Nano hoặc Lò xo túi độc lập) kèm quà tặng ga gối',
+    standardDimensions: 'Đủ kích thước: 1m2×1m9 · 1m5×1m9 · 1m6×2m · 1m8×2m · 2m×2m2 | Độ dày: 9cm · 14cm · 23cm · 25cm · 30cm',
+    mediaType: 'image',
+    imageUrl: '/assets/aistudio/DVK_NT_2027_01_bang_gia_dem_vikosan_bong_ep_nano_lo_xo_hd.webp',
+    imageCaptions: {
+      '/assets/aistudio/DVK_NT_2027_01_bang_gia_dem_vikosan_bong_ep_nano_lo_xo_hd.webp': {
+        badge: 'Bảng Giá Tổng Hợp Đã Chỉnh Sửa HD · Đệm Bông Ép Nano & Đệm Lò Xo Túi Vikosan 2026–2027',
+        caption: 'Đối chiếu trực quan trên cùng 1 bảng giá HD cả 2 dòng Đệm Bông Ép Nano Gấp 3 (1,65Tr–1,85Tr), Vikosan M2 Ecolife (2,95Tr) và Đệm Lò Xo Túi 3 Sao · 5 Sao · VIP D\'luxe (3,48Tr–8,99Tr).',
+      },
+    },
+    highlightTag: 'Tổng Kho Vikosan · Đủ Bông Ép & Lò Xo Túi',
+    summary:
+      'Chuyên đề tổng hợp toàn diện các dòng Đệm Vikosan chính hãng đã được chỉnh sửa ảnh bảng giá HD WebP tại Đại lý Cấp 1 Ngọc Tuyến – Tuyến Hoa: Đáp ứng mọi nhu cầu từ phân khúc Đệm Bông Ép Kháng Khuẩn Nano Gấp 3 bền rẻ (1.650.000đ – 1.850.000đ), dòng M2 Ecolife 2 mặt cứng mềm đến hệ Đệm Lò Xo Túi Độc Lập 3 Sao · 5 Sao · VIP D\'luxe dày 30cm.',
+    visualAnnotations: [
+      {
+        label: 'Phân khúc 01: Đệm Bông Ép Kháng Khuẩn Nano Gấp 3 & Vikosan M2 Ecolife',
+        detail:
+          'Sử dụng công nghệ kháng khuẩn Nano Ag+ ngăn ngừa nấm mốc trong thời tiết nồm ẩm miền Bắc, lõi bông ép nhiệt phẳng lưng kết hợp vỏ gấm Jacquard bền màu, mức giá tại kho cực kỳ kinh tế.',
+      },
+      {
+        label: 'Phân khúc 02: Hệ Đệm Lò Xo Túi Độc Lập Standard 3 Sao · 5 Sao · VIP D\'luxe 30cm',
+        detail:
+          'Mỗi cuộn lò xo thép hàm lượng cacbon cao được bọc trong một túi vải không dệt riêng biệt, triệt tiêu hoàn toàn tiếng cót két và rung lắc khi trở mình, bề mặt chần Pillow-Top 3 viền sang trọng.',
+      },
+      {
+        label: 'Thế mạnh Tổng Kho 03: Sẵn hàng số lượng lớn tại Chợ Cháy · Giao nhanh trong ngày',
+        detail:
+          'Là tổng kho phân phối cấp 1 của Vikosan tại Ứng Hòa – Hà Nội, Showroom Tuyến Hoa luôn sẵn kho mọi quy cách từ giường đơn 1m2 đến giường đại 2m×2m2 với mức chiết khấu xuất xưởng 30%–35%.',
+      },
+    ],
+    specs: [
+      { label: 'Thương hiệu', value: 'Vikosan Chính Hãng (Tổng Kho Đại Lý Cấp 1 Ngọc Tuyến – Tuyến Hoa)' },
+      { label: 'Dòng Bông Ép & Foam', value: 'Bông Ép Vikosan Nano Gấp 3 (9cm) & Vikosan M2 Ecolife Chần Foam 2 Mặt (14cm)' },
+      { label: 'Dòng Đệm Lò Xo', value: 'Vikosan Standard 3 Sao (23cm) · Standard 5 Sao (25cm) · VIP D\'luxe Pillow-Top (30cm)' },
+      { label: 'Thời hạn bảo hành', value: '5 – 10 Năm chính hãng Vikosan (Đổi mới nếu lún xẹp lỗi nhà sản xuất)' },
+      { label: 'Ưu đãi tại kho', value: 'Chiết khấu 30% – 35% + Tặng kèm bộ ga gối + Miễn phí giao tận giường' },
+    ],
+    articleParagraphs: [
+      'Vikosan là thương hiệu đệm Việt Nam ứng dụng dây chuyền công nghệ Hàn Quốc được hàng nghìn gia đình tại Ứng Hòa, Mỹ Đức, Phú Xuyên và Hà Nội tin dùng suốt nhiều năm qua nhờ dải sản phẩm cực kỳ đa dạng và độ bền vượt trội trong điều kiện khí hậu nhiệt đới ẩm.',
+      'Trong bảng giá tổng hợp HD WebP mới nhất (mã bài DVK-NT-01), Đại lý Ngọc Tuyến – Tuyến Hoa đã quy tụ đầy đủ cả 2 dòng sản phẩm chủ lực của Vikosan: Nếu gia đình cần một tấm đệm phẳng lưng, gọn nhẹ, bền bỉ và kinh tế thì Đệm Bông Ép Vikosan Nano Gấp 3 (1.650.000đ – 1.850.000đ) hoặc M2 Ecolife 2 mặt cứng – mềm (2.950.000đ) là lựa chọn hoàn hảo; còn nếu trang bị cho phòng cưới hiện đại hoặc phòng ngủ Master thì bộ ba Đệm Lò Xo Vikosan 3 Sao (3.480.000đ), 5 Sao (6.740.000đ) và VIP D\'luxe 30cm (8.990.000đ) mang lại trải nghiệm êm ái chuẩn khách sạn 5 sao.',
+      'Toàn bộ các mẫu đệm Vikosan đều có sẵn tại Showroom Tuyến Hoa (Chợ Cháy, Ứng Hòa), hỗ trợ giao lắp tận phòng ngủ ngay trong ngày và tặng kèm bộ ga gối đồng bộ.'
+    ],
+    facebookPostCopy: `🏆 [BẢNG GIÁ TỔNG HỢP ĐỆM VIKOSAN CHÍNH HÃNG 2026–2027] ĐỆM BÔNG ÉP NANO GẤP 3 & ĐỆM LÒ XO TÚI 3 SAO · 5 SAO · VIP D'LUXE – GIẢM 30%–35% TẠI KHO TUYẾN HOA 🏆
+✨ Đầy đủ phân khúc từ Bông Ép Gấp 3 bền rẻ đến Lò Xo Túi Khách Sạn 5 Sao – Kháng khuẩn Nano Ag+ chống nồm ẩm – Bảo hành 5–10 năm!
+
+💰 BẢNG GIÁ XUẤT XƯỞNG ĐỆM VIKOSAN TẠI ĐẠI LÝ CẤP 1 TUYẾN HOA:
+1️⃣ Đệm Bông Ép Vikosan Nano Gấp 3 Vỏ Gấm Jacquard (Dày 9cm):
+• Cỡ 1m6×2m: 1.650.000đ (Giá hãng 2.450.000đ) | Cỡ 1m8×2m: 1.850.000đ (Giá hãng 2.750.000đ)
+2️⃣ Đệm Vikosan M2 Ecolife Chần Foam 2 Mặt Cứng – Mềm (Dày 14cm):
+• Cỡ 1m8×2m: 2.950.000đ (Giá hãng 4.350.000đ)
+3️⃣ Hệ Đệm Lò Xo Vikosan Standard 3 Sao · 5 Sao · VIP D'luxe:
+• Standard 3 Sao (dày 23cm): 1m6×2m giá 3.480.000đ | 1m8×2m giá 3.750.000đ
+• Lò Xo Túi Standard 5 Sao (dày 25cm): 1m8×2m giá 6.740.000đ
+• Lò Xo Túi VIP D'luxe Pillow-Top 3 Viền (dày 30cm): 1m8×2m giá 8.990.000đ
+
+🎁 TẶNG KÈM bộ ga gối theo kích thước đệm + Miễn phí vận chuyển & bê lắp tận giường!
+📍 Tổng Kho Ngọc Tuyến – Tuyến Hoa: Chợ Cháy, Ứng Hòa, Hà Nội
+📞 ĐT / Zalo đặt hàng: 0344.727.528
+🌐 Website: https://tuyenhoa-weld.vercel.app/`,
+  },
   // ===========================================================================
   // 00-REM-NGOC-TUYEN-2027-ARCHITECTURAL-CURTAIN-SHOWCASE. CHUYÊN ĐỀ RÈM CỬA NGỌC TUYẾN 2026–2027 (TỔNG HỢP THÔNG TIN & 07 ẢNH RÈM KIẾN TRÚC TẢI VỀ TỪ INTERNET):
   //   1. REM-NT-01: [CHUYÊN ĐỀ RÈM CỬA NGỌC TUYẾN 2026–2027] RÈM VẢI 2 LỚP ÂM TRẦN SÓNG ÂM (WAVE CURTAIN), RÈM PHÒNG NGỦ MASTER LINEN & VOAN LỤA CAO CẤP – TRỌN GÓI 600.000Đ/M NGANG
