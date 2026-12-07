@@ -66,6 +66,14 @@ const CONSULTATION_ONLY_CODES = new Set([
 ]);
 
 const BAKED_BRAND_CODES = new Set([
+  'CT-REM-2027-01',
+  'CT-REM-2027-02',
+  'CT-REM-2027-03',
+  'CT-REM-2027-04',
+  'CT-REM-2027-05',
+  'CT-BAT-2027-01',
+  'DG-NT-2027-01',
+  'DG-NT-2027-02',
   'DKD-NT-01',
   'DSH-NT-01',
   'DEV-NT-01',
@@ -949,7 +957,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
           )}
         </AnimatePresence>
 
-        {/* 0.9 CHUYÊN ĐỀ 38 ẢNH CÔNG TRÌNH THỰC TẾ MỚI NHẤT VỪA TẢI LÊN: RÈM 2 LỚP ÂM TRẦN LUXURY · ĐẠI SẢNH & PHÒNG NGỦ MASTER · RÈM ORE TRƯỜNG HỌC · ĐỆM GHẾ GỖ MAY ĐO */}
+        {/* 0.9 CHUYÊN ĐỀ 77 ẢNH CÔNG TRÌNH THỰC TẾ ĐÓNG DẤU "NGỌC TUYẾN – TUYẾN HOA · ĐT/ZALO: 0344.727.528" & CHÚ THÍCH TRỰC TIẾP TRÊN TỪNG BỨC HÌNH */}
         <div
           data-testid="actual-curtain-projects-2027-showcase"
           className="bg-white rounded-xl border border-[#DFD6C7] shadow-[0_14px_34px_-16px_rgba(17,56,43,0.12)] overflow-hidden"
@@ -957,15 +965,15 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
           <div className="px-5 py-4 sm:px-7 sm:py-5 bg-gradient-to-r from-[#0E2E23] via-[#154132] to-[#0E2E23] text-[#FAF7F2] flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#C59643]/35">
             <div className="space-y-1">
               <div className="text-[11px] font-semibold tracking-[0.14em] uppercase text-[#DFB96E]">
-                Hồ Sơ 38 Ảnh Công Trình Thực Tế Vừa Bàn Giao · Đã Viết Chú Thích Chi Tiết Từng Ảnh
+                Hồ Sơ 77 Ảnh Độc Bản Đã Điền Tên Ngọc Tuyến – Tuyến Hoa, SĐT 0344.727.528 &amp; Chú Thích Lên Từng Ảnh
               </div>
               <h3 className="text-lg sm:text-2xl font-display font-bold text-[#FAF7F2] tracking-[-0.01em]">
-                Thực Tế Thi Công Rèm Vải 2 Lớp Âm Trần Luxury, Rèm Đại Sảnh, Rèm Trường Học &amp; Đệm Ghế Gỗ May Đo
+                Bộ Sưu Tập 77 Hình Ảnh Thực Tế Rèm Cầu Vồng Vân Gỗ, Rèm 2 Lớp Âm Trần, Bạt Tự Cuốn Trường Học &amp; Đệm Ghế Gỗ May Đo
               </h3>
             </div>
             <div className="flex flex-wrap items-center gap-2 shrink-0">
               {(() => {
-                const leadProjectPost = DEDUPLICATED_POSTS.find((p) => p.code === 'CT-REM-2027-01');
+                const leadProjectPost = DEDUPLICATED_POSTS.find((p) => p.code === 'CT-REM-2027-04');
                 if (!leadProjectPost) return null;
                 return (
                   <>
@@ -991,7 +999,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                       }}
                       className="btn-luxury-glass px-3.5 py-2 rounded-md text-xs font-medium flex items-center gap-1.5 cursor-pointer"
                     >
-                      <span>Xem Trọn Bộ 38 Ảnh &amp; Chú Thích</span>
+                      <span>Xem Trọn Bộ 77 Ảnh Đóng Dấu 0344.727.528</span>
                       <ArrowRight className="w-3.5 h-3.5 text-[#DFB96E]" />
                     </button>
                   </>
@@ -1004,40 +1012,76 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {[
                 {
+                  postCode: 'CT-REM-2027-04',
+                  imgUrl:
+                    '/assets/aistudio/736981145_2518282531926751_8361434592126995760_n_f0b12d01.webp',
+                  kicker: '1. Rèm Cầu Vồng Vân Gỗ & Tranh 3D · 08 Ảnh',
+                  title: 'Rèm Cầu Vồng Hàn Quốc Vân Gỗ Quán Cafe, Tranh 3D Đôi Chim Công & Phòng Khách Gỗ Gụ',
+                  price: '380.000đ – 550.000đ / m²',
+                  note: '08 ảnh đóng dấu SĐT 0344.727.528: Hệ rèm cầu vồng vân gỗ nâu đỏ quán cafe, rèm cầu vồng in tranh 3D Chim Công Phú Quý & phòng khách bàn ghế gỗ gụ.',
+                },
+                {
+                  postCode: 'CT-REM-2027-05',
+                  imgUrl:
+                    '/assets/aistudio/558117125_2281220608966279_8097357482068475047_n_ec282331.webp',
+                  kicker: '2. Rèm 2 Lớp Cửa Vòm & Yếm Võng · 17 Ảnh',
+                  title: 'Anh Tuyến Nghiệm Thu Rèm 2 Lớp Cửa Vòm, Sóng Âm Đèn Chùm 3 Vòng, Yếm Võng & Phòng Tin Học',
+                  price: '480.000đ – 680.000đ / m ngang',
+                  note: '17 ảnh đóng dấu 0344.727.528: Rèm 2 lớp cửa vòm & xanh cổ vịt góc chữ L, rèm sóng âm vàng đồng đèn chùm 3 vòng pha lê, rèm yếm võng 3 quả & phòng máy tính.',
+                },
+                {
+                  postCode: 'CT-BAT-2027-01',
+                  imgUrl:
+                    '/assets/aistudio/481466686_2103065446781797_5244711693742357898_n_beb4ea61.webp',
+                  kicker: '3. Bạt Tự Cuốn Trường Học & Biệt Thự · 08 Ảnh',
+                  title: 'Đội Thợ Đứng Thang Lắp Bạt Tự Cuốn Trường Học 2 Tầng, Rèm Cuốn Mái Kính & Thảm Hội Trường',
+                  price: '185.000đ – 260.000đ / m²',
+                  note: '08 ảnh đóng dấu 0344.727.528: Thợ đứng thang lắp bạt tự cuốn ban công trường học 2 tầng, anh Tuyến lắp 3 khoang rèm cuốn hiên mái kính biệt thự & trải thảm đỏ.',
+                },
+                {
+                  postCode: 'DG-NT-2027-02',
+                  imgUrl:
+                    '/assets/aistudio/489951440_2134887456932929_6576684746171621743_n_9e7fef11.webp',
+                  kicker: '4. Đệm Ghế Gỗ Da Bò & Gấm Thêu · 06 Ảnh',
+                  title: 'Xưởng May Đo Đệm Ghế Gỗ Da Bò Caramel, Gấm Đỏ Thêu Chữ Thọ, Cá Chép & Sofa Gỗ Góc L',
+                  price: '1.950.000đ – 2.250.000đ / bộ',
+                  note: '06 ảnh đóng dấu 0344.727.528: Bộ đệm ghế gỗ gấm đỏ thêu Chữ Thọ & vải bố thêu Cá Chép tại xưởng, bộ đệm da bò Caramel phối rèm cầu vồng & sofa gỗ sồi góc L.',
+                },
+                {
                   postCode: 'CT-REM-2027-01',
                   imgUrl:
                     '/assets/aistudio/936734911_2670401270048209_4812994824941129673_n_806d8567.webp',
-                  kicker: '1. Rèm 2 Lớp Âm Trần Luxury · 14 Ảnh',
+                  kicker: '5. Rèm 2 Lớp Âm Trần Luxury · 14 Ảnh',
                   title: 'Anh Tuyến Trực Tiếp Thi Công Rèm 2 Lớp Âm Trần Trần Gương Đen & Góc Chữ L',
                   price: '600.000đ – 850.000đ / m ngang',
-                  note: '14 góc chụp thực tế phòng khách trần gương đen bóng, sofa da góc chữ L với tông màu Nâu Be Taupe, Ghi Than Đậm, Vàng Đồng Trà Sữa & Xanh Than.',
+                  note: '14 góc chụp thực tế đã đóng dấu 0344.727.528: Phòng khách trần gương đen bóng, sofa da góc chữ L với tông màu Nâu Be Taupe, Ghi Than Đậm & Vàng Đồng.',
                 },
                 {
                   postCode: 'CT-REM-2027-02',
                   imgUrl:
                     '/assets/aistudio/832913661_2602457276842609_7727801877299632772_n_dba68766.webp',
-                  kicker: '2. Đại Sảnh & Phòng Ngủ 2 Trong 1 · 11 Ảnh',
+                  kicker: '6. Đại Sảnh & Phòng Ngủ 2 Trong 1 · 11 Ảnh',
                   title: 'Rèm Đại Sảnh Biệt Thự Mặt Tiền Lớn, Phòng Ngủ Master 2 Trong 1 & Sáo Nhôm',
                   price: '320.000đ/m² – 850.000đ/m ngang',
-                  note: '11 ảnh bàn giao hệ rèm 2 lớp đại sảnh dưới đèn chùm pha lê, cấu hình Rèm Cầu Vồng + Rèm Vải Âm Trần phòng ngủ ốp gỗ, Voan lụa trắng & Sáo nhôm.',
+                  note: '11 ảnh bàn giao đã đóng dấu 0344.727.528: Hệ rèm 2 lớp đại sảnh dưới đèn chùm pha lê, cấu hình Rèm Cầu Vồng + Rèm Vải Âm Trần phòng ngủ ốp gỗ.',
                 },
                 {
                   postCode: 'CT-REM-2027-03',
                   imgUrl:
                     '/assets/aistudio/935144996_2667010997053903_8455788800232964574_n_73ee3b16.webp',
-                  kicker: '3. Rèm Ore Gia Đình & Trường Học · 09 Ảnh',
+                  kicker: '7. Rèm Ore Gia Đình & Trường Học · 09 Ảnh',
                   title: 'Rèm Vải Ore Xanh Cổ Vịt · Ghi Xám Phòng Khách & Dự Án Rèm Lớp Học Trường Học',
                   price: '500.000đ – 600.000đ / m ngang',
-                  note: '09 ảnh thực tế lắp đặt rèm Ore sóng tròn sâu cản nắng 100% cho phòng khách sàn gỗ và hệ rèm lớp học màu Xanh Dương Đậm · Vàng Kim Ánh Đồng.',
+                  note: '09 ảnh thực tế đã đóng dấu 0344.727.528: Lắp đặt rèm Ore sóng tròn sâu cản nắng 100% cho phòng khách sàn gỗ và hệ rèm lớp học màu Xanh Dương · Vàng Kim.',
                 },
                 {
                   postCode: 'DG-NT-2027-01',
                   imgUrl:
                     '/assets/aistudio/916149584_2655933174828352_1494451808136905988_n_863cc740.webp',
-                  kicker: '4. Đệm Ghế Gỗ May Đo · 04 Ảnh',
+                  kicker: '8. Đệm Ghế Gỗ Truyền Thống · 04 Ảnh',
                   title: 'Bộ Đệm Ghế Gỗ Gụ Đỏ Đô Thêu Chữ Thọ Vàng Kim & Đệm Sofa Gỗ Nâu Socola',
                   price: '1.850.000đ – 3.450.000đ / bộ',
-                  note: '04 ảnh bàn giao bộ đệm ghế gỗ truyền thống kèm 05 gối tựa thêu Chữ Thọ vàng kim và bộ đệm sofa gỗ tự nhiên dày 9cm màu Nâu Socola cạnh cầu thang kính.',
+                  note: '04 ảnh bàn giao đã đóng dấu 0344.727.528: Bộ đệm ghế gỗ truyền thống kèm 05 gối tựa thêu Chữ Thọ vàng kim và bộ đệm sofa gỗ tự nhiên dày 9cm Nâu Socola.',
                 },
               ].map((item) => {
                 const targetPost = DEDUPLICATED_POSTS.find((p) => p.code === item.postCode);
@@ -1053,14 +1097,14 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                     }}
                     className="group rounded-lg border border-[#E6DFD2] bg-[#FAF8F4] hover:bg-white hover:border-[#C59643] transition-all overflow-hidden flex flex-col cursor-pointer shadow-xs"
                   >
-                    <div className="aspect-4/3 bg-[#122820] overflow-hidden relative">
+                    <div className="aspect-4/3 bg-[#14100E] overflow-hidden relative flex items-center justify-center">
                       <img
                         src={item.imgUrl}
                         alt={item.title}
                         loading="lazy"
                         decoding="async"
                         referrerPolicy="no-referrer"
-                        className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                        className="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-300"
                       />
                     </div>
                     <div className="p-4 flex-1 flex flex-col justify-between gap-2.5">
@@ -1071,7 +1115,7 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                         <h4 className="text-[15px] font-display font-semibold text-[#11382B] group-hover:text-[#842029] transition-colors leading-snug">
                           {item.title}
                         </h4>
-                        <div className="text-[13.5px] font-mono tabular-nums font-bold text-[#842029] whitespace-nowrap">
+                        <div className="text-[13px] font-mono tabular-nums font-bold text-[#842029] leading-snug">
                           Giá Xưởng: {item.price}
                         </div>
                         <p className="text-xs text-[#5E574D] leading-relaxed line-clamp-3">
@@ -1737,7 +1781,15 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                 >
                   <div>
                     {/* Clean 4:3 Media Frame */}
-                    <div className="relative aspect-4/3 bg-[#EFE9DE] overflow-hidden border-b border-[#EFE9DC]">
+                    <div
+                      className={`relative aspect-4/3 overflow-hidden border-b border-[#EFE9DC] ${
+                        post.code.startsWith('CT-REM-2027-') ||
+                        post.code === 'CT-BAT-2027-01' ||
+                        post.code.startsWith('DG-NT-2027-')
+                          ? 'bg-[#14100E]'
+                          : 'bg-[#EFE9DE]'
+                      }`}
+                    >
                       {post.mediaType === 'video' && post.videoUrl ? (
                         <video
                           src={post.videoUrl}
@@ -1759,7 +1811,13 @@ export const CanopyAndArtisanalShowcase: React.FC<CanopyAndArtisanalShowcaseProp
                             setActiveGalleryImg(currentCardImg);
                             setShowModalFbCopy(false);
                           }}
-                          className="w-full h-full object-cover cursor-pointer group-hover/card:scale-105 transition-transform duration-700 ease-out"
+                          className={`w-full h-full cursor-pointer transition-transform duration-700 ease-out ${
+                            post.code.startsWith('CT-REM-2027-') ||
+                            post.code === 'CT-BAT-2027-01' ||
+                            post.code.startsWith('DG-NT-2027-')
+                              ? 'object-contain group-hover/card:scale-[1.02]'
+                              : 'object-cover group-hover/card:scale-105'
+                          }`}
                         />
                       )}
 

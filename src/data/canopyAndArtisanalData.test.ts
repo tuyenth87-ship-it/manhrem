@@ -43,10 +43,10 @@ test('Multi-set Màn khung order applies 50,000 VND/set discount and calculates 
   assert.equal(comboOrder.finalTotal, 3650000);
 });
 
-test('Deduplication removes all duplicate primary and secondary images across all 92 annotated posts', () => {
+test('Deduplication removes all duplicate primary and secondary images across all 96 annotated posts', () => {
   const dedupedPosts = getDeduplicatedProductPosts();
-  assert.equal(dedupedPosts.length, 92);
-  assert.equal(ANNOTATED_PRODUCT_POSTS.length, 92);
+  assert.equal(dedupedPosts.length, 96);
+  assert.equal(ANNOTATED_PRODUCT_POSTS.length, 96);
   assert.equal(MARKET_PRICE_SUMMARY_TABLE.length, 36);
 
   // Verify no two posts share the exact same primary imageUrl
@@ -83,15 +83,55 @@ test('Deduplication removes all duplicate primary and secondary images across al
   }
 
   // Verify deduplication summary accounting
-  assert.equal(DEDUPLICATION_SUMMARY.totalUploaded, 540);
-  assert.equal(DEDUPLICATION_SUMMARY.totalRemovedDuplicates, 76);
-  assert.equal(DEDUPLICATION_SUMMARY.totalUniquePublished, 464);
-  assert.equal(DEDUPLICATION_SUMMARY.groups.length, 29);
+  assert.equal(DEDUPLICATION_SUMMARY.totalUploaded, 583);
+  assert.equal(DEDUPLICATION_SUMMARY.totalRemovedDuplicates, 80);
+  assert.equal(DEDUPLICATION_SUMMARY.totalUniquePublished, 503);
+  assert.equal(DEDUPLICATION_SUMMARY.groups.length, 30);
 });
 
 test('All annotated products have market price tiers, visual annotations, specs, and clear Facebook post copy', () => {
   const canopyAndBeddingItems = filterAnnotatedProducts('man-khung-1tr');
-  assert.equal(canopyAndBeddingItems.length, 46);
+  assert.equal(canopyAndBeddingItems.length, 47);
+
+  const ctRem04 = getCanopyProductById('CT-REM-2027-04');
+  assert.ok(ctRem04);
+  assert.equal(ctRem04?.numericPrice, 420000);
+  assert.equal(
+    ctRem04?.imageUrl,
+    '/assets/aistudio/736981145_2518282531926751_8361434592126995760_n_f0b12d01.webp'
+  );
+  assert.equal(ctRem04?.secondaryImages?.length, 7);
+  assert.equal(Object.keys(ctRem04?.imageCaptions || {}).length, 8);
+
+  const ctRem05 = getCanopyProductById('CT-REM-2027-05');
+  assert.ok(ctRem05);
+  assert.equal(ctRem05?.numericPrice, 520000);
+  assert.equal(
+    ctRem05?.imageUrl,
+    '/assets/aistudio/558117125_2281220608966279_8097357482068475047_n_ec282331.webp'
+  );
+  assert.equal(ctRem05?.secondaryImages?.length, 16);
+  assert.equal(Object.keys(ctRem05?.imageCaptions || {}).length, 17);
+
+  const ctBat01 = getCanopyProductById('CT-BAT-2027-01');
+  assert.ok(ctBat01);
+  assert.equal(ctBat01?.numericPrice, 185000);
+  assert.equal(
+    ctBat01?.imageUrl,
+    '/assets/aistudio/481466686_2103065446781797_5244711693742357898_n_beb4ea61.webp'
+  );
+  assert.equal(ctBat01?.secondaryImages?.length, 7);
+  assert.equal(Object.keys(ctBat01?.imageCaptions || {}).length, 8);
+
+  const dgNt02 = getCanopyProductById('DG-NT-2027-02');
+  assert.ok(dgNt02);
+  assert.equal(dgNt02?.numericPrice, 1950000);
+  assert.equal(
+    dgNt02?.imageUrl,
+    '/assets/aistudio/489951440_2134887456932929_6576684746171621743_n_9e7fef11.webp'
+  );
+  assert.equal(dgNt02?.secondaryImages?.length, 5);
+  assert.equal(Object.keys(dgNt02?.imageCaptions || {}).length, 6);
 
   const ctRem01 = getCanopyProductById('CT-REM-2027-01');
   assert.ok(ctRem01);
@@ -484,8 +524,12 @@ test('All annotated products have market price tiers, visual annotations, specs,
 
   // Verify the 4 newest real project posts (CT-REM-2027-01, CT-REM-2027-02, CT-REM-2027-03, DG-NT-2027-01) + 4 Mattress Brand posts + 2 Rèm Ngọc Tuyến posts are at the very top
   assert.deepEqual(
-    ANNOTATED_PRODUCT_POSTS.slice(0, 32).map((p) => p.code),
+    ANNOTATED_PRODUCT_POSTS.slice(0, 36).map((p) => p.code),
     [
+      'CT-REM-2027-04',
+      'CT-REM-2027-05',
+      'CT-BAT-2027-01',
+      'DG-NT-2027-02',
       'CT-REM-2027-01',
       'CT-REM-2027-02',
       'CT-REM-2027-03',
@@ -622,7 +666,7 @@ test('All annotated products have market price tiers, visual annotations, specs,
   }
 
   const projectItems = filterAnnotatedProducts('cong-trinh-video');
-  assert.equal(projectItems.length, 41);
+  assert.equal(projectItems.length, 44);
   for (const item of projectItems) {
     assert.ok(item.marketPriceTiers.length >= 3);
   }

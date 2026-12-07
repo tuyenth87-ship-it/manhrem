@@ -65,13 +65,26 @@ export interface DeduplicatedImageGroup {
 }
 
 export const DEDUPLICATION_SUMMARY = {
-  totalUploaded: 540,
-  totalRemovedDuplicates: 76,
-  totalUniquePublished: 464,
+  totalUploaded: 583,
+  totalRemovedDuplicates: 80,
+  totalUniquePublished: 503,
   groups: [
     {
+      id: 'dup-lo-39-anh-dong-dau-0344727528-rem-cau-vong-bat-tu-cuon-dem-ghe-go-2027',
+      groupTitle: 'Lô 77 Ảnh Độc Bản Đóng Dấu Thương Hiệu "NGỌC TUYẾN – TUYẾN HOA · ĐT/ZALO: 0344.727.528" & Chú Thích Trực Tiếp Lên Ảnh (Bổ Sung 39 Ảnh Mới + 38 Ảnh Trước, Lọc 13 Bản Sao Trùng): Rèm Cầu Vồng Vân Gỗ & Tranh 3D Chim Công · Rèm 2 Lớp Cửa Vòm & Yếm Võng Tân Cổ Điển · Bạt Tự Cuốn Trường Học 2 Tầng & Hiên Mái Kính · Đệm Ghế Gỗ Da Bò Caramel & Gấm Thêu Chữ Thọ (CT-REM-2027-04, CT-REM-2027-05, CT-BAT-2027-01 & DG-NT-2027-02)',
+      keptImage: '736981145_2518282531926751_8361434592126995760_n_f0b12d01.webp',
+      removedCount: 4,
+      removedExamples: [
+        'Kiểm định toàn bộ 90 file ảnh .jpg trong lô tải lên: Ngoài 09 bản sao trùng MD5 đã lọc ở đợt trước, phát hiện và lọc bỏ thêm 04 file ảnh trùng nội dung thị giác (481212342 trùng 935654275, 603798300 trùng 937258191, 789086422 trùng 888260762, 802989928 trùng 490044120), đồng thời xử lý làm sạch watermark bên thứ ba trên ảnh 490349213.',
+        'Đóng dấu trực tiếp lên toàn bộ 77 bức ảnh độc bản chuẩn WebP (38 ảnh đợt 1 + 39 ảnh mới đợt 2): Thanh thương hiệu phía trên "NGỌC TUYẾN – TUYẾN HOA | CHỢ CHÁY, ỨNG HÒA" kèm huy hiệu nổi bật "ĐT/ZALO: 0344.727.528" và thanh chú thích kỹ thuật – báo giá riêng biệt phía dưới từng bức hình.',
+        'Quy hoạch Bài Đăng Số 1 & Số 2 Đầu Trang (Mã CT-REM-2027-04 – 08 Ảnh & Mã CT-REM-2027-05 – 17 Ảnh): Hệ Rèm Cầu Vồng Hàn Quốc Vân Gỗ Quán Cafe & Phòng Trà, Rèm Cầu Vồng In Tranh 3D Đôi Chim Công Phú Quý, Rèm Vải 2 Lớp Cửa Vòm Lớn, Rèm Sóng Âm Vàng Đồng dưới đèn thả 3 vòng pha lê, Rèm Yếm Võng 3 Quả Tân Cổ Điển & Rèm Phòng Tin Học Trường Học.',
+        'Quy hoạch Bài Đăng Số 3 & Số 4 Đầu Trang (Mã CT-BAT-2027-01 – 08 Ảnh & Mã DG-NT-2027-02 – 06 Ảnh): Đội thợ lắp đặt Hệ Bạt Tự Cuốn Che Nắng Mưa Ban Công Trường Học 2 Tầng, Hệ 3 Khoang Rèm Cuốn Hiên Mái Kính Biệt Thự, Trải Thảm Đỏ Khánh Tiết Hội Trường & May đo Bộ Đệm Ghế Gỗ Da Bò Caramel · Đệm Gấm Đỏ Thêu Chữ Thọ Vàng Kim · Đệm Thêu Cá Chép Hóa Rồng.',
+      ],
+      reason: 'Thực hiện đúng yêu cầu: ghi chú thích riêng cho từng bức ảnh, điền tên thương hiệu Ngọc Tuyến – Tuyến Hoa cùng số điện thoại 0344727528 (0344.727.528) trực tiếp lên tất cả 77 bức hình công trình & sản phẩm độc bản và đăng lên đầu website.',
+    },
+    {
       id: 'dup-lo-47-anh-cong-trinh-rem-2-lop-am-tran-truong-hoc-dem-ghe-go-2027',
-      groupTitle: 'Lô 47 Ảnh Công Trình Thực Tế Vừa Tải Lên (Đã Lọc 09 Bản Sao MD5 & Chuyển Đổi 38 Ảnh Chuẩn WebP): Rèm Vải 2 Lớp Âm Trần Biệt Thự Luxury · Rèm Sảnh Lớn & Phòng Ngủ Master · Rèm Ore Gia Đình & Trường Học · Bộ Đệm Ghế Gỗ May Đo Theo Yêu Cầu (CT-REM-2027-01, CT-REM-2027-02, CT-REM-2027-03 & DG-NT-2027-01)',
+      groupTitle: 'Lô 47 Ảnh Công Trình Thực Tế Vừa Tải Lên (Đã Lọc 09 Bản Sao MD5, Đóng Dấu SĐT 0344.727.528 & Chuyển Đổi 38 Ảnh Chuẩn WebP): Rèm Vải 2 Lớp Âm Trần Biệt Thự Luxury · Rèm Sảnh Lớn & Phòng Ngủ Master · Rèm Ore Gia Đình & Trường Học · Bộ Đệm Ghế Gỗ May Đo Theo Yêu Cầu (CT-REM-2027-01, CT-REM-2027-02, CT-REM-2027-03 & DG-NT-2027-01)',
       keptImage: '936734911_2670401270048209_4812994824941129673_n_806d8567.webp',
       removedCount: 9,
       removedExamples: [
@@ -80,7 +93,7 @@ export const DEDUPLICATION_SUMMARY = {
         'Quy hoạch Bài Đăng Số 2 Đầu Trang (Mã CT-REM-2027-02 – 11 Ảnh Công Trình): Bàn giao hệ Rèm Vải 2 Lớp Âm Trần Đại Sảnh Biệt Thự Mặt Tiền Lớn, Giải pháp 2 trong 1 (Rèm Cầu Vồng + Rèm Vải Âm Trần) phòng ngủ Master ốp gỗ, Rèm Voan Lụa Trắng kịch sàn, Rèm Sóng Âm Nâu Cafe & Rèm Sáo Nhôm Văn Phòng.',
         'Quy hoạch Bài Đăng Số 3 & Số 4 Đầu Trang (Mã CT-REM-2027-03 – 09 Ảnh & Mã DG-NT-2027-01 – 04 Ảnh): Thi công Rèm Vải Ore Đục Lỗ màu Xanh Cổ Vịt · Ghi Xám cho phòng khách gia đình & Rèm Công Trình Trường Học (Xanh Dương · Vàng Kim Ánh Đồng) + May đo Đệm Ghế Gỗ Gụ Đỏ Đô Thêu Chữ Thọ Vàng Kim & Đệm Sofa Gỗ Hiện Đại Nâu Socola.',
       ],
-      reason: 'Viết chú thích kỹ thuật – kiến trúc chi tiết cho từng bức ảnh trong 38 ảnh công trình thực tế vừa tải lên, niêm yết bảng giá minh bạch và đăng thành 04 chuyên đề nổi bật ngay đầu trang web Ngọc Tuyến – Tuyến Hoa.',
+      reason: 'Viết chú thích kỹ thuật – kiến trúc chi tiết cho từng bức ảnh trong 38 ảnh công trình thực tế vừa tải lên, đóng dấu tên và SĐT 0344727528 lên ảnh, niêm yết bảng giá minh bạch và đăng thành 04 chuyên đề nổi bật trên trang web Ngọc Tuyến – Tuyến Hoa.',
     },
     {
       id: 'dup-lo-5-anh-dem-song-hong-everon-kymdan-vikosan-2027',
@@ -778,7 +791,588 @@ export const LINKED_AISTUDIO_APP_URL =
 
 export const ANNOTATED_PRODUCT_POSTS: AnnotatedProductPost[] = [
   // ===========================================================================
-  // 000-NEWEST-38-REAL-PROJECT-PHOTOS-2027. CHUYÊN ĐỀ 38 ẢNH CÔNG TRÌNH THỰC TẾ VỪA TẢI LÊN (ĐÃ LỌC 09 BẢN SAO MD5 & TỐI ƯU WEBP):
+  // 0000-NEWEST-39-STAMPED-0344727528-PHOTOS-2027. CHUYÊN ĐỀ 39 ẢNH MỚI NHẤT ĐÃ ĐÓNG DẤU "NGỌC TUYẾN – TUYẾN HOA · ĐT/ZALO: 0344.727.528" & GHI CHÚ THÍCH TRỰC TIẾP LÊN TỪNG BỨC HÌNH:
+  //   1. CT-REM-2027-04 (08 ẢNH): HỆ RÈM CẦU VỒNG HÀN QUỐC VÂN GỖ QUÁN CAFE / PHÒNG TRÀ, RÈM CẦU VỒNG IN TRANH 3D ĐÔI CHIM CÔNG PHÚ QUÝ, PHÒNG KHÁCH BÀN GHẾ GỖ GỤ & PHÒNG NGỦ GÓC CHỮ L
+  //   2. CT-REM-2027-05 (17 ẢNH): RÈM VẢI 2 LỚP ÂM TRẦN CỬA VÒM & XANH CỔ VỊT, RÈM SÓNG ÂM VÀNG ĐỒNG ĐÈN CHÙM 3 VÒNG PHA LÊ, RÈM YẾM VÕNG 3 QUẢ TÂN CỔ ĐIỂN, RÈM VĂN PHÒNG & PHÒNG TIN HỌC TRƯỜNG HỌC
+  //   3. CT-BAT-2027-01 (08 ẢNH): THI CÔNG HỆ BẠT TỰ CUỐN CHE NẮNG MƯA BAN CÔNG TRƯỜNG HỌC 2 TẦNG, HỆ 3 KHOANG RÈM CUỐN HIÊN MÁI KÍNH BIỆT THỰ & TRẢI THẢM ĐỎ KHÁNH TIẾT HỘI TRƯỜNG
+  //   4. DG-NT-2027-02 (06 ẢNH): XƯỞNG MAY ĐO BỘ ĐỆM GHẾ GỖ DA BÒ CARAMEL, ĐỆM GẤM ĐỎ ĐÔ THÊU CHỮ THỌ VÀNG KIM, ĐỆM THÊU CÁ CHÉP HÓA RỒNG & SOFA GỖ SỒI GÓC CHỮ L
+  // ===========================================================================
+  {
+    id: 'cong-trinh-rem-cau-vong-van-go-quan-cafe-tranh-3d-chim-cong-ngoc-tuyen-2027',
+    code: 'CT-REM-2027-04',
+    category: 'cong-trinh-video',
+    categoryName: 'Rèm · Bạt · Showroom',
+    title:
+      '[Đóng Dấu Ngọc Tuyến – Tuyến Hoa 0344.727.528] Thi Công Hệ Rèm Cầu Vồng Hàn Quốc Vân Gỗ Quán Cafe & Phòng Trà, Rèm Cầu Vồng In Tranh 3D Đôi Chim Công Phú Quý & Phòng Khách Gỗ Gụ',
+    shortTitle: 'Rèm Cầu Vồng Vân Gỗ Quán Cafe, Tranh 3D Chim Công & Phòng Khách Gỗ Gụ (08 Ảnh Đóng Dấu 0344.727.528)',
+    priceDisplay: '380.000đ – 550.000đ / m²',
+    marketPriceRange: '580.000đ – 850.000đ / m²',
+    marketPriceNote:
+      'Đơn giá xuất xưởng trọn gói theo m² hoàn thiện (đã bao gồm vải rèm cầu vồng Hàn Quốc 2 lớp dệt đan xen hoặc in UV 3D cao cấp, hộp máng nhôm hợp kim sơn tĩnh điện đồng màu, bộ đầu kéo trục bi siêu nhẹ & công thợ lắp đặt tận nơi).',
+    marketPriceTiers: [
+      {
+        sizeOrOption: 'Rèm Cầu Vồng Hàn Quốc Vân Gỗ Nâu Đỏ · Nâu Cafe · Vàng Gỗ (Cản sáng 95% – 98%)',
+        marketPrice: '580.000đ – 680.000đ / m²',
+        storePrice: '420.000đ / m²',
+        note: 'Chuyên dụng cho vách kính lớn quán cafe, phòng trà, phòng khách bàn ghế gỗ gụ & phòng ngủ góc chữ L',
+      },
+      {
+        sizeOrOption: 'Rèm Cầu Vồng In Tranh 3D Phong Thủy Theo Yêu Cầu (Đôi Chim Công Phú Quý & Hoa Mẫu Đơn)',
+        marketPrice: '750.000đ – 850.000đ / m²',
+        storePrice: '550.000đ / m²',
+        note: 'Công nghệ in UV 3D nổi khối sắc nét, bền màu trên 10 năm, vừa che nắng vừa làm bức tranh phong thủy',
+      },
+      {
+        sizeOrOption: 'Combo Phòng Khách Truyền Thống (Rèm Vải Âm Trần Cửa Chính + Rèm Cầu Vồng Vân Gỗ Cửa Sổ)',
+        marketPrice: '890.000đ / m ngang + 620.000đ / m²',
+        storePrice: '600.000đ / m ngang + 380.000đ / m²',
+        note: 'Phối màu nâu đồng đồng bộ với bàn ghế gỗ gụ, trần thạch cao đèn LED hắt vàng ấm cúng',
+      },
+    ],
+    numericPrice: 420000,
+    unitLabel: '1 m² rèm cầu vồng Hàn Quốc hoàn thiện cả lắp đặt',
+    standardDimensions:
+      'May đo chính xác theo từng ô cửa sổ lọt lòng hoặc vách kính lớn kịch trần | Hộp máng nhôm hợp kim sơn tĩnh điện 3 lớp | Bảo hành 36 tháng',
+    mediaType: 'image',
+    imageUrl:
+      '/assets/aistudio/736981145_2518282531926751_8361434592126995760_n_f0b12d01.webp',
+    secondaryImages: [
+      '/assets/aistudio/737494827_2518282565260081_717836249612534780_n_5b806948.webp',
+      '/assets/aistudio/737730267_2518282545260083_7333277187836390737_n_5dbb219d.webp',
+      '/assets/aistudio/735945571_2517228518698819_7614038389517206192_n_70b43223.webp',
+      '/assets/aistudio/736494883_2517228485365489_3142504686054635736_n_1f170238.webp',
+      '/assets/aistudio/776077272_2559109134510757_851857911179159383_n_95f9657c.webp',
+      '/assets/aistudio/776291436_2559109147844089_3502846574464691783_n_50ae0538.webp',
+      '/assets/aistudio/597352596_2343890732699266_5409074168187055960_n_2dffd9c4.webp',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/736981145_2518282531926751_8361434592126995760_n_f0b12d01.webp': {
+        badge: 'Ảnh 01 · Rèm Cầu Vồng Vân Gỗ Nâu Đỏ Quán Cafe (Góc 1)',
+        caption:
+          'Hệ rèm cầu vồng Hàn Quốc vân gỗ nâu đỏ lắp kịch trần vách kính nhôm xingfa lớn tại không gian quán cafe – phòng trà sang trọng, bên cạnh chậu cây bàng Singapore xanh mát (Đã đóng dấu Ngọc Tuyến – Tuyến Hoa · ĐT/Zalo: 0344.727.528).',
+      },
+      '/assets/aistudio/737494827_2518282565260081_717836249612534780_n_5b806948.webp': {
+        badge: 'Ảnh 02 · Góc Nghiêng Hệ Rèm Cầu Vồng Vân Gỗ Vách Kính Lớn',
+        caption:
+          'Góc chụp nghiêng tôn lên bề mặt dải vải vân gỗ đan xen lưới voan xuyên sáng phẳng phiu tuyệt đối, cản nắng hướng Tây tới 98% mà vẫn giữ trọn nét mộc mạc, ấm áp (LH: 0344727528).',
+      },
+      '/assets/aistudio/737730267_2518282545260083_7333277187836390737_n_5dbb219d.webp': {
+        badge: 'Ảnh 03 · Toàn Cảnh Rèm Cầu Vồng Vân Gỗ Phối Bàn Ghế Gỗ Đệm Da',
+        caption:
+          'Góc chính diện hệ 2 khoang rèm cầu vồng Hàn Quốc vân gỗ nâu đỏ làm phông nền hoàn hảo phía sau bộ bàn ghế gỗ tự nhiên bọc đệm da nâu và nền gạch đỏ truyền thống (LH: 0344.727.528).',
+      },
+      '/assets/aistudio/735945571_2517228518698819_7614038389517206192_n_70b43223.webp': {
+        badge: 'Ảnh 04 · Rèm Cầu Vồng In Tranh 3D Đôi Chim Công Phú Quý',
+        caption:
+          'Tuyệt tác rèm cầu vồng in tranh UV 3D phong thủy "Đôi Chim Công Phú Quý Bên Hoa Mẫu Đơn" lắp gọn trong hộc cửa sổ ngay dưới đèn tường hình chim công vàng rực rỡ (Giá xưởng 550.000đ/m² · LH: 0344727528).',
+      },
+      '/assets/aistudio/736494883_2517228485365489_3142504686054635736_n_1f170238.webp': {
+        badge: 'Ảnh 05 · Phòng Khách Gỗ Gụ Phối Rèm Vải Âm Trần & Rèm Cầu Vồng',
+        caption:
+          'Giải pháp phối kết hợp chuẩn mực cho phòng khách bàn ghế gỗ gụ truyền thống: Rèm vải âm trần màu nâu đồng cho vách cửa lớn bên trái và Rèm cầu vồng nâu gỗ cho ô cửa sổ bên phải dưới trần thạch cao đèn LED vàng (LH: 0344.727.528).',
+      },
+      '/assets/aistudio/776077272_2559109134510757_851857911179159383_n_95f9657c.webp': {
+        badge: 'Ảnh 06 · Rèm Cầu Vồng Nâu Cafe Vân Gỗ Lắp Khung Cửa Sổ',
+        caption:
+          'Cận cảnh góc nghiêng bộ rèm cầu vồng Hàn Quốc tông nâu cafe vân gỗ lắp gọn trên khung cửa sổ với các dải sáng – tối đan xen sắc nét (Giá xưởng 420.000đ/m² · LH: 0344727528).',
+      },
+      '/assets/aistudio/776291436_2559109147844089_3502846574464691783_n_50ae0538.webp': {
+        badge: 'Ảnh 07 · Rèm Cầu Vồng Pilano Nâu Đồng Lắp Lọt Lòng Ô Cửa',
+        caption:
+          'Bộ rèm cầu vồng Hàn Quốc thương hiệu Pilano màu nâu đồng lắp lọt lòng ô cửa sổ vuông vức, hộp máng nhôm và thanh đáy đồng màu sang trọng (LH: 0344.727.528).',
+      },
+      '/assets/aistudio/597352596_2343890732699266_5409074168187055960_n_2dffd9c4.webp': {
+        badge: 'Ảnh 08 · Bộ Đôi Rèm Cầu Vồng Vàng Nâu Gỗ Phòng Ngủ Góc Chữ L',
+        caption:
+          'Lắp đặt đồng bộ 02 bộ rèm cầu vồng Hàn Quốc màu vàng nâu gỗ cho 2 ô cửa sổ vuông góc chữ L trong phòng ngủ, giúp tiết kiệm diện tích và điều chỉnh ánh sáng dịu nhẹ (LH: 0344727528).',
+      },
+    },
+    highlightTag: '08 Ảnh Đóng Dấu 0344.727.528 · Rèm Cầu Vồng Vân Gỗ & Tranh 3D',
+    summary:
+      'Bộ hồ sơ 08 bức ảnh thực tế đã được đóng dấu tên thương hiệu "NGỌC TUYẾN – TUYẾN HOA | CHỢ CHÁY, ỨNG HÒA", số điện thoại 0344.727.528 và ghi chú thích chi tiết trực tiếp trên từng bức hình: từ hệ Rèm Cầu Vồng Hàn Quốc vân gỗ nâu đỏ cho vách kính quán cafe – phòng trà, Rèm Cầu Vồng in tranh 3D Đôi Chim Công Phú Quý đến giải pháp phối hợp Rèm Cầu Vồng & Rèm Vải cho phòng khách gỗ gụ và phòng ngủ.',
+    visualAnnotations: [
+      {
+        label: 'Đóng dấu trực tiếp tên & SĐT 0344.727.528 lên 100% bức hình',
+        detail:
+          'Mỗi bức ảnh đều có thanh tiêu đề thương hiệu Ngọc Tuyến – Tuyến Hoa kèm huy hiệu ĐT/Zalo 0344.727.528 ở phía trên và dòng chú thích tên sản phẩm, mã số, báo giá xưởng ở phía dưới.',
+      },
+      {
+        label: 'Vải rèm cầu vồng Hàn Quốc vân gỗ & in UV 3D cao cấp',
+        detail:
+          'Chất liệu Polyester dệt đan xen 1 lớp vải cản nắng 95–98% và 1 lớp lưới voan kháng khuẩn; phiên bản tranh 3D Chim Công Phú Quý được in UV nổi khối không phai màu.',
+      },
+      {
+        label: 'Phụ kiện hộp máng nhôm hợp kim & trục kéo bi trợ lực',
+        detail:
+          'Hộp rèm và thanh đáy bằng nhôm hợp kim sơn tĩnh điện đồng màu vân gỗ/nâu đồng, dây kéo dù lõi sợi chịu lực kéo êm nhẹ bằng 1 tay.',
+      },
+    ],
+    specs: [
+      { label: 'Mã chuyên đề', value: 'CT-REM-2027-04 (08 ảnh thực tế đã đóng dấu SĐT 0344.727.528)' },
+      { label: 'Dòng sản phẩm', value: 'Rèm Cầu Vồng Hàn Quốc Vân Gỗ (Cafe/Phòng Trà/Phòng Ngủ) & Rèm Cầu Vồng Tranh 3D Chim Công' },
+      { label: 'Độ cản sáng', value: '95% – 98% (Dòng Blackout vân gỗ & in UV 3D cao cấp)' },
+      { label: 'Đơn giá tại xưởng', value: '380.000đ – 420.000đ/m² (Cầu vồng vân gỗ) | 550.000đ/m² (Cầu vồng tranh 3D)' },
+      { label: 'Hotline / Zalo', value: '0344.727.528 (0344727528) – Khảo sát, mang mẫu tận nhà & lắp đặt miễn phí' },
+    ],
+    articleParagraphs: [
+      'Chuyên đề CT-REM-2027-04 tập hợp 08 hình ảnh công trình rèm cầu vồng Hàn Quốc thực tế vừa được xưởng Ngọc Tuyến – Tuyến Hoa bàn giao và đóng dấu bản quyền thương hiệu kèm số điện thoại 0344.727.528 trực tiếp trên từng khung hình. Nổi bật mở đầu là hệ rèm cầu vồng vân gỗ nâu đỏ lắp kịch trần cho vách kính lớn tại quán cafe – phòng trà, tạo nên phông nền ấm áp hòa quyện cùng bộ bàn ghế gỗ đệm da và cây xanh nội thất.',
+      'Điểm nhấn nghệ thuật đặc sắc trong bộ sưu tập là mẫu Rèm Cầu Vồng In Tranh 3D Phong Thủy "Đôi Chim Công Phú Quý Bên Hoa Mẫu Đơn" lắp ngay dưới đèn tường chim công vàng kim. Khi thả kín rèm, toàn bộ các dải vải ghép lại thành bức tranh phong thủy sống động, mang ý nghĩa vượng khí và phú quý cho gia chủ.',
+      'Bên cạnh đó, Ngọc Tuyến – Tuyến Hoa còn mang tới giải pháp kết hợp đồng bộ Rèm Vải Âm Trần nâu đồng cùng Rèm Cầu Vồng nâu gỗ cho phòng khách bàn ghế gỗ gụ truyền thống, cũng như các mẫu rèm cầu vồng Pilano lắp lọt lòng ô cửa sổ phòng ngủ góc chữ L gọn gàng, tinh tế với giá gốc tại xưởng chỉ từ 380.000đ – 420.000đ/m².',
+    ],
+    facebookPostCopy: `🌟 [HÌNH ẢNH THỰC TẾ ĐÓNG DẤU BẢN QUYỀN 0344.727.528] RÈM CẦU VỒNG HÀN QUỐC VÂN GỖ QUÁN CAFE, TRANH 3D ĐÔI CHIM CÔNG PHÚ QUÝ & PHÒNG KHÁCH GỖ GỤ – XƯỞNG NGỌC TUYẾN – TUYẾN HOA 🌟
+🌐 Xem trọn bộ 08 ảnh đã ghi chú thích & báo giá tại: https://tuyenhoa-weld.vercel.app/
+
+✨ Trọn bộ 08 công trình Rèm Cầu Vồng Hàn Quốc cao cấp vừa được đội ngũ Ngọc Tuyến – Tuyến Hoa hoàn thiện:
+1️⃣ Rèm Cầu Vồng Hàn Quốc Vân Gỗ Nâu Đỏ lắp vách kính lớn quán cafe – phòng trà (03 góc chụp thực tế): Cản nắng 98%, tôn vinh không gian gỗ sang trọng – Chỉ 420.000đ/m²!
+2️⃣ Rèm Cầu Vồng In Tranh 3D Phong Thủy "Đôi Chim Công Phú Quý & Hoa Mẫu Đơn": In UV 3D sắc nét, vừa che nắng vừa làm tranh phong thủy – Chỉ 550.000đ/m²!
+3️⃣ Combo Phòng Khách Bàn Ghế Gỗ Gụ & Phòng Ngủ Góc Chữ L: Phối hợp hoàn hảo giữa Rèm Vải Âm Trần nâu đồng và Rèm Cầu Vồng Pilano lọt lòng cửa sổ – Chỉ từ 380.000đ – 420.000đ/m²!
+
+📍 Địa chỉ: Xưởng Rèm & Chăn Ga Gối Đệm Ngọc Tuyến – Tuyến Hoa (Chợ Cháy, Ứng Hòa, Hà Nội)
+📞 Hotline / Zalo đặt lịch mang mẫu tận nhà miễn phí: 0344.727.528 (0344727528)`,
+  },
+  {
+    id: 'cong-trinh-rem-vai-2-lop-cua-vom-song-am-yem-vong-tan-co-dien-ngoc-tuyen-2027',
+    code: 'CT-REM-2027-05',
+    category: 'cong-trinh-video',
+    categoryName: 'Rèm · Bạt · Showroom',
+    title:
+      '[Đóng Dấu Ngọc Tuyến – Tuyến Hoa 0344.727.528] Bàn Giao 17 Công Trình Rèm Vải 2 Lớp Âm Trần Cửa Vòm & Xanh Cổ Vịt, Rèm Sóng Âm Đèn Chùm 3 Vòng, Rèm Yếm Võng Tân Cổ Điển & Rèm Phòng Tin Học',
+    shortTitle: '17 Công Trình Rèm 2 Lớp Cửa Vòm, Sóng Âm Đèn Chùm, Yếm Võng & Phòng Tin Học (Đóng Dấu 0344.727.528)',
+    priceDisplay: '480.000đ – 680.000đ / m ngang',
+    marketPriceRange: '750.000đ – 1.250.000đ / m ngang',
+    marketPriceNote:
+      'Đơn giá xuất xưởng trọn gói theo mét ngang cửa hoàn thiện (đã bao gồm vải gấm cản nắng 100%, lớp voan lụa trắng nếu chọn hệ 2 lớp, thanh ray âm trần hoặc thanh suốt hợp kim nhôm, phụ kiện đai vén & công lắp đặt tận nơi).',
+    marketPriceTiers: [
+      {
+        sizeOrOption: 'Rèm Vải Gấm 1 Lớp Ore / Âm Trần (Nâu Socola, Kem Vàng Cát, Xanh Dương Ngọc, Xanh Biển Nhạt, Phòng Tin Học)',
+        marketPrice: '720.000đ – 850.000đ / m ngang',
+        storePrice: '480.000đ / m ngang',
+        note: 'Vải gấm dày dặn cản nắng 100%, giữ nhiệt điều hòa, miễn phí công lắp đặt cho gia đình & trường học',
+      },
+      {
+        sizeOrOption: 'Rèm Vải Gấm Sóng Âm 1 Lớp Cao Cấp (Ghi Xám Vách Kính Lớn, Ghi Bạc Ánh Kim, Nâu Đồng, Văn Phòng Lãnh Đạo)',
+        marketPrice: '800.000đ – 950.000đ / m ngang',
+        storePrice: '520.000đ / m ngang',
+        note: 'Định hình sóng âm thẳng tắp từ trần xuống sàn, ray bi trượt tiêu âm siêu mượt',
+      },
+      {
+        sizeOrOption: 'Hệ Rèm Vải 2 Lớp Âm Trần Biệt Thự & Rèm Yếm Võng 3 Quả Tân Cổ Điển (Cửa Vòm Ghi Xám, Xanh Cổ Vịt, Nâu Đỏ Rượu Vang, Vàng Đồng Đèn Chùm)',
+        marketPrice: '1.050.000đ – 1.250.000đ / m ngang',
+        storePrice: '650.000đ – 680.000đ / m ngang',
+        note: '01 lớp vải gấm cản sáng + 01 lớp voan lụa trắng hoặc may yếm võng đính tua rua ngọc thủ công',
+      },
+    ],
+    numericPrice: 520000,
+    unitLabel: '1 m ngang rèm vải hoàn thiện cả thanh treo & công lắp đặt',
+    standardDimensions:
+      'Chiều cao may đo kịch trần 2,7m – 3,2m | Độ nhún sóng chuẩn 2,5 – 2,7 lần | Bảo hành phụ kiện & đường may 36 tháng',
+    mediaType: 'image',
+    imageUrl:
+      '/assets/aistudio/558117125_2281220608966279_8097357482068475047_n_ec282331.webp',
+    secondaryImages: [
+      '/assets/aistudio/491395946_2140950862993255_5500769971701005777_n_1432d071.webp',
+      '/assets/aistudio/491277861_2140952419659766_1334237747654971711_n_dad2b3f0.webp',
+      '/assets/aistudio/608980364_2363701094051563_9211849314567389413_n_5e6d800d.webp',
+      '/assets/aistudio/624472057_2382097475545258_3093134966007553403_n_ac30892c.webp',
+      '/assets/aistudio/604616347_2352644191823920_6959568343667355019_n_6cc7c589.webp',
+      '/assets/aistudio/645358599_2413674782387527_4279502941685851491_n_139d577d.webp',
+      '/assets/aistudio/647014828_2413674879054184_2793351561451493739_n_ceb989c2.webp',
+      '/assets/aistudio/735576832_2517228478698823_8643381644990694966_n_5b86732f.webp',
+      '/assets/aistudio/733360271_2514392665649071_602289525100142451_n_0124f66a.webp',
+      '/assets/aistudio/775425568_2559109091177428_5715855795796976063_n_d4d2cb7d.webp',
+      '/assets/aistudio/661223040_2436054446816227_6612856622241531657_n_89bb6c6a.webp',
+      '/assets/aistudio/668615178_2443631129391892_8477575096100695512_n_3dabe769.webp',
+      '/assets/aistudio/490044120_2136708606750814_102322696461614713_n_8eb6d7b8.webp',
+      '/assets/aistudio/614371256_2366031367151869_457268300030151869_n_822b7b14.webp',
+      '/assets/aistudio/490349213_2136708616750813_1668833155476555844_n_8fdcf8de.webp',
+      '/assets/aistudio/792176892_2577278992693771_321678212205417403_n_3009bfb8.webp',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/558117125_2281220608966279_8097357482068475047_n_ec282331.webp': {
+        badge: 'Ảnh 01 · Anh Tuyến Nghiệm Thu Rèm 2 Lớp Cửa Vòm Lớn',
+        caption:
+          'Anh Tuyến mặc đồng phục xanh trực tiếp kiểm tra và nghiệm thu hệ rèm vải 2 lớp âm trần màu ghi xám phối voan trắng tinh khôi cho hệ cửa vòm kính lớn phòng khách biệt thự (ĐT/Zalo: 0344.727.528).',
+      },
+      '/assets/aistudio/491395946_2140950862993255_5500769971701005777_n_1432d071.webp': {
+        badge: 'Ảnh 02 · Kỹ Thuật Viên Căn Chỉnh Rèm 2 Lớp Xanh Cổ Vịt',
+        caption:
+          'Kỹ thuật viên Ngọc Tuyến tỉ mỉ căn chỉnh đai vén hệ rèm vải 2 lớp âm trần màu xanh cổ vịt đậm kết hợp voan lụa trắng tại phòng khách rộng lát gạch bóng kính viền đen (LH: 0344727528).',
+      },
+      '/assets/aistudio/491277861_2140952419659766_1334237747654971711_n_dad2b3f0.webp': {
+        badge: 'Ảnh 03 · Toàn Cảnh Rèm 2 Lớp Xanh Cổ Vịt Ôm Góc Chữ L',
+        caption:
+          'Toàn cảnh hệ rèm vải 2 lớp âm trần xanh cổ vịt + voan trắng ôm trọn hai mặt tường góc chữ L phòng khách biệt thự sau khi hoàn thiện (Giá xưởng 680.000đ/m ngang · LH: 0344.727.528).',
+      },
+      '/assets/aistudio/608980364_2363701094051563_9211849314567389413_n_5e6d800d.webp': {
+        badge: 'Ảnh 04 · Rèm Âm Trần Vàng Đồng Dưới Đèn Thả 3 Vòng Pha Lê',
+        caption:
+          'Hệ rèm vải âm trần màu vàng đồng ánh kim chạy ôm góc chữ L rực rỡ dưới ánh đèn thả trần 3 vòng tròn pha lê hiện đại (LH: 0344727528).',
+      },
+      '/assets/aistudio/624472057_2382097475545258_3093134966007553403_n_ac30892c.webp': {
+        badge: 'Ảnh 05 · Rèm Tân Cổ Điển Xanh Hoàng Gia Yếm Võng 3 Quả',
+        caption:
+          'Mẫu rèm vải tân cổ điển màu xanh dương hoàng gia may yếm rèm võng 3 quả đính tua rua hạt ngọc thủ công sang trọng cho phòng khách & hội trường (LH: 0344.727.528).',
+      },
+      '/assets/aistudio/604616347_2352644191823920_6959568343667355019_n_6cc7c589.webp': {
+        badge: 'Ảnh 06 · Rèm Gấm Ghi Xám Sóng Âm Suốt Vách Kính Cây Xanh',
+        caption:
+          'Hệ rèm vải gấm 1 lớp màu ghi xám định hình sóng âm thẳng tắp chạy dài suốt vách kính lớn bên hàng chậu cây xanh phong thủy trong nhà (Giá xưởng 520.000đ/m ngang · LH: 0344727528).',
+      },
+      '/assets/aistudio/645358599_2413674782387527_4279502941685851491_n_139d577d.webp': {
+        badge: 'Ảnh 07 · Rèm Gấm Ghi Bạc Ánh Kim Kịch Trần Sàn Gỗ Xám (Góc 1)',
+        caption:
+          'Góc chính diện hệ rèm vải gấm 1 lớp màu ghi bạc ánh kim lắp kịch trần tại phòng ngủ hiện đại lát sàn gỗ xám, cản nắng 100% (LH: 0344.727.528).',
+      },
+      '/assets/aistudio/647014828_2413674879054184_2793351561451493739_n_ceb989c2.webp': {
+        badge: 'Ảnh 08 · Góc Nghiêng Rèm Gấm Ghi Bạc Cạnh Vách Tivi Ốp Đá (Góc 2)',
+        caption:
+          'Góc chụp nghiêng hệ rèm vải gấm ghi bạc ánh kim kết hợp hài hòa với vách tivi ốp đá vân mây và sàn gỗ hiện đại (LH: 0344727528).',
+      },
+      '/assets/aistudio/735576832_2517228478698823_8643381644990694966_n_5b86732f.webp': {
+        badge: 'Ảnh 09 · Rèm Sóng Âm Nâu Đồng Ôm Góc Chữ L Đèn Hắt Vàng',
+        caption:
+          'Hệ rèm vải âm trần sóng âm màu nâu đồng ôm góc chữ L trên nền sàn giả gỗ ấm cúng dưới trần thạch cao đèn hắt vàng (Giá 520.000đ/m ngang · LH: 0344.727.528).',
+      },
+      '/assets/aistudio/733360271_2514392665649071_602289525100142451_n_0124f66a.webp': {
+        badge: 'Ảnh 10 · Rèm Voan Lụa Trắng Chiết Ly Căn Hộ Trẻ Trung',
+        caption:
+          'Rèm voan lụa trắng chiết ly thanh thoát lọc nắng dịu nhẹ cho căn hộ có gương vòm gỗ, sofa kem và đèn lồng trần tinh tế (Giá 320.000đ/m ngang · LH: 0344727528).',
+      },
+      '/assets/aistudio/775425568_2559109091177428_5715855795796976063_n_d4d2cb7d.webp': {
+        badge: 'Ảnh 11 · Rèm Vải Âm Trần Nâu Ghi Bóng Phòng Làm Việc Lãnh Đạo',
+        caption:
+          'Hệ rèm vải âm trần màu nâu ghi bóng sang trọng lắp đặt phía sau bàn làm việc và tủ sách tại văn phòng lãnh đạo (LH: 0344.727.528).',
+      },
+      '/assets/aistudio/661223040_2436054446816227_6612856622241531657_n_89bb6c6a.webp': {
+        badge: 'Ảnh 12 · Thi Công Rèm Vải Xanh Dương Phòng Máy Tính Trường Học',
+        caption:
+          'Đội thợ Ngọc Tuyến dùng thang chữ A trực tiếp lắp đặt hệ rèm vải Ore màu xanh dương chống chói màn hình cho phòng thực hành Tin học trường học (LH: 0344727528).',
+      },
+      '/assets/aistudio/668615178_2443631129391892_8477575096100695512_n_3dabe769.webp': {
+        badge: 'Ảnh 13 · Rèm Âm Trần Xanh Biển Nhạt Ôm Góc Chữ L Sau Sofa',
+        caption:
+          'Hệ rèm vải 1 lớp âm trần màu xanh biển nhạt ôm góc chữ L phía sau bộ sofa góc hoa văn và góc bàn làm việc gia đình (Giá 480.000đ/m ngang · LH: 0344.727.528).',
+      },
+      '/assets/aistudio/490044120_2136708606750814_102322696461614713_n_8eb6d7b8.webp': {
+        badge: 'Ảnh 14 · Rèm Vải Ore Nâu Socola Cản Nắng 100% Dưới Điều Hòa',
+        caption:
+          'Rèm vải Ore đục lỗ màu nâu socola dày dặn lắp ngay dưới máy điều hòa, giúp cản nắng 100% và ngăn thất thoát hơi lạnh (Giá 480.000đ/m ngang · LH: 0344727528).',
+      },
+      '/assets/aistudio/614371256_2366031367151869_457268300030151869_n_822b7b14.webp': {
+        badge: 'Ảnh 15 · Bộ Đôi Rèm Vải Ore Kem Vàng Cát Buộc Vén 2 Bên',
+        caption:
+          'Hệ 2 bộ rèm vải Ore màu kem vàng cát buộc vén 2 bên gọn gàng cho ô cửa sổ khung inox bảo vệ và cửa đi phụ (LH: 0344.727.528).',
+      },
+      '/assets/aistudio/490349213_2136708616750813_1668833155476555844_n_8fdcf8de.webp': {
+        badge: 'Ảnh 16 · Rèm Vải 2 Lớp Nâu Đỏ Rượu Vang + Voan Trắng',
+        caption:
+          'Hệ rèm vải 2 lớp màu nâu đỏ rượu vang kết hợp lớp voan trắng mịn ở giữa, đã được xử lý sạch watermark cũ và đóng dấu chính thức Ngọc Tuyến – Tuyến Hoa 0344.727.528.',
+      },
+      '/assets/aistudio/792176892_2577278992693771_321678212205417403_n_3009bfb8.webp': {
+        badge: 'Ảnh 17 · Rèm Vải 1 Lớp Xanh Dương Ngọc (Ocean Blue) Phòng Ngủ',
+        caption:
+          'Rèm vải gấm 1 lớp màu xanh dương ngọc (Ocean Blue) tươi sáng lắp cho phòng ngủ lát sàn gỗ ấm cúng (Giá xưởng 480.000đ/m ngang · LH: 0344727528).',
+      },
+    },
+    highlightTag: '17 Ảnh Đóng Dấu 0344.727.528 · Rèm 2 Lớp & Rèm Sóng Âm',
+    summary:
+      'Tuyển tập 17 công trình rèm vải thực tế đa dạng không gian vừa được đóng dấu thương hiệu "NGỌC TUYẾN – TUYẾN HOA | CHỢ CHÁY, ỨNG HÒA" kèm hotline 0344.727.528 và chú thích riêng trên từng ảnh: bao gồm hệ rèm vải 2 lớp cửa vòm kính lớn do anh Tuyến trực tiếp nghiệm thu, rèm 2 lớp xanh cổ vịt ôm góc chữ L, rèm sóng âm vàng đồng dưới đèn chùm 3 vòng pha lê, rèm yếm võng 3 quả tân cổ điển, rèm văn phòng lãnh đạo và rèm phòng Tin học trường học.',
+    visualAnnotations: [
+      {
+        label: 'Đa dạng kiểu may: Âm trần 2 lớp, Sóng âm Wave, Ore & Yếm võng',
+        detail:
+          'Đáp ứng trọn vẹn mọi phong cách kiến trúc từ căn hộ trẻ trung, biệt thự hiện đại, phòng khách tân cổ điển cho tới văn phòng lãnh đạo và phòng học.',
+      },
+      {
+        label: 'Trực tiếp chủ xưởng và đội ngũ kỹ thuật lắp đặt, nghiệm thu',
+        detail:
+          'Hình ảnh thực tế ghi lại cảnh anh Tuyến và kỹ thuật viên mặc đồng phục xanh trực tiếp căn chỉnh từng nếp sóng rèm và đai vén tại công trình.',
+      },
+      {
+        label: 'Đóng dấu tên & SĐT 0344.727.528 kèm báo giá minh bạch trên ảnh',
+        detail:
+          'Toàn bộ 17 bức ảnh đều hiển thị rõ tên xưởng Ngọc Tuyến – Tuyến Hoa, SĐT/Zalo 0344.727.528 và chú thích giá gốc tại xưởng 480.000đ – 680.000đ/m ngang.',
+      },
+    ],
+    specs: [
+      { label: 'Mã chuyên đề', value: 'CT-REM-2027-05 (17 ảnh công trình thực tế đóng dấu 0344.727.528)' },
+      { label: 'Các hạng mục', value: 'Rèm 2 lớp âm trần · Rèm sóng âm · Rèm yếm võng tân cổ điển · Rèm văn phòng & trường học' },
+      { label: 'Chất liệu vải', value: 'Gấm dệt 3 lớp cản sáng 100%, vải nhung ánh kim & voan lụa trắng kháng khuẩn' },
+      { label: 'Đơn giá tại xưởng', value: '480.000đ – 520.000đ/m ngang (1 lớp) | 650.000đ – 680.000đ/m ngang (2 lớp / yếm võng)' },
+      { label: 'Hotline / Zalo', value: '0344.727.528 (0344727528) – Miễn phí đo đạc & lắp đặt tận nơi' },
+    ],
+    articleParagraphs: [
+      'Chuyên đề CT-REM-2027-05 là bộ hồ sơ lớn nhất gồm 17 hình ảnh công trình rèm vải thực tế vừa được đóng dấu thương hiệu Ngọc Tuyến – Tuyến Hoa và số điện thoại 0344.727.528 trực tiếp lên từng bức hình. Mở đầu là những khung hình ghi lại trực tiếp quá trình anh Tuyến và đội ngũ kỹ thuật viên căn chỉnh, nghiệm thu hệ rèm vải 2 lớp âm trần cho cửa vòm kính lớn và phòng khách biệt thự góc chữ L màu xanh cổ vịt.',
+      'Ở phân khúc kiến trúc sang trọng, bộ sưu tập giới thiệu hệ rèm âm trần màu vàng đồng ánh kim tỏa sáng dưới đèn thả trần 3 vòng pha lê, hệ rèm gấm ghi xám sóng âm chạy dài suốt vách kính bên hàng cây xanh nội thất, cùng mẫu rèm tân cổ điển màu xanh hoàng gia có yếm võng 3 quả đính tua rua hạt ngọc.',
+      'Song song với các công trình biệt thự, xưởng Ngọc Tuyến – Tuyến Hoa còn trực tiếp thi công rèm vải âm trần cho phòng làm việc lãnh đạo, rèm Ore chống nắng cho phòng máy tính Tin học trường học và các mẫu rèm phòng ngủ gia đình với mức giá xuất xưởng chỉ từ 480.000đ/m ngang.',
+    ],
+    facebookPostCopy: `🏛️ [17 CÔNG TRÌNH RÈM CỬA THỰC TẾ ĐÓNG DẤU 0344.727.528] RÈM 2 LỚP CỬA VÒM, RÈM SÓNG ÂM ĐÈN CHÙM PHA LÊ, RÈM YẾM VÕNG TÂN CỔ ĐIỂN & RÈM TRƯỜNG HỌC – NGỌC TUYẾN – TUYẾN HOA 🏛️
+🌐 Xem trọn bộ 17 bức ảnh đã đóng dấu SĐT & chú thích chi tiết tại: https://tuyenhoa-weld.vercel.app/
+
+✨ Điểm danh 17 không gian rèm cửa thực tế do chính tay anh Tuyến và đội thợ xưởng Ngọc Tuyến – Tuyến Hoa lắp đặt & nghiệm thu:
+✅ Rèm vải 2 lớp âm trần cửa vòm kính lớn & góc chữ L xanh cổ vịt đậm phối voan lụa trắng: 650.000đ – 680.000đ/m ngang.
+✅ Rèm sóng âm vàng đồng dưới đèn chùm 3 vòng pha lê, rèm ghi bạc ánh kim & rèm vách kính lớn: 520.000đ/m ngang.
+✅ Rèm yếm võng 3 quả tân cổ điển xanh hoàng gia, rèm phòng làm việc lãnh đạo & rèm phòng Tin học trường học: Giá gốc tại xưởng từ 480.000đ/m ngang!
+
+📍 Xưởng Rèm & Chăn Ga Gối Đệm Ngọc Tuyến – Tuyến Hoa (Chợ Cháy, Ứng Hòa, Hà Nội)
+📞 ĐT / Zalo tư vấn & mang mẫu vải tận nhà miễn phí: 0344.727.528 (0344727528)`,
+  },
+  {
+    id: 'cong-trinh-bat-tu-cuon-truong-hoc-2-tang-rem-cuon-mai-kinh-tham-hoi-truong-2027',
+    code: 'CT-BAT-2027-01',
+    category: 'cong-trinh-video',
+    categoryName: 'Rèm · Bạt · Showroom',
+    title:
+      '[Đóng Dấu Ngọc Tuyến – Tuyến Hoa 0344.727.528] Thi Công Hệ Bạt Tự Cuốn Che Nắng Mưa Ban Công Trường Học 2 Tầng, Hệ 3 Khoang Rèm Cuốn Hiên Mái Kính Biệt Thự & Trải Thảm Đỏ Khánh Tiết Hội Trường',
+    shortTitle: 'Bạt Tự Cuốn Trường Học 2 Tầng, Rèm Cuốn Hiên Mái Kính & Thảm Đỏ Hội Trường (08 Ảnh Đóng Dấu 0344.727.528)',
+    priceDisplay: '185.000đ – 260.000đ / m²',
+    marketPriceRange: '250.000đ – 380.000đ / m²',
+    marketPriceNote:
+      'Đơn giá xuất xưởng trọn gói theo m² hoàn thiện (đã bao gồm bạt Tarpaulin Hàn Quốc/Đài Loan tráng nhựa 2 mặt chống thấm hoặc vải rèm cuốn cản nắng ngoài trời, ống nhôm Ø63, lò xo tự cuốn trợ lực & công thợ lắp đặt trên cao).',
+    marketPriceTiers: [
+      {
+        sizeOrOption: 'Hệ Bạt Tự Cuốn Lò Xo Che Nắng Mưa Ban Công Trường Học & Nhà Dân (Kẻ Sọc Dọc / Tráng Nhựa 2 Mặt)',
+        marketPrice: '240.000đ – 280.000đ / m²',
+        storePrice: '185.000đ / m²',
+        note: 'Trọn gói ống nhôm Ø63, lò xo tự cuốn siêu bền, thanh kẽm đáy & công thợ đứng thang lắp đặt an toàn',
+      },
+      {
+        sizeOrOption: 'Hệ Rèm Cuốn / Bạt Cuốn Cản Nắng Ngoài Trời Màu Ghi Xám Lắp Dưới Hiên Mái Kính Biệt Thự',
+        marketPrice: '340.000đ – 380.000đ / m²',
+        storePrice: '260.000đ / m²',
+        note: 'Thiết kế phẳng phiu thẩm mỹ cao, chống nắng hướng Tây 100% và ngăn mưa hắt cho sân hiên biệt thự',
+      },
+      {
+        sizeOrOption: 'Thi Công Trải Thảm Đỏ Hoa Văn Khánh Tiết Hội Trường · Phòng Họp Lớn · Sự Kiện',
+        marketPrice: '220.000đ – 320.000đ / m²',
+        storePrice: '165.000đ – 230.000đ / m²',
+        note: 'Thảm nỉ hoa văn đỏ đô dày êm chân, thi công dán keo căng phẳng khít mạch toàn bộ hội trường',
+      },
+    ],
+    numericPrice: 185000,
+    unitLabel: '1 m² bạt tự cuốn che nắng mưa hoàn thiện cả công lắp đặt',
+    standardDimensions:
+      'Gia công theo đúng chiều ngang từng nhịp hành lang trường học & sân hiên biệt thự | Ống nhôm Ø63 chống võng | Bảo hành lò xo & bạt 24 – 36 tháng',
+    mediaType: 'image',
+    imageUrl:
+      '/assets/aistudio/481466686_2103065446781797_5244711693742357898_n_beb4ea61.webp',
+    secondaryImages: [
+      '/assets/aistudio/481248140_2103065493448459_3372428395237738316_n_0adf5327.webp',
+      '/assets/aistudio/481774739_2103065523448456_552241557120404797_n_94707e99.webp',
+      '/assets/aistudio/481781410_2103065426781799_3176440327051964056_n_4111dce4.webp',
+      '/assets/aistudio/481664389_2103504086737933_6734825831026254612_n_7d24151a.webp',
+      '/assets/aistudio/481952822_2103504006737941_1599563177726346551_n_69427e12.webp',
+      '/assets/aistudio/482052866_2103504083404600_7054040321331855838_n_21f0a911.webp',
+      '/assets/aistudio/611581527_2360933570994982_1243145571747325067_n_7bd848e8.webp',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/481466686_2103065446781797_5244711693742357898_n_beb4ea61.webp': {
+        badge: 'Ảnh 01 · Hai Thợ Đứng Thang Lắp Bạt Tự Cuốn Tầng 2 Trường Học',
+        caption:
+          'Hai kỹ thuật viên Ngọc Tuyến đứng thang chữ A trên hành lang tầng 2 trực tiếp khoan bắt giá đỡ và lắp đặt hệ bạt tự cuốn che nắng mưa cho tòa nhà trường học 2 tầng (ĐT/Zalo: 0344.727.528).',
+      },
+      '/assets/aistudio/481248140_2103065493448459_3372428395237738316_n_0adf5327.webp': {
+        badge: 'Ảnh 02 · Hệ Bạt Tự Cuốn Kẻ Sọc Dọc Trường Học 2 Tầng (Góc 1)',
+        caption:
+          'Góc chính diện hệ bạt tự cuốn kẻ sọc dọc thả kín che nắng mưa cho cả tầng 1 và tầng 2 trường học, bảo vệ hành lang lớp học luôn khô ráo, mát mẻ (Giá 185.000đ/m² · LH: 0344727528).',
+      },
+      '/assets/aistudio/481774739_2103065523448456_552241557120404797_n_94707e99.webp': {
+        badge: 'Ảnh 03 · Đồng Bộ Bạt Tự Cuốn Hành Lang Trường Học (Góc 2)',
+        caption:
+          'Góc chụp nghiêng trái cho thấy các khoang bạt tự cuốn được chia đều theo đúng nhịp cột kiến trúc của tòa nhà trường học (LH: 0344.727.528).',
+      },
+      '/assets/aistudio/481781410_2103065426781799_3176440327051964056_n_4111dce4.webp': {
+        badge: 'Ảnh 04 · Toàn Cảnh Bạt Che Nắng Mưa Trường Học (Góc 3)',
+        caption:
+          'Góc chụp nghiêng phải hệ bạt tự cuốn lò xo: chỉ mất 3 giây để kéo thả xuống hoặc thu gọn hoàn toàn lên trần ban công khi trời râm mát (LH: 0344727528).',
+      },
+      '/assets/aistudio/481664389_2103504086737933_6734825831026254612_n_7d24151a.webp': {
+        badge: 'Ảnh 05 · Anh Tuyến Lắp Hệ 3 Khoang Rèm Cuốn Dưới Mái Kính Biệt Thự',
+        caption:
+          'Anh Tuyến mặc đồng phục xanh trực tiếp lắp đặt và căn chỉnh hệ 3 khoang rèm cuốn / bạt cuốn màu ghi xám dưới mái kính khung sắt sân hiên biệt thự (Giá 260.000đ/m² · LH: 0344.727.528).',
+      },
+      '/assets/aistudio/481952822_2103504006737941_1599563177726346551_n_69427e12.webp': {
+        badge: 'Ảnh 06 · Toàn Cảnh 3 Khoang Rèm Cuốn Hiên Mái Kính Nhìn Từ Sân Vườn',
+        caption:
+          'Góc nhìn từ phía vườn rau ngoài sân vào hệ 3 khoang bạt cuốn màu ghi xám căng phẳng tuyệt đối, che kín toàn bộ mặt hiên dưới mái kính biệt thự (LH: 0344727528).',
+      },
+      '/assets/aistudio/482052866_2103504083404600_7054040321331855838_n_21f0a911.webp': {
+        badge: 'Ảnh 07 · Cận Cảnh Góc Nghiêng Hệ Bạt Cuốn Ghi Xám Hiên Biệt Thự',
+        caption:
+          'Cận cảnh góc nghiêng hệ bạt cuốn / rèm cuốn màu ghi xám kết hợp khung sắt sơn tĩnh điện, giải pháp chống nắng hướng Tây hiện đại và sang trọng (LH: 0344.727.528).',
+      },
+      '/assets/aistudio/611581527_2360933570994982_1243145571747325067_n_7bd848e8.webp': {
+        badge: 'Ảnh 08 · Thi Công Trải Thảm Đỏ Hoa Văn Khánh Tiết Hội Trường',
+        caption:
+          'Bàn giao công trình trải thảm đỏ hoa văn khánh tiết căng phẳng tăm tắp trên toàn bộ mặt sàn hội trường – phòng họp lớn cơ quan (LH: 0344727528).',
+      },
+    },
+    highlightTag: '08 Ảnh Đóng Dấu 0344.727.528 · Bạt Tự Cuốn Trường Học & Biệt Thự',
+    summary:
+      'Hồ sơ 08 bức ảnh thi công thực tế ngoài trời & công trình cơ quan đã được đóng dấu thương hiệu "NGỌC TUYẾN – TUYẾN HOA | CHỢ CHÁY, ỨNG HÒA", số điện thoại 0344.727.528 và ghi chú thích chi tiết trên từng bức hình: ghi lại cảnh đội thợ đứng thang lắp đặt hệ Bạt Tự Cuốn Che Nắng Mưa cho tòa nhà trường học 2 tầng, anh Tuyến trực tiếp lắp hệ 3 khoang Rèm Cuốn màu ghi xám dưới mái kính biệt thự sân vườn và công trình trải Thảm Đỏ khánh tiết hội trường lớn.',
+    visualAnnotations: [
+      {
+        label: 'Cơ cấu lò xo tự cuốn ống nhôm Ø63 siêu bền',
+        detail:
+          'Kéo xuống neo chốt chịu gió chỉ trong 3 giây khi nắng gắt hoặc mưa rào; tháo chốt bạt tự động cuộn tròn gọn gàng lên hộp trần.',
+      },
+      {
+        label: 'Thi công trọn gói trường học, biệt thự & hội trường cơ quan',
+        detail:
+          'Đội ngũ thợ lành nghề của Ngọc Tuyến – Tuyến Hoa trang bị đầy đủ thang chữ A, thiết bị an toàn để thi công đồng bộ các dãy hành lang 2–3 tầng.',
+      },
+      {
+        label: 'Đóng dấu bản quyền 0344.727.528 & báo giá rõ ràng trên từng ảnh',
+        detail:
+          'Mỗi bức hình đều hiển thị rõ hotline 0344.727.528 và mức giá xuất xưởng chỉ từ 185.000đ/m² bạt tự cuốn trường học, 260.000đ/m² rèm cuốn mái kính biệt thự.',
+      },
+    ],
+    specs: [
+      { label: 'Mã chuyên đề', value: 'CT-BAT-2027-01 (08 ảnh công trình thực tế đóng dấu 0344.727.528)' },
+      { label: 'Hạng mục thi công', value: 'Bạt tự cuốn ban công trường học 2 tầng · Rèm cuốn hiên mái kính biệt thự · Thảm đỏ hội trường' },
+      { label: 'Chất liệu bạt & trục', value: 'Bạt Tarpaulin tráng nhựa 2 mặt chống thấm 100%, trục cuốn nhôm hợp kim Ø63 chống rỉ' },
+      { label: 'Đơn giá tại xưởng', value: '185.000đ/m² (Bạt tự cuốn) | 260.000đ/m² (Rèm cuốn ngoài trời) | 165.000đ/m² (Thảm hội trường)' },
+      { label: 'Hotline / Zalo', value: '0344.727.528 (0344727528) – Khảo sát & lắp đặt trọn gói ngay trong ngày' },
+    ],
+    articleParagraphs: [
+      'Chuyên đề CT-BAT-2027-01 giới thiệu 08 bức ảnh thực tế tại hiện trường thi công các hạng mục bạt che nắng mưa tự cuốn, rèm cuốn hiên mái kính và thảm khánh tiết hội trường của xưởng Ngọc Tuyến – Tuyến Hoa, tất cả đều đã được đóng dấu tên thương hiệu và số điện thoại 0344.727.528 trực tiếp lên ảnh.',
+      'Tại công trình trường học 2 tầng, hai người thợ kỹ thuật của xưởng trực tiếp đứng thang chữ A trên hành lang tầng 2 để lắp đặt đồng bộ hệ bạt tự cuốn kẻ sọc dọc cho toàn bộ các khoang hành lang tầng 1 và tầng 2. Nhờ lò xo trợ lực trong ống nhôm Ø63, các thầy cô giáo có thể kéo bạt che nắng mưa trong 3 giây để bảo vệ học sinh.',
+      'Tại công trình biệt thự sân vườn, đích thân anh Tuyến mặc đồng phục xanh trực tiếp lắp đặt hệ 3 khoang rèm cuốn / bạt cuốn ngoài trời màu ghi xám ngay dưới mái kính khung sắt, kết hợp cùng hạng mục trải thảm đỏ hoa văn khánh tiết phẳng phiu cho hội trường lớn với giá gốc tại xưởng cực kỳ ưu đãi.',
+    ],
+    facebookPostCopy: `☀️🌧️ [08 ẢNH THI CÔNG THỰC TẾ ĐÓNG DẤU 0344.727.528] BẠT TỰ CUỐN CHE NẮNG MƯA TRƯỜNG HỌC 2 TẦNG, RÈM CUỐN HIÊN MÁI KÍNH BIỆT THỰ & THẢM ĐỎ HỘI TRƯỜNG – NGỌC TUYẾN – TUYẾN HOA ☀️🌧️
+🌐 Xem trọn bộ 08 ảnh đã đóng dấu SĐT & chú thích chi tiết tại: https://tuyenhoa-weld.vercel.app/
+
+✨ Trực tiếp đội thợ và anh Tuyến thi công bàn giao trọn gói:
+1️⃣ Hệ Bạt Tự Cuốn Che Nắng Mưa Ban Công Trường Học 2 Tầng (04 ảnh thợ đứng thang lắp đặt & hoàn thiện): Cản nắng mưa 100%, kéo thả nhẹ nhàng trong 3 giây – Giá gốc tại xưởng chỉ 185.000đ/m²!
+2️⃣ Hệ 3 Khoang Rèm Cuốn / Bạt Cuốn Ngoài Trời Màu Ghi Xám Dưới Mái Kính Biệt Thự (03 ảnh anh Tuyến trực tiếp lắp đặt): Phẳng phiu, sang trọng, chắn nắng hướng Tây tuyệt đối – Chỉ 260.000đ/m²!
+3️⃣ Thi Công Trải Thảm Đỏ Hoa Văn Khánh Tiết Hội Trường & Phòng Họp Lớn: Căng phẳng khít mạch, êm chân – Chỉ từ 165.000đ/m²!
+
+📍 Xưởng Rèm – Bạt – Chăn Ga Gối Đệm Ngọc Tuyến – Tuyến Hoa (Chợ Cháy, Ứng Hòa, Hà Nội)
+📞 ĐT / Zalo khảo sát & báo giá tận nơi: 0344.727.528 (0344727528)`,
+  },
+  {
+    id: 'xuong-may-do-dem-ghe-go-da-bo-caramel-gam-do-theu-chu-tho-ca-chep-2027',
+    code: 'DG-NT-2027-02',
+    category: 'man-khung-1tr',
+    categoryName: 'Màn Khung · Chăn Ga Đệm',
+    title:
+      '[Đóng Dấu Ngọc Tuyến – Tuyến Hoa 0344.727.528] Xưởng May Đo Bộ Đệm Ghế Gỗ Da Bò Caramel, Đệm Gấm Đỏ Đô Thêu Chữ Thọ Vàng Kim, Đệm Thêu Cá Chép Hóa Rồng & Sofa Gỗ Góc Chữ L',
+    shortTitle: 'May Đo Đệm Ghế Gỗ Da Bò Caramel, Gấm Đỏ Thêu Chữ Thọ & Cá Chép (06 Ảnh Đóng Dấu 0344.727.528)',
+    priceDisplay: '1.950.000đ – 2.250.000đ / bộ',
+    marketPriceRange: '2.850.000đ – 3.650.000đ / bộ',
+    marketPriceNote:
+      'Đơn giá xuất xưởng trọn bộ theo kích thước đo dưỡng thực tế từng bộ ghế gỗ (đã bao gồm lõi bông ép PE tỷ trọng cao hoặc mút nguyên khối chống xẹp lún, vỏ bọc gấm thêu / vải nỉ xước / da bò Microfiber khóa kéo YKK & gối tựa lưng đồng bộ).',
+    marketPriceTiers: [
+      {
+        sizeOrOption: 'Trọn Bộ Đệm Ghế Gỗ & Gối Tựa Lưng Bọc Gấm Đỏ Đô Thêu Chữ Thọ Vàng Kim / Vải Bố Thêu Cá Chép',
+        marketPrice: '2.850.000đ – 3.200.000đ / bộ',
+        storePrice: '1.950.000đ / bộ',
+        note: 'Bao gồm 01 đệm văng dài + 02 đệm ghế đơn + 05 gối tựa lưng thêu hoa văn nổi sang trọng',
+      },
+      {
+        sizeOrOption: 'Bộ Đệm Ghế Gỗ & Trường Kỷ Bọc Da Màu Bò (Caramel) Microfiber Cao Cấp Chống Thấm Nước',
+        marketPrice: '3.100.000đ – 3.450.000đ / bộ',
+        storePrice: '2.150.000đ / bộ',
+        note: 'Da bò Caramel mềm mịn, không bong nổ, lau sạch nước trà/cà phê trong 5 giây, ôm khít lòng ghế gỗ',
+      },
+      {
+        sizeOrOption: 'Bộ Đệm Ghế Sofa Gỗ Sồi Góc Chữ L + Đôn Ngồi Dày 9–10cm Bọc Vải Nỉ Xước Nâu Hạt Dẻ',
+        marketPrice: '3.350.000đ – 3.650.000đ / bộ',
+        storePrice: '2.250.000đ / bộ',
+        note: 'Lõi đệm dày 9–10cm vuông thành sắc cạnh, may đo chuẩn khít từng góc chữ L và đôn rời',
+      },
+    ],
+    numericPrice: 1950000,
+    unitLabel: '1 bộ đệm ghế gỗ may đo trọn gói tại xưởng',
+    standardDimensions:
+      'Đo dưỡng trực tiếp theo lòng ghế gỗ gụ, gỗ hương, trường kỷ, sofa gỗ sồi góc L | Độ dày 5cm / 7cm / 9cm / 10cm | Bảo hành lõi đệm 5 năm không xẹp lún',
+    mediaType: 'image',
+    imageUrl:
+      '/assets/aistudio/489951440_2134887456932929_6576684746171621743_n_9e7fef11.webp',
+    secondaryImages: [
+      '/assets/aistudio/602457380_2349472395474433_3377061125816898262_n_a48178cd.webp',
+      '/assets/aistudio/605492518_2355648324856840_1246891933285350223_n_ad54182a.webp',
+      '/assets/aistudio/605124270_2355648211523518_3505370853810822864_n_ad7f44bb.webp',
+      '/assets/aistudio/602388415_2355648204856852_4256344904757122756_n_a467972e.webp',
+      '/assets/aistudio/583339152_2324551127966560_7742620873915149594_n_ff32961a.webp',
+    ],
+    imageCaptions: {
+      '/assets/aistudio/489951440_2134887456932929_6576684746171621743_n_9e7fef11.webp': {
+        badge: 'Ảnh 01 · Hai Bộ Đệm Gấm Đỏ Thêu Chữ Thọ & Vải Bố Thêu Cá Chép Tại Xưởng',
+        caption:
+          'Hình ảnh chụp trực tiếp tại xưởng may Ngọc Tuyến – Tuyến Hoa: bên trái là bộ đệm + gối tựa gấm đỏ đô thêu chữ Thọ vàng kim, bên phải là bộ đệm vải bố nâu thêu Cá Chép Hóa Rồng & Hoa Sen (ĐT/Zalo: 0344.727.528).',
+      },
+      '/assets/aistudio/602457380_2349472395474433_3377061125816898262_n_a48178cd.webp': {
+        badge: 'Ảnh 02 · Bàn Giao Bộ Đệm Ghế Gỗ Gụ Gấm Đỏ Đô Thêu Chữ Thọ',
+        caption:
+          'Lắp đặt thực tế bộ đệm ghế gỗ gụ chạm khắc truyền thống bọc gấm đỏ đô thêu chữ Thọ vàng kim kèm gối tựa đồng bộ tại phòng khách gia đình (Giá xưởng 1.950.000đ/bộ · LH: 0344727528).',
+      },
+      '/assets/aistudio/605492518_2355648324856840_1246891933285350223_n_ad54182a.webp': {
+        badge: 'Ảnh 03 · Combo Bộ Đệm Da Bò Caramel + Rèm Cầu Vồng Vân Gỗ (Góc Chính Diện)',
+        caption:
+          'Góc chính diện phòng khách ấm cúng: Bộ ghế gỗ tự nhiên lắp đệm da màu bò (Caramel) phẳng phiu kết hợp bộ rèm cầu vồng Hàn Quốc vân gỗ phía sau giữa 2 bức tranh gỗ Cha Mẹ (Giá đệm 2.150.000đ/bộ · LH: 0344.727.528).',
+      },
+      '/assets/aistudio/605124270_2355648211523518_3505370853810822864_n_ad7f44bb.webp': {
+        badge: 'Ảnh 04 · Góc Nghiêng Bộ Đệm Da Bò Caramel Ôm Khít Lòng Ghế Gỗ',
+        caption:
+          'Góc chụp nghiêng tôn lên đường cắt may bo góc chuẩn xác từng milimet của bộ đệm da bò Caramel trên cả văng dài và 2 ghế đơn (LH: 0344727528).',
+      },
+      '/assets/aistudio/602388415_2355648204856852_4256344904757122756_n_a467972e.webp': {
+        badge: 'Ảnh 05 · Cận Cảnh Đệm Văng Dài Da Bò Caramel Bên Bàn Trà Ấm Chén',
+        caption:
+          'Cận cảnh tấm đệm văng dài bọc da bò Caramel căng phẳng, đường chỉ may diễu kép sắc sảo, chống thấm nước tuyệt đối bên bàn trà kính (LH: 0344.727.528).',
+      },
+      '/assets/aistudio/583339152_2324551127966560_7742620873915149594_n_ff32961a.webp': {
+        badge: 'Ảnh 06 · Bộ Đệm Sofa Gỗ Sồi Góc Chữ L + Đôn Ngồi Nỉ Xước Nâu Hạt Dẻ',
+        caption:
+          'Bộ đệm ghế sofa gỗ sồi hiện đại góc chữ L kèm đôn ngồi dày 10cm bọc vải nỉ xước màu nâu hạt dẻ ấm áp đặt cạnh vách ngăn cầu thang (Giá xưởng 2.250.000đ/bộ · LH: 0344727528).',
+      },
+    },
+    highlightTag: '06 Ảnh Đóng Dấu 0344.727.528 · Đệm Ghế Gỗ Da Bò & Gấm Thêu',
+    summary:
+      'Bộ sưu tập 06 bức ảnh thực tế từ xưởng cắt may đến phòng khách khách hàng đã được đóng dấu thương hiệu "NGỌC TUYẾN – TUYẾN HOA | CHỢ CHÁY, ỨNG HÒA", số điện thoại 0344.727.528 và ghi chú thích chi tiết trên từng bức hình: giới thiệu bộ đôi đệm ghế gỗ gấm đỏ thêu Chữ Thọ vàng kim & vải bố thêu Cá Chép Hóa Rồng, bộ đệm da màu bò (Caramel) kết hợp rèm cầu vồng vân gỗ, cùng bộ đệm sofa gỗ sồi góc chữ L dày 10cm.',
+    visualAnnotations: [
+      {
+        label: 'Đo dưỡng từng góc lượn tay ghế và cắt may trực tiếp tại xưởng',
+        detail:
+          'Mỗi bộ ghế gỗ truyền thống hay sofa góc chữ L đều được kỹ thuật viên đo dưỡng thực tế để đệm ôm khít 100%, không xô lệch khi ngồi.',
+      },
+      {
+        label: 'Đa dạng chất liệu vỏ bọc: Da bò Caramel, Gấm thêu Chữ Thọ & Nỉ xước',
+        detail:
+          'Trang bị khóa kéo YKK giấu kín chạy dọc cạnh sau giúp tháo vỏ giặt hoặc vệ sinh dễ dàng, lõi bông ép PE bảo hành 5 năm không xẹp lún.',
+      },
+      {
+        label: 'Đóng dấu tên & SĐT 0344.727.528 kèm báo giá xưởng trên ảnh',
+        detail:
+          'Toàn bộ 06 bức hình đều hiển thị rõ tên xưởng Ngọc Tuyến – Tuyến Hoa, SĐT/Zalo 0344.727.528 và báo giá trọn bộ từ 1.950.000đ – 2.250.000đ/bộ.',
+      },
+    ],
+    specs: [
+      { label: 'Mã chuyên đề', value: 'DG-NT-2027-02 (06 ảnh thực tế đóng dấu 0344.727.528)' },
+      { label: 'Chất liệu vỏ bọc', value: 'Da bò Microfiber Caramel · Gấm đỏ thêu Chữ Thọ · Vải bố thêu Cá Chép · Nỉ xước nâu hạt dẻ' },
+      { label: 'Chất liệu lõi đệm', value: 'Bông ép PE tỷ trọng cao hoặc mút nguyên khối dày 5cm / 7cm / 9cm / 10cm' },
+      { label: 'Đơn giá tại xưởng', value: '1.950.000đ/bộ (Gấm thêu) | 2.150.000đ/bộ (Da bò Caramel) | 2.250.000đ/bộ (Sofa góc L dày 10cm)' },
+      { label: 'Hotline / Zalo', value: '0344.727.528 (0344727528) – Mang bảng mẫu da & vải gấm đo tận nhà miễn phí' },
+    ],
+    articleParagraphs: [
+      'Chuyên đề DG-NT-2027-02 quy tụ 06 hình ảnh thực tế tại xưởng may đo và tại phòng khách khách hàng của xưởng Ngọc Tuyến – Tuyến Hoa, tất cả đều được đóng dấu tên thương hiệu kèm số điện thoại 0344.727.528 và chú thích trực tiếp trên từng bức ảnh. Ngay tại mặt sàn xưởng, hai bộ đệm ghế gỗ vừa hoàn thiện nổi bật với hai phong cách: bộ gấm đỏ đô thêu Chữ Thọ vàng kim rực rỡ và bộ vải bố nâu thêu họa tiết Cá Chép Hóa Rồng – Hoa Sen tinh xảo.',
+      'Dành cho những gia chủ yêu thích vẻ đẹp sang trọng, sạch sẽ và dễ vệ sinh, Ngọc Tuyến – Tuyến Hoa giới thiệu mẫu Đệm Ghế Gỗ Bọc Da Màu Bò (Caramel) Microfiber cao cấp lắp trên bộ ghế gỗ chạm khắc truyền thống, phối đồng bộ với rèm cầu vồng Hàn Quốc vân gỗ phía sau.',
+      'Bên cạnh đó, các mẫu bàn ghế sofa gỗ sồi hiện đại góc chữ L kèm đôn ngồi cũng được xưởng may đo chuẩn khít từng milimet với lớp lõi dày 10cm bọc vải nỉ xước màu nâu hạt dẻ ấm áp, bảo hành lõi đệm 5 năm không xẹp lún với giá xuất xưởng chỉ từ 1.950.000đ – 2.250.000đ/bộ.',
+    ],
+    facebookPostCopy: `🛋️ [06 ẢNH THỰC TẾ ĐÓNG DẤU 0344.727.528] XƯỞNG MAY ĐO ĐỆM GHẾ GỖ DA BÒ CARAMEL, ĐỆM GẤM ĐỎ THÊU CHỮ THỌ, CÁ CHÉP HÓA RỒNG & SOFA GỖ GÓC L – NGỌC TUYẾN – TUYẾN HOA 🛋️
+🌐 Xem trọn bộ 06 ảnh đã đóng dấu SĐT & chú thích chi tiết tại: https://tuyenhoa-weld.vercel.app/
+
+✨ Trực tiếp đo dưỡng tại nhà & cắt may tại xưởng Ngọc Tuyến – Tuyến Hoa (Bảo hành lõi đệm 5 năm không xẹp lún):
+1️⃣ Bộ Đệm Ghế Gỗ + 05 Gối Tựa Bọc Gấm Đỏ Đô Thêu Chữ Thọ Vàng Kim hoặc Vải Bố Thêu Cá Chép Hóa Rồng: Trọn bộ chỉ 1.950.000đ/bộ!
+2️⃣ Bộ Đệm Ghế Gỗ Bọc Da Màu Bò (Caramel) Microfiber chống thấm nước, lau chùi trong 5 giây, ôm khít lòng ghế gỗ: Chỉ 2.150.000đ/bộ!
+3️⃣ Bộ Đệm Sofa Gỗ Sồi Góc Chữ L + Đôn Ngồi dày 10cm bọc vải nỉ xước nâu hạt dẻ sang trọng: Chỉ 2.250.000đ/bộ!
+
+📍 Xưởng Rèm & Chăn Ga Gối Đệm Ngọc Tuyến – Tuyến Hoa (Chợ Cháy, Ứng Hòa, Hà Nội)
+📞 ĐT / Zalo mang mẫu da & vải gấm đo tận nhà miễn phí: 0344.727.528 (0344727528)`,
+  },
+  // ===========================================================================
+  // 000-NEWEST-38-REAL-PROJECT-PHOTOS-2027. CHUYÊN ĐỀ 38 ẢNH CÔNG TRÌNH THỰC TẾ VỪA TẢI LÊN (ĐÃ LỌC 09 BẢN SAO MD5, ĐÓNG DẤU 0344.727.528 & TỐI ƯU WEBP):
   //   1. CT-REM-2027-01 (14 ẢNH): THI CÔNG HỆ RÈM VẢI 2 LỚP ÂM TRẦN BIỆT THỰ & PHÒNG KHÁCH LUXURY (TRẦN GƯƠNG ĐEN, SOFA DA GÓC CHỮ L, TÔNG NÂU BE TAUPE · GHI THAN · VÀNG ĐỒNG TRÀ SỮA)
   //   2. CT-REM-2027-02 (11 ẢNH): BÀN GIAO RÈM ĐẠI SẢNH BIỆT THỰ MẶT TIỀN LỚN, RÈM PHÒNG NGỦ MASTER 2 TRONG 1 (CẦU VỒNG + VẢI ÂM TRẦN), VOAN LỤA TRẮNG & RÈM SÁO NHÔM VĂN PHÒNG
   //   3. CT-REM-2027-03 (09 ẢNH): THI CÔNG RÈM VẢI ORE ĐỤC LỖ PHÒNG KHÁCH GIA ĐÌNH (XANH CỔ VỊT · GHI XÁM) & RÈM CÔNG TRÌNH TRƯỜNG HỌC – HỘI TRƯỜNG (XANH DƯƠNG · VÀNG KIM ÁNH ĐỒNG)
